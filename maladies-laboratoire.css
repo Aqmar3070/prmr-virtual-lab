@@ -319,3 +319,6 @@ body[data-vue] {
   & #sex-choice button svg { width: 13px; height: 13px; }
   & #sex-choice button[aria-pressed=true] { color: #032a30; border-color: transparent; background: linear-gradient(#7ff6f6,#13b9c4); box-shadow: 0 0 6px #2fe3ee66; }
 }
+
+/* Maladies, onglets de droite (Guéris, Testés, Pistes) : sélection entourée de doré, comme la liste de gauche. */
+body[data-vue="maladies"] .mx-onglets button[aria-pressed=true] { border-color: #ffd267; box-shadow: var(--ambre), inset 0 0 8px #35f5de99; }
