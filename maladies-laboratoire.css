@@ -307,3 +307,15 @@ body[data-vue] .xp-espaces a[aria-current="page"]::after {
   background: linear-gradient(90deg, #ffb13b00, #ffc158 18%, #fff4cf 50%, #ffc158 82%, #ffb13b00);
 }
 body[data-vue] .xp-head #xp-reperes { margin-left: 8px; font-size: 13px; }
+
+/* Cadran « Profil du sujet » plus fin ; sélecteur Homme/Femme plus petit, turquoise, sans bordure dorée. */
+body[data-vue="substances"] {
+  & .xp-board .xp-card.xp-profile-card { padding: 4px 8px; }
+  & .xp-board .xp-profile-card details > summary { font-size: 13px; padding: 2px 8px; }
+}
+body[data-vue] {
+  & #sex-choice { padding: 1px; }
+  & #sex-choice button { min-height: 24px; padding: 2px 9px; font-size: 11.5px; gap: 4px; }
+  & #sex-choice button svg { width: 13px; height: 13px; }
+  & #sex-choice button[aria-pressed=true] { color: #032a30; border-color: transparent; background: linear-gradient(#7ff6f6,#13b9c4); box-shadow: 0 0 6px #2fe3ee66; }
+}
