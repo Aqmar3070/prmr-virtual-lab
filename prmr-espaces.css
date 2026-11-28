@@ -1,12 +1,5 @@
 
-/* Échelle d'affichage (28/11/2026) : sur grand écran, la page s'affiche à 100 %
-   comme elle s'affichait avec le navigateur réglé à 75 %. Les unités vh/vw passent
-   par --vh/--vw, corrigées du zoom, pour que la page remplisse toujours l'écran. */
 :root { --vh: 1vh; --vw: 1vw; }
-@media (min-width: 1100px) {
-  html { zoom: .75; }
-  :root { --vh: calc(1vh / .75); --vw: calc(1vw / .75); }
-}
 /* PRMR — habillage commun des espaces créés le 28/11/2026 (accueil, explorateur
    préclinique, molécules). Il reprend le décor de l'explorateur clinique :
    fond du laboratoire, panneaux en verre, onglet actif souligné d'ambre. */

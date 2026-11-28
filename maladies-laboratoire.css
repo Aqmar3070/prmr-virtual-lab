@@ -1,11 +1,11 @@
 
-/* Échelle d'affichage (28/11/2026) : sur grand écran, la page s'affiche à 100 %
-   comme elle s'affichait avec le navigateur réglé à 75 %. Les unités vh/vw passent
-   par --vh/--vw, corrigées du zoom, pour que la page remplisse toujours l'écran. */
+/* Contenus de l'explorateur clinique réduits (28/11/2026) : sur grand écran, tout ce
+   qui est sous l'en-tête (listes, fiches, corps 3D, graphiques, registre) est affiché
+   à 82 % ; l'en-tête et ses rubriques gardent leur taille. Les unités vh/vw passent
+   par --vh/--vw, corrigées du zoom, pour que les panneaux remplissent toujours l'écran. */
 :root { --vh: 1vh; --vw: 1vw; }
 @media (min-width: 1100px) {
-  html { zoom: .75; }
-  :root { --vh: calc(1vh / .75); --vw: calc(1vw / .75); }
+  body[data-vue] > main { zoom: .82; --vh: calc(1vh / .82); --vw: calc(1vw / .82); }
 }
 /* Décor commun des trois vues de l’explorateur. */
 body[data-vue] {
