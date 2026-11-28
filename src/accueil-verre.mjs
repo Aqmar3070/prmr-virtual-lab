@@ -73,8 +73,7 @@ function attachWire(card, wire, tip, origin) {
   }
 }
 
-// The atlas starts with the approved illustration and advances its glass texture
-// along the two strands over one revolution. Each tile has a transparent backdrop.
+// Chaque vignette représente un angle de la double hélice en verre.
 const atlas = new Image();
 const columns = 8, rows = 6;
 const anchors = [];
@@ -114,7 +113,7 @@ function render(time) {
     canvas.height=Math.round(h*dpr);
   }
   started ??= time;
-  const i = reduced.matches ? 0 : Math.floor((time-started)/100) % anchors.length;
+  const i = reduced.matches ? 0 : Math.floor((time-started)*anchors.length/8000) % anchors.length;
   const tw=atlas.naturalWidth/columns, th=atlas.naturalHeight/rows;
   const scale=Math.min(w/tw,h/th);
   const dw=tw*scale, dh=th*scale, x=(w-dw)/2, y=(h-dh)/2;
@@ -133,7 +132,7 @@ function restart() {
   if (!document.hidden) render(performance.now());
 }
 atlas.addEventListener("load",prepare,{once:true});
-atlas.src=new URL("../assets/accueil/helice-jade-cyan.webp",import.meta.url).href;
+atlas.src=new URL("../assets/accueil/helice-verre-perle.webp",import.meta.url).href;
 new ResizeObserver(restart).observe(canvas);
 reduced.addEventListener("change",restart);
 document.addEventListener("visibilitychange",restart);
