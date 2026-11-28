@@ -1,3 +1,7 @@
+// Échelle d'affichage (zoom CSS sur <html>) : getBoundingClientRect donne des
+// coordonnées zoomées, alors que les tailles CSS et les SVG ne le sont pas.
+const echelle = () => parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+const cadre = el => { const r = el.getBoundingClientRect(), z = echelle(); return { left: r.left / z, top: r.top / z, width: r.width / z, height: r.height / z, right: r.right / z, bottom: r.bottom / z }; };
 const scene = document.querySelector(".scene");
 const cards = [...scene.querySelectorAll(".cadran")];
 let expanded = null;
@@ -12,9 +16,9 @@ function collapse() {
 function expand(card) {
   if (expanded === card) return;
   collapse();
-  const box = card.getBoundingClientRect();
+  const box = cadre(card);
   const center = box.left + box.width / 2;
-  const available = Math.min(center, document.documentElement.clientWidth - center);
+  const available = Math.min(center, document.documentElement.clientWidth / echelle() - center);
   const limit = card.dataset.place === "grand" ? 1.2 : 1.55;
   card.style.setProperty("--zoom", Math.min(limit, 2 * available / card.offsetWidth));
   expanded = card;
@@ -51,7 +55,7 @@ const vertices = [[71,7],[229,7],[295,120],[229,233],[71,233],[5,120]];
 
 // Intersect the line from the hexagon centre with its actual outer stroke.
 function attachWire(card, wire, tip, origin) {
-  const box = card.getBoundingClientRect();
+  const box = cadre(card);
   const cx = box.left + box.width/2 - origin.left;
   const cy = box.top + box.height/2 - origin.top;
   const dx = tip.x-cx, dy = tip.y-cy;
@@ -117,7 +121,7 @@ function render(time) {
   ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.clearRect(0,0,w,h);
   ctx.drawImage(atlas,(i%columns)*tw,Math.floor(i/columns)*th,tw,th,x,y,dw,dh);
-  const box=canvas.getBoundingClientRect(), origin=scene.getBoundingClientRect();
+  const box=cadre(canvas), origin=cadre(scene);
   cards.forEach((card,j)=>{
     const p=anchors[i][j];
     attachWire(card,wires[j],{x:box.left-origin.left+x+p.x*dw,y:box.top-origin.top+y+p.y*dh},origin);
