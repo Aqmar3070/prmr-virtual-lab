@@ -113,13 +113,16 @@ function render(time) {
     canvas.height=Math.round(h*dpr);
   }
   started ??= time;
-  const i = reduced.matches ? 0 : Math.floor((time-started)*anchors.length/8000) % anchors.length;
+  // L'horodatage de la première frame peut précéder le démarrage dans ce même cycle.
+  const elapsed = Math.max(0, time - started);
+  const i = reduced.matches ? 0 : Math.floor(elapsed * anchors.length / 8000) % anchors.length;
   const tw=atlas.naturalWidth/columns, th=atlas.naturalHeight/rows;
   const scale=Math.min(w/tw,h/th);
   const dw=tw*scale, dh=th*scale, x=(w-dw)/2, y=(h-dh)/2;
   ctx.setTransform(dpr,0,0,dpr,0,0);
   ctx.clearRect(0,0,w,h);
   ctx.drawImage(atlas,(i%columns)*tw,Math.floor(i/columns)*th,tw,th,x,y,dw,dh);
+  canvas.classList.add("helice-affichee");
   const box=cadre(canvas), origin=cadre(scene);
   cards.forEach((card,j)=>{
     const p=anchors[i][j];
