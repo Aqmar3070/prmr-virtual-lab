@@ -64,7 +64,7 @@ function render(){
 }
 $("reset").addEventListener("click",()=>{p={...DEFAULT_PARAMS};initControls();render()});
 $("download").addEventListener("click",()=>{
- const data={project:"PRMR Virtual Lab",version:"1.1",generatedAt:new Date().toISOString(),disclaimer:"Modèle hypothétique non calibré, non clinique",units:{dose:"mg",V:"L",CL:"L/h",C:"mg/L",time:"h",AUC:"mg.h/L"},provenance:"Tous les paramètres d'entrée sont des hypothèses illustratives",parameters:p,prediction:evaluate(p),scenarios:scenarioEnvelope(p)};
+ const data={project:"Santé Remède Virtual Lab",version:"1.1",generatedAt:new Date().toISOString(),disclaimer:"Modèle hypothétique non calibré, non clinique",units:{dose:"mg",V:"L",CL:"L/h",C:"mg/L",time:"h",AUC:"mg.h/L"},provenance:"Tous les paramètres d'entrée sont des hypothèses illustratives",parameters:p,prediction:evaluate(p),scenarios:scenarioEnvelope(p)};
  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
  const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="prmr-simulation-1.1.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });

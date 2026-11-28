@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Explorateur clinique — PRMR Virtual Lab</title>
+<title>Explorateur clinique — Santé Remède Virtual Lab</title>
 <meta name="description" content="Pour une substance, une dose et une durée, les repères réellement publiés : seuils officiels, doses toxiques établies, associations observées, et l'endroit où les données s'arrêtent.">
 <link rel="preload" as="image" href="./assets/exposure/laboratoire-bleu.webp">
-<link rel="stylesheet" href="./prmr-design-system.css?v=c83334b3ec">
+<link rel="stylesheet" href="./prmr-design-system.css?v=49b0e7ac54">
 <link rel="stylesheet" href="./prmr-route.css?v=1739a6b3fc">
 <style>
 main{max-width:1500px;margin:auto;padding:var(--prmr-space-5) clamp(15px,3vw,36px) var(--prmr-space-7)}
@@ -91,7 +91,7 @@ main p,main li{color:var(--prmr-text-muted);line-height:1.7}
 @media(max-width:1180px){.r13-layout{grid-template-columns:1fr 1fr}.r13-stage{grid-column:1/-1;order:-1}}
 @media(max-width:1020px){.r13-layout{grid-template-columns:1fr}.r13-controls{position:static}}
 </style>
-<link rel="stylesheet" href="./prmr-console.css?v=3f5352cfca">
+<link rel="stylesheet" href="./prmr-console.css?v=67ef903218">
 <link rel="stylesheet" href="./exposure-console.css?v=46f7b9fc67">
 <link rel="stylesheet" href="./maladies-laboratoire.css?v=50295f1522">
 <script type="module" src="./src/prmr-dna.mjs?v=90aa4d329c"></script>
@@ -108,7 +108,7 @@ main p,main li{color:var(--prmr-text-muted);line-height:1.7}
   if (["substances", "maladies", "symptomes"].includes(view)) document.body.dataset.vue = view;
 }
 </script>
-<header class="xp-head"><a class="xp-logo" href="./index.html"><strong>PRMR</strong> Virtual Lab</a>
+<header class="xp-head"><a class="xp-logo" href="./index.html"><strong>Santé Remède</strong> Virtual Lab</a>
 <nav class="xp-vues" aria-label="Vue de l’explorateur"><button type="button" data-choix-vue="substances" aria-pressed="true">Substances</button><button type="button" data-choix-vue="maladies" aria-pressed="false">Maladies</button><button type="button" data-choix-vue="symptomes" aria-pressed="false">Symptômes</button></nav>
 <nav class="xp-espaces" aria-label="Espaces du laboratoire"><a href="./index.html">Accueil</a><a href="./preclinique.html">Explorateur préclinique</a><a href="./exposures.html" aria-current="page">Explorateur clinique</a><a href="./molecules.html">Molécules</a></nav>
 <a id="xp-reperes" href="#registre">Repères publiés</a></header>

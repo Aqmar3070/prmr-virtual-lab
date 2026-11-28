@@ -1,4 +1,4 @@
-// PRMR Virtual Lab 1.1 — modèle PK/PD exploratoire, sans calibration clinique.
+// Santé Remède Virtual Lab 1.1 — modèle PK/PD exploratoire, sans calibration clinique.
 export const DEFAULT_PARAMS = Object.freeze({
   dose:100, F:0.8, ka:1.2, V:40, CLh:3, CLr:1, renal:1, inhibition:0, EC50:1
 });
