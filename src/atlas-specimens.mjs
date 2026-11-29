@@ -1,4 +1,4 @@
-import {create3D} from "./r04_visuals.mjs?v=conformer2";
+import {peindre} from "./atlas-rendu.mjs?v=4adf68de8a";
 
 const byId = id => document.getElementById(id);
 const node = (tag,text) => Object.assign(document.createElement(tag),{textContent:text ?? ""});
@@ -49,11 +49,25 @@ function moleculeView(model) {
  const canvas=node("canvas");canvas.tabIndex=0;canvas.setAttribute("aria-label","Structure moléculaire. Glisser pour tourner, flèches pour orienter.");
  byId("mo-scene").replaceChildren(canvas);
  let spin=!matchMedia("(prefers-reduced-motion:reduce)").matches,zoom=1;
- renderer=create3D(canvas,{kind:"molecule",model,fitConformer:true,transparent:true,autoRotate:spin});
+ let angle=.3,pitch=-.2,surface=false,raf,last=0,drag=null;
+ function paint(time){
+  const dpr=Math.min(devicePixelRatio,2),w=Math.max(1,Math.round(canvas.clientWidth*dpr)),h=Math.max(1,Math.round(canvas.clientHeight*dpr));
+  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+  if(spin && !drag)angle+=Math.min(60,time-last)*.00032;
+  last=time;peindre(canvas,model,angle,pitch,surface);
+ }
+ function loop(t){if(t-last>=32 && canvas.offsetWidth)paint(t);raf=requestAnimationFrame(loop)}
+ raf=requestAnimationFrame(loop);
+ renderer={setAutoRotate(value){spin=value},reset(){angle=.3;pitch=-.2},rotate(x,y){angle+=x;pitch+=y},destroy(){cancelAnimationFrame(raf)}};
+ canvas.style.touchAction="none";
+ canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+ canvas.onpointermove=e=>{if(drag){renderer.rotate((e.clientX-drag[0])*.01,(e.clientY-drag[1])*.01);drag=[e.clientX,e.clientY]}};
+ canvas.onpointercancel=canvas.onpointerup=()=>{drag=null};
  const rotate=control("Rotation",()=>{spin=!spin;renderer.setAutoRotate(spin);rotate.setAttribute("aria-pressed",String(spin))});
  rotate.setAttribute("aria-pressed",String(spin));
  function scale(k){zoom=Math.min(2.5,Math.max(.6,k));canvas.style.transform="scale("+zoom+")"}
  control("Zoom −",()=>scale(zoom/1.2));control("Zoom +",()=>scale(zoom*1.2));control("Centrer",()=>{scale(1);renderer.reset()});
+ const mode=control("Surface CPK",()=>{surface=!surface;mode.setAttribute("aria-pressed",String(surface));mode.textContent=surface?"Boules et bâtons":"Surface CPK"});
  canvas.onkeydown=e=>{const turns={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,-.15],ArrowDown:[0,.15]};if(turns[e.key]){e.preventDefault();renderer.rotate(...turns[e.key])}};
 }
 function moleculeFacts(item) {
@@ -73,7 +87,7 @@ function draw(item) {
 }
 async function chemical(entry,local,signal) {
  const key=norm(entry.nom), saved=local[key]||sources.get(key);
- if(saved) {draw(saved);return;}
+ if(saved?.model) {draw(saved);return;}
  const name=aliases[key]||entry.nom;
  if(!aliases[key] && (entry.classe==="plantes" || !/^[\p{L}\d-]+$/u.test(name))) {
   byId("mo-scene").replaceChildren(node("p","Cette entrée du registre ne désigne pas une structure moléculaire unique identifiée."));return;
@@ -121,6 +135,7 @@ function botanical(profile,signal) {
   }).catch(()=>{if(!signal.aborted && !scene.querySelector("iframe"))scene.replaceChildren(node("p","Illustration indisponible. Consulter la référence botanique."))});
  }
 }
+export function fermerSpecimen(){request?.abort();renderer?.destroy();renderer=null;byId("mo-scene").replaceChildren()}
 export function selectSpecimen(entry,profile,local) {
  request?.abort();request=new AbortController();const signal=request.signal;
  renderer?.destroy();renderer=null;

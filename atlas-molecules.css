@@ -2,3 +2,36 @@ body.es{min-height:100vh}.atlas-intro,.atlas-board{max-width:1600px;margin:auto}
 @media(max-width:1100px){.atlas-board{grid-template-columns:minmax(175px,23%) minmax(0,1fr)}.planche-corps{grid-template-columns:1fr}.es-liste{max-height:50vh}}
 @media(max-width:680px){.atlas-board{display:block}.atlas-board>section{margin-bottom:.85rem}.atlas-board .es-liste{max-height:10rem}.es-nav,.es-head{flex-wrap:wrap}.es-head{gap:.35rem}.es-main{padding:.6rem}#mo-scene{height:320px}.planche-head h2{font-size:1.8rem}}
 #mo-notes{border-top:1px solid #88c2c666;margin-top:1.25rem;padding-top:.7rem}#mo-notes label{display:grid;gap:.3rem;margin:.65rem 0}#mo-notes textarea{color:#efffff;background:#093542;border:1px solid #75a9b5;border-radius:.45rem;padding:.55rem;font:inherit;resize:vertical}#mo-notes output{margin-left:.5rem}
+
+/* Catalogue, planche et atelier utilisent les mêmes surfaces et la même navigation. */
+body.es{background-color:#082b33;background-blend-mode:multiply;background-image:linear-gradient(100deg,#bfd9dd,#a9ccce),url("./assets/exposure/laboratoire-bleu.webp");background-size:cover}
+.atlas-tabs{padding:.45rem clamp(1rem,3vw,3rem);gap:1.4rem;background:#072e38d9;border-bottom:1px solid #8dc3c955}
+.atlas-tabs button{font-size:1rem;padding:.6rem .2rem}.es-main{padding:1.15rem clamp(.75rem,2.7vw,3rem)}
+.atlas-intro h1{font-size:clamp(1.65rem,2.5vw,2.65rem);margin-bottom:.3rem}
+.atlas-board .es-verre,.specimen-card{background:linear-gradient(140deg,#09343def,#082c34f2);border:1px solid #83b9bd99;border-radius:14px}
+.atlas-board{grid-template-columns:minmax(205px,18%) minmax(0,1fr)}
+#rail label,#rail legend{display:block;margin:.65rem 0 .35rem}
+#rail #mo-titre-liste{margin-top:1rem}#filtres{border:0;border-top:1px solid #84b6b75c;padding:.45rem 0 0;margin-top:.8rem}
+#filtres label:has(input){font-size:.94rem}#filtres input{accent-color:#ffd177}
+#catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.specimen-card{display:flex;flex-direction:column;align-items:stretch;min-width:0;text-align:left;color:#f0faf9;padding:clamp(.8rem,1.3vw,1.4rem);cursor:pointer;transition:border-color .15s,background .15s}
+.specimen-card:hover,.specimen-card:focus-visible{outline:2px solid #e9bc69;outline-offset:-2px;background:#123e44}
+.specimen-card strong{font-size:clamp(1.05rem,1.4vw,1.45rem);line-height:1.2;overflow-wrap:anywhere}
+.specimen-card small{color:#b9dade;font-size:.92rem;margin-top:.3rem}
+.vignette{width:100%;height:clamp(115px,19vh,205px);object-fit:contain;margin-bottom:.7rem}
+.vignette.textuelle{display:grid;place-items:center;text-align:center;background:radial-gradient(ellipse,#20566199,transparent 70%);color:#a9d6d4;font:italic 1.15rem Georgia,serif}
+#pager,#dossier-nav{display:flex;align-items:center;gap:.65rem}
+#pager{justify-content:center;margin:1rem}#pager button,#dossier-nav button,#retour-catalogue{color:#e3f3f3;background:#123e46;border:1px solid #89b8bc;border-radius:7px;padding:.5rem .75rem;cursor:pointer}
+#dossier-nav{flex-wrap:wrap;padding-bottom:.65rem;border-bottom:1px solid #8dbdc35c;margin-bottom:.75rem}#dossier-nav button[aria-pressed=true]{color:#ffda8b;border-color:#ffca71}
+.dossier{margin-top:1rem;padding:1rem}.dossier a{color:#c1eeee}#sources a{display:block;margin:.6rem 0}.planche-corps{grid-template-columns:minmax(0,1.9fr) minmax(240px,1fr)}.viseur{background:#082e37f2}
+.action{background:#f4c675;color:#162c32;border-color:#ffd991}.atelier{grid-column:1/-1;display:grid;grid-template-columns:minmax(185px,.8fr) minmax(0,1.8fr) minmax(220px,1fr);gap:1rem;padding:0}
+.atelier>section,.atelier>aside,.atelier>form{padding:1rem;min-width:0}
+.atelier .es-choix{display:grid}.atelier .es-choix span{position:relative;display:block;border:1px solid #79a9b4;border-radius:.6rem;padding:.6rem}.atelier .es-choix button{position:absolute;top:.35rem;right:.4rem}.atelier .vignette{height:82px;display:block}
+#compare{overflow-x:auto}.atelier table{width:100%;border-collapse:collapse}.atelier th,.atelier td{text-align:left;padding:.55rem;border-bottom:1px solid #73a3a64d;font-size:.9rem}
+#mo-notes{margin:0;border-top:1px solid #83b9bd99}#mo-choix{margin-bottom:.8rem}.es-liste button{width:100%}
+@media(max-width:1050px){.atelier{grid-template-columns:1fr 2fr}.atelier form{grid-column:1/-1}.planche-corps{grid-template-columns:1fr}#catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.atlas-tabs{gap:1rem;padding:.35rem .75rem}.atlas-board{display:block}.atelier{display:grid;grid-template-columns:1fr}.atelier form{grid-column:auto}#catalog-grid{gap:.55rem}.specimen-card{padding:.65rem}.vignette{height:95px}#rail fieldset label{display:inline-block;margin-right:.8rem}.atlas-tabs button{font-size:.92rem}.es-main{padding:.65rem}}
+@media(min-width:1000px){html:has(body .atlas-board){zoom:1;--vw:1vw;--vh:1vh}}
+#catalog-search{margin-bottom:.9rem}
+#catalog-search input{min-height:2.85rem;padding:.6rem 1rem;border:1px solid #8dc0c5;background:#0c3039ed;border-radius:.7rem;font-size:1rem}
+body.es{background-blend-mode:normal;background-image:linear-gradient(100deg,#092b3873,#062e3b59),url("./assets/exposure/laboratoire-bleu.webp")}
