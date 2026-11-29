@@ -1,0 +1,324 @@
+[
+ {
+  "noms": [
+   "Caféier d’Arabie"
+  ],
+  "taxon": "Coffea arabica",
+  "famille": "Rubiaceae",
+  "partie": "Graine",
+  "description": "Feuilles opposées et brillantes, fleurs blanches à cinq lobes et fruits rouges à maturité.",
+  "modeles": [
+   [
+    "Port du caféier · espèce du modèle non précisée",
+    "045dba854c8d4b9e8a5dff2d18892df1",
+    "rvezy"
+   ],
+   [
+    "Feuille de C. arabica · microtomographie",
+    "244c64ad8f364a0f8daeebf16542d471",
+    "Aleca Borsuk"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Ail"
+  ],
+  "taxon": "Allium sativum",
+  "famille": "Amaryllidaceae",
+  "partie": "Bulbe",
+  "description": "Le bulbe est divisé en caïeux.",
+  "modeles": [
+   [
+    "Bulbe",
+    "311c04fd4b414e88ad84ab182c519be0",
+    "tomasburan"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Ginkgo biloba"
+  ],
+  "taxon": "Ginkgo biloba",
+  "famille": "Ginkgoaceae",
+  "partie": "Feuille",
+  "description": "Feuilles en éventail à nervation dichotomique.",
+  "modeles": [
+   [
+    "Ginkgo biloba",
+    "fbf356e4f85740d095f82381dc3901f1",
+    "Hunter0401"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Gingembre en poudre"
+  ],
+  "taxon": "Zingiber officinale",
+  "famille": "Zingiberaceae",
+  "partie": "Rhizome",
+  "description": "Le modèle montre le rhizome avant sa transformation en poudre.",
+  "modeles": [
+   [
+    "Rhizome · photogrammétrie",
+    "7362d2bdbca447f287a358eae0c2ef3d",
+    "Stephan Buth"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Gel d'aloe vera à boire"
+  ],
+  "taxon": "Aloe vera",
+  "famille": "Asphodelaceae",
+  "partie": "Gel de la feuille",
+  "description": "Rosette de feuilles charnues à bord denté.",
+  "modeles": [
+   [
+    "Port de la plante",
+    "247262acbc6e463f82c23564943edb1d",
+    "higgsas"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Cacao riche en flavanols"
+  ],
+  "taxon": "Theobroma cacao",
+  "famille": "Malvaceae",
+  "partie": "Graine",
+  "description": "La cabosse contient les graines employées pour le cacao.",
+  "modeles": [
+   [
+    "Spécimen botanique",
+    "bd568b0da20b4bee8eb19e55d17e5ede",
+    "University of Melbourne Digitisation Centre"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Huile essentielle de romarin",
+   "Huile de romarin en massage du cuir chevelu"
+  ],
+  "taxon": "Salvia rosmarinus",
+  "famille": "Lamiaceae",
+  "partie": "Huile essentielle",
+  "description": "Feuilles étroites et persistantes. La vue montre la plante source de la préparation.",
+  "modeles": [
+   [
+    "Port du romarin",
+    "9c426a4b9c9244d8bf91703246617d6f",
+    "go3452"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Moringa"
+  ],
+  "taxon": "Moringa oleifera",
+  "famille": "Moringaceae",
+  "partie": "À préciser selon l’étude",
+  "description": "Arbre aux feuilles composées de petites folioles.",
+  "modeles": [
+   [
+    "Port du moringa",
+    "948e142458a94735bc3a72a107004322",
+    "Rakt_3002"
+   ]
+  ]
+ },
+ {
+  "noms": [
+   "Curcuma",
+   "Extrait de curcuma"
+  ],
+  "taxon": "Curcuma longa",
+  "famille": "Zingiberaceae",
+  "partie": "Rhizome"
+ },
+ {
+  "noms": [
+   "Mélisse",
+   "Extrait de mélisse"
+  ],
+  "taxon": "Melissa officinalis",
+  "famille": "Lamiaceae",
+  "partie": "Feuille"
+ },
+ {
+  "noms": [
+   "Extrait de sauge officinale"
+  ],
+  "taxon": "Salvia officinalis",
+  "famille": "Lamiaceae",
+  "partie": "Feuille"
+ },
+ {
+  "noms": [
+   "Nigelle",
+   "Huile de nigelle"
+  ],
+  "taxon": "Nigella sativa",
+  "famille": "Ranunculaceae",
+  "partie": "Graine"
+ },
+ {
+  "noms": [
+   "Bissap"
+  ],
+  "taxon": "Hibiscus sabdariffa",
+  "famille": "Malvaceae",
+  "partie": "Calice"
+ },
+ {
+  "noms": [
+   "Safran"
+  ],
+  "taxon": "Crocus sativus",
+  "famille": "Iridaceae",
+  "partie": "Stigmates"
+ },
+ {
+  "noms": [
+   "Extrait de thé vert"
+  ],
+  "taxon": "Camellia sinensis",
+  "famille": "Theaceae",
+  "partie": "Feuille"
+ },
+ {
+  "noms": [
+   "Extrait de feuilles de papayer"
+  ],
+  "taxon": "Carica papaya",
+  "famille": "Caricaceae",
+  "partie": "Feuille"
+ },
+ {
+  "noms": [
+   "Fenugrec"
+  ],
+  "taxon": "Trigonella foenum-graecum",
+  "famille": "Fabaceae",
+  "partie": "Graine"
+ },
+ {
+  "noms": [
+   "Margose"
+  ],
+  "taxon": "Momordica charantia",
+  "famille": "Cucurbitaceae",
+  "partie": "Fruit"
+ },
+ {
+  "noms": [
+   "Sirop de sureau noir"
+  ],
+  "taxon": "Sambucus nigra",
+  "famille": "Viburnaceae",
+  "partie": "Fruit"
+ },
+ {
+  "noms": [
+   "Psyllium"
+  ],
+  "taxon": "Plantago ovata",
+  "famille": "Plantaginaceae",
+  "partie": "Tégument de la graine"
+ },
+ {
+  "noms": [
+   "Jus de betterave"
+  ],
+  "taxon": "Beta vulgaris",
+  "famille": "Amaranthaceae",
+  "partie": "Racine"
+ },
+ {
+  "noms": [
+   "Huile d'arbre à thé 10 % en crème",
+   "Gel d'huile d'arbre à thé 5 %"
+  ],
+  "taxon": "Melaleuca alternifolia",
+  "famille": "Myrtaceae",
+  "partie": "Huile essentielle"
+ },
+ {
+  "noms": [
+   "Canneberge"
+  ],
+  "taxon": "Vaccinium macrocarpon",
+  "famille": "Ericaceae",
+  "partie": "Fruit"
+ },
+ {
+  "noms": [
+   "Kinkéliba"
+  ],
+  "taxon": "Combretum micranthum",
+  "famille": "Combretaceae",
+  "partie": "Feuille"
+ },
+ {
+  "noms": [
+   "Mucuna pruriens"
+  ],
+  "taxon": "Mucuna pruriens",
+  "famille": "Fabaceae",
+  "partie": "Graine"
+ },
+ {
+  "noms": [
+   "Extrait de graines de marronnier d'Inde"
+  ],
+  "taxon": "Aesculus hippocastanum",
+  "famille": "Sapindaceae",
+  "partie": "Graine"
+ },
+ {
+  "noms": [
+   "Huile essentielle de menthe poivrée"
+  ],
+  "taxon": "Mentha × piperita",
+  "famille": "Lamiaceae",
+  "partie": "Huile essentielle"
+ },
+ {
+  "noms": [
+   "Cerise acide"
+  ],
+  "taxon": "Prunus cerasus",
+  "famille": "Rosaceae",
+  "partie": "Fruit"
+ },
+ {
+  "noms": [
+   "Armoise absinthe"
+  ],
+  "taxon": "Artemisia absinthium",
+  "famille": "Asteraceae",
+  "partie": "Parties aériennes"
+ },
+ {
+  "noms": [
+   "Boswellia serrata"
+  ],
+  "taxon": "Boswellia serrata",
+  "famille": "Burseraceae",
+  "partie": "Résine"
+ },
+ {
+  "noms": [
+   "Abelmoschus manihot"
+  ],
+  "taxon": "Abelmoschus manihot",
+  "famille": "Malvaceae",
+  "partie": "Fleur"
+ }
+]

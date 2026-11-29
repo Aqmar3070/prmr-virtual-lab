@@ -9,6 +9,7 @@
 <link rel="stylesheet" href="./prmr-espaces.css?v=4810197a1b">
 <link rel="stylesheet" href="./prmr-dna.css?v=975d3284c0">
 <script type="module" src="./src/prmr-dna.mjs?v=90aa4d329c"></script>
+<link rel="stylesheet" href="./atlas-molecules.css?v=ee5c7a29de">
 </head>
 <body class="es" data-vue="molecules">
 <header class="es-head">
@@ -16,6 +17,7 @@
  <nav class="es-vues" aria-label="Vue de l’espace Molécules">
   <button type="button" data-vue="molecules" aria-pressed="true">Molécules</button>
   <button type="button" data-vue="plantes" aria-pressed="false">Plantes et substances naturelles</button>
+  <button type="button" data-vue="combinaisons" aria-pressed="false">Combinaisons <span id="mo-total">0</span></button>
  </nav>
  <nav class="es-nav" aria-label="Espaces du laboratoire">
   <a href="./index.html">Accueil</a>
@@ -25,26 +27,40 @@
  </nav>
 </header>
 <main class="es-main" id="prmr-primary-content">
- <div class="es-board">
+ <header class="atlas-intro"><h1>Espace molécules et plantes</h1></header>
+ <div class="atlas-board">
   <section class="es-verre" aria-labelledby="mo-titre-liste">
    <h2 id="mo-titre-liste">Molécules</h2>
    <input id="mo-recherche" type="search" placeholder="Rechercher" aria-label="Rechercher">
    <p class="es-etiq" id="mo-compte"></p>
    <div id="mo-liste" class="es-liste"></div>
   </section>
-  <section class="es-verre es-centre" aria-labelledby="mo-titre-combi">
+
+  <section id="mo-planche" aria-labelledby="mo-nom">
+   <header class="planche-head"><h2 id="mo-nom">Chargement du catalogue…</h2><p id="mo-sous-titre"></p></header>
+   <div class="planche-corps">
+    <figure class="es-verre viseur"><div id="mo-scene"></div><figcaption id="mo-legende" aria-live="polite"></figcaption><div id="mo-outils" class="outils"></div></figure>
+    <section class="es-verre es-fiche"><h2 id="mo-titre-fiche">Fiche moléculaire</h2><div id="mo-identite"></div><button id="mo-ajouter" class="action" type="button">Ajouter à une combinaison</button><div id="mo-fiche"></div></section>
+   </div>
+  </section>
+  <section class="es-verre atelier" id="mo-atelier" hidden aria-labelledby="mo-titre-combi">
    <h2 id="mo-titre-combi">Combinaison</h2>
-   <p class="es-etiq">Ajoutez jusqu’à quatre éléments avec le bouton « + » de la liste. L’espace montre ce qui est documenté pour chacun et pour l’association ; il ne calcule aucun résultat chiffré.</p>
+   <p class="es-etiq">Sélectionnez deux à quatre éléments dans le catalogue. L’espace montre ce qui est documenté pour chacun et pour l’association ; il ne calcule aucun résultat chiffré.</p>
    <div class="es-choix" id="mo-choix"></div>
    <div class="es-resultat" id="mo-resultat"></div>
+   <form id="mo-notes" hidden>
+    <h3>Carnet de l’association</h3>
+    <label>Hypothèse à examiner<textarea name="hypothese" rows="2"></textarea></label>
+    <label>Critère de comparaison<textarea name="critere" rows="2"></textarea></label>
+    <label>Observations et références<textarea name="observations" rows="3"></textarea></label>
+    <button type="submit">Enregistrer sur cet appareil</button>
+    <output aria-live="polite"></output>
+   </form>
   </section>
-  <section class="es-verre es-fiche" aria-labelledby="mo-titre-fiche">
-   <h2 id="mo-titre-fiche">Fiche</h2>
-   <div id="mo-fiche"></div>
-  </section>
+
  </div>
 </main>
 <footer class="es-pied"><span>Une association jamais testée est une hypothèse, pas une recommandation · toute décision revient au médecin</span></footer>
-<script type="module" src="./src/espace-molecules.mjs?v=e608783a5f"></script>
+<script type="module" src="./src/espace-molecules.mjs?v=c5b3fa90f5"></script>
 </body>
 </html>
