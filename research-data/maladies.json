@@ -2384,6 +2384,26 @@
   "zuma7_survie": {
    "source": "Westin et coll. · N Engl J Med 2023, essai ZUMA-7, survie sous axicabtagène ciloleucel (CAR-T) dans le lymphome B à grandes cellules",
    "url": "https://doi.org/10.1056/NEJMoa2301665"
+  },
+  "hcq_canada1991": {
+   "source": "Canadian Hydroxychloroquine Study Group · N Engl J Med 1991, arrêt de l'hydroxychloroquine dans le lupus stable (essai randomisé)",
+   "url": "https://doi.org/10.1056/NEJM199101173240303"
+  },
+  "ticora": {
+   "source": "Grigor et coll. · Lancet 2004, essai TICORA, contrôle serré de la polyarthrite rhumatoïde",
+   "url": "https://doi.org/10.1016/S0140-6736(04)16676-2"
+  },
+  "sonic": {
+   "source": "Colombel et coll. · N Engl J Med 2010, essai SONIC, infliximab, azathioprine ou association dans la maladie de Crohn",
+   "url": "https://doi.org/10.1056/NEJMoa0904492"
+  },
+  "octave": {
+   "source": "Sandborn et coll. · N Engl J Med 2017, essais OCTAVE, tofacitinib dans la rectocolite hémorragique",
+   "url": "https://doi.org/10.1056/NEJMoa1606910"
+  },
+  "metop": {
+   "source": "Warren et coll. · Lancet 2017, essai METOP, méthotrexate sous la peau dans le psoriasis",
+   "url": "https://doi.org/10.1016/S0140-6736(16)32127-4"
   }
  },
  "maladies": [
@@ -12873,6 +12893,28 @@
       "skin",
       "heart"
      ]
+    },
+    {
+     "id": "hydroxychloroquine_lupus",
+     "nom": "Hydroxychloroquine (Plaquenil) — ne pas l'arrêter",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "actif"
+     ],
+     "dose": "Poursuite de la dose habituelle",
+     "duree": "24 semaines",
+     "population": "47 patients avec lupus stable",
+     "effet": "Poussées 2,5 fois plus fréquentes après arrêt (16 sur 22 contre 9 sur 25 ; IC 95 % 1,08 à 5,58) ; poussées sévères 5 contre 1.",
+     "mecanisme": "Antipaludéen qui calme les signaux immunitaires (récepteurs Toll) à l'origine des poussées.",
+     "prudence": "Contrôle des yeux régulier (rétine) lors d'un traitement prolongé.",
+     "zones": [
+      "skin",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "hcq_canada1991",
+     "resume": "Poussées 2,5 fois plus fréquentes à l'arrêt"
     }
    ],
    "guerison": [
@@ -12891,7 +12933,8 @@
      ],
      "source": "muller_cart"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "polyarthrite",
@@ -12991,7 +13034,28 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "pr_controle_serre",
+     "type": "obtenue",
+     "titre": "Rémission par contrôle serré (stratégie TICORA)",
+     "objectif": "Mettre la maladie en rémission",
+     "resultat": "Chez 111 patients : rémission (score d'activité < 1,6) chez 65 % avec une prise en charge intensive visant un contrôle serré de l'activité, contre 16 % avec le suivi habituel (odds ratio 9,7). Moins de dégâts articulaires à la radiographie, sans coût supplémentaire.",
+     "composants": [
+      {
+       "nom": "Mesure régulière de l'activité de la maladie",
+       "role": "repère la maladie encore active"
+      },
+      {
+       "nom": "Renforcement rapide des traitements de fond",
+       "role": "pousse jusqu'à la rémission"
+      }
+     ],
+     "risques": "Rémission sous traitement, pas sans traitement.",
+     "source": "ticora"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "crohn",
@@ -13014,6 +13078,11 @@
      "id": "legere",
      "nom": "Légère à modérée",
      "niveau": "modere"
+    },
+    {
+     "id": "moderee_severe",
+     "nom": "Forme modérée à sévère",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -13076,7 +13145,28 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "crohn_sonic",
+     "type": "obtenue",
+     "titre": "Rémission sans cortisone : infliximab + azathioprine",
+     "objectif": "Faire disparaître les symptômes et cicatriser l'intestin",
+     "resultat": "Chez 508 patients jamais traités par immunosuppresseurs : rémission sans cortisone à 26 semaines chez 56,8 % avec l'association, contre 44,4 % sous infliximab seul et 30,0 % sous azathioprine seule. Muqueuse cicatrisée chez 43,9 %.",
+     "composants": [
+      {
+       "nom": "Infliximab",
+       "role": "anti-TNF"
+      },
+      {
+       "nom": "Azathioprine",
+       "role": "immunosuppresseur, limite les anticorps contre l'infliximab"
+      }
+     ],
+     "risques": "Infections graves 3,9 % ; risque rare de lymphome avec l'association au long cours.",
+     "source": "sonic"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "rch",
@@ -13163,9 +13253,30 @@
      "zones": [
       "colon"
      ]
+    },
+    {
+     "id": "tofacitinib_rch",
+     "nom": "Tofacitinib",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "active"
+     ],
+     "dose": "10 mg deux fois par jour 8 semaines, puis 5 ou 10 mg deux fois par jour",
+     "duree": "8 semaines puis 52 semaines",
+     "population": "1 139 patients (induction) puis 593 répondeurs (entretien)",
+     "effet": "Rémission à 8 semaines : 16,6 à 18,5 % contre 3,6 à 8,2 %. Rémission à 1 an : 34,3 % (5 mg) et 40,6 % (10 mg) contre 11,1 %.",
+     "mecanisme": "Bloque les enzymes JAK qui transmettent les signaux de l'inflammation.",
+     "prudence": "Zona, infections, cholestérol en hausse ; quelques événements cardiovasculaires et cancers de la peau.",
+     "zones": [
+      "colon"
+     ],
+     "source": "octave",
+     "resume": "Rémission à 1 an : 41 % contre 11 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "sep",
@@ -13354,9 +13465,30 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "methotrexate_pso",
+     "nom": "Méthotrexate sous la peau (+ acide folique)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "modere"
+     ],
+     "dose": "17,5 mg par semaine (jusqu'à 22,5 mg) + acide folique 5 mg par semaine",
+     "duree": "16 puis 52 semaines",
+     "population": "120 patients jamais traités par méthotrexate",
+     "effet": "Lésions réduites d'au moins 75 % (PASI 75) chez 41 % contre 10 % sous placebo à 16 semaines.",
+     "mecanisme": "Freine la multiplication des cellules immunitaires et de la peau.",
+     "prudence": "Prise de sang régulière (foie, globules) ; contre-indiqué pendant la grossesse. Peu coûteux.",
+     "zones": [
+      "skin"
+     ],
+     "source": "metop",
+     "resume": "PASI 75 : 41 % contre 10 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "vitiligo",
