@@ -498,3 +498,11 @@ test('Approfondissement absolu, lot 8 : polykystose, néphropathie à IgA, néph
  assert.ok(g('nephropathie_iga','iga_amygdalectomie')&&s('nephropathie_iga','atrasentan_iga')&&s('nephropathie_iga','iptacopan_iga'));
  assert.ok(g('nephrite_lupique','ln_obinutuzumab'));
 });
+
+test('Approfondissement absolu, lot 9 : myélome, leucémies, lymphomes',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('myelome','daratumumab_indolent')&&s('myelome','dara_vrd'));
+ assert.ok(g('leucemies','lal_enfant_guerison')&&g('lymphome','hodgkin_nivolumab'));
+ assert.ok(ids(m('lymphome'),'rechute').includes('axicel_rechute'));
+});
