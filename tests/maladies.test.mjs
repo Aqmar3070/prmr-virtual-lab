@@ -533,3 +533,9 @@ test('Approfondissement absolu, lot 13 : endométriose, ostéoporose, arthrose',
  const s=(id,k)=>m(id).substances.some(x=>x.id===k);
  assert.ok(s('endometriose','elagolix_endo')&&s('osteoporose','denosumab_osteo')&&s('arthrose','glucosamine_prothese'));
 });
+
+test('Approfondissement absolu, lot 14 : paludisme, infection urinaire, diarrhée, tuberculose résistante',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('paludisme'),'prevention').includes('vaccin_r21')&&ids(m('diarrhee_aigue'),'prevention').includes('vaccin_rotavirus'));
+ assert.ok(m('infection_urinaire').substances.some(x=>x.id==='eau_cystites')&&m('tuberculose_mr').guerison.some(x=>x.id==='endtb_guerison'));
+});
