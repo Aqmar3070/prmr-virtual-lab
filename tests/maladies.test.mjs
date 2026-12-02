@@ -513,3 +513,10 @@ test('Approfondissement absolu, lot 10 : lupus, polyarthrite, Crohn, rectocolite
  assert.ok(s('lupus','hydroxychloroquine_lupus')&&g('polyarthrite','pr_controle_serre')&&g('crohn','crohn_sonic'));
  assert.ok(s('rch','tofacitinib_rch')&&s('psoriasis','methotrexate_pso'));
 });
+
+test('Approfondissement absolu, lot 11 : SEP, vitiligo, intestin irritable, constipation, diverticulite, épilepsie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('sep','vitd_forte_dose_sep')&&s('vitiligo','uvb_domicile_vitiligo')&&s('intestin_irritable','amitriptyline_sii')&&s('constipation','sene_magnesium'));
+ assert.ok(g('diverticulite','sigmoidectomie_direct')&&g('epilepsie','chirurgie_temporale')&&g('epilepsie','chirurgie_enfant'));
+});
