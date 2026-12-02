@@ -576,3 +576,9 @@ test('Approfondissement absolu, lot 20 : glaucome, œsophage, tête et cou',()=>
  const s=(id,k)=>m(id).substances.some(x=>x.id===k);
  assert.ok(s('glaucome','baisse_pression_emgt')&&s('cancer_oesophage','flot_oesophage')&&s('cancer_orl','pembrolizumab_perioperatoire_orl'));
 });
+
+test('Approfondissement absolu, lot 21 : acné, hémorroïdes, otite',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('acne').substances.some(x=>x.id==='regime_faible_ig_acne')&&m('hemorroides').substances.some(x=>x.id==='fibres_hemorroides'));
+ assert.ok(ids(m('otite'),'recidivante').includes('aerateurs_transtympaniques'));
+});
