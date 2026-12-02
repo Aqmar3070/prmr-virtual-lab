@@ -2576,6 +2576,18 @@
   "legro2015_sopk": {
    "source": "Legro et coll. · J Clin Endocrinol Metab 2015, perte de poids avant conception dans le SOPK avec infertilité (essai randomisé)",
    "url": "https://doi.org/10.1210/jc.2015-2778"
+  },
+  "awed_wolbachia": {
+   "source": "Utarini et coll. · N Engl J Med 2021, essai AWED (Yogyakarta, Indonésie), moustiques porteurs de Wolbachia contre la dengue",
+   "url": "https://doi.org/10.1056/NEJMoa2030243"
+  },
+  "romani2015_gale": {
+   "source": "Romani et coll. · N Engl J Med 2015, traitement de masse de la gale aux Fidji (ivermectine ou perméthrine)",
+   "url": "https://doi.org/10.1056/NEJMoa1500987"
+  },
+  "rubiotapia2010_coeliaque": {
+   "source": "Rubio-Tapia et coll. · Am J Gastroenterol 2010, cicatrisation de l'intestin sous régime sans gluten chez l'adulte cœliaque (Mayo Clinic)",
+   "url": "https://doi.org/10.1038/ajg.2010.10"
   }
  },
  "maladies": [
@@ -14265,7 +14277,24 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "cicatrisation_sans_gluten",
+     "type": "obtenue",
+     "titre": "Intestin cicatrisé sous régime sans gluten strict",
+     "objectif": "Faire repousser les villosités de l'intestin",
+     "resultat": "Chez 241 adultes suivis par biopsie : intestin guéri chez 34 % à 2 ans et 66 % à 5 ans. La guérison de l'intestin tend à s'accompagner d'une mortalité plus basse (HR 0,13, à la limite de la signification).",
+     "composants": [
+      {
+       "nom": "Régime strictement sans gluten",
+       "role": "supprime le déclencheur de l'inflammation"
+      }
+     ],
+     "risques": "Se sentir mieux ne prouve pas que l'intestin a guéri (82 % améliorés cliniquement) : un contrôle par biopsie peut être utile ; un régime mal suivi empêche la cicatrisation.",
+     "source": "rubiotapia2010_coeliaque"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "sla",
@@ -16964,6 +16993,11 @@
      "id": "severe",
      "nom": "Dengue sévère",
      "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention (quartiers à risque)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17000,9 +17034,29 @@
       "skin",
       "liver"
      ]
+    },
+    {
+     "id": "wolbachia_dengue",
+     "nom": "Lâchers de moustiques porteurs de Wolbachia",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Lâchers de moustiques Aedes porteurs de la bactérie Wolbachia dans les quartiers",
+     "duree": "Période de l'essai après installation des moustiques",
+     "population": "24 quartiers tirés au sort ; 8 144 patients fébriles testés (3 à 45 ans)",
+     "effet": "Dengue confirmée − 77 % (2,3 % contre 9,4 % ; IC 95 % 65 à 85 %) ; hospitalisations pour dengue − 86 %. Efficace contre les 4 types de virus.",
+     "mecanisme": "La bactérie Wolbachia empêche le virus de se multiplier dans le moustique, qui ne le transmet plus.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "awed_wolbachia",
+     "resume": "Dengue − 77 %, hospitalisations − 86 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "grippe",
@@ -17662,6 +17716,26 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "ivermectine_masse",
+     "nom": "Ivermectine en traitement de masse (toute la communauté)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "commune"
+     ],
+     "dose": "Ivermectine donnée à toute la population d'une île (perméthrine si contre-indication)",
+     "duree": "12 mois",
+     "population": "2 051 habitants de 3 îles des Fidji",
+     "effet": "Gale de 32,1 % à 1,9 % de la population (− 94 %), contre − 62 % avec la perméthrine de masse et − 49 % avec le traitement des seuls malades. Impétigo − 67 %.",
+     "mecanisme": "Traiter tout le monde en même temps empêche les réinfestations.",
+     "prudence": "Effets indésirables légers plus fréquents (15,6 % contre 6,8 %).",
+     "zones": [
+      "skin"
+     ],
+     "source": "romani2015_gale",
+     "resume": "Gale − 94 % dans la communauté"
     }
    ],
    "guerison": [
@@ -17681,7 +17755,8 @@
      "risques": "Effets indésirables rares et légers.",
      "source": "rosumeck2018_gale"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "mycose_ongles",

@@ -587,3 +587,8 @@ test('Approfondissement absolu, lot 22 : HSF, SOPK',()=>{
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(m('hsf').substances.some(x=>x.id==='dapagliflozine_hsf')&&m('sopk').substances.some(x=>x.id==='perte_poids_preconception'));
 });
+
+test('Approfondissement absolu, lot 23 : dengue, gale, maladie cœliaque',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('dengue'),'prevention').includes('wolbachia_dengue')&&m('gale').substances.some(x=>x.id==='ivermectine_masse')&&m('coeliaque').guerison.some(x=>x.id==='cicatrisation_sans_gluten'));
+});
