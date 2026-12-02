@@ -2544,6 +2544,18 @@
   "embark": {
    "source": "Mendell et coll. · Nat Med 2025, essai EMBARK, thérapie génique délandistrogène moxéparvovec dans la myopathie de Duchenne",
    "url": "https://doi.org/10.1038/s41591-024-03304-z"
+  },
+  "emgt": {
+   "source": "Heijl et coll. · Arch Ophthalmol 2002, Early Manifest Glaucoma Trial, baisse de la pression de l'œil et progression du glaucome",
+   "url": "https://doi.org/10.1001/archopht.120.10.1268"
+  },
+  "esopec": {
+   "source": "Hoeppner et coll. · N Engl J Med 2025, essai ESOPEC, chimiothérapie FLOT contre radiochimiothérapie (CROSS) dans le cancer de l'œsophage",
+   "url": "https://doi.org/10.1056/NEJMoa2409408"
+  },
+  "keynote689": {
+   "source": "Uppaluri et coll. · N Engl J Med 2025, essai KEYNOTE-689, pembrolizumab avant et après chirurgie des cancers de la tête et du cou",
+   "url": "https://doi.org/10.1056/NEJMoa2415434"
   }
  },
  "maladies": [
@@ -12741,9 +12753,33 @@
      "zones": [
       "esophagus"
      ]
+    },
+    {
+     "id": "flot_oesophage",
+     "nom": "Chimiothérapie FLOT avant et après la chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "operable"
+     ],
+     "dose": "FLOT (5-FU, leucovorine, oxaliplatine, docétaxel) autour de l'opération",
+     "duree": "55 mois de suivi (médiane)",
+     "population": "438 patients avec adénocarcinome de l'œsophage opérable",
+     "effet": "En vie à 3 ans : 57,4 % contre 50,7 % avec la radiochimiothérapie CROSS (HR 0,70 ; IC 95 % 0,53 à 0,92). Sans progression à 3 ans : 51,6 % contre 35,0 %.",
+     "mecanisme": "Chimiothérapie intensive qui traite aussi les cellules dispersées.",
+     "prudence": "Effets graves 58 % contre 50 %.",
+     "rr": 0.7,
+     "bas": 0.53,
+     "haut": 0.92,
+     "zones": [
+      "esophagus"
+     ],
+     "source": "esopec",
+     "resume": "En vie à 3 ans : 57 % contre 51 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cancer_orl",
@@ -12819,9 +12855,35 @@
       "larynx",
       "tongue"
      ]
+    },
+    {
+     "id": "pembrolizumab_perioperatoire_orl",
+     "nom": "Pembrolizumab avant et après la chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "2 cures avant la chirurgie puis 15 cures après (200 mg toutes les 3 semaines), avec le traitement standard",
+     "duree": "38 mois de suivi (médiane)",
+     "population": "714 patients avec cancer de la tête et du cou opérable, localement avancé",
+     "effet": "Sans événement à 3 ans : 57,6 % contre 46,4 % sur l'ensemble des patients (HR 0,73) ; 59,8 % contre 45,9 % si PD-L1 élevé (HR 0,66).",
+     "mecanisme": "Immunothérapie anti-PD-1 lancée quand la tumeur est encore en place.",
+     "prudence": "Effets graves aussi fréquents que le standard (44,6 % contre 42,9 %) ; 1,1 % de décès liés au traitement.",
+     "rr": 0.73,
+     "bas": 0.58,
+     "haut": 0.92,
+     "zones": [
+      "pharynx",
+      "larynx",
+      "tongue"
+     ],
+     "source": "keynote689",
+     "resume": "Sans événement à 3 ans : 58 % contre 46 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "lymphome",
@@ -16245,6 +16307,27 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "baisse_pression_emgt",
+     "nom": "Baisser la pression de l'œil dès le diagnostic (laser + collyre bêtabloquant)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "angle_ouvert"
+     ],
+     "dose": "Trabéculoplastie au laser + collyre de bétaxolol",
+     "duree": "6 ans (médiane)",
+     "population": "255 patients de 50 à 80 ans avec glaucome débutant (souvent dépisté)",
+     "effet": "Pression de l'œil − 25 % ; progression du glaucome 45 % contre 62 % sans traitement initial, et plus tardive.",
+     "mecanisme": "Moins de pression sur le nerf optique, qui s'abîme moins vite.",
+     "prudence": "Un peu plus d'opacification du cristallin avec le traitement.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "emgt",
+     "resume": "Progression 45 % contre 62 %"
     }
    ],
    "guerison": [],

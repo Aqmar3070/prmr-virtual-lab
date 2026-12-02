@@ -570,3 +570,9 @@ test('Approfondissement absolu, lot 19 : HTAP, thalassémie, Duchenne',()=>{
  assert.ok(m('htap').substances.some(x=>x.id==='ambrisentan_tadalafil')&&m('thalassemie').guerison.some(x=>x.id==='exacel_thalassemie'));
  assert.equal(m('duchenne').substances.find(x=>x.id==='delandistrogene_embark').force,'faible');
 });
+
+test('Approfondissement absolu, lot 20 : glaucome, œsophage, tête et cou',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('glaucome','baisse_pression_emgt')&&s('cancer_oesophage','flot_oesophage')&&s('cancer_orl','pembrolizumab_perioperatoire_orl'));
+});
