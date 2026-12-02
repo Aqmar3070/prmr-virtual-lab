@@ -1082,7 +1082,7 @@
    "url": "https://doi.org/10.7759/cureus.51226"
   },
   "prodige24": {
-   "source": "Conroy et coll. · PRODIGE 24, FOLFIRINOX après chirurgie du pancréas, N Engl J Med 2018",
+   "source": "Conroy et coll. · N Engl J Med 2018, FOLFIRINOX modifié contre gemcitabine après chirurgie du cancer du pancréas (PRODIGE 24)",
    "url": "https://doi.org/10.1056/NEJMoa1809775"
   },
   "hipec": {
@@ -2308,6 +2308,38 @@
   "synch_silymarine": {
    "source": "Fried et coll. · JAMA 2012, essai SyNCH, silymarine (chardon-Marie) dans l'hépatite C",
    "url": "https://doi.org/10.1001/jama.2012.8265"
+  },
+  "stupp2005_tmz": {
+   "source": "Stupp et coll. · N Engl J Med 2005, radiothérapie + témozolomide dans le glioblastome (essai EORTC-NCIC)",
+   "url": "https://doi.org/10.1056/NEJMoa043330"
+  },
+  "stupp2017_ttfields": {
+   "source": "Stupp et coll. · JAMA 2017, champs électriques alternatifs (TTFields) + témozolomide dans le glioblastome",
+   "url": "https://doi.org/10.1001/jama.2017.18718"
+  },
+  "ceteg": {
+   "source": "Herrlinger et coll. · Lancet 2019, essai CeTeG/NOA-09, lomustine + témozolomide dans le glioblastome avec promoteur MGMT méthylé",
+   "url": "https://doi.org/10.1016/S0140-6736(18)31791-4"
+  },
+  "polo": {
+   "source": "Golan et coll. · N Engl J Med 2019, essai POLO, olaparib d'entretien dans le cancer du pancréas métastatique avec mutation BRCA",
+   "url": "https://doi.org/10.1056/NEJMoa1903387"
+  },
+  "checkmate067_10ans": {
+   "source": "Wolchok et coll. · N Engl J Med 2025, essai CheckMate 067, résultats à 10 ans de nivolumab + ipilimumab dans le mélanome avancé",
+   "url": "https://doi.org/10.1056/NEJMoa2407417"
+  },
+  "s1801": {
+   "source": "Patel et coll. · N Engl J Med 2023, essai SWOG S1801, pembrolizumab avant et après chirurgie du mélanome",
+   "url": "https://doi.org/10.1056/NEJMoa2211437"
+  },
+  "adaura_maj": {
+   "source": "Herbst et coll. · J Clin Oncol 2023, essai ADAURA (mise à jour), osimertinib après chirurgie d'un cancer du poumon EGFR muté",
+   "url": "https://doi.org/10.1200/JCO.22.02186"
+  },
+  "nlst": {
+   "source": "National Lung Screening Trial · N Engl J Med 2011, scanner faible dose et mortalité par cancer du poumon",
+   "url": "https://doi.org/10.1056/NEJMoa1102873"
   }
  },
  "maladies": [
@@ -10516,6 +10548,72 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "stupp_tmz",
+     "nom": "Radiothérapie + témozolomide (protocole de Stupp)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Témozolomide pendant la radiothérapie puis 6 cures d'entretien",
+     "duree": "28 mois de suivi (médiane)",
+     "population": "573 patients nouvellement diagnostiqués",
+     "effet": "Survie médiane 14,6 contre 12,1 mois (HR 0,63 ; IC 95 % 0,52 à 0,75). En vie à 2 ans : 26,5 % contre 10,4 %.",
+     "mecanisme": "Chimiothérapie qui endommage l'ADN des cellules tumorales, renforçant la radiothérapie.",
+     "rr": 0.63,
+     "bas": 0.52,
+     "haut": 0.75,
+     "zones": [
+      "brain"
+     ],
+     "source": "stupp2005_tmz",
+     "resume": "En vie à 2 ans : 26,5 % contre 10,4 %"
+    },
+    {
+     "id": "ttfields",
+     "nom": "Champs électriques alternatifs (TTFields, casque Optune)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Électrodes portées sur le crâne au moins 18 heures par jour, avec le témozolomide d'entretien",
+     "duree": "Jusqu'à progression",
+     "population": "695 patients après la radiochimiothérapie",
+     "effet": "Survie médiane 20,9 contre 16,0 mois (HR 0,63 ; IC 95 % 0,53 à 0,76).",
+     "mecanisme": "Des champs électriques de faible intensité perturbent la division des cellules tumorales.",
+     "prudence": "Irritation de la peau sous les électrodes chez 52 %. Appareil coûteux et contraignant.",
+     "rr": 0.63,
+     "bas": 0.53,
+     "haut": 0.76,
+     "zones": [
+      "brain"
+     ],
+     "source": "stupp2017_ttfields",
+     "resume": "Survie + 4,9 mois"
+    },
+    {
+     "id": "lomustine_tmz",
+     "nom": "Lomustine + témozolomide (MGMT méthylé)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Lomustine et témozolomide associés, en plus de la radiothérapie",
+     "duree": "Suivi de plusieurs années",
+     "population": "141 patients avec promoteur MGMT méthylé",
+     "effet": "Survie médiane 48,1 contre 31,4 mois (HR 0,60 ; IC 95 % 0,35 à 1,03 ; p = 0,049).",
+     "mecanisme": "Deux chimiothérapies complémentaires contre les tumeurs qui ne réparent pas bien leur ADN.",
+     "prudence": "Effets graves 59 % contre 51 % ; petit essai, résultat à la limite de la signification.",
+     "rr": 0.6,
+     "zones": [
+      "brain"
+     ],
+     "source": "ceteg",
+     "resume": "Survie médiane 48 mois contre 31"
     }
    ],
    "guerison": [
@@ -10547,7 +10645,8 @@
      "source": "sotelo",
      "source2": "gallia"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_pancreas",
@@ -10653,6 +10752,49 @@
      "zones": [
       "pancreas"
      ]
+    },
+    {
+     "id": "mfolfirinox_adjuvant",
+     "nom": "FOLFIRINOX modifié après chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "opere"
+     ],
+     "dose": "24 semaines de chimiothérapie après l'opération",
+     "duree": "33,6 mois de suivi (médiane)",
+     "population": "493 patients opérés",
+     "effet": "Survie médiane 54,4 contre 35,0 mois avec la gemcitabine (HR 0,64 ; IC 95 % 0,48 à 0,86). En vie à 3 ans : 63,4 % contre 48,6 %.",
+     "mecanisme": "Quatre médicaments qui éliminent les cellules restées après la chirurgie.",
+     "prudence": "Effets graves 75,9 % contre 52,9 %.",
+     "rr": 0.64,
+     "bas": 0.48,
+     "haut": 0.86,
+     "zones": [
+      "pancreas"
+     ],
+     "source": "prodige24",
+     "resume": "Survie médiane 54 mois contre 35"
+    },
+    {
+     "id": "olaparib_pancreas",
+     "nom": "Olaparib d'entretien (mutation BRCA)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Comprimés d'olaparib après une chimiothérapie à base de platine",
+     "duree": "Jusqu'à progression",
+     "population": "154 patients avec mutation BRCA germinale",
+     "effet": "Sans progression 7,4 contre 3,8 mois (HR 0,53). Survie globale non améliorée à l'analyse intermédiaire (18,9 contre 18,1 mois).",
+     "mecanisme": "Bloque PARP, dont dépendent les cellules BRCA mutées.",
+     "rr": 0.53,
+     "zones": [
+      "pancreas"
+     ],
+     "source": "polo",
+     "resume": "Progression retardée, survie inchangée"
     }
    ],
    "guerison": [],
@@ -10775,9 +10917,49 @@
      "source": "berger",
      "resume": "Vivant à 47 mois au stade IV (1 cas sur 2)",
      "gueri": false
+    },
+    {
+     "id": "pembrolizumab_neoadjuvant",
+     "nom": "Pembrolizumab avant ET après la chirurgie",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "3 perfusions avant l'opération puis poursuite après",
+     "duree": "14,7 mois de suivi (médiane)",
+     "population": "313 patients avec mélanome de stade III ou IV opérable",
+     "effet": "Sans événement à 2 ans : 72 % contre 49 % quand le pembrolizumab est donné seulement après la chirurgie.",
+     "mecanisme": "La tumeur encore en place sert de cible pour « entraîner » le système immunitaire avant son ablation.",
+     "zones": [
+      "skin"
+     ],
+     "source": "s1801",
+     "resume": "Sans événement à 2 ans : 72 % contre 49 %"
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "melanome_immuno_10ans",
+     "type": "obtenue",
+     "titre": "Mélanome métastatique : survie à 10 ans sous double immunothérapie",
+     "objectif": "Contrôle durable, assimilable à une guérison pour une partie des patients",
+     "resultat": "Chez des patients non traités auparavant (3 groupes randomisés) : survie médiane 71,9 mois avec nivolumab + ipilimumab contre 19,9 avec l'ipilimumab seul. Chez ceux en vie et sans progression à 3 ans, 96 % n'étaient pas morts du mélanome à 10 ans.",
+     "composants": [
+      {
+       "nom": "Nivolumab",
+       "role": "lève le frein PD-1 des lymphocytes"
+      },
+      {
+       "nom": "Ipilimumab",
+       "role": "lève le frein CTLA-4"
+      }
+     ],
+     "risques": "Effets immunitaires graves fréquents (intestin, foie, glandes hormonales).",
+     "source": "checkmate067_10ans"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_poumon",
@@ -10799,6 +10981,16 @@
      "id": "avance",
      "nom": "Non à petites cellules, avancé",
      "niveau": "eleve"
+    },
+    {
+     "id": "depistage",
+     "nom": "Dépistage (gros fumeurs)",
+     "niveau": "faible"
+    },
+    {
+     "id": "opere",
+     "nom": "Opéré (stade IB à IIIA)",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -10861,9 +11053,55 @@
       "lung_l",
       "lung_r"
      ]
+    },
+    {
+     "id": "scanner_faible_dose",
+     "nom": "Dépistage par scanner faible dose",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "depistage"
+     ],
+     "dose": "Trois scanners annuels (3 tours de dépistage)",
+     "duree": "Suivi de plusieurs années",
+     "population": "53 454 personnes à haut risque (gros fumeurs ou anciens gros fumeurs)",
+     "effet": "Décès par cancer du poumon − 20 % (IC 95 % 6,8 à 26,7) par rapport à la radiographie.",
+     "mecanisme": "Trouve les cancers petits, encore opérables.",
+     "prudence": "96 % des images anormales sont de fausses alertes : examens complémentaires inutiles fréquents.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "nlst",
+     "resume": "Décès par cancer − 20 %"
+    },
+    {
+     "id": "osimertinib_adjuvant",
+     "nom": "Osimertinib après chirurgie (mutation EGFR)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "opere"
+     ],
+     "dose": "80 mg par jour jusqu'à 3 ans",
+     "duree": "44 mois de suivi (médiane)",
+     "population": "682 patients opérés, mutation EGFR",
+     "effet": "Sans récidive à 4 ans : 73 % contre 38 % (HR 0,27 ; IC 95 % 0,21 à 0,34). Moins de métastases au cerveau.",
+     "mecanisme": "Bloque le récepteur EGFR muté qui fait proliférer la tumeur.",
+     "rr": 0.27,
+     "bas": 0.21,
+     "haut": 0.34,
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "brain"
+     ],
+     "source": "adaura_maj",
+     "resume": "Sans récidive à 4 ans : 73 % contre 38 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cancers_rares",
