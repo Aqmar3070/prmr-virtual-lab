@@ -450,3 +450,11 @@ test('Approfondissement absolu, lot 2 : hypertension, Alzheimer, Parkinson',()=>
  assert.ok(s('parkinson','stimulation_profonde')&&s('parkinson','terazosine_parkinson'));
  assert.equal(m('parkinson').substances.find(x=>x.id==='exenatide_parkinson').force,'faible');
 });
+
+test('Approfondissement absolu, lot 3 : insuffisance cardiaque, hépatite B, VIH',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(g('insuffisance_cardiaque','dav_recuperation')&&s('insuffisance_cardiaque','empagliflozine_ic_preservee')&&s('insuffisance_cardiaque','resynchronisation'));
+ assert.ok(g('hepatite_b','arret_tenofovir_finite')&&s('hepatite_b','entecavir_fibrose'));
+ assert.ok(g('vih','dusseldorf_ccr5')&&g('vih','visconti_controle')&&s('vih','lenacapavir_prep'));
+});
