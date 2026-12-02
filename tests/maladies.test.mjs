@@ -527,3 +527,9 @@ test('Approfondissement absolu, lot 12 : neuropathie diabétique, cholangite bil
  assert.ok(s('neuropathie_diabetique','stimulation_medullaire')&&s('cbp','seladelpar')&&s('fibrose_pulmonaire','nerandomilast'));
  assert.ok(s('bpco','arret_tabac_bpco')&&s('bpco','dupilumab_bpco'));
 });
+
+test('Approfondissement absolu, lot 13 : endométriose, ostéoporose, arthrose',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('endometriose','elagolix_endo')&&s('osteoporose','denosumab_osteo')&&s('arthrose','glucosamine_prothese'));
+});

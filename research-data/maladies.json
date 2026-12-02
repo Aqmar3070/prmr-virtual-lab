@@ -2452,6 +2452,18 @@
   "dupilumab_bpco_winratio": {
    "source": "Ramakrishnan et coll. · Chest 2026, analyse des essais BOREAS et NOTUS, dupilumab dans la BPCO avec inflammation de type 2",
    "url": "https://doi.org/10.1016/j.chest.2026.02.005"
+  },
+  "elaris_em": {
+   "source": "Agarwal et coll. · J Pain Res 2021, analyse des essais Elaris EM-I et EM-II (1 686 femmes), élagolix et douleurs de l'endométriose",
+   "url": "https://doi.org/10.2147/JPR.S284703"
+  },
+  "freedom_denosumab": {
+   "source": "Cummings et coll. · N Engl J Med 2009, essai FREEDOM, dénosumab et fractures de l'ostéoporose",
+   "url": "https://doi.org/10.1056/NEJMoa0809493"
+  },
+  "bruyere2008_glucosamine": {
+   "source": "Bruyère et coll. · Osteoarthritis Cartilage 2008, prothèses du genou 8 ans après deux essais randomisés de sulfate de glucosamine",
+   "url": "https://doi.org/10.1016/j.joca.2007.06.011"
   }
  },
  "maladies": [
@@ -15459,9 +15471,31 @@
       "ovary_r"
      ],
      "source2": "niimi2019_neuropathies"
+    },
+    {
+     "id": "elagolix_endo",
+     "nom": "Élagolix",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "150 mg une fois par jour ou 200 mg deux fois par jour",
+     "duree": "6 mois",
+     "population": "1 686 femmes avec douleurs modérées à sévères (2 essais)",
+     "effet": "Jours de règles avec douleur forte : 38,5 % (200 mg deux fois par jour) et 52,4 % (150 mg) contre 61,3 % sous placebo. Jours sans règles avec douleur pelvienne forte : 19,7 % et 31,1 % contre 35,6 %.",
+     "mecanisme": "Bloque l'hormone qui commande les ovaires : moins d'œstrogènes, lésions moins actives.",
+     "prudence": "Bouffées de chaleur ; perte osseuse à forte dose prolongée.",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ],
+     "source": "elaris_em",
+     "resume": "Jours de douleur forte nettement réduits"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "sopk",
@@ -15755,9 +15789,34 @@
       "hip_l",
       "hip_r"
      ]
+    },
+    {
+     "id": "glucosamine_prothese",
+     "nom": "Sulfate de glucosamine (genou)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "genou"
+     ],
+     "dose": "Sulfate de glucosamine pendant 1 à 3 ans (essais d'origine)",
+     "duree": "Environ 5 ans après l'arrêt",
+     "population": "275 patients issus de 2 essais randomisés contre placebo",
+     "effet": "Prothèse du genou chez 6,3 % des anciens utilisateurs de glucosamine contre 14,5 % sous placebo (risque relatif 0,43 ; IC 95 % 0,20 à 0,92).",
+     "mecanisme": "Hypothèse : ralentit l'usure du cartilage.",
+     "prudence": "Suivi rétrospectif après la fin des essais ; seule la forme « sulfate » a été étudiée ici.",
+     "rr": 0.43,
+     "bas": 0.2,
+     "haut": 0.92,
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "bruyere2008_glucosamine",
+     "resume": "Prothèses du genou − 57 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "osteoporose",
@@ -15849,9 +15908,36 @@
       "hip_r",
       "pelvis"
      ]
+    },
+    {
+     "id": "denosumab_osteo",
+     "nom": "Dénosumab",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "osteoporose"
+     ],
+     "dose": "60 mg en injection sous la peau tous les 6 mois",
+     "duree": "36 mois",
+     "population": "7 868 femmes ménopausées de 60 à 90 ans avec ostéoporose",
+     "effet": "Fractures vertébrales − 68 % (2,3 % contre 7,2 %), fractures de la hanche − 40 % (0,7 % contre 1,2 %), autres fractures − 20 %.",
+     "mecanisme": "Bloque RANKL : les cellules qui détruisent l'os (ostéoclastes) ne se forment plus.",
+     "prudence": "Dans l'essai : pas plus de cancers, d'infections, de problèmes cardiaques ni d'ostéonécrose de la mâchoire qu'avec le placebo.",
+     "rr": 0.32,
+     "bas": 0.26,
+     "haut": 0.41,
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "hip_l",
+      "hip_r"
+     ],
+     "source": "freedom_denosumab",
+     "resume": "Fractures vertébrales − 68 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "glaucome",
