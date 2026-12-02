@@ -2404,6 +2404,34 @@
   "metop": {
    "source": "Warren et coll. · Lancet 2017, essai METOP, méthotrexate sous la peau dans le psoriasis",
    "url": "https://doi.org/10.1016/S0140-6736(16)32127-4"
+  },
+  "li2026_vitd_sep": {
+   "source": "Li et coll. · Front Immunol 2026, méta-analyse, vitamine D et sclérose en plaques",
+   "url": "https://doi.org/10.3389/fimmu.2026.1775270"
+  },
+  "hilight_vitiligo": {
+   "source": "Sach et coll. · Br J Dermatol 2021, essai HI-Light Vitiligo (517 participants), UVB à domicile + corticoïde local",
+   "url": "https://doi.org/10.1111/bjd.19554"
+  },
+  "atlantis": {
+   "source": "Ford et coll. · Lancet 2023, essai ATLANTIS, amitriptyline à faible dose dans le syndrome de l'intestin irritable",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01523-4"
+  },
+  "morishita2021_sene": {
+   "source": "Morishita et coll. · Am J Gastroenterol 2021, séné contre oxyde de magnésium dans la constipation chronique (essai randomisé contre placebo)",
+   "url": "https://doi.org/10.14309/ajg.0000000000000942"
+  },
+  "direct_diverticulite": {
+   "source": "van de Wall et coll. · Lancet Gastroenterol Hepatol 2017, essai DIRECT, chirurgie contre traitement conservateur de la diverticulite récidivante",
+   "url": "https://doi.org/10.1016/S2468-1253(16)30109-1"
+  },
+  "wiebe2001_epilepsie": {
+   "source": "Wiebe et coll. · N Engl J Med 2001, chirurgie de l'épilepsie temporale (essai randomisé)",
+   "url": "https://doi.org/10.1056/NEJM200108023450501"
+  },
+  "dwivedi2017_epilepsie": {
+   "source": "Dwivedi et coll. · N Engl J Med 2017, chirurgie de l'épilepsie résistante chez l'enfant (Inde, essai randomisé)",
+   "url": "https://doi.org/10.1056/NEJMoa1615335"
   }
  },
  "maladies": [
@@ -13383,9 +13411,30 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "vitd_forte_dose_sep",
+     "nom": "Vitamine D3 à forte dose",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "poussees"
+     ],
+     "dose": "Fortes doses de vitamine D3 (selon les essais)",
+     "duree": "Variable",
+     "population": "22 essais de supplémentation (méta-analyse)",
+     "effet": "Dans l'ensemble, pas de baisse significative des poussées ni du handicap. Dans le sous-groupe à forte dose, moins de poussées par an ; les faibles doses n'ont aucun effet.",
+     "mecanisme": "La vitamine D régule le système immunitaire ; taux bas chez les malades, encore plus bas pendant les poussées.",
+     "prudence": "Bénéfice limité aux fortes doses et à des analyses de sous-groupes ; surveiller le calcium.",
+     "zones": [
+      "brain"
+     ],
+     "source": "li2026_vitd_sep",
+     "resume": "Moins de poussées à forte dose seulement"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "psoriasis",
@@ -13565,6 +13614,25 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "uvb_domicile_vitiligo",
+     "nom": "Lampe UVB à domicile + crème corticoïde (mométasone)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "limite"
+     ],
+     "dose": "Lampe UVB à bande étroite tenue à la main + mométasone 0,1 %, jusqu'à 9 mois",
+     "duree": "9 mois",
+     "population": "517 adultes et enfants (≥ 5 ans) avec vitiligo actif sur moins de 10 % de la peau",
+     "effet": "Succès du traitement (tache devenue peu visible) 10,9 points plus fréquent qu'avec la crème seule : 9 patients à traiter pour un succès supplémentaire.",
+     "mecanisme": "Les UVB réveillent les cellules pigmentaires ; le corticoïde calme l'attaque immunitaire.",
+     "zones": [
+      "skin"
+     ],
+     "source": "hilight_vitiligo",
+     "resume": "Un succès de plus pour 9 patients traités"
     }
    ],
    "guerison": [],
@@ -13667,9 +13735,30 @@
      "zones": [
       "colon"
      ]
+    },
+    {
+     "id": "amitriptyline_sii",
+     "nom": "Amitriptyline à faible dose",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "10 mg le soir, ajustée jusqu'à 30 mg selon les symptômes",
+     "duree": "6 mois",
+     "population": "463 patients suivis par leur médecin généraliste, après échec des premiers traitements",
+     "effet": "Score de sévérité des symptômes 27 points plus bas qu'avec le placebo (IC 95 % − 46,9 à − 7,1).",
+     "mecanisme": "À faible dose, calme la sensibilité des nerfs de l'intestin et ralentit le transit.",
+     "prudence": "Arrêt pour effets indésirables 13 % contre 9 % (somnolence, bouche sèche).",
+     "zones": [
+      "colon"
+     ],
+     "source": "atlantis",
+     "resume": "Symptômes − 27 points"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "constipation",
@@ -13728,9 +13817,30 @@
      "zones": [
       "colon"
      ]
+    },
+    {
+     "id": "sene_magnesium",
+     "nom": "Séné ou oxyde de magnésium",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Séné 1,0 g ou oxyde de magnésium 1,5 g par jour",
+     "duree": "28 jours",
+     "population": "90 patients avec constipation chronique (Japon)",
+     "effet": "Amélioration globale : 69,2 % (séné) et 68,3 % (magnésium) contre 11,7 % sous placebo ; plus de selles et meilleure qualité de vie. Aucun effet grave.",
+     "mecanisme": "Le séné stimule le côlon ; le magnésium attire l'eau dans les selles.",
+     "prudence": "Magnésium à éviter en cas d'insuffisance rénale.",
+     "zones": [
+      "colon"
+     ],
+     "source": "morishita2021_sene",
+     "resume": "Amélioration : 69 % contre 12 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "diverticulite",
@@ -13755,6 +13865,11 @@
     {
      "id": "simple",
      "nom": "Diverticulite simple (sans complication)",
+     "niveau": "modere"
+    },
+    {
+     "id": "recidivante",
+     "nom": "Diverticulite récidivante ou douleurs persistantes",
      "niveau": "modere"
     }
    ],
@@ -13800,7 +13915,24 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "sigmoidectomie_direct",
+     "type": "obtenue",
+     "titre": "Ablation du côlon sigmoïde (diverticulite récidivante ou plaintes persistantes)",
+     "objectif": "Supprimer la partie malade du côlon",
+     "resultat": "Chez 109 patients : qualité de vie digestive à 6 mois nettement meilleure après chirurgie (score 114,4 contre 100,4). Parmi ceux traités sans chirurgie, 23 % ont finalement été opérés à cause des plaintes persistantes.",
+     "composants": [
+      {
+       "nom": "Sigmoïdectomie par cœlioscopie",
+       "role": "retire le segment malade"
+      }
+     ],
+     "risques": "Fuite de la suture chez 15 % des opérés ; effets graves dans les deux groupes (34 % contre 40 %).",
+     "source": "direct_diverticulite"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "coeliaque",
@@ -14038,6 +14170,11 @@
      "id": "enfant",
      "nom": "Enfant",
      "niveau": "eleve"
+    },
+    {
+     "id": "adulte_temporal",
+     "nom": "Épilepsie temporale résistante (adulte)",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -14084,7 +14221,39 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "chirurgie_temporale",
+     "type": "obtenue",
+     "titre": "Chirurgie de l'épilepsie temporale résistante",
+     "objectif": "Ne plus faire de crises",
+     "resultat": "Chez 80 patients : sans crise altérant la conscience à 1 an 58 % après chirurgie contre 8 % sous médicaments seuls. Qualité de vie meilleure.",
+     "composants": [
+      {
+       "nom": "Ablation de la zone temporale qui déclenche les crises",
+       "role": "supprime le foyer"
+      }
+     ],
+     "risques": "Effets indésirables chez 10 % des opérés.",
+     "source": "wiebe2001_epilepsie"
+    },
+    {
+     "id": "chirurgie_enfant",
+     "type": "obtenue",
+     "titre": "Chirurgie de l'épilepsie résistante chez l'enfant",
+     "objectif": "Libérer l'enfant des crises",
+     "resultat": "Chez 116 enfants et adolescents (Inde) : sans crise à 12 mois 77 % après chirurgie contre 7 % sous médicaments. Comportement et qualité de vie meilleurs.",
+     "composants": [
+      {
+       "nom": "Chirurgie adaptée à la cause (lésion, hémisphère…)",
+       "role": "supprime ou isole le foyer"
+      }
+     ],
+     "risques": "Effets graves chez 33 %, dont faiblesse d'un côté du corps chez 26 % (attendue selon la zone opérée).",
+     "source": "dwivedi2017_epilepsie"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "huntington",
