@@ -2596,6 +2596,18 @@
   "atlas_ole": {
    "source": "Young et coll. · Blood 2025, étude ATLAS-OLE, fitusiran à dose ajustée dans l'hémophilie A ou B",
    "url": "https://doi.org/10.1182/blood.2024027008"
+  },
+  "martineau2017_vitd": {
+   "source": "Martineau et coll. · BMJ 2017, méta-analyse sur données individuelles, vitamine D et infections respiratoires aiguës",
+   "url": "https://doi.org/10.1136/bmj.i6583"
+  },
+  "skoog2019_penicilline": {
+   "source": "Skoog Ståhlgren et coll. · BMJ 2019, pénicilline V 5 jours contre 10 jours dans l'angine à streptocoque (Suède)",
+   "url": "https://doi.org/10.1136/bmj.l5337"
+  },
+  "atom3": {
+   "source": "Chia et coll. · Br J Ophthalmol 2026, essai ATOM3, atropine 0,01 % chez les enfants prémyopes ou faiblement myopes (Singapour)",
+   "url": "https://doi.org/10.1136/bjo-2025-328221"
   }
  },
  "maladies": [
@@ -17514,6 +17526,27 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "atropine_001_premyopie",
+     "nom": "Atropine 0,01 % en prévention (enfant prémyope)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Une goutte d'atropine 0,01 % par jour",
+     "duree": "2 ans",
+     "population": "208 enfants de 5 à 9 ans prémyopes ou faiblement myopes, avec un parent myope (Singapour)",
+     "effet": "Pas de différence significative : myopie apparue chez 44,8 % contre 42,6 % sous placebo ; légère tendance à moins d'aggravation chez les faiblement myopes.",
+     "mecanisme": "Hypothèse : freine l'allongement de l'œil.",
+     "prudence": "La dose de 0,01 % ne prévient pas l'apparition de la myopie dans cet essai.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "atom3",
+     "resume": "Pas de prévention à 0,01 %"
     }
    ],
    "guerison": [
@@ -17527,7 +17560,8 @@
      "risques": "Légère tendance à la surcorrection ; suivi à long terme encore court selon les auteurs ; tous les yeux ne sont pas opérables.",
      "source": "friedrich2026_lasik"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "presbytie",
@@ -17643,6 +17677,11 @@
      "id": "aigu",
      "nom": "Rhume en cours",
      "niveau": "faible"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17707,9 +17746,33 @@
      "zones": [
       "pharynx"
      ]
+    },
+    {
+     "id": "vitd_infections_resp",
+     "nom": "Vitamine D chaque jour ou chaque semaine",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Vitamine D3 ou D2 quotidienne ou hebdomadaire (les fortes doses espacées n'ont pas d'effet)",
+     "duree": "Variable selon les essais",
+     "population": "25 essais, 10 933 participants de 0 à 95 ans",
+     "effet": "Infections respiratoires aiguës − 12 % au total (odds ratio 0,88) ; − 19 % avec une prise quotidienne ou hebdomadaire ; − 70 % chez les personnes très carencées (taux < 25 nmol/L).",
+     "mecanisme": "La vitamine D renforce les défenses naturelles des voies respiratoires.",
+     "rr": 0.88,
+     "bas": 0.81,
+     "haut": 0.96,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "martineau2017_vitd",
+     "resume": "Infections − 12 % (− 70 % si carence)"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "gale",
@@ -18604,6 +18667,25 @@
      "zones": [
       "pharynx"
      ]
+    },
+    {
+     "id": "penicilline_5_jours",
+     "nom": "Pénicilline V 5 jours (4 prises par jour)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "800 mg 4 fois par jour pendant 5 jours (au lieu de 1 000 mg 3 fois par jour pendant 10 jours)",
+     "duree": "Suivi après traitement",
+     "population": "433 patients de 6 ans et plus avec angine à streptocoque",
+     "effet": "Guérison clinique 89,6 % contre 93,3 % : non inférieure. Symptômes soulagés plus vite et moins d'effets indésirables ; disparition du streptocoque un peu moins fréquente (80 % contre 91 %).",
+     "mecanisme": "Même antibiotique, durée réduite de moitié.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "skoog2019_penicilline",
+     "resume": "5 jours aussi efficaces que 10"
     }
    ],
    "guerison": [
@@ -18623,7 +18705,8 @@
      "risques": "Allergie à la pénicilline à signaler ; terminer la durée prescrite.",
      "source": "spinks2021_angine"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "otite",

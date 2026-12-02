@@ -597,3 +597,9 @@ test('Approfondissement absolu, lot 24 : anémie de la grossesse, hémophilie',(
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(ids(m('anemie_fer'),'grossesse').includes('fer_iv_grossesse')&&m('hemophilie').substances.some(x=>x.id==='fitusiran'));
 });
+
+test('Approfondissement absolu, lot 25 : rhume, angine, myopie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('rhume'),'prevention').includes('vitd_infections_resp')&&m('angine').substances.some(x=>x.id==='penicilline_5_jours'));
+ assert.equal(m('myopie').substances.find(x=>x.id==='atropine_001_premyopie').force,'faible');
+});
