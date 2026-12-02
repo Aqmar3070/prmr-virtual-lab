@@ -2364,6 +2364,26 @@
   "regency": {
    "source": "Furie et coll. · N Engl J Med 2025, essai REGENCY, obinutuzumab dans la néphrite lupique active",
    "url": "https://doi.org/10.1056/NEJMoa2410965"
+  },
+  "aquila_smm": {
+   "source": "Dimopoulos et coll. · N Engl J Med 2025, essai AQUILA, daratumumab dans le myélome indolent à haut risque",
+   "url": "https://doi.org/10.1056/NEJMoa2409029"
+  },
+  "perseus": {
+   "source": "Sonneveld et coll. · N Engl J Med 2024, essai PERSEUS, daratumumab + VRd dans le myélome nouvellement diagnostiqué",
+   "url": "https://doi.org/10.1056/NEJMoa2312054"
+  },
+  "pui2009_lal": {
+   "source": "Pui et coll. · N Engl J Med 2009, étude Total Therapy XV (St. Jude), leucémie aiguë lymphoblastique de l'enfant sans irradiation du crâne",
+   "url": "https://doi.org/10.1056/NEJMoa0900386"
+  },
+  "s1826_hodgkin": {
+   "source": "Herrera et coll. · N Engl J Med 2024, essai SWOG S1826, nivolumab + AVD dans le lymphome de Hodgkin avancé",
+   "url": "https://doi.org/10.1056/NEJMoa2405888"
+  },
+  "zuma7_survie": {
+   "source": "Westin et coll. · N Engl J Med 2023, essai ZUMA-7, survie sous axicabtagène ciloleucel (CAR-T) dans le lymphome B à grandes cellules",
+   "url": "https://doi.org/10.1056/NEJMoa2301665"
   }
  },
  "maladies": [
@@ -12041,9 +12061,57 @@
       "femur_r",
       "spleen"
      ]
+    },
+    {
+     "id": "daratumumab_indolent",
+     "nom": "Daratumumab (myélome indolent à haut risque)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "precurseur"
+     ],
+     "dose": "Injection sous la peau, jusqu'à 3 ans",
+     "duree": "65,2 mois de suivi (médiane)",
+     "population": "390 patients avec myélome indolent à haut risque",
+     "effet": "Progression vers un myélome actif ou décès − 51 % (HR 0,49 ; IC 95 % 0,36 à 0,67). Sans progression à 5 ans : 63,1 % contre 40,8 %. En vie à 5 ans : 93,0 % contre 86,9 %.",
+     "mecanisme": "Anticorps contre CD38, présent sur les plasmocytes malades.",
+     "rr": 0.49,
+     "bas": 0.36,
+     "haut": 0.67,
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "aquila_smm",
+     "resume": "Progression − 51 %, survie meilleure"
+    },
+    {
+     "id": "dara_vrd",
+     "nom": "Daratumumab + bortézomib + lénalidomide + dexaméthasone (D-VRd), puis greffe",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "D-VRd en induction et consolidation autour d'une autogreffe, puis entretien",
+     "duree": "47,5 mois de suivi (médiane)",
+     "population": "709 patients éligibles à la greffe",
+     "effet": "Sans progression à 4 ans : 84,3 % contre 67,7 % (HR 0,42 ; IC 95 % 0,30 à 0,59). Maladie résiduelle indétectable chez 75,2 % contre 47,5 %.",
+     "mecanisme": "Quatre médicaments aux mécanismes différents.",
+     "prudence": "Baisse des globules blancs fréquente ; effets graves 57 % contre 49 %.",
+     "rr": 0.42,
+     "bas": 0.3,
+     "haut": 0.59,
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "perseus",
+     "resume": "Sans progression à 4 ans : 84 % contre 68 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "leucemies",
@@ -12074,6 +12142,11 @@
      "id": "lmc",
      "nom": "Leucémie myéloïde chronique",
      "niveau": "modere"
+    },
+    {
+     "id": "lal_enfant",
+     "nom": "Leucémie aiguë lymphoblastique de l'enfant",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -12163,8 +12236,28 @@
       }
      ],
      "source": "lococo"
+    },
+    {
+     "id": "lal_enfant_guerison",
+     "type": "obtenue",
+     "titre": "Leucémie aiguë lymphoblastique de l'enfant : guérison par chimiothérapie adaptée au risque",
+     "objectif": "Guérir l'enfant en évitant l'irradiation du cerveau",
+     "resultat": "Chez 498 enfants : sans événement à 5 ans 85,6 % et en vie à 5 ans 93,5 %, sans aucune irradiation préventive du crâne. Les 11 enfants avec rechute isolée au cerveau sont restés en deuxième rémission.",
+     "composants": [
+      {
+       "nom": "Chimiothérapie intensive dont l'intensité dépend de la maladie résiduelle après 6 semaines",
+       "role": "élimine les cellules leucémiques"
+      },
+      {
+       "nom": "Chimiothérapie injectée dans le liquide céphalo-rachidien",
+       "role": "protège le cerveau sans irradiation"
+      }
+     ],
+     "risques": "Allergies à l'asparaginase, nécrose osseuse, thromboses, infections fongiques graves.",
+     "source": "pui2009_lal"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_ovaire",
@@ -12538,6 +12631,16 @@
      "id": "non_traite",
      "nom": "Lymphome B diffus, non traité",
      "niveau": "eleve"
+    },
+    {
+     "id": "hodgkin",
+     "nom": "Lymphome de Hodgkin avancé",
+     "niveau": "eleve"
+    },
+    {
+     "id": "rechute",
+     "nom": "Lymphome B à grandes cellules en rechute précoce",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -12599,9 +12702,53 @@
      "zones": [
       "spleen"
      ]
+    },
+    {
+     "id": "axicel_rechute",
+     "nom": "Axicabtagène ciloleucel (CAR-T) en deuxième ligne",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Une perfusion de lymphocytes T du patient modifiés pour reconnaître CD19",
+     "duree": "47,2 mois de suivi (médiane)",
+     "population": "359 patients en rechute précoce ou réfractaires",
+     "effet": "En vie à 4 ans : 54,6 % contre 46,0 % avec le traitement standard (HR 0,73 ; IC 95 % 0,54 à 0,98). Sans progression à 4 ans : 41,8 % contre 24,4 %.",
+     "mecanisme": "Les lymphocytes du patient, reprogrammés, détruisent les cellules du lymphome.",
+     "prudence": "Syndrome de libération de cytokines et troubles neurologiques possibles ; disponible seulement dans des centres spécialisés.",
+     "rr": 0.73,
+     "bas": 0.54,
+     "haut": 0.98,
+     "zones": [
+      "spleen"
+     ],
+     "source": "zuma7_survie",
+     "resume": "En vie à 4 ans : 55 % contre 46 %"
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "hodgkin_nivolumab",
+     "type": "obtenue",
+     "titre": "Lymphome de Hodgkin avancé : nivolumab + chimiothérapie AVD",
+     "objectif": "Guérison sans radiothérapie",
+     "resultat": "Chez 994 patients de 12 ans et plus (stade III ou IV) : sans progression à 2 ans 92 % avec nivolumab + AVD, contre 83 % avec brentuximab + AVD (HR 0,45 ; IC 95 % 0,30 à 0,65). Seuls 7 patients ont eu besoin de radiothérapie.",
+     "composants": [
+      {
+       "nom": "Nivolumab",
+       "role": "immunothérapie anti-PD-1"
+      },
+      {
+       "nom": "Doxorubicine, vinblastine, dacarbazine (AVD)",
+       "role": "chimiothérapie"
+      }
+     ],
+     "risques": "Effets immunitaires peu fréquents ; recul encore limité (2 ans).",
+     "source": "s1826_hodgkin"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "lupus",
