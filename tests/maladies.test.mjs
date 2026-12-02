@@ -490,3 +490,11 @@ test('Approfondissement absolu, lot 7 : glioblastome, pancréas, mélanome, poum
  assert.ok(ids(m('cancer_poumon'),'depistage').includes('scanner_faible_dose')&&!ids(m('cancer_poumon'),'avance').includes('scanner_faible_dose'));
  assert.ok(ids(m('cancer_poumon'),'opere').includes('osimertinib_adjuvant'));
 });
+
+test('Approfondissement absolu, lot 8 : polykystose, néphropathie à IgA, néphrite lupique',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('polykystose','tension_basse_pkd')&&s('polykystose','cetogene_pkd'));
+ assert.ok(g('nephropathie_iga','iga_amygdalectomie')&&s('nephropathie_iga','atrasentan_iga')&&s('nephropathie_iga','iptacopan_iga'));
+ assert.ok(g('nephrite_lupique','ln_obinutuzumab'));
+});
