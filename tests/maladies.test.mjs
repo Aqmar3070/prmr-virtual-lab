@@ -558,3 +558,9 @@ test('Approfondissement absolu, lot 17 : ovaire, estomac',()=>{
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(ids(m('cancer_ovaire'),'prevention_brca').includes('annexectomie_preventive')&&ids(m('cancer_estomac'),'avance').includes('nivolumab_chimio_estomac'));
 });
+
+test('Approfondissement absolu, lot 18 : DMLA, grippe, rhinite allergique',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('dmla'),'atrophique').includes('pegcetacoplan')&&ids(m('grippe'),'prevention').includes('vaccin_forte_dose'));
+ assert.ok(m('rhinite_allergique').substances.some(x=>x.id==='desensibilisation_sublinguale'));
+});

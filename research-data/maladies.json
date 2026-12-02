@@ -2520,6 +2520,18 @@
   "checkmate649": {
    "source": "Janjigian et coll. · Lancet 2021, essai CheckMate 649, nivolumab + chimiothérapie dans le cancer de l'estomac avancé",
    "url": "https://doi.org/10.1016/S0140-6736(21)00797-2"
+  },
+  "oaks_derby": {
+   "source": "Heier et coll. · Lancet 2023, essais OAKS et DERBY, pegcétacoplan dans l'atrophie géographique de la DMLA",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01520-9"
+  },
+  "livieratos2026_grippe": {
+   "source": "Livieratos et coll. · Viruses 2026, revue systématique des vaccins antigrippaux renforcés chez les plus de 65 ans",
+   "url": "https://doi.org/10.3390/v18111202"
+  },
+  "gap_slit": {
+   "source": "Valovirta et coll. · J Allergy Clin Immunol 2018, essai GAP, comprimé de désensibilisation aux graminées chez l'enfant (5 ans)",
+   "url": "https://doi.org/10.1016/j.jaci.2017.06.014"
   }
  },
  "maladies": [
@@ -16204,6 +16216,11 @@
      "id": "humide",
      "nom": "Forme humide (néovasculaire)",
      "niveau": "eleve"
+    },
+    {
+     "id": "atrophique",
+     "nom": "Forme atrophique (atrophie géographique)",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -16266,9 +16283,31 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "pegcetacoplan",
+     "nom": "Pegcétacoplan (injection dans l'œil)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "atrophique"
+     ],
+     "dose": "15 mg dans l'œil tous les mois ou tous les deux mois",
+     "duree": "24 mois",
+     "population": "1 258 patients de 60 ans et plus (2 essais)",
+     "effet": "Croissance de la zone atrophique ralentie de 16 à 22 % à 24 mois. Pas d'amélioration mesurée de la vision (lecture, acuité).",
+     "mecanisme": "Bloque la protéine C3 du complément, qui détruit la rétine.",
+     "prudence": "Apparition d'une forme humide de DMLA plus fréquente (6 à 13 % contre 2 à 4 %).",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "oaks_derby",
+     "resume": "Atrophie ralentie de 16 à 22 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "tuberculose_mr",
@@ -16764,6 +16803,11 @@
      "id": "compliquee",
      "nom": "Grippe compliquée",
      "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention (65 ans et plus)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -16821,6 +16865,26 @@
       "lung_r",
       "pharynx"
      ]
+    },
+    {
+     "id": "vaccin_forte_dose",
+     "nom": "Vaccin antigrippal à forte dose (65 ans et plus)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Une injection par saison",
+     "duree": "Saisons étudiées",
+     "population": "15 études comparatives chez les 65 ans et plus (revue systématique)",
+     "effet": "Moins d'hospitalisations pour grippe qu'avec le vaccin standard (environ 0,4 à 0,5 de moins pour 1 000 vaccinés). Pas de baisse des décès ni des hospitalisations cardio-pulmonaires dans une population cardiaque à haut risque.",
+     "mecanisme": "Plus d'antigène : réponse immunitaire plus forte chez la personne âgée.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "livieratos2026_grippe",
+     "resume": "Hospitalisations pour grippe en baisse"
     }
    ],
    "guerison": [],
@@ -18060,9 +18124,30 @@
      "zones": [
       "pharynx"
      ]
+    },
+    {
+     "id": "desensibilisation_sublinguale",
+     "nom": "Désensibilisation aux graminées (comprimé sous la langue)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "saisonniere"
+     ],
+     "dose": "Un comprimé par jour pendant 3 ans",
+     "duree": "5 ans (3 ans de traitement + 2 ans de suivi)",
+     "population": "812 enfants de 5 à 12 ans allergiques aux graminées, sans asthme",
+     "effet": "Symptômes de rhinite − 22 à − 30 % chaque année, médicaments antiallergiques − 27 % ; moins de symptômes d'asthme ou de médicaments contre l'asthme (odds ratio 0,66). Pas de retard du diagnostic d'asthme lui-même.",
+     "mecanisme": "Habitue le système immunitaire à l'allergène pour qu'il cesse de réagir.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "gap_slit",
+     "resume": "Rhinite − 22 à − 30 %, effet durable"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "angine",
