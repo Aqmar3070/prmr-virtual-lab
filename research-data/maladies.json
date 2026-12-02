@@ -2464,6 +2464,22 @@
   "bruyere2008_glucosamine": {
    "source": "Bruyère et coll. · Osteoarthritis Cartilage 2008, prothèses du genou 8 ans après deux essais randomisés de sulfate de glucosamine",
    "url": "https://doi.org/10.1016/j.joca.2007.06.011"
+  },
+  "r21_phase3": {
+   "source": "Datoo et coll. · Lancet 2024, vaccin antipaludique R21/Matrix-M chez l'enfant africain (phase 3, 4 pays africains)",
+   "url": "https://doi.org/10.1016/S0140-6736(23)02511-4"
+  },
+  "hooton2018_eau": {
+   "source": "Hooton et coll. · JAMA Intern Med 2018, boire 1,5 L d'eau de plus par jour contre les cystites récidivantes (essai randomisé)",
+   "url": "https://doi.org/10.1001/jamainternmed.2018.4204"
+  },
+  "madhi2010_rotavirus": {
+   "source": "Madhi et coll. · N Engl J Med 2010, vaccin contre le rotavirus chez le nourrisson africain (Afrique du Sud, Malawi)",
+   "url": "https://doi.org/10.1056/NEJMoa0904797"
+  },
+  "endtb": {
+   "source": "Guglielmetti et coll. · N Engl J Med 2025, essai endTB, traitements oraux de 9 mois de la tuberculose résistante à la rifampicine",
+   "url": "https://doi.org/10.1056/NEJMoa2400327"
   }
  },
  "maladies": [
@@ -16223,7 +16239,28 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "endtb_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en 9 mois par traitement entièrement oral (essai endTB)",
+     "objectif": "Guérir la tuberculose résistante sans injections et plus vite",
+     "resultat": "Chez 699 patients : guérison favorable à 73 semaines chez 80,7 % avec le traitement standard ; trois associations orales de 9 mois au moins aussi efficaces, la meilleure (bédaquiline + clofazimine + linézolide + lévofloxacine + pyrazinamide) faisant 9,8 points de mieux.",
+     "composants": [
+      {
+       "nom": "Bédaquiline",
+       "role": "nouvel antituberculeux"
+      },
+      {
+       "nom": "Linézolide, lévofloxacine ou moxifloxacine, clofazimine, pyrazinamide",
+       "role": "associations sans injection"
+      }
+     ],
+     "risques": "Atteinte du foie sévère chez 11,7 % (7,1 % avec le standard).",
+     "source": "endtb"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "hernie_discale",
@@ -16345,6 +16382,11 @@
      "id": "grave",
      "nom": "Paludisme grave",
      "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention (enfant en zone d'endémie)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -16408,6 +16450,27 @@
       "spleen",
       "brain"
      ]
+    },
+    {
+     "id": "vaccin_r21",
+     "nom": "Vaccin R21/Matrix-M",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "3 doses à 4 semaines d'intervalle, rappel 12 mois plus tard",
+     "duree": "12 à 18 mois de suivi",
+     "population": "4 878 enfants de 5 à 36 mois dans 4 pays africains",
+     "effet": "Paludisme clinique − 75 % là où la transmission est saisonnière et − 68 % là où elle dure toute l'année ; 868 accès évités pour 1 000 enfants par an en zone saisonnière. Jusqu'à 79 % chez les 5-17 mois.",
+     "mecanisme": "Fait produire des anticorps contre la protéine de surface du parasite au moment de la piqûre.",
+     "prudence": "Fièvre (47 %) et douleur au point d'injection ; vaccin peu coûteux recommandé par l'OMS. Ne remplace pas la moustiquaire.",
+     "zones": [
+      "liver",
+      "spleen"
+     ],
+     "source": "r21_phase3",
+     "resume": "Paludisme − 68 à − 75 %"
     }
    ],
    "guerison": [
@@ -16427,7 +16490,8 @@
      "risques": "Résistances en extension dans certaines régions : suivre les recommandations nationales.",
      "source": "sinclair2009_act"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "typhoide",
@@ -16775,9 +16839,29 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "eau_cystites",
+     "nom": "Boire 1,5 L d'eau en plus chaque jour",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "recidives"
+     ],
+     "dose": "1,5 L d'eau par jour en plus des boissons habituelles",
+     "duree": "12 mois",
+     "population": "140 femmes non ménopausées buvant moins de 1,5 L par jour, au moins 3 cystites par an",
+     "effet": "Cystites en un an : 1,7 contre 3,2 en moyenne ; traitements antibiotiques 1,9 contre 3,6 ; intervalle entre deux cystites 143 contre 84 jours.",
+     "mecanisme": "Plus d'urine et de mictions : les bactéries sont chassées de la vessie.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "hooton2018_eau",
+     "resume": "Cystites presque divisées par 2"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "diarrhee_aigue",
@@ -16805,6 +16889,11 @@
      "id": "persistante",
      "nom": "Diarrhée persistante",
      "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention (nourrisson)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -16840,9 +16929,29 @@
       "small_intestine",
       "colon"
      ]
+    },
+    {
+     "id": "vaccin_rotavirus",
+     "nom": "Vaccin oral contre le rotavirus",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "2 ou 3 doses par la bouche à 6, 10 et 14 semaines",
+     "duree": "Première année de vie",
+     "population": "4 939 nourrissons (Afrique du Sud, Malawi)",
+     "effet": "Gastro-entérites sévères à rotavirus − 61 % (4,9 % contre 1,9 %) ; toutes gastro-entérites sévères − 30 %. Plus de cas évités au Malawi (6,7 pour 100 vaccinés par an) malgré une efficacité plus faible.",
+     "mecanisme": "Virus vivant atténué qui entraîne l'immunité de l'intestin.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "madhi2010_rotavirus",
+     "resume": "Diarrhées sévères à rotavirus − 61 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "myopie",
