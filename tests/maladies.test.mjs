@@ -592,3 +592,8 @@ test('Approfondissement absolu, lot 23 : dengue, gale, maladie cœliaque',()=>{
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(ids(m('dengue'),'prevention').includes('wolbachia_dengue')&&m('gale').substances.some(x=>x.id==='ivermectine_masse')&&m('coeliaque').guerison.some(x=>x.id==='cicatrisation_sans_gluten'));
 });
+
+test('Approfondissement absolu, lot 24 : anémie de la grossesse, hémophilie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('anemie_fer'),'grossesse').includes('fer_iv_grossesse')&&m('hemophilie').substances.some(x=>x.id==='fitusiran'));
+});

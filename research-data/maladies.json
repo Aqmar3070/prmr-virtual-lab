@@ -2588,6 +2588,14 @@
   "rubiotapia2010_coeliaque": {
    "source": "Rubio-Tapia et coll. · Am J Gastroenterol 2010, cicatrisation de l'intestin sous régime sans gluten chez l'adulte cœliaque (Mayo Clinic)",
    "url": "https://doi.org/10.1038/ajg.2010.10"
+  },
+  "revamp_malawi": {
+   "source": "Pasricha et coll. · Lancet 2023, essai REVAMP (Malawi), fer intraveineux contre fer oral pour l'anémie de la grossesse",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00278-7"
+  },
+  "atlas_ole": {
+   "source": "Young et coll. · Blood 2025, étude ATLAS-OLE, fitusiran à dose ajustée dans l'hémophilie A ou B",
+   "url": "https://doi.org/10.1182/blood.2024027008"
   }
  },
  "maladies": [
@@ -15470,6 +15478,28 @@
       "knee_l",
       "knee_r"
      ]
+    },
+    {
+     "id": "fitusiran",
+     "nom": "Fitusiran (injection sous la peau)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "b_severe",
+      "a_inhibiteurs"
+     ],
+     "dose": "50 mg tous les 2 mois en moyenne, ajusté selon l'antithrombine",
+     "duree": "Étude de prolongation",
+     "population": "213 garçons et hommes de 12 ans et plus, hémophilie A ou B sévère, avec ou sans inhibiteurs",
+     "effet": "Saignements − 71 % par rapport au facteur donné à la demande, − 73 % par rapport aux agents de contournement à la demande ; aussi efficace que le facteur en prévention. Médiane 3,7 saignements par an ; parfois seulement 6 injections par an.",
+     "mecanisme": "ARN interférent qui baisse l'antithrombine : le sang coagule de nouveau mieux.",
+     "prudence": "Dose ajustée pour éviter les thromboses ; comparaison avec les groupes témoins des essais précédents.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "atlas_ole",
+     "resume": "Saignements − 71 %, 6 injections par an"
     }
    ],
    "guerison": [
@@ -15489,7 +15519,8 @@
      "risques": "Réponse immunitaire contre le vecteur ; effet variable d'une personne à l'autre ; nouvelle administration souvent impossible.",
      "source": "dargaud2026_genique"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "mucoviscidose",
@@ -18286,6 +18317,11 @@
      "id": "adulte",
      "nom": "Adulte carencé",
      "niveau": "faible"
+    },
+    {
+     "id": "grossesse",
+     "nom": "Anémie de la grossesse",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -18321,9 +18357,30 @@
       "spleen",
       "heart"
      ]
+    },
+    {
+     "id": "fer_iv_grossesse",
+     "nom": "Fer intraveineux en une perfusion (carboxymaltose ferrique)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "grossesse"
+     ],
+     "dose": "Jusqu'à 1 000 mg en une seule perfusion au 2e trimestre (contre 60 mg de fer oral 2 fois par jour pendant 90 jours)",
+     "duree": "Jusqu'à l'accouchement",
+     "population": "862 femmes enceintes anémiques (Malawi), avec prévention du paludisme",
+     "effet": "Pas moins d'anémie à 36 semaines qu'avec le fer oral (52 % contre 57 %, non significatif) ; poids de naissance identique. Anémie un peu plus basse 4 semaines après la perfusion. Sûr.",
+     "mecanisme": "Apporte le fer d'un coup, sans dépendre de l'absorption intestinale.",
+     "prudence": "Pas supérieur au fer oral bien pris dans cet essai africain.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "revamp_malawi",
+     "resume": "Pas mieux que le fer oral"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "asthme",
