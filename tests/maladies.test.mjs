@@ -474,3 +474,10 @@ test('Approfondissement absolu, lot 5 : col de l’utérus, côlon-rectum, fibro
  assert.ok(g('cancer_col','col_interlace')&&s('cancer_col','depistage_hpv')&&s('cancer_col','depister_traiter_cryo'));
  assert.ok(s('cancer_colorectal','folfox_adjuvant')&&s('cancer_colorectal','coloscopie_depistage')&&s('fibromes','elagolix'));
 });
+
+test('Approfondissement absolu, lot 6 : stéatohépatite, cirrhose, hépatite C',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('mash','lanifibranor')&&s('mash','pioglitazone_mash')&&s('cirrhose','tips_precoce')&&s('cirrhose','enoxaparine_cirrhose'));
+ assert.equal(m('hepatite_c').substances.find(x=>x.id==='silymarine_vhc').force,'faible');
+});

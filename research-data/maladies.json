@@ -2284,6 +2284,30 @@
   "elaris_uf": {
    "source": "Schlaff et coll. · N Engl J Med 2020, essais Elaris UF-1 et UF-2, élagolix et règles abondantes liées aux fibromes",
    "url": "https://doi.org/10.1056/NEJMoa1904351"
+  },
+  "native_lanifibranor": {
+   "source": "Francque et coll. · N Engl J Med 2021, essai NATIVE, lanifibranor dans la stéatohépatite (phase 2b)",
+   "url": "https://doi.org/10.1056/NEJMoa2036205"
+  },
+  "cusi2016_pioglitazone": {
+   "source": "Cusi et coll. · Ann Intern Med 2016, pioglitazone au long cours dans la stéatohépatite avec prédiabète ou diabète",
+   "url": "https://doi.org/10.7326/M15-1774"
+  },
+  "garcia_pagan2010_tips": {
+   "source": "García-Pagán et coll. · N Engl J Med 2010, TIPS précoce après hémorragie de varices dans la cirrhose",
+   "url": "https://doi.org/10.1056/NEJMoa0910102"
+  },
+  "villa2012_enoxaparine": {
+   "source": "Villa et coll. · Gastroenterology 2012, énoxaparine contre la thrombose porte et la décompensation de la cirrhose",
+   "url": "https://doi.org/10.1053/j.gastro.2012.07.018"
+  },
+  "vandermeer2012_rvs": {
+   "source": "van der Meer et coll. · JAMA 2012, guérison virologique et mortalité dans l'hépatite C avec fibrose avancée",
+   "url": "https://doi.org/10.1001/jama.2012.144878"
+  },
+  "synch_silymarine": {
+   "source": "Fried et coll. · JAMA 2012, essai SyNCH, silymarine (chardon-Marie) dans l'hépatite C",
+   "url": "https://doi.org/10.1001/jama.2012.8265"
   }
  },
  "maladies": [
@@ -9908,6 +9932,45 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "lanifibranor",
+     "nom": "Lanifibranor",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "800 ou 1 200 mg une fois par jour",
+     "duree": "24 semaines",
+     "population": "247 patients avec stéatohépatite très active, sans cirrhose",
+     "effet": "Stéatohépatite disparue sans aggravation de la fibrose : 49 % (1 200 mg) et 39 % (800 mg) contre 22 %. Disparition + recul de la fibrose : 35 % et 25 % contre 9 %.",
+     "mecanisme": "Active les trois récepteurs PPAR : moins de graisse, d'inflammation et de fibrose dans le foie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "native_lanifibranor",
+     "resume": "Disparition 49 % contre 22 %"
+    },
+    {
+     "id": "pioglitazone_mash",
+     "nom": "Pioglitazone",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "45 mg par jour (avec régime)",
+     "duree": "18 mois, puis 18 mois de prolongation",
+     "population": "101 patients avec stéatohépatite prouvée par biopsie et prédiabète ou diabète",
+     "effet": "Stéatohépatite disparue chez 51 % (32 points de plus que le placebo) ; fibrose améliorée ; graisse du foie de 19 % à 7 %. Effets maintenus à 3 ans.",
+     "mecanisme": "Rend le foie, les muscles et la graisse plus sensibles à l'insuline.",
+     "prudence": "Prise de poids moyenne de 2,5 kg de plus que le placebo. Un seul centre.",
+     "zones": [
+      "liver"
+     ],
+     "source": "cusi2016_pioglitazone",
+     "resume": "Disparition chez 51 %"
     }
    ],
    "guerison": [
@@ -9976,7 +10039,8 @@
      "source": "essence",
      "source2": "vilarGomez"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cirrhose",
@@ -10115,6 +10179,45 @@
       "liver",
       "spleen"
      ]
+    },
+    {
+     "id": "tips_precoce",
+     "nom": "TIPS précoce après une hémorragie de varices",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "decompensee"
+     ],
+     "dose": "Prothèse posée dans le foie entre la veine porte et une veine hépatique, dans les 72 heures",
+     "duree": "16 mois de suivi (médiane)",
+     "population": "63 patients à haut risque hospitalisés pour hémorragie de varices",
+     "effet": "Récidive ou échec du contrôle du saignement : 1 patient contre 14. Survie à 1 an 86 % contre 61 %.",
+     "mecanisme": "Fait baisser la pression dans la veine porte qui fait saigner les varices.",
+     "zones": [
+      "liver"
+     ],
+     "source": "garcia_pagan2010_tips",
+     "resume": "Survie à 1 an : 86 % contre 61 %"
+    },
+    {
+     "id": "enoxaparine_cirrhose",
+     "nom": "Énoxaparine (anticoagulant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "decompensee"
+     ],
+     "dose": "4 000 UI par jour en injection sous la peau pendant 48 semaines",
+     "duree": "Environ 2 ans de suivi",
+     "population": "70 patients avec cirrhose avancée (Child-Pugh B7 à C10)",
+     "effet": "Thrombose de la veine porte : 0 contre 27,7 % à 96 semaines. Décompensation 38,2 % contre 83,0 %. Survie meilleure. Aucun saignement notable.",
+     "mecanisme": "Empêche les petits caillots dans le foie, qui aggravent la cirrhose.",
+     "prudence": "Petit essai d'un seul centre, sans aveugle ; risque de saignement à surveiller.",
+     "zones": [
+      "liver"
+     ],
+     "source": "villa2012_enoxaparine",
+     "resume": "Décompensation 38 % contre 83 %"
     }
    ],
    "guerison": [
@@ -10166,7 +10269,8 @@
      "source": "answer",
      "source2": "predesci"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "hepatite_c",
@@ -10223,6 +10327,49 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "guerison_vhc_mortalite",
+     "nom": "Éliminer le virus (guérison virologique)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Tout traitement qui élimine le virus",
+     "duree": "8,4 ans de suivi (médiane)",
+     "population": "530 patients avec fibrose avancée ou cirrhose",
+     "effet": "Décès toutes causes à 10 ans : 8,9 % chez les guéris contre 26,0 % (HR 0,26 ; IC 95 % 0,14 à 0,49). Décès liés au foie ou greffe : HR 0,06.",
+     "mecanisme": "Sans virus, l'inflammation et la cicatrisation du foie s'arrêtent.",
+     "prudence": "Comparaison observationnelle (guéris contre non guéris).",
+     "rr": 0.26,
+     "bas": 0.14,
+     "haut": 0.49,
+     "zones": [
+      "liver"
+     ],
+     "source": "vandermeer2012_rvs",
+     "resume": "Décès − 74 % chez les guéris"
+    },
+    {
+     "id": "silymarine_vhc",
+     "nom": "Silymarine (chardon-Marie) à forte dose",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "420 ou 700 mg trois fois par jour",
+     "duree": "24 semaines",
+     "population": "154 patients non guéris par l'interféron",
+     "effet": "Aucune différence avec le placebo : transaminases, quantité de virus et qualité de vie inchangées.",
+     "mecanisme": "Hypothèse testée : effet antioxydant protecteur du foie.",
+     "prudence": "Résultat négatif : ne remplace pas les antiviraux, qui guérissent 95 à 99 % des patients.",
+     "zones": [
+      "liver"
+     ],
+     "source": "synch_silymarine",
+     "resume": "Pas de bénéfice (essai randomisé)"
     }
    ],
    "guerison": [
@@ -10242,7 +10389,8 @@
      "risques": "Réinfection possible ; interactions médicamenteuses.",
      "source": "astral1"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "glioblastome",
