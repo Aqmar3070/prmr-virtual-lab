@@ -609,3 +609,8 @@ test('Approfondissement absolu, lot 26 : insomnie, conjonctivite, cataracte, muc
  assert.ok(m('insomnie').substances.some(x=>x.id==='tcc_numerique')&&m('conjonctivite').substances.some(x=>x.id==='antibio_differe_conj'));
  assert.ok(ids(m('cataracte'),'prevention').includes('vitamines_antiox_cataracte')&&m('mucoviscidose').substances.some(x=>x.id==='vanzacaftor')&&m('pied_athlete').substances.some(x=>x.id==='terbinafine_film'));
 });
+
+test('Approfondissement absolu, lot 27 : SLA, hépatite D',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('sla'),'debut').includes('phenylbutyrate_taurursodiol')&&m('hepatite_d').substances.some(x=>x.id==='lonafarnib_hdv'));
+});

@@ -2628,6 +2628,14 @@
   "li2014_terbinafine": {
    "source": "Li et coll. · Clin Drug Investig 2014, terbinafine 1 % en solution filmogène, application unique dans le pied d'athlète (290 patients, Chine)",
    "url": "https://doi.org/10.1007/s40261-014-0171-8"
+  },
+  "centaur2020": {
+   "source": "Paganoni et coll. · N Engl J Med 2020, essai CENTAUR, phénylbutyrate de sodium-taurursodiol dans la SLA (137 patients, phase 2)",
+   "url": "https://doi.org/10.1056/nejmoa1916945"
+  },
+  "canini2017_lonafarnib": {
+   "source": "Canini et coll. · Hepatol Commun 2017, lonafarnib dans l'hépatite delta chronique (12 patients, 28 jours)",
+   "url": "https://doi.org/10.1002/hep4.1043"
   }
  },
  "maladies": [
@@ -14488,9 +14496,30 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "phenylbutyrate_taurursodiol",
+     "nom": "Phénylbutyrate de sodium-taurursodiol",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "debut"
+     ],
+     "dose": "3 g de phénylbutyrate de sodium et 1 g de taurursodiol une fois par jour 3 semaines, puis deux fois par jour",
+     "duree": "24 semaines",
+     "population": "137 patients avec une SLA débutée depuis moins de 18 mois",
+     "effet": "Déclin fonctionnel un peu plus lent : −1,24 point par mois contre −1,66 sous placebo (échelle ALSFRS-R sur 48). Aucun critère secondaire différent (force musculaire, respiration, survie).",
+     "mecanisme": "Hypothèse : réduit la mort des neurones moteurs (stress du réticulum et des mitochondries).",
+     "prudence": "Essai de phase 2 ; les auteurs demandent des essais plus longs et plus grands. Effets indésirables surtout digestifs.",
+     "zones": [
+      "brain"
+     ],
+     "source": "centaur2020",
+     "resume": "Déclin un peu ralenti (phase 2)"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "epilepsie",
@@ -14932,9 +14961,30 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "lonafarnib_hdv",
+     "nom": "Lonafarnib (inhibiteur de prénylation)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "100 mg ou 200 mg deux fois par jour",
+     "duree": "28 jours",
+     "population": "12 patients avec hépatite delta chronique",
+     "effet": "Baisse du virus delta dans le sang de 0,9 log (100 mg) et 1,32 log (200 mg) en première phase ; blocage de la production virale estimé à 88 % et 95 % par modélisation.",
+     "mecanisme": "Empêche l'assemblage du virus delta en bloquant la prénylation de sa protéine.",
+     "prudence": "Très petite étude de 28 jours ; les chiffres d'efficacité sont calculés par un modèle, pas mesurés sur la guérison.",
+     "zones": [
+      "liver"
+     ],
+     "source": "canini2017_lonafarnib",
+     "resume": "Baisse virale sur 28 jours"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "fibrose_pulmonaire",
