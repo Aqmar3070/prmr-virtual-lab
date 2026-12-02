@@ -2512,6 +2512,14 @@
   "almudimeegh2024_dutasteride": {
    "source": "Almudimeegh et coll. · Dermatol Reports 2024, revue systématique, dutastéride contre finastéride dans la chute de cheveux androgénétique",
    "url": "https://doi.org/10.4081/dr.2024.9909"
+  },
+  "domchek2010_brca": {
+   "source": "Domchek et coll. · JAMA 2010, chirurgie préventive chez les porteuses de mutations BRCA1/BRCA2, risque de cancer et mortalité (2 482 femmes)",
+   "url": "https://doi.org/10.1001/jama.2010.1237"
+  },
+  "checkmate649": {
+   "source": "Janjigian et coll. · Lancet 2021, essai CheckMate 649, nivolumab + chimiothérapie dans le cancer de l'estomac avancé",
+   "url": "https://doi.org/10.1016/S0140-6736(21)00797-2"
   }
  },
  "maladies": [
@@ -12408,6 +12416,11 @@
      "id": "avance",
      "nom": "Avancé, répondant à la chimiothérapie",
      "niveau": "eleve"
+    },
+    {
+     "id": "prevention_brca",
+     "nom": "Prévention (mutation BRCA1 ou BRCA2)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -12472,9 +12485,34 @@
       "ovary_l",
       "ovary_r"
      ]
+    },
+    {
+     "id": "annexectomie_preventive",
+     "nom": "Ablation préventive des trompes et des ovaires (mutation BRCA)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "prevention_brca"
+     ],
+     "dose": "Intervention unique",
+     "duree": "Suivi jusqu'à 2009 (cohorte 1974-2008)",
+     "population": "2 482 femmes porteuses de mutations BRCA1 ou BRCA2 (22 centres)",
+     "effet": "Cancer de l'ovaire : 1 à 2 % contre 6 % (HR 0,14 à 0,28). Décès toutes causes 3 % contre 10 % (HR 0,40) ; décès par cancer de l'ovaire 0,4 % contre 3 %.",
+     "mecanisme": "Retire les tissus où naissent la plupart de ces cancers.",
+     "prudence": "Étude de cohorte (pas un essai) ; ménopause provoquée avec ses conséquences.",
+     "rr": 0.4,
+     "bas": 0.26,
+     "haut": 0.61,
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "domchek2010_brca",
+     "resume": "Décès toutes causes 3 % contre 10 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cancer_estomac",
@@ -12504,6 +12542,11 @@
     {
      "id": "operable",
      "nom": "Localement avancé, opérable",
+     "niveau": "eleve"
+    },
+    {
+     "id": "avance",
+     "nom": "Avancé ou métastatique",
      "niveau": "eleve"
     }
    ],
@@ -12588,9 +12631,31 @@
      "zones": [
       "stomach"
      ]
+    },
+    {
+     "id": "nivolumab_chimio_estomac",
+     "nom": "Nivolumab + chimiothérapie en première ligne",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Nivolumab toutes les 2 ou 3 semaines + capécitabine-oxaliplatine ou FOLFOX",
+     "duree": "13 mois de suivi (médiane)",
+     "population": "1 581 patients avec cancer de l'estomac, de la jonction ou de l'œsophage (adénocarcinome) non opérable",
+     "effet": "Décès − 29 % chez les patients dont la tumeur exprime PD-L1 (score ≥ 5 ; HR 0,71) ; bénéfice aussi sur l'ensemble des patients.",
+     "mecanisme": "Immunothérapie anti-PD-1 qui renforce l'effet de la chimiothérapie.",
+     "prudence": "Effets graves 59 % contre 44 % ; 2 % de décès liés au traitement.",
+     "rr": 0.71,
+     "zones": [
+      "stomach"
+     ],
+     "source": "checkmate649",
+     "resume": "Décès − 29 % (PD-L1 ≥ 5)"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cancer_oesophage",

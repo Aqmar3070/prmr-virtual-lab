@@ -553,3 +553,8 @@ test('Approfondissement absolu, lot 16 : eczéma, varices, alopécie',()=>{
  assert.equal(m('eczema').substances.find(x=>x.id==='emollient_prevention').force,'faible');
  assert.ok(ids(m('varices'),'ulcere').includes('ablation_endoveineuse_precoce')&&m('alopecie').substances.some(x=>x.id==='dutasteride_finasteride'));
 });
+
+test('Approfondissement absolu, lot 17 : ovaire, estomac',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('cancer_ovaire'),'prevention_brca').includes('annexectomie_preventive')&&ids(m('cancer_estomac'),'avance').includes('nivolumab_chimio_estomac'));
+});
