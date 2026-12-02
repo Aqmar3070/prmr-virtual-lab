@@ -458,3 +458,12 @@ test('Approfondissement absolu, lot 3 : insuffisance cardiaque, hépatite B, VIH
  assert.ok(g('hepatite_b','arret_tenofovir_finite')&&s('hepatite_b','entecavir_fibrose'));
  assert.ok(g('vih','dusseldorf_ccr5')&&g('vih','visconti_controle')&&s('vih','lenacapavir_prep'));
 });
+
+test('Approfondissement absolu, lot 4 : cancers du sein, de la prostate et du foie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('cancer_sein','olaparib_brca')&&s('cancer_sein','anastrozole_prevention'));
+ assert.equal(m('cancer_sein').substances.find(x=>x.id==='metformine_sein').force,'faible');
+ assert.ok(g('cancer_prostate','prostatectomie_spcg4')&&s('cancer_prostate','darolutamide')&&s('cancer_prostate','radiotherapie_oligometastases'));
+ assert.ok(s('cancer_foie','stride_himalaya')&&s('cancer_foie','antiviraux_vhc_chc'));
+});
