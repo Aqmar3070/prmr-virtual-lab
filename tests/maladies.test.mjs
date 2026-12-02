@@ -481,3 +481,12 @@ test('Approfondissement absolu, lot 6 : stéatohépatite, cirrhose, hépatite C'
  assert.ok(s('mash','lanifibranor')&&s('mash','pioglitazone_mash')&&s('cirrhose','tips_precoce')&&s('cirrhose','enoxaparine_cirrhose'));
  assert.equal(m('hepatite_c').substances.find(x=>x.id==='silymarine_vhc').force,'faible');
 });
+
+test('Approfondissement absolu, lot 7 : glioblastome, pancréas, mélanome, poumon',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('glioblastome','stupp_tmz')&&s('glioblastome','ttfields')&&s('cancer_pancreas','mfolfirinox_adjuvant'));
+ assert.ok(g('melanome','melanome_immuno_10ans')&&s('melanome','pembrolizumab_neoadjuvant'));
+ assert.ok(ids(m('cancer_poumon'),'depistage').includes('scanner_faible_dose')&&!ids(m('cancer_poumon'),'avance').includes('scanner_faible_dose'));
+ assert.ok(ids(m('cancer_poumon'),'opere').includes('osimertinib_adjuvant'));
+});
