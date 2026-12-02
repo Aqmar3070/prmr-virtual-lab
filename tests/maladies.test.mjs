@@ -547,3 +547,9 @@ test('Approfondissement absolu, lot 15 : lombalgie, goutte, reflux, asthme, dép
  assert.ok(s('goutte','goutte_suivi_cible')&&s('reflux','chirurgie_antireflux')&&ids(m('asthme'),'persistant').includes('azithromycine_asthme'));
  assert.ok(s('depression','activation_comportementale')&&s('migraine','acupuncture_migraine'));
 });
+
+test('Approfondissement absolu, lot 16 : eczéma, varices, alopécie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.equal(m('eczema').substances.find(x=>x.id==='emollient_prevention').force,'faible');
+ assert.ok(ids(m('varices'),'ulcere').includes('ablation_endoveineuse_precoce')&&m('alopecie').substances.some(x=>x.id==='dutasteride_finasteride'));
+});
