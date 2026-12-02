@@ -441,3 +441,12 @@ test('Approfondissement absolu, lot 1 : diabète de type 2, diabète de type 1, 
  assert.ok(g('drepanocytose','lovocel')&&s('drepanocytose','transfusion_avc')&&s('drepanocytose','arginine_crise'));
  for(const id of ['dt2','dt1','drepanocytose'])for(const h of m(id).guerison.filter(x=>x.type==='hypothese'))for(const c of h.composants.filter(c=>c.ref))assert.ok(m(id).substances.some(x=>x.id===c.ref),id+' '+c.ref);
 });
+
+test('Approfondissement absolu, lot 2 : hypertension, Alzheimer, Parkinson',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>m(id).guerison.some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k), p=(id,k)=>(m(id).pistes||[]).some(x=>x.id===k);
+ assert.ok(g('hta','gateway_bypass')&&g('hta','surrenale_aldosterone')&&s('hta','sprint_cible_120')&&s('hta','exercice_isometrique'));
+ assert.ok(s('alzheimer','finger_multidomaine')&&s('alzheimer','vaccin_zona_demence')&&s('alzheimer','lithium_orotate_souris'));
+ assert.ok(s('parkinson','stimulation_profonde')&&s('parkinson','terazosine_parkinson'));
+ assert.equal(m('parkinson').substances.find(x=>x.id==='exenatide_parkinson').force,'faible');
+});

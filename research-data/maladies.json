@@ -2096,6 +2096,82 @@
   "molokie2017_decitabine": {
    "source": "Molokie et coll. · PLoS Med 2017, tétrahydrouridine + décitabine orales dans la drépanocytose (essai randomisé de phase 1)",
    "url": "https://doi.org/10.1371/journal.pmed.1002382"
+  },
+  "sprint": {
+   "source": "SPRINT Research Group · N Engl J Med 2015, tension systolique cible < 120 contre < 140 mm Hg",
+   "url": "https://doi.org/10.1056/NEJMoa1511939"
+  },
+  "step_chine": {
+   "source": "Zhang et coll. · N Engl J Med 2021, essai STEP, contrôle intensif de la tension chez les 60-80 ans (Chine)",
+   "url": "https://doi.org/10.1056/NEJMoa2111437"
+  },
+  "gateway": {
+   "source": "Schiavon et coll. · Circulation 2018, essai GATEWAY, bypass gastrique chez l'obèse hypertendu",
+   "url": "https://doi.org/10.1161/CIRCULATIONAHA.117.032130"
+  },
+  "paso": {
+   "source": "Williams et coll. · Lancet Diabetes Endocrinol 2017, étude PASO, résultats de l'ablation de la surrénale dans l'hyperaldostéronisme primaire",
+   "url": "https://doi.org/10.1016/S2213-8587(17)30135-3"
+  },
+  "quartet": {
+   "source": "Chow et coll. · Lancet 2021, essai QUARTET, comprimé unique de quatre médicaments à quart de dose",
+   "url": "https://doi.org/10.1016/S0140-6736(21)01922-X"
+  },
+  "edwards2023_exercice": {
+   "source": "Edwards et coll. · Br J Sports Med 2023, méta-analyse en réseau de 270 essais, types d'exercice et tension de repos",
+   "url": "https://doi.org/10.1136/bjsports-2022-106503"
+  },
+  "sprint_mind": {
+   "source": "SPRINT MIND Investigators · JAMA 2019, contrôle intensif de la tension et démence probable",
+   "url": "https://doi.org/10.1001/jama.2018.21442"
+  },
+  "eyting2025_zona": {
+   "source": "Eyting et coll. · Nature 2025, expérience naturelle au pays de Galles : vaccin contre le zona et démence",
+   "url": "https://doi.org/10.1038/s41586-025-08800-x"
+  },
+  "aron2025_lithium": {
+   "source": "Aron et coll. · Nature 2025, carence en lithium et début de la maladie d'Alzheimer",
+   "url": "https://doi.org/10.1038/s41586-025-09335-x"
+  },
+  "finger2015": {
+   "source": "Ngandu et coll. · Lancet 2015, essai FINGER, intervention multidomaine de 2 ans",
+   "url": "https://doi.org/10.1016/S0140-6736(15)60461-5"
+  },
+  "nunes2013_lithium": {
+   "source": "Nunes et coll. · Curr Alzheimer Res 2013, microdose de lithium dans la maladie d'Alzheimer",
+   "url": "https://doi.org/10.2174/1567205011310010014"
+  },
+  "achieve": {
+   "source": "Lin et coll. · Lancet 2023, essai ACHIEVE, appareillage auditif et déclin cognitif",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01406-X"
+  },
+  "athauda2017_exenatide": {
+   "source": "Athauda et coll. · Lancet 2017, exénatide hebdomadaire dans la maladie de Parkinson (essai de phase 2)",
+   "url": "https://doi.org/10.1016/S0140-6736(17)31585-4"
+  },
+  "exenatide_pd3": {
+   "source": "Vijiaratnam et coll. · Lancet 2025, essai de phase 3 de l'exénatide dans la maladie de Parkinson (Royaume-Uni)",
+   "url": "https://doi.org/10.1016/S0140-6736(24)02808-3"
+  },
+  "deuschl2006_scp": {
+   "source": "Deuschl et coll. · N Engl J Med 2006, stimulation cérébrale profonde contre médicaments seuls",
+   "url": "https://doi.org/10.1056/NEJMoa060281"
+  },
+  "li2012_taichi": {
+   "source": "Li et coll. · N Engl J Med 2012, tai-chi et équilibre dans la maladie de Parkinson",
+   "url": "https://doi.org/10.1056/NEJMoa1107911"
+  },
+  "krishna2023_ultrasons": {
+   "source": "Krishna et coll. · N Engl J Med 2023, ablation du globus pallidus par ultrasons focalisés",
+   "url": "https://doi.org/10.1056/NEJMoa2202721"
+  },
+  "cai2019_terazosine": {
+   "source": "Cai et coll. · J Clin Invest 2019, stimuler la glycolyse (térazosine) freine la maladie de Parkinson dans les modèles et les bases de données",
+   "url": "https://doi.org/10.1172/JCI129987"
+  },
+  "schultz2022_terazosine": {
+   "source": "Schultz et coll. · Parkinsonism Relat Disord 2022, essai pilote de la térazosine (énergie du cerveau)",
+   "url": "https://doi.org/10.1016/j.parkreldis.2021.11.022"
   }
  },
  "maladies": [
@@ -6148,6 +6224,96 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "sprint_cible_120",
+     "nom": "Objectif de tension systolique sous 120 mm Hg",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hta_risque"
+     ],
+     "dose": "Médicaments ajoutés jusqu'à une systolique < 120 mm Hg (au lieu de < 140)",
+     "duree": "3,3 ans (médiane)",
+     "population": "9 361 personnes à risque cardiovasculaire élevé, sans diabète",
+     "effet": "Infarctus, AVC, insuffisance cardiaque ou décès cardiovasculaire − 25 % (HR 0,75 ; IC 95 % 0,64 à 0,89). Décès toutes causes − 27 % (HR 0,73 ; IC 95 % 0,60 à 0,90).",
+     "mecanisme": "Moins de pression sur les artères du cœur, du cerveau et des reins.",
+     "prudence": "Plus de tension trop basse, de malaises, de troubles du sodium ou du potassium et d'atteintes rénales aiguës.",
+     "rr": 0.73,
+     "bas": 0.6,
+     "haut": 0.9,
+     "zones": [
+      "heart",
+      "brain",
+      "aorta"
+     ],
+     "source": "sprint",
+     "resume": "Décès toutes causes − 27 %"
+    },
+    {
+     "id": "step_ages",
+     "nom": "Contrôle intensif chez les 60-80 ans (cible 110-130)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hta"
+     ],
+     "dose": "Cible systolique 110 à 130 mm Hg (au lieu de 130 à 150)",
+     "duree": "3,3 ans (médiane)",
+     "population": "8 511 hypertendus de 60 à 80 ans (Chine)",
+     "effet": "AVC, infarctus, insuffisance cardiaque ou décès cardiovasculaire − 26 % (HR 0,74 ; IC 95 % 0,60 à 0,92). AVC − 33 %.",
+     "mecanisme": "Même principe : baisser la pression protège les vaisseaux.",
+     "rr": 0.74,
+     "bas": 0.6,
+     "haut": 0.92,
+     "zones": [
+      "heart",
+      "brain"
+     ],
+     "source": "step_chine",
+     "resume": "Accidents cardiovasculaires − 26 %"
+    },
+    {
+     "id": "quadpill",
+     "nom": "Comprimé unique de 4 médicaments à quart de dose (irbésartan, amlodipine, indapamide, bisoprolol)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "hta"
+     ],
+     "dose": "Irbésartan 37,5 mg + amlodipine 1,25 mg + indapamide 0,625 mg + bisoprolol 2,5 mg en un comprimé",
+     "duree": "12 semaines",
+     "population": "591 hypertendus débutant un traitement",
+     "effet": "Systolique 6,9 mm Hg plus basse qu'avec un seul médicament à dose normale ; tension contrôlée chez 76 % contre 58 %. Pas plus d'arrêts pour effets indésirables.",
+     "mecanisme": "Quatre mécanismes différents à petite dose : l'effet s'additionne, les effets indésirables restent faibles.",
+     "zones": [
+      "heart",
+      "aorta"
+     ],
+     "source": "quartet",
+     "resume": "Tension contrôlée 76 % contre 58 %"
+    },
+    {
+     "id": "exercice_isometrique",
+     "nom": "Exercice isométrique (gainage, chaise contre le mur, poignée serrée)",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "elevee",
+      "hta"
+     ],
+     "dose": "Contractions maintenues (par exemple « chaise » dos au mur), plusieurs séries, quelques fois par semaine",
+     "duree": "Plusieurs semaines",
+     "population": "270 essais, 15 827 participants",
+     "effet": "Isométrique : − 8,2 / − 4,0 mm Hg, le plus efficace. Combiné endurance + musculation : − 6,0 / − 2,5 ; endurance : − 4,5 / − 2,5.",
+     "mecanisme": "Les vaisseaux deviennent plus souples et se dilatent mieux.",
+     "prudence": "Ne pas bloquer la respiration pendant l'effort ; avis médical si hypertension sévère ou maladie du cœur.",
+     "zones": [
+      "heart",
+      "aorta"
+     ],
+     "source": "edwards2023_exercice",
+     "resume": "Systolique − 8,2 mm Hg"
     }
    ],
    "guerison": [
@@ -6184,8 +6350,43 @@
      "risques": "Ne jamais arrêter un traitement sans avis médical ; potassium en cas de maladie rénale.",
      "source": "dashSodium",
      "source2": "serban"
+    },
+    {
+     "id": "gateway_bypass",
+     "type": "obtenue",
+     "titre": "Rémission de l'hypertension après bypass gastrique (obésité)",
+     "objectif": "Ne plus avoir besoin de médicaments contre la tension",
+     "resultat": "Chez 100 patients obèses (IMC moyen 36,9) : à 12 mois, hypertension en rémission chez 51 % des opérés (25 sur 49), et aucun patient du groupe médicaments n'était sans traitement. Réduction d'au moins 30 % des médicaments avec tension contrôlée chez 83,7 % contre 12,8 %.",
+     "composants": [
+      {
+       "nom": "Bypass gastrique",
+       "role": "perte de poids importante"
+      }
+     ],
+     "risques": "Chirurgie lourde ; carences à surveiller à vie ; réservé à l'obésité.",
+     "source": "gateway"
+    },
+    {
+     "id": "surrenale_aldosterone",
+     "type": "obtenue",
+     "titre": "Guérison après ablation d'une surrénale (hyperaldostéronisme primaire d'un seul côté)",
+     "objectif": "Supprimer la cause de l'hypertension",
+     "resultat": "Chez 705 patients opérés : tension normale sans aucun médicament (« succès clinique complet ») chez 37 % (17 à 62 % selon les centres), amélioration partielle chez 47 % de plus. Taux d'hormones normalisés chez 94 %. Les femmes et les plus jeunes guérissent plus souvent.",
+     "composants": [
+      {
+       "nom": "Dépistage (aldostérone et rénine dans le sang)",
+       "role": "trouve la cause"
+      },
+      {
+       "nom": "Ablation de la surrénale malade",
+       "role": "supprime l'excès d'aldostérone"
+      }
+     ],
+     "risques": "Ne concerne que l'hypertension due à une surrénale qui produit trop d'aldostérone d'un seul côté (à rechercher surtout si hypertension sévère, résistante ou potassium bas).",
+     "source": "paso"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "alzheimer",
@@ -6471,6 +6672,128 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "finger_multidomaine",
+     "nom": "Programme multidomaine FINGER (alimentation, exercice, entraînement de la mémoire, suivi vasculaire)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Conseils alimentaires, exercice, entraînement cognitif et contrôle de la tension, du poids et du sucre",
+     "duree": "2 ans",
+     "population": "1 260 personnes âgées à risque (Finlande)",
+     "effet": "Fonctions cognitives mieux conservées (différence annuelle 0,022 ; IC 95 % 0,002 à 0,042). Effet modeste mais mesurable.",
+     "mecanisme": "Agit sur plusieurs facteurs de risque en même temps.",
+     "prudence": "Douleurs musculaires chez 5 % du groupe actif. Personnes à risque, pas malades d'Alzheimer.",
+     "zones": [
+      "brain"
+     ],
+     "source": "finger2015",
+     "resume": "Cognition mieux conservée sur 2 ans"
+    },
+    {
+     "id": "tension_intensive_cognition",
+     "nom": "Tension systolique sous 120 mm Hg (prévention)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Médicaments contre la tension jusqu'à une systolique < 120 mm Hg",
+     "duree": "3,3 ans de traitement, 5,1 ans de suivi",
+     "population": "9 361 hypertendus de 50 ans ou plus",
+     "effet": "Troubles cognitifs légers − 19 % (HR 0,81 ; IC 95 % 0,69 à 0,95). Troubles légers ou démence − 15 %. Démence seule − 17 % mais non significatif (HR 0,83 ; IC 95 % 0,67 à 1,04).",
+     "mecanisme": "Protège les petits vaisseaux du cerveau.",
+     "rr": 0.81,
+     "bas": 0.69,
+     "haut": 0.95,
+     "zones": [
+      "brain"
+     ],
+     "source": "sprint_mind",
+     "resume": "Troubles cognitifs légers − 19 %"
+    },
+    {
+     "id": "vaccin_zona_demence",
+     "nom": "Vaccin vivant contre le zona",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Une dose (vaccin vivant atténué)",
+     "duree": "7 ans de suivi",
+     "population": "Population âgée du pays de Galles, éligibilité fixée par la date de naissance (expérience naturelle)",
+     "effet": "Nouveaux diagnostics de démence − 3,5 points (IC 95 % 0,6 à 7,1), soit − 20 % en relatif. Effet plus marqué chez les femmes. Confirmé en Angleterre sur les décès dus à la démence.",
+     "mecanisme": "Hypothèse : moins de réactivations du virus de la varicelle dans le cerveau, ou effet général sur l'immunité.",
+     "prudence": "Pas un essai randomisé, mais une expérience naturelle qui limite beaucoup les biais ; le vaccin vivant n'est pas celui utilisé partout aujourd'hui.",
+     "zones": [
+      "brain"
+     ],
+     "source": "eyting2025_zona",
+     "resume": "Démence − 20 % en 7 ans"
+    },
+    {
+     "id": "lithium_microdose",
+     "nom": "Lithium en microdose",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "precoce",
+      "modere"
+     ],
+     "dose": "300 microgrammes une fois par jour (environ 1 000 fois moins qu'un traitement habituel)",
+     "duree": "15 mois",
+     "population": "Petit essai chez des malades d'Alzheimer (Brésil)",
+     "effet": "Pas de baisse du score MMSE sous lithium, alors que le groupe témoin baissait ; différence significative dès 3 mois.",
+     "mecanisme": "Freine l'enzyme GSK3, impliquée dans les dépôts d'amyloïde et de protéine tau.",
+     "prudence": "Très petit essai ; le lithium à dose normale est toxique pour les reins et la thyroïde.",
+     "zones": [
+      "brain"
+     ],
+     "source": "nunes2013_lithium",
+     "resume": "Mémoire stable sur 15 mois (petit essai)"
+    },
+    {
+     "id": "appareil_auditif",
+     "nom": "Appareillage auditif",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Appareils auditifs et accompagnement par un audiologiste",
+     "duree": "3 ans",
+     "population": "977 personnes de 70 à 84 ans avec perte d'audition",
+     "effet": "Pas de différence sur l'ensemble des participants. Différence significative selon le groupe : bénéfice chez les personnes les plus à risque (cohorte ARIC), pas chez les autres.",
+     "mecanisme": "Le cerveau qui entend mal s'appauvrit en stimulations.",
+     "zones": [
+      "brain"
+     ],
+     "source": "achieve",
+     "resume": "Bénéfice seulement chez les plus à risque"
+    },
+    {
+     "id": "lithium_orotate_souris",
+     "nom": "Orotate de lithium (faible dose)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Ajouté à l’alimentation de la souris ; aucune dose humaine établie",
+     "duree": "Plusieurs mois (souris)",
+     "population": "Souris modèles d’Alzheimer et souris âgées normales ; analyses de cerveaux humains",
+     "effet": "Chez l’humain, le lithium est le seul métal nettement diminué dans le cerveau dès le stade de troubles cognitifs légers ; les plaques d’amyloïde le captent. Chez la souris, une carence en lithium accélère amyloïde, protéine tau, inflammation et déclin ; l’orotate de lithium, qui échappe aux plaques, empêche les lésions et la perte de mémoire.",
+     "mecanisme": "Le lithium freine l’enzyme GSK3β, qui favorise les dépôts d’amyloïde et de tau.",
+     "prudence": "Jamais testé chez l’humain sous cette forme. L’orotate de lithium vendu comme complément n’a pas de dose contrôlée : ne pas s’auto-traiter. Le lithium s’accumule si les reins fonctionnent mal.",
+     "zones": [
+      "brain"
+     ],
+     "source": "aron2025_lithium",
+     "resume": "Mémoire préservée chez la souris"
     }
    ],
    "guerison": [
@@ -6676,6 +6999,111 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "stimulation_profonde",
+     "nom": "Stimulation cérébrale profonde (noyau subthalamique)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Électrodes implantées dans le cerveau, reliées à un boîtier sous la peau",
+     "duree": "6 mois",
+     "population": "156 patients de moins de 75 ans avec complications motrices sévères",
+     "effet": "Symptômes moteurs améliorés de 19,6 points (UPDRS-III) et qualité de vie de 9,5 points de plus qu'avec les médicaments seuls ; mobilité et autonomie + 24 à 38 %.",
+     "mecanisme": "Les impulsions électriques corrigent les signaux anormaux du circuit du mouvement.",
+     "prudence": "Effets indésirables graves 13 % contre 4 %, dont une hémorragie cérébrale mortelle. Ne ralentit pas la maladie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "deuschl2006_scp",
+     "resume": "Symptômes moteurs − 19,6 points"
+    },
+    {
+     "id": "ultrasons_pallidum",
+     "nom": "Ultrasons focalisés (sans ouvrir le crâne)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Une séance d'ablation d'un côté du globus pallidus",
+     "duree": "3 mois (et 12 mois pour une partie)",
+     "population": "94 patients avec mouvements involontaires ou symptômes moteurs",
+     "effet": "Réponse chez 69 % contre 32 % après une fausse intervention (différence 37 points ; IC 95 % 15 à 60). 30 des 39 répondeurs suivis répondaient encore à 12 mois.",
+     "mecanisme": "Détruit une petite zone hyperactive du circuit du mouvement grâce à des ultrasons concentrés.",
+     "prudence": "Troubles de la parole, de la marche, du goût, de la vue ou faiblesse du visage possibles.",
+     "zones": [
+      "brain"
+     ],
+     "source": "krishna2023_ultrasons",
+     "resume": "Réponse 69 % contre 32 %"
+    },
+    {
+     "id": "tai_chi_parkinson",
+     "nom": "Tai-chi",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "Séances encadrées 2 fois par semaine",
+     "duree": "24 semaines",
+     "population": "195 patients, forme légère à modérée",
+     "effet": "Meilleur équilibre que la musculation et les étirements ; foulée plus longue ; moins de chutes qu'avec les étirements. Effet conservé 3 mois après l'arrêt.",
+     "mecanisme": "Entraîne l'équilibre, le transfert du poids et la coordination.",
+     "zones": [
+      "brain",
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "li2012_taichi",
+     "resume": "Équilibre amélioré, moins de chutes"
+    },
+    {
+     "id": "exenatide_parkinson",
+     "nom": "Exénatide (analogue du GLP-1)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "2 mg une injection par semaine",
+     "duree": "48 semaines (phase 2) ; 96 semaines (phase 3)",
+     "population": "62 patients (phase 2) puis 194 patients (phase 3)",
+     "effet": "Phase 2 : score moteur meilleur de 3,5 points que le placebo. Phase 3, plus grande et plus longue : aucune différence (aggravation de 5,7 contre 4,5 points). Le bénéfice ne s'est pas confirmé.",
+     "mecanisme": "Le GLP-1 protège les neurones chez l'animal.",
+     "prudence": "Négatif dans l'essai le plus solide : ne pas l'utiliser pour ralentir la maladie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "exenatide_pd3",
+     "source2": "athauda2017_exenatide",
+     "resume": "Non confirmé en phase 3"
+    },
+    {
+     "id": "terazosine_parkinson",
+     "nom": "Térazosine (médicament de la prostate)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Dose de l’essai pilote non reprise du résumé consulté",
+     "duree": "Essai pilote de quelques semaines ; données de bases de santé sur plusieurs années",
+     "population": "13 patients (essai pilote) ; utilisateurs de térazosine dans deux grandes bases de données",
+     "effet": "Essai pilote : plus d’énergie (ATP) dans le cerveau et le sang qu’avec le placebo. Bases de données : progression plus lente, moins de complications et moins de diagnostics de Parkinson chez les personnes traitées (association observée). Chez l’animal : moins de neurones perdus.",
+     "mecanisme": "Stimule l’enzyme PGK1 de la glycolyse : les neurones à dopamine, qui manquent d’énergie, fabriquent plus d’ATP.",
+     "prudence": "Vertiges et baisse de tension en se levant : 3 patients sur 13 ont arrêté. Aucun essai de ralentissement de la maladie publié.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cai2019_terazosine",
+     "source2": "schultz2022_terazosine",
+     "resume": "Plus d’énergie dans le cerveau (essai pilote)"
     }
    ],
    "lacune": "La lévodopa du commerce reste la référence des symptômes ; la source qui la classe n'a pas encore été intégrée au registre.",
@@ -6732,7 +7160,8 @@
      "source": "bemdaneprocel",
      "source2": "lixisenatide"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "insuffisance_cardiaque",
