@@ -520,3 +520,10 @@ test('Approfondissement absolu, lot 11 : SEP, vitiligo, intestin irritable, cons
  assert.ok(s('sep','vitd_forte_dose_sep')&&s('vitiligo','uvb_domicile_vitiligo')&&s('intestin_irritable','amitriptyline_sii')&&s('constipation','sene_magnesium'));
  assert.ok(g('diverticulite','sigmoidectomie_direct')&&g('epilepsie','chirurgie_temporale')&&g('epilepsie','chirurgie_enfant'));
 });
+
+test('Approfondissement absolu, lot 12 : neuropathie diabétique, cholangite biliaire, fibrose pulmonaire, BPCO',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(s('neuropathie_diabetique','stimulation_medullaire')&&s('cbp','seladelpar')&&s('fibrose_pulmonaire','nerandomilast'));
+ assert.ok(s('bpco','arret_tabac_bpco')&&s('bpco','dupilumab_bpco'));
+});
