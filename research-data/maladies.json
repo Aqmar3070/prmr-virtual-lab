@@ -2260,6 +2260,30 @@
   "kanwal2017_aad": {
    "source": "Kanwal et coll. · Gastroenterology 2017, risque de cancer du foie après traitement de l'hépatite C par antiviraux directs (22 500 vétérans)",
    "url": "https://doi.org/10.1053/j.gastro.2017.06.012"
+  },
+  "interlace": {
+   "source": "McCormack et coll. · Lancet 2024, essai INTERLACE, chimiothérapie d'induction avant radiochimiothérapie du cancer du col localement avancé",
+   "url": "https://doi.org/10.1016/S0140-6736(24)01438-7"
+  },
+  "ronco2014_hpv": {
+   "source": "Ronco et coll. · Lancet 2014, dépistage par test HPV contre frottis, suivi de quatre essais européens",
+   "url": "https://doi.org/10.1016/S0140-6736(13)62218-7"
+  },
+  "denny2005_depister_traiter": {
+   "source": "Denny et coll. · JAMA 2005, « dépister et traiter » (test HPV ou inspection visuelle + cryothérapie) à Khayelitsha, Afrique du Sud",
+   "url": "https://doi.org/10.1001/jama.294.17.2173"
+  },
+  "mosaic": {
+   "source": "André et coll. · N Engl J Med 2004, essai MOSAIC, oxaliplatine ajoutée après chirurgie du cancer du côlon",
+   "url": "https://doi.org/10.1056/NEJMoa032709"
+  },
+  "nordicc": {
+   "source": "Bretthauer et coll. · N Engl J Med 2022, essai NordICC, invitation à une coloscopie de dépistage",
+   "url": "https://doi.org/10.1056/NEJMoa2208375"
+  },
+  "elaris_uf": {
+   "source": "Schlaff et coll. · N Engl J Med 2020, essais Elaris UF-1 et UF-2, élagolix et règles abondantes liées aux fibromes",
+   "url": "https://doi.org/10.1056/NEJMoa1904351"
   }
  },
  "maladies": [
@@ -9077,6 +9101,48 @@
      ],
      "source": "keynote826",
      "resume": "Décès − 36 %"
+    },
+    {
+     "id": "depistage_hpv",
+     "nom": "Dépistage par test HPV (au lieu du frottis)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Test HPV sur prélèvement du col, répété selon le programme",
+     "duree": "Suivi de 4 essais européens",
+     "population": "176 464 femmes de 20 à 64 ans (Suède, Pays-Bas, Angleterre, Italie), suivies 6,5 ans en médiane",
+     "effet": "Cancers invasifs du col − 40 % par rapport au frottis (rapport 0,60 ; IC 95 % 0,40 à 0,89) ; − 70 % chez les femmes dont le test de départ était négatif. Protection supérieure de 60 à 70 % selon les auteurs.",
+     "mecanisme": "Repère le virus avant les lésions, donc plus tôt que le frottis.",
+     "rr": 0.6,
+     "bas": 0.4,
+     "haut": 0.89,
+     "zones": [
+      "uterus"
+     ],
+     "source": "ronco2014_hpv",
+     "resume": "Cancers invasifs − 40 %"
+    },
+    {
+     "id": "depister_traiter_cryo",
+     "nom": "« Dépister et traiter » : test HPV puis cryothérapie immédiate",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Test HPV (ou inspection visuelle à l'acide acétique) et congélation du col le jour même si positif",
+     "duree": "12 mois",
+     "population": "6 555 femmes de 35 à 65 ans (Khayelitsha, Afrique du Sud)",
+     "effet": "Lésions précancéreuses graves ou cancer à 6 mois : 0,80 % avec le test HPV et 2,23 % avec l'inspection visuelle, contre 3,55 % sans traitement immédiat. Complications graves rares.",
+     "mecanisme": "Détruit les lésions avant qu'elles ne deviennent cancer, sans attendre de colposcopie.",
+     "prudence": "Pertes et petits saignements fréquents après la cryothérapie.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "denny2005_depister_traiter",
+     "resume": "Lésions graves − 77 % (test HPV)"
     }
    ],
    "guerison": [
@@ -9122,8 +9188,28 @@
      "risques": "Accès aux soins des lésions trouvées ; adhésion au dépistage.",
      "source": "brisson",
      "source2": "leiHpv"
+    },
+    {
+     "id": "col_interlace",
+     "type": "obtenue",
+     "titre": "Cancer du col localement avancé : chimiothérapie courte puis radiochimiothérapie",
+     "objectif": "Guérir un cancer du col qui a dépassé le col",
+     "resultat": "Chez 500 patientes (surtout stade IIB) : vivantes à 5 ans 80 % avec 6 semaines de chimiothérapie avant la radiochimiothérapie, contre 72 % sans (HR 0,60 ; IC 95 % 0,40 à 0,91). Sans rechute à 5 ans : 72 % contre 64 %.",
+     "composants": [
+      {
+       "nom": "Carboplatine + paclitaxel une fois par semaine pendant 6 semaines",
+       "role": "réduit la tumeur et les cellules dispersées"
+      },
+      {
+       "nom": "Radiothérapie externe + curiethérapie avec cisplatine",
+       "role": "détruit la tumeur du col"
+      }
+     ],
+     "risques": "Effets indésirables graves 59 % contre 48 %. Nécessite radiothérapie et curiethérapie, peu disponibles dans certains pays.",
+     "source": "interlace"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_colorectal",
@@ -9410,6 +9496,50 @@
      "zones": [
       "colon"
      ]
+    },
+    {
+     "id": "folfox_adjuvant",
+     "nom": "Oxaliplatine + 5-FU + leucovorine après chirurgie (FOLFOX)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "local"
+     ],
+     "dose": "6 mois de chimiothérapie après l'opération",
+     "duree": "3 ans de suivi (médiane)",
+     "population": "2 246 patients opérés d'un cancer du côlon de stade II ou III",
+     "effet": "Sans récidive à 3 ans : 78,2 % contre 72,9 % sans oxaliplatine (HR 0,77).",
+     "mecanisme": "Tue les cellules cancéreuses restées après la chirurgie.",
+     "prudence": "Atteinte des nerfs (fourmillements) grave chez 12,4 % pendant le traitement, 1,1 % à 1 an.",
+     "rr": 0.77,
+     "zones": [
+      "colon"
+     ],
+     "source": "mosaic",
+     "resume": "Récidive − 23 %"
+    },
+    {
+     "id": "coloscopie_depistage",
+     "nom": "Coloscopie de dépistage (invitation)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "risque"
+     ],
+     "dose": "Une coloscopie entre 55 et 64 ans, avec ablation des polypes",
+     "duree": "10 ans",
+     "population": "84 585 personnes (Pologne, Norvège, Suède) ; 42 % des invités ont fait l'examen",
+     "effet": "Cancers colorectaux − 18 % chez les invités (0,98 % contre 1,20 % ; RR 0,82 ; IC 95 % 0,70 à 0,93). Décès par ce cancer non réduits significativement à 10 ans (RR 0,90). 455 invitations pour éviter un cancer.",
+     "mecanisme": "Les polypes sont retirés avant de devenir cancéreux.",
+     "prudence": "Effet limité par la faible participation ; bénéfice probablement plus grand chez ceux qui font vraiment l'examen. 15 saignements graves après ablation de polypes.",
+     "rr": 0.82,
+     "bas": 0.7,
+     "haut": 0.93,
+     "zones": [
+      "colon"
+     ],
+     "source": "nordicc",
+     "resume": "Cancers − 18 % (invitées)"
     }
    ],
    "guerison": [
@@ -9453,7 +9583,8 @@
      "source": "challenge",
      "source2": "capp2"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "fibromes",
@@ -9542,6 +9673,26 @@
      "zones": [
       "uterus"
      ]
+    },
+    {
+     "id": "elagolix",
+     "nom": "Élagolix (avec hormones d'appoint)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Élagolix 300 mg deux fois par jour + œstradiol et noréthindrone à faible dose",
+     "duree": "6 mois",
+     "population": "790 femmes avec règles abondantes dues aux fibromes (2 essais)",
+     "effet": "Saignements contrôlés chez 68,5 % et 76,5 % contre 8,7 % et 10 % sous placebo.",
+     "mecanisme": "Bloque l'hormone qui commande les ovaires : moins d'œstrogènes, fibromes moins actifs.",
+     "prudence": "Bouffées de chaleur ; perte osseuse limitée par les hormones d'appoint.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "elaris_uf",
+     "resume": "Saignements contrôlés : 72 % contre 9 %"
     }
    ],
    "guerison": [
@@ -9588,7 +9739,8 @@
      "source": "liberty",
      "source2": "roshdy"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "mash",
