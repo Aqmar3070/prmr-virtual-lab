@@ -2220,6 +2220,46 @@
   "purpose1": {
    "source": "Bekker et coll. · N Engl J Med 2024, essai PURPOSE 1, lénacapavir deux fois par an pour prévenir le VIH chez les femmes (Afrique du Sud, Ouganda)",
    "url": "https://doi.org/10.1056/NEJMoa2407001"
+  },
+  "olympia": {
+   "source": "Tutt et coll. · N Engl J Med 2021, essai OlympiA, olaparib après traitement d'un cancer du sein avec mutation BRCA",
+   "url": "https://doi.org/10.1056/NEJMoa2105215"
+  },
+  "destiny_breast04": {
+   "source": "Modi et coll. · N Engl J Med 2022, essai DESTINY-Breast04, trastuzumab déruxtécan dans le cancer du sein HER2-faible avancé",
+   "url": "https://doi.org/10.1056/NEJMoa2203690"
+  },
+  "ibis2": {
+   "source": "Cuzick et coll. · Lancet 2020, essai IBIS-II, anastrozole pour prévenir le cancer du sein (résultats à long terme)",
+   "url": "https://doi.org/10.1016/S0140-6736(19)32955-1"
+  },
+  "ma32_metformine": {
+   "source": "Essai MA.32 (Canadian Cancer Trials Group) · J Clin Oncol 2023, metformine contre placebo après un cancer du sein précoce",
+   "url": "https://doi.org/10.1200/JCO.23.00296"
+  },
+  "spcg4": {
+   "source": "Bill-Axelson et coll. · N Engl J Med 2014, essai SPCG-4, prostatectomie radicale contre surveillance (23 ans de suivi)",
+   "url": "https://doi.org/10.1056/NEJMoa1311593"
+  },
+  "arasens": {
+   "source": "Smith et coll. · N Engl J Med 2022, essai ARASENS, darolutamide dans le cancer de la prostate métastatique hormonosensible",
+   "url": "https://doi.org/10.1056/NEJMoa2119115"
+  },
+  "pantuck2006_grenade": {
+   "source": "Pantuck et coll. · Clin Cancer Res 2006, jus de grenade et PSA en hausse après traitement d'un cancer de la prostate (phase II)",
+   "url": "https://doi.org/10.1158/1078-0432.CCR-05-2290"
+  },
+  "oriole": {
+   "source": "Phillips et coll. · JAMA Oncol 2020, essai ORIOLE, radiothérapie stéréotaxique des métastases peu nombreuses du cancer de la prostate",
+   "url": "https://doi.org/10.1001/jamaoncol.2020.0147"
+  },
+  "himalaya_4ans": {
+   "source": "Sangro et coll. · Ann Oncol 2024, essai HIMALAYA, survie à 4 ans sous trémélimumab + durvalumab (cancer du foie inopérable)",
+   "url": "https://doi.org/10.1016/j.annonc.2024.02.005"
+  },
+  "kanwal2017_aad": {
+   "source": "Kanwal et coll. · Gastroenterology 2017, risque de cancer du foie après traitement de l'hépatite C par antiviraux directs (22 500 vétérans)",
+   "url": "https://doi.org/10.1053/j.gastro.2017.06.012"
   }
  },
  "maladies": [
@@ -8186,6 +8226,94 @@
       "breast_l",
       "breast_r"
      ]
+    },
+    {
+     "id": "olaparib_brca",
+     "nom": "Olaparib (mutation BRCA1 ou BRCA2)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Comprimés d’olaparib pendant 1 an, après chirurgie et chimiothérapie (dose non reprise du résumé consulté)",
+     "duree": "2,5 ans de suivi (médiane)",
+     "population": "1 836 patientes à haut risque, porteuses d'une mutation BRCA, cancer HER2 négatif",
+     "effet": "Sans récidive invasive à 3 ans : 85,9 % contre 77,1 % (HR 0,58). Sans métastase à 3 ans : 87,5 % contre 80,4 %. Moins de décès (59 contre 86), différence pas encore significative à cette analyse.",
+     "mecanisme": "Bloque PARP, une enzyme de réparation de l'ADN dont les cellules cancéreuses BRCA dépendent pour survivre.",
+     "rr": 0.58,
+     "zones": [
+      "breast_l",
+      "breast_r"
+     ],
+     "source": "olympia",
+     "resume": "Récidive − 42 %"
+    },
+    {
+     "id": "tdxd_her2_faible",
+     "nom": "Trastuzumab déruxtécan (HER2 faible)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Perfusion toutes les 3 semaines",
+     "duree": "Jusqu'à progression",
+     "population": "557 patientes avec cancer avancé HER2 faible déjà traité",
+     "effet": "Survie médiane 23,4 contre 16,8 mois (HR 0,64) ; sans progression 9,9 contre 5,1 mois (HR 0,50). Effets graves moins fréquents qu'avec la chimiothérapie classique (52,6 % contre 67,4 %).",
+     "mecanisme": "Anticorps qui apporte une chimiothérapie directement dans les cellules portant un peu de HER2.",
+     "prudence": "Inflammation des poumons possible (surveillance).",
+     "rr": 0.64,
+     "zones": [
+      "breast_l",
+      "breast_r"
+     ],
+     "source": "destiny_breast04",
+     "resume": "Décès − 36 %"
+    },
+    {
+     "id": "anastrozole_prevention",
+     "nom": "Anastrozole (prévention chez la femme ménopausée à risque élevé)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "1 mg par jour pendant 5 ans",
+     "duree": "11 ans de suivi (médiane)",
+     "population": "3 864 femmes ménopausées à risque élevé de cancer du sein",
+     "effet": "Cancers du sein − 49 % (85 contre 165 ; HR 0,51 ; IC 95 % 0,39 à 0,66), effet qui persiste après l'arrêt. Cancers hormonodépendants − 54 %.",
+     "mecanisme": "Empêche la fabrication d'œstrogènes après la ménopause.",
+     "prudence": "Bouffées de chaleur, douleurs articulaires, perte osseuse.",
+     "rr": 0.51,
+     "bas": 0.39,
+     "haut": 0.66,
+     "zones": [
+      "breast_l",
+      "breast_r"
+     ],
+     "source": "ibis2",
+     "resume": "Cancers évités : − 49 %"
+    },
+    {
+     "id": "metformine_sein",
+     "nom": "Metformine (sans diabète)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "850 mg deux fois par jour pendant 5 ans",
+     "duree": "5 ans",
+     "population": "3 649 patientes sans diabète après un cancer du sein précoce à haut risque",
+     "effet": "Aucune réduction des nouveaux cancers : 102 sous metformine contre 82 sous placebo (HR 1,25 ; IC 95 % 0,94 à 1,68, non significatif).",
+     "mecanisme": "Hypothèse testée : baisser l'insuline freinerait les cellules cancéreuses.",
+     "prudence": "Résultat négatif : la metformine n'est pas un traitement du cancer du sein chez la femme non diabétique.",
+     "zones": [
+      "breast_l",
+      "breast_r"
+     ],
+     "source": "ma32_metformine",
+     "resume": "Pas de bénéfice (essai randomisé)"
     }
    ],
    "guerison": [
@@ -8249,7 +8377,8 @@
      "source": "keynote522",
      "source2": "createx"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_prostate",
@@ -8488,6 +8617,70 @@
      ],
      "source": "ama",
      "resume": "PSA 32 → 0,3 (1 cas sur 6)"
+    },
+    {
+     "id": "darolutamide",
+     "nom": "Darolutamide (avec castration et docétaxel)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique_hs"
+     ],
+     "dose": "600 mg deux fois par jour, en plus de la castration et du docétaxel",
+     "duree": "Jusqu'à progression",
+     "population": "1 306 hommes avec cancer métastatique hormonosensible",
+     "effet": "Décès − 32,5 % (HR 0,68 ; IC 95 % 0,57 à 0,80). Effets graves aussi fréquents qu'avec le placebo.",
+     "mecanisme": "Bloque le récepteur des hormones mâles dont le cancer se nourrit.",
+     "rr": 0.68,
+     "bas": 0.57,
+     "haut": 0.8,
+     "zones": [
+      "prostate"
+     ],
+     "source": "arasens",
+     "resume": "Décès − 32,5 %"
+    },
+    {
+     "id": "radiotherapie_oligometastases",
+     "nom": "Radiothérapie stéréotaxique des métastases (1 à 3 métastases)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "metastatique_hs"
+     ],
+     "dose": "Quelques séances de radiothérapie très précise sur chaque métastase",
+     "duree": "6 mois (critère principal)",
+     "population": "54 hommes avec 1 à 3 métastases, sans hormonothérapie",
+     "effet": "Progression à 6 mois : 19 % contre 61 % sous surveillance. Survie sans progression médiane non atteinte contre 5,8 mois (HR 0,30). Nouvelles lésions 16 % contre 63 % quand toutes les métastases visibles au PET-PSMA sont traitées.",
+     "mecanisme": "Détruit les rares foyers de cancer et stimule la réponse immunitaire.",
+     "prudence": "Petit essai ; aucun effet toxique grave.",
+     "rr": 0.3,
+     "zones": [
+      "prostate",
+      "pelvis"
+     ],
+     "source": "oriole",
+     "resume": "Progression 19 % contre 61 %"
+    },
+    {
+     "id": "jus_grenade",
+     "nom": "Jus de grenade",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "localise"
+     ],
+     "dose": "240 mL (8 onces) par jour",
+     "duree": "Jusqu'à progression",
+     "population": "Hommes dont le PSA remonte après chirurgie ou radiothérapie (phase II, sans groupe témoin)",
+     "effet": "Temps de doublement du PSA passé de 15 à 54 mois en moyenne. Dans le sang des patients : multiplication des cellules cancéreuses − 12 % et mort de ces cellules + 17 % en laboratoire.",
+     "mecanisme": "Polyphénols antioxydants et anti-inflammatoires.",
+     "prudence": "Pas de groupe placebo ; un essai contrôlé ultérieur reste nécessaire selon les auteurs.",
+     "zones": [
+      "prostate"
+     ],
+     "source": "pantuck2006_grenade",
+     "resume": "Doublement du PSA : 15 → 54 mois"
     }
    ],
    "guerison": [
@@ -8559,8 +8752,24 @@
      "risques": "Fatigue, sécheresse de la bouche, baisse des globules sous lutétium ; neuropathie et infections sous docétaxel.",
      "source": "peace1",
      "source2": "vision"
+    },
+    {
+     "id": "prostatectomie_spcg4",
+     "type": "obtenue",
+     "titre": "Prostatectomie radicale du cancer localisé (23 ans de recul)",
+     "objectif": "Enlever le cancer avant qu'il ne se propage",
+     "resultat": "Chez 695 hommes suivis 23 ans : décès par cancer de la prostate 63 après chirurgie contre 99 sous simple surveillance (risque relatif 0,56 ; IC 95 % 0,41 à 0,77). 8 hommes opérés pour éviter un décès. Bénéfice le plus grand avant 65 ans et pour les cancers de risque intermédiaire.",
+     "composants": [
+      {
+       "nom": "Ablation complète de la prostate",
+       "role": "retire la tumeur"
+      }
+     ],
+     "risques": "Incontinence et troubles de l'érection possibles. Essai fait avant le dépistage par PSA : les cancers étaient plus avancés qu'aujourd'hui.",
+     "source": "spcg4"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_foie",
@@ -8698,6 +8907,51 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "stride_himalaya",
+     "nom": "Trémélimumab + durvalumab (schéma STRIDE)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Une dose de trémélimumab puis durvalumab toutes les 4 semaines",
+     "duree": "4 ans de suivi",
+     "population": "Patients avec cancer du foie inopérable (essai de phase III)",
+     "effet": "Décès − 22 % par rapport au sorafénib (HR 0,78 ; IC 95 % 0,67 à 0,92). Vivants à 4 ans : 25,2 % contre 15,1 %. Parmi les 103 survivants au long cours, 57 % n'ont eu besoin d'aucun autre traitement.",
+     "mecanisme": "Deux immunothérapies qui libèrent les freins du système immunitaire contre la tumeur.",
+     "rr": 0.78,
+     "bas": 0.67,
+     "haut": 0.92,
+     "zones": [
+      "liver"
+     ],
+     "source": "himalaya_4ans",
+     "resume": "Vivants à 4 ans : 25 % contre 15 %"
+    },
+    {
+     "id": "antiviraux_vhc_chc",
+     "nom": "Guérir l'hépatite C par antiviraux directs (prévention)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Antiviraux directs, 8 à 12 semaines",
+     "duree": "Suivi après traitement",
+     "population": "22 500 patients traités (vétérans américains)",
+     "effet": "Cancer du foie − 72 % chez ceux dont le virus a disparu (0,90 contre 3,45 cas pour 100 personnes-années ; HR 0,28). Risque toujours notable en cas de cirrhose (1,82 pour 100) : surveillance à poursuivre.",
+     "mecanisme": "Supprimer le virus supprime l'inflammation qui mène au cancer.",
+     "prudence": "Comparaison observationnelle (guéris contre non guéris).",
+     "rr": 0.28,
+     "bas": 0.22,
+     "haut": 0.36,
+     "zones": [
+      "liver"
+     ],
+     "source": "kanwal2017_aad",
+     "resume": "Cancer du foie − 72 % si virus éliminé"
     }
    ],
    "guerison": [
@@ -8748,7 +9002,8 @@
      "source": "changHbv",
      "source2": "mazzaferro"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_col",
