@@ -26,7 +26,7 @@
    "url": "https://doi.org/10.1056/NEJMoa2204233"
   },
   "fidelio": {
-   "source": "Bakris et coll. · N Engl J Med 2020, FIDELIO-DKD (5 734 patients)",
+   "source": "Bakris et coll. · N Engl J Med 2020, essai FIDELIO-DKD, finérénone et maladie rénale du diabète de type 2",
    "url": "https://doi.org/10.1056/NEJMoa2025845"
   },
   "flow": {
@@ -2008,6 +2008,94 @@
   "hyperbareRat": {
    "source": "Étude chez le rat · J Mol Histol 2024, oxygène hyperbare et rein diabétique",
    "url": "https://doi.org/10.1007/s10735-024-10330-1"
+  },
+  "mingrone2021_chirurgie": {
+   "source": "Mingrone et coll. · Lancet 2021, chirurgie métabolique contre traitement médical, suivi de 10 ans (essai randomisé, Rome)",
+   "url": "https://doi.org/10.1016/S0140-6736(20)32649-0"
+  },
+  "diadem1": {
+   "source": "Taheri et coll. · Lancet Diabetes Endocrinol 2020, essai DIADEM-I (Qatar), intervention intensive sur le mode de vie dans le diabète récent",
+   "url": "https://doi.org/10.1016/S2213-8587(20)30117-0"
+  },
+  "yang2023_cmnt": {
+   "source": "Yang et coll. · J Clin Endocrinol Metab 2023, régime à restriction calorique intermittente (CMNT) et rémission du diabète de type 2 (essai randomisé)",
+   "url": "https://doi.org/10.1210/clinem/dgac661"
+  },
+  "surpass2": {
+   "source": "Frías et coll. · N Engl J Med 2021, essai SURPASS-2, tirzépatide contre sémaglutide",
+   "url": "https://doi.org/10.1056/NEJMoa2107519"
+  },
+  "leader": {
+   "source": "Marso et coll. · N Engl J Med 2016, essai LEADER, liraglutide et événements cardiovasculaires",
+   "url": "https://doi.org/10.1056/NEJMoa1603827"
+  },
+  "credence": {
+   "source": "Perkovic et coll. · N Engl J Med 2019, essai CREDENCE, canagliflozine et atteinte rénale du diabète",
+   "url": "https://doi.org/10.1056/NEJMoa1811744"
+  },
+  "steno2": {
+   "source": "Gæde et coll. · N Engl J Med 2008, étude Steno-2, intervention multifactorielle et mortalité",
+   "url": "https://doi.org/10.1056/NEJMoa0706245"
+  },
+  "chuengsamarn2012_curcuma": {
+   "source": "Chuengsamarn et coll. · Diabetes Care 2012, extrait de curcuma pour prévenir le diabète de type 2 (essai randomisé en double aveugle)",
+   "url": "https://doi.org/10.2337/dc12-0116"
+  },
+  "iris_pioglitazone": {
+   "source": "Kernan et coll. · N Engl J Med 2016, essai IRIS, pioglitazone après AVC chez des personnes résistantes à l'insuline",
+   "url": "https://doi.org/10.1056/NEJMoa1506930"
+  },
+  "aloe_meta2016": {
+   "source": "Suksomboon et coll. · J Clin Pharm Ther 2016, méta-analyse, Aloe vera et contrôle de la glycémie",
+   "url": "https://doi.org/10.1111/jcpt.12382"
+  },
+  "hering2016_ilots": {
+   "source": "Hering et coll. · Diabetes Care 2016, essai de phase 3 de greffe d'îlots humains purifiés dans le diabète de type 1 avec hypoglycémies sévères",
+   "url": "https://doi.org/10.2337/dc15-1988"
+  },
+  "couri2009_autogreffe": {
+   "source": "Couri et coll. · JAMA 2009, autogreffe de cellules souches du sang dans le diabète de type 1 récent (Brésil)",
+   "url": "https://doi.org/10.1001/jama.2009.470"
+  },
+  "bandit_baricitinib": {
+   "source": "Waibel et coll. · N Engl J Med 2023, essai BANDIT, baricitinib et fonction des cellules à insuline",
+   "url": "https://doi.org/10.1056/NEJMoa2306691"
+  },
+  "golimumab_dt1": {
+   "source": "Quattrin et coll. · N Engl J Med 2020, golimumab chez les jeunes avec diabète de type 1 récent",
+   "url": "https://doi.org/10.1056/NEJMoa2006136"
+  },
+  "sildorf2012_gluten": {
+   "source": "Sildorf et coll. · BMJ Case Reports 2012, rémission sans insuline sous régime sans gluten chez un garçon de 6 ans",
+   "url": "https://doi.org/10.1136/bcr.02.2012.5878"
+  },
+  "haller2019_atg": {
+   "source": "Haller et coll. · Diabetes 2019, globuline antithymocyte à faible dose dans le diabète de type 1 récent (2 ans)",
+   "url": "https://doi.org/10.2337/db19-0057"
+  },
+  "stop_transfusion": {
+   "source": "Adams et coll. · N Engl J Med 1998, essai STOP, transfusions pour prévenir un premier AVC chez l'enfant drépanocytaire (Doppler transcrânien anormal)",
+   "url": "https://doi.org/10.1056/NEJM199807023390102"
+  },
+  "gaston_penicilline": {
+   "source": "Gaston et coll. · N Engl J Med 1986, pénicilline orale préventive chez l'enfant drépanocytaire (essai randomisé)",
+   "url": "https://doi.org/10.1056/NEJM198606193142501"
+  },
+  "lentiglobin_drepano": {
+   "source": "Kanter et coll. · N Engl J Med 2022, thérapie génique LentiGlobin (lovo-cel) dans la drépanocytose",
+   "url": "https://doi.org/10.1056/NEJMoa2117175"
+  },
+  "hsieh2014_greffe": {
+   "source": "Hsieh et coll. · JAMA 2014, greffe non myéloablative d'un frère ou d'une sœur HLA-identique chez l'adulte drépanocytaire",
+   "url": "https://doi.org/10.1001/jama.2014.7192"
+  },
+  "onalo2021_arginine": {
+   "source": "Onalo et coll. · Am J Hematol 2021, arginine orale chez l'enfant drépanocytaire hospitalisé pour une crise douloureuse (Nigeria, essai randomisé)",
+   "url": "https://doi.org/10.1002/ajh.26028"
+  },
+  "molokie2017_decitabine": {
+   "source": "Molokie et coll. · PLoS Med 2017, tétrahydrouridine + décitabine orales dans la drépanocytose (essai randomisé de phase 1)",
+   "url": "https://doi.org/10.1371/journal.pmed.1002382"
   }
  },
  "maladies": [
@@ -4747,6 +4835,186 @@
       "diabete",
       "diabete_rein"
      ]
+    },
+    {
+     "id": "tirzepatide_dt2",
+     "nom": "Tirzépatide (Mounjaro)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete"
+     ],
+     "dose": "5, 10 ou 15 mg une injection par semaine",
+     "duree": "40 semaines",
+     "population": "1 879 patients, HbA1c moyenne 8,3 %, sous metformine",
+     "effet": "HbA1c − 2,0 à − 2,3 points selon la dose, contre − 1,86 avec le sémaglutide 1 mg (différence jusqu'à − 0,45 point ; IC 95 % − 0,57 à − 0,32). Perte de poids supérieure de 1,9 à 5,5 kg à celle du sémaglutide.",
+     "mecanisme": "Imite deux hormones intestinales (GIP et GLP-1) : plus d'insuline après les repas, moins d'appétit.",
+     "prudence": "Nausées 17 à 22 %, diarrhée 13 à 16 %. Critère = HbA1c, pas les complications.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "surpass2",
+     "resume": "HbA1c − 2,3 points (mieux que le sémaglutide)"
+    },
+    {
+     "id": "liraglutide_dt2",
+     "nom": "Liraglutide (Victoza)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete",
+      "diabete_rein"
+     ],
+     "dose": "Jusqu'à 1,8 mg une injection par jour, en plus du traitement habituel",
+     "duree": "3,8 ans (médiane)",
+     "population": "9 340 patients à haut risque cardiovasculaire",
+     "effet": "Infarctus, AVC ou décès cardiovasculaire − 13 % (HR 0,87 ; IC 95 % 0,78 à 0,97). Décès cardiovasculaires − 22 % (HR 0,78). Décès toutes causes − 15 % (HR 0,85 ; IC 95 % 0,74 à 0,97).",
+     "mecanisme": "Imite le GLP-1 : insuline après les repas, perte de poids, effet favorable sur les vaisseaux.",
+     "rr": 0.85,
+     "bas": 0.74,
+     "haut": 0.97,
+     "zones": [
+      "pancreas",
+      "heart"
+     ],
+     "source": "leader",
+     "resume": "Décès toutes causes − 15 %"
+    },
+    {
+     "id": "canagliflozine_dt2",
+     "nom": "Canagliflozine",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete_rein"
+     ],
+     "dose": "100 mg une fois par jour",
+     "duree": "2,6 ans (médiane)",
+     "population": "4 401 patients diabétiques avec atteinte des reins (albuminurie)",
+     "effet": "Insuffisance rénale terminale, doublement de la créatinine ou décès rénal ou cardiovasculaire − 30 % (HR 0,70 ; IC 95 % 0,59 à 0,82). Insuffisance rénale terminale − 32 % (HR 0,68). Hospitalisation pour insuffisance cardiaque − 39 %.",
+     "mecanisme": "Bloque le SGLT2 du rein : moins de pression dans les glomérules et sucre éliminé dans l'urine.",
+     "rr": 0.7,
+     "bas": 0.59,
+     "haut": 0.82,
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "credence",
+     "resume": "Atteinte rénale grave − 30 %"
+    },
+    {
+     "id": "finerenone_dt2",
+     "nom": "Finérénone (Kerendia)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete_rein"
+     ],
+     "dose": "10 ou 20 mg une fois par jour, en plus d'un bloqueur de l'angiotensine",
+     "duree": "2,6 ans (médiane)",
+     "population": "5 674 patients diabétiques de type 2 avec maladie rénale chronique",
+     "effet": "Insuffisance rénale, baisse durable du DFG d'au moins 40 % ou décès rénal − 18 % (HR 0,82 ; IC 95 % 0,73 à 0,93). Événements cardiovasculaires − 14 % (HR 0,86).",
+     "mecanisme": "Bloque le récepteur de l'aldostérone : moins d'inflammation et de fibrose dans le rein et le cœur.",
+     "prudence": "Potassium élevé : arrêt pour cette raison chez 2,3 % contre 0,9 %.",
+     "rr": 0.82,
+     "bas": 0.73,
+     "haut": 0.93,
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "fidelio",
+     "resume": "Progression rénale − 18 %"
+    },
+    {
+     "id": "steno2",
+     "nom": "Prise en charge globale intensive (Steno-2)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "diabete_rein"
+     ],
+     "dose": "Glycémie stricte + bloqueur de l'angiotensine + aspirine + statine + changements du mode de vie",
+     "duree": "7,8 ans de traitement, 13,3 ans de suivi",
+     "population": "160 patients avec microalbuminurie",
+     "effet": "Décès toutes causes − 46 % (24 contre 40 décès ; HR 0,54 ; IC 95 % 0,32 à 0,89). Événements cardiovasculaires − 59 %. Dialyse : 1 patient contre 6.",
+     "mecanisme": "Agit sur toutes les causes de lésion des vaisseaux à la fois : sucre, tension, cholestérol, caillots.",
+     "rr": 0.54,
+     "bas": 0.32,
+     "haut": 0.89,
+     "zones": [
+      "heart",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "steno2",
+     "resume": "Décès − 46 %"
+    },
+    {
+     "id": "pioglitazone_prevention",
+     "nom": "Pioglitazone (prévention)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prediabete"
+     ],
+     "dose": "Jusqu'à 45 mg par jour",
+     "duree": "4,8 ans",
+     "population": "3 876 personnes non diabétiques résistantes à l'insuline, après un AVC ou un accident ischémique transitoire",
+     "effet": "Apparition du diabète − 52 % : 3,8 % contre 7,7 % (HR 0,48 ; IC 95 % 0,33 à 0,69). AVC ou infarctus − 24 % (HR 0,76).",
+     "mecanisme": "Rend les muscles, le foie et la graisse plus sensibles à l'insuline.",
+     "prudence": "Prise de poids de plus de 4,5 kg chez 52 % contre 34 % ; œdèmes ; plus de fractures (5,1 % contre 3,2 %). Population particulière (après un AVC).",
+     "rr": 0.48,
+     "bas": 0.33,
+     "haut": 0.69,
+     "zones": [
+      "pancreas",
+      "liver"
+     ],
+     "source": "iris_pioglitazone",
+     "resume": "Diabète évité : − 52 %"
+    },
+    {
+     "id": "curcuma_prevention",
+     "nom": "Curcuma (extrait de curcumine)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "prediabete"
+     ],
+     "dose": "Gélules d'extrait de curcumine ; dose non indiquée dans le résumé consulté",
+     "duree": "9 mois",
+     "population": "240 personnes prédiabétiques (Thaïlande)",
+     "effet": "Diabète apparu chez 16,4 % du groupe placebo et chez aucune personne sous curcumine. Meilleur fonctionnement des cellules à insuline (HOMA-β 61,6 contre 48,7) et moins de résistance à l'insuline.",
+     "mecanisme": "Anti-inflammatoire ; protège les cellules du pancréas qui fabriquent l'insuline.",
+     "prudence": "Un seul essai ; effets indésirables mineurs selon les auteurs.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "chuengsamarn2012_curcuma",
+     "resume": "Diabète : 0 % contre 16,4 % en 9 mois"
+    },
+    {
+     "id": "aloe_vera_dt2",
+     "nom": "Aloe vera (gel ou extrait, voie orale)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prediabete",
+      "diabete"
+     ],
+     "dose": "Variable selon les essais",
+     "duree": "Quelques semaines à quelques mois",
+     "population": "8 essais, 470 patients (prédiabète et diabète)",
+     "effet": "Diabète : HbA1c − 11 mmol/mol (environ − 1 point ; IC 95 % − 19 à − 2). Prédiabète : glycémie à jeun − 0,22 mmol/L, HbA1c inchangée.",
+     "mecanisme": "Mal connu ; polysaccharides et composés phénoliques étudiés.",
+     "prudence": "Essais petits et très hétérogènes selon les auteurs. Le latex d'aloès (partie jaune) est laxatif et irritant.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "aloe_meta2016",
+     "resume": "HbA1c − 11 mmol/mol (essais hétérogènes)"
     }
    ],
    "guerison": [
@@ -4814,8 +5082,86 @@
      "risques": "Hypoglycémies si un antidiabétique est repris ; qualité des extraits.",
      "source": "direct",
      "source2": "fenugrecShabil"
+    },
+    {
+     "id": "chirurgie_metabolique",
+     "type": "obtenue",
+     "titre": "Chirurgie métabolique (dérivation gastrique ou biliopancréatique)",
+     "objectif": "Faire disparaître le diabète chez une personne obèse",
+     "resultat": "Chez 60 patients diabétiques depuis plus de 5 ans (IMC ≥ 35), rémission maintenue 10 ans chez 37,5 % des opérés : 50 % après dérivation biliopancréatique, 25 % après bypass gastrique, contre 5,5 % sous traitement médical. Complications du diabète nettement moins fréquentes après chirurgie (risque relatif 0,07 ; IC 95 % 0,01 à 0,48). Parmi les rechutes, la glycémie restait bien contrôlée (HbA1c moyenne 6,7 %).",
+     "composants": [
+      {
+       "nom": "Bypass gastrique ou dérivation biliopancréatique",
+       "role": "perte de poids massive et changement des hormones intestinales"
+      }
+     ],
+     "risques": "Intervention lourde ; plus d'effets indésirables graves après dérivation biliopancréatique (odds ratio 2,7). Carences en vitamines et minéraux à surveiller à vie. Petit essai d'un seul centre.",
+     "source": "mingrone2021_chirurgie"
+    },
+    {
+     "id": "diadem1",
+     "type": "obtenue",
+     "titre": "Rémission chez les jeunes diabétiques récents (programme DIADEM-I, Qatar)",
+     "objectif": "Faire disparaître un diabète découvert depuis moins de 3 ans",
+     "resultat": "Chez 158 adultes de 18 à 50 ans, originaires du Moyen-Orient et d'Afrique du Nord : rémission à 12 mois chez 61 % contre 12 % avec les soins habituels (odds ratio 12,0 ; IC 95 % 5,2 à 28,0). Glycémie redevenue normale chez 33 % contre 4 %. Perte de poids moyenne 12 kg contre 4 kg.",
+     "composants": [
+      {
+       "nom": "Repas de substitution très pauvres en calories",
+       "role": "perte de poids rapide"
+      },
+      {
+       "nom": "Retour progressif aux aliments et activité physique accompagnée",
+       "role": "maintien du poids perdu"
+      }
+     ],
+     "risques": "Diabète récent seulement ; recul limité à 12 mois dans cette publication.",
+     "source": "diadem1"
+    },
+    {
+     "id": "jeune_intermittent_cmnt",
+     "type": "obtenue",
+     "titre": "Rémission par restriction calorique intermittente (CMNT, Chine)",
+     "objectif": "Faire disparaître le diabète sans médicament",
+     "resultat": "Chez 72 patients, rémission chez 47,2 % (17 sur 36) après 3 mois de régime et 3 mois de suivi, contre 2,8 % (1 sur 36) dans le groupe témoin (odds ratio 31,3 ; IC 95 % 2,4 à 121). À 12 mois, 44,4 % restaient en rémission, HbA1c moyenne 6,33 %. Perte de poids moyenne 5,9 kg. Coût des médicaments réduit de 77 %.",
+     "composants": [
+      {
+       "nom": "Jours de repas très réduits en calories (aliments d'inspiration chinoise)",
+       "role": "restriction intermittente"
+      },
+      {
+       "nom": "Jours d'alimentation normale",
+       "role": "rend le régime tenable"
+      }
+     ],
+     "risques": "Petit essai ; arrêter ou réduire l'insuline et les sulfamides sous surveillance médicale (risque d'hypoglycémie les jours de jeûne).",
+     "source": "yang2023_cmnt"
+    },
+    {
+     "id": "h_dt2_tirzepatide_remission",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Rémission renforcée : régime de type DiRECT + tirzépatide",
+     "objectif": "Obtenir plus de rémissions et les rendre durables",
+     "composants": [
+      {
+       "nom": "Programme de perte de poids intensive (DiRECT, DIADEM-I)",
+       "role": "cœur de la rémission",
+       "ref": "direct_regime"
+      },
+      {
+       "nom": "Tirzépatide",
+       "role": "perte de poids et baisse de l'HbA1c supérieures au sémaglutide",
+       "ref": "tirzepatide_dt2"
+      }
+     ],
+     "raisonnement": "La rémission suit la perte de poids : elle est d'autant plus fréquente que la perte est grande et précoce. Le tirzépatide fait perdre plus de poids que le sémaglutide et baisse davantage l'HbA1c. Associé au régime, il pourrait aider à atteindre puis à garder le poids qui permet la rémission. L'association elle-même n'a pas été évaluée.",
+     "a_tester": "Essai randomisé : régime intensif + tirzépatide contre régime seul ; critère = rémission à 2 ans (HbA1c < 6,5 % sans médicament contre le diabète depuis au moins 3 mois, après arrêt du tirzépatide).",
+     "risques": "Troubles digestifs ; risque d'hypoglycémie si les autres traitements ne sont pas réduits ; la rémission obtenue sous tirzépatide doit être vérifiée après son arrêt.",
+     "source": "diadem1",
+     "source2": "surpass2"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "dt1",
@@ -4953,6 +5299,85 @@
      "zones": [
       "pancreas"
      ]
+    },
+    {
+     "id": "baricitinib_dt1",
+     "nom": "Baricitinib (Olumiant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recent"
+     ],
+     "dose": "4 mg une fois par jour",
+     "duree": "48 semaines",
+     "population": "91 patients diagnostiqués depuis moins de 100 jours",
+     "effet": "Production d'insuline mieux conservée : peptide C médian 0,65 contre 0,43 nmol/L/min (p = 0,001). Dose d'insuline plus faible (0,41 contre 0,52 U/kg/jour). Glycémie plus stable. HbA1c identique.",
+     "mecanisme": "Bloque les enzymes JAK qui transmettent les signaux de l'inflammation ; l'attaque immunitaire contre le pancréas ralentit.",
+     "prudence": "Pas d'effet indésirable grave attribué au traitement dans l'essai ; l'effet s'estompe probablement à l'arrêt (non évalué ici).",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "bandit_baricitinib",
+     "resume": "Insuline propre mieux conservée (+ 50 %)"
+    },
+    {
+     "id": "golimumab_dt1",
+     "nom": "Golimumab",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Injection sous la peau toutes les 2 semaines pendant 52 semaines",
+     "duree": "52 semaines",
+     "population": "84 jeunes de 6 à 21 ans, diabète récent",
+     "effet": "Peptide C à 52 semaines 0,64 contre 0,43 pmol/mL (p < 0,001). Rémission partielle chez 43 % contre 7 % (différence 36 points ; IC 95 % 22 à 55). Moins d'insuline nécessaire.",
+     "mecanisme": "Bloque le TNF-α, un messager de l'inflammation.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "golimumab_dt1",
+     "resume": "Rémission partielle 43 % contre 7 %"
+    },
+    {
+     "id": "atg_faible_dose",
+     "nom": "Globuline antithymocyte à faible dose",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Cure courte à faible dose (détail de la dose non repris du résumé consulté)",
+     "duree": "2 ans de suivi",
+     "population": "82 patients analysés, diabète récent",
+     "effet": "Production d'insuline significativement mieux conservée à 2 ans (p = 0,00005) et HbA1c plus basse (p = 0,011) qu'avec le placebo. L'ajout de G-CSF n'apporte pas de bénéfice supplémentaire net.",
+     "mecanisme": "Élimine une partie des lymphocytes T et augmente les lymphocytes régulateurs qui calment l'attaque.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "haller2019_atg",
+     "resume": "Insuline propre préservée à 2 ans"
+    },
+    {
+     "id": "sans_gluten_dt1_cas",
+     "nom": "Régime sans gluten — cas rapporté",
+     "type": "regime",
+     "force": "cas",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Régime strict sans gluten débuté 2 à 3 semaines après le diagnostic",
+     "duree": "20 mois",
+     "population": "1 garçon de 6 ans, diabète de type 1 classique, sans maladie cœliaque",
+     "effet": "Plus besoin d'insuline quotidienne pendant au moins 20 mois. HbA1c de 7,8 % à 5,8-6,0 % ; glycémie à jeun 4 à 5 mmol/L. Anticorps anti-GAD toujours présents.",
+     "mecanisme": "Hypothèse des auteurs : le gluten stimulerait le système immunitaire intestinal impliqué dans l'attaque du pancréas.",
+     "prudence": "Un seul cas, pendant la « lune de miel » naturelle qui suit souvent le diagnostic : on ne peut pas savoir si le régime a joué. Ne jamais arrêter l'insuline sans médecin (acidocétose mortelle).",
+     "zones": [
+      "pancreas",
+      "small_intestine"
+     ],
+     "source": "sildorf2012_gluten",
+     "resume": "Sans insuline 20 mois (1 enfant)"
     }
    ],
    "lacune": "Aucune substance naturelle avec un essai randomisé démontrant un effet sur le diabète de type 1 n'a été retrouvée dans les sources consultées à ce jour.",
@@ -4998,6 +5423,68 @@
      "a_tester": "Essai randomisé chez des apparentés porteurs d'auto-anticorps : association contre téplizumab seul ; critère = diabète déclaré à 4 ans.",
      "risques": "Éruptions, baisse passagère des lymphocytes ; tension artérielle (vérapamil).",
      "source": "teplizumab",
+     "source2": "verapamil"
+    },
+    {
+     "id": "greffe_ilots",
+     "type": "obtenue",
+     "titre": "Greffe d'îlots de pancréas de donneur",
+     "objectif": "Remplacer les cellules qui fabriquent l'insuline",
+     "resultat": "Chez 48 adultes diabétiques depuis plus de 5 ans, sans production d'insuline et avec hypoglycémies sévères : HbA1c sous 7 % sans hypoglycémie sévère chez 87,5 % à 1 an et 71 % à 2 ans. HbA1c médiane 5,6 %. La perception des hypoglycémies revient.",
+     "composants": [
+      {
+       "nom": "Îlots de pancréas de donneur décédé, injectés dans le foie",
+       "role": "fabriquent l'insuline"
+      },
+      {
+       "nom": "Immunosuppresseurs",
+       "role": "empêchent le rejet"
+      }
+     ],
+     "risques": "Saignements nécessitant une transfusion chez 10,4 % ; infections ; baisse de la fonction rénale sous immunosuppresseurs. Réservé aux hypoglycémies sévères malgré un traitement expert. Cet essai ne rapporte pas la proportion de patients sans aucune injection d'insuline.",
+     "source": "hering2016_ilots"
+    },
+    {
+     "id": "autogreffe_cellules_souches",
+     "type": "obtenue",
+     "titre": "Autogreffe de cellules souches du sang (diabète découvert depuis moins de 6 semaines)",
+     "objectif": "« Remettre à zéro » le système immunitaire avant que toutes les cellules à insuline soient détruites",
+     "resultat": "Chez 23 jeunes de 13 à 31 ans : 20 sont devenus indépendants de l'insuline. 12 le sont restés en moyenne 31 mois (14 à 52 mois) avec une HbA1c sous 7 % ; 8 ont repris de petites doses d'insuline. La production propre d'insuline (peptide C) a plus que triplé à 2 ans.",
+     "composants": [
+      {
+       "nom": "Prélèvement des cellules souches du patient",
+       "role": "reconstruisent le système immunitaire"
+      },
+      {
+       "nom": "Chimiothérapie et globuline antithymocyte",
+       "role": "éliminent les cellules immunitaires qui attaquent le pancréas"
+      }
+     ],
+     "risques": "Traitement lourd : infections, stérilité possible ; essai sans groupe témoin. Ne fonctionne que tout au début de la maladie.",
+     "source": "couri2009_autogreffe"
+    },
+    {
+     "id": "h_dt1_jak_verapamil",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Préserver les cellules à insuline dès le diagnostic : baricitinib + vérapamil",
+     "objectif": "Garder une production propre d'insuline suffisante pour une rémission partielle durable",
+     "composants": [
+      {
+       "nom": "Baricitinib",
+       "role": "freine l'attaque immunitaire (bloque JAK)",
+       "ref": "baricitinib_dt1"
+      },
+      {
+       "nom": "Vérapamil",
+       "role": "protège les cellules à insuline du stress",
+       "ref": "verapamil"
+      }
+     ],
+     "raisonnement": "Le baricitinib agit sur le système immunitaire, le vérapamil sur la cellule à insuline elle-même : deux voies différentes. Chacun a préservé la production d'insuline dans un essai randomisé. L'association n'a pas été évaluée.",
+     "a_tester": "Essai randomisé dans les 100 jours suivant le diagnostic : baricitinib + vérapamil contre chacun seul ; critère = peptide C à 1 an et part de rémission partielle.",
+     "risques": "Infections (baricitinib) ; tension basse, ralentissement du cœur (vérapamil).",
+     "source": "bandit_baricitinib",
      "source2": "verapamil"
     }
    ],
@@ -5233,6 +5720,87 @@
       "femur_l",
       "femur_r"
      ]
+    },
+    {
+     "id": "transfusion_avc",
+     "nom": "Transfusions régulières (prévention de l'AVC)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Transfusions pour garder l'hémoglobine S sous 30 % chez l'enfant dont le Doppler transcrânien est anormal (vitesse ≥ 200 cm/s)",
+     "duree": "Essai arrêté en avance (environ 2 ans)",
+     "population": "130 enfants de 8 ans en moyenne",
+     "effet": "AVC − 92 % : 1 AVC dans le groupe transfusé contre 11 avec les soins habituels.",
+     "mecanisme": "Dilue les globules rouges déformés et améliore la circulation dans les artères du cerveau.",
+     "prudence": "Surcharge en fer (chélation nécessaire), immunisation contre les globules rouges, infections transmises si sang non sécurisé.",
+     "zones": [
+      "brain"
+     ],
+     "source": "stop_transfusion",
+     "resume": "AVC − 92 %"
+    },
+    {
+     "id": "penicilline_prophylaxie",
+     "nom": "Pénicilline V orale préventive",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "125 mg deux fois par jour",
+     "duree": "15 mois en moyenne",
+     "population": "215 jeunes enfants drépanocytaires",
+     "effet": "Infections graves à pneumocoque − 84 % (2 cas contre 13). 3 décès par septicémie à pneumocoque sous placebo, aucun sous pénicilline.",
+     "mecanisme": "La rate ne protège plus contre le pneumocoque ; l'antibiotique pris en continu empêche l'infection.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "gaston_penicilline",
+     "resume": "Infections graves − 84 %"
+    },
+    {
+     "id": "arginine_crise",
+     "nom": "L-arginine orale pendant la crise douloureuse",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "100 mg/kg trois fois par jour (chlorhydrate de L-arginine)",
+     "duree": "Pendant l'hospitalisation",
+     "population": "68 enfants de 5 à 17 ans hospitalisés pour une crise (Nigeria)",
+     "effet": "Antidouleurs consommés : score 73 contre 120 avec le placebo (p < 0,001). Douleur qui baisse plus vite, crise et hospitalisation plus courtes. Aucun effet indésirable grave. Tension trop élevée pendant la crise revenue plus vite à la normale.",
+     "mecanisme": "Reconstitue l'arginine, d'où le corps fabrique le monoxyde d'azote qui dilate les vaisseaux.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "onalo2021_arginine",
+     "resume": "Antidouleurs − 39 %, séjour plus court"
+    },
+    {
+     "id": "decitabine_thu",
+     "nom": "Décitabine + tétrahydrouridine orales (faibles doses)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "adulte"
+     ],
+     "dose": "Tétrahydrouridine 10 mg/kg puis décitabine à très faible dose, 2 fois par semaine",
+     "duree": "8 semaines",
+     "population": "25 adultes drépanocytaires à risque élevé (essai de phase 1)",
+     "effet": "Hémoglobine fœtale + 4 à 9 points ; globules rouges riches en hémoglobine fœtale jusqu'à 80 % ; hémoglobine totale + 1,2 à 1,9 g/dL ; marqueurs d'hémolyse et d'inflammation améliorés.",
+     "mecanisme": "Réveille le gène de l'hémoglobine fœtale en retirant les marques chimiques (méthylation) qui l'éteignent.",
+     "prudence": "Essai de sécurité, très petit ; bénéfice clinique (crises, survie) non encore évalué ; baisse modérée des globules blancs.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "spleen"
+     ],
+     "source": "molokie2017_decitabine",
+     "resume": "Hémoglobine fœtale + 4 à 9 points"
     }
    ],
    "guerison": [
@@ -5302,8 +5870,51 @@
      "risques": "Surveillance de la numération (hydroxyurée) ; nausées (glutamine).",
      "source": "reach",
      "source2": "omega3Drepano"
+    },
+    {
+     "id": "lovocel",
+     "type": "obtenue",
+     "titre": "Thérapie génique lovo-cel (LentiGlobin)",
+     "objectif": "Faire fabriquer une hémoglobine qui ne se déforme pas",
+     "resultat": "Chez 35 patients traités, la greffe a pris chez tous. Hémoglobine passée d'une médiane de 8,5 à 11 g/dL ou plus, de 6 à 36 mois. Les 25 patients évaluables n'ont plus eu aucune crise vaso-occlusive sévère, contre une médiane de 3,5 par an avant le traitement. Aucun cancer du sang jusqu'à 37,6 mois.",
+     "composants": [
+      {
+       "nom": "Cellules souches du patient modifiées par un virus inactivé porteur d'un gène d'hémoglobine anti-falciformation",
+       "role": "produisent des globules rouges sains"
+      },
+      {
+       "nom": "Chimiothérapie de conditionnement",
+       "role": "fait de la place dans la moelle"
+      }
+     ],
+     "risques": "Conditionnement par chimiothérapie (infertilité possible) ; suivi encore court ; coût très élevé, accès quasi inexistant en Afrique.",
+     "source": "lentiglobin_drepano"
+    },
+    {
+     "id": "greffe_adulte_non_myeloablative",
+     "type": "obtenue",
+     "titre": "Greffe « douce » (non myéloablative) chez l'adulte, donneur frère ou sœur HLA-identique",
+     "objectif": "Guérir l'adulte sans chimiothérapie lourde",
+     "resultat": "Chez 30 patients de 16 à 65 ans avec forme sévère : 87 % (26 patients) avec greffe stable à long terme, sans réaction du greffon contre l'hôte. 15 ont pu arrêter tout immunosuppresseur. Hospitalisations par an : 3,23 avant, 0,11 la troisième année. Aucun décès lié à la greffe.",
+     "composants": [
+      {
+       "nom": "Cellules souches du sang d'un frère ou d'une sœur compatible",
+       "role": "remplacent la moelle malade"
+      },
+      {
+       "nom": "Irradiation faible dose + alemtuzumab",
+       "role": "conditionnement doux"
+      },
+      {
+       "nom": "Sirolimus",
+       "role": "empêche le rejet"
+      }
+     ],
+     "risques": "Rejet ou rechute (1 décès par hémorragie cérébrale après rechute) ; nécessite un donneur compatible.",
+     "source": "hsieh2014_greffe"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "hta",
