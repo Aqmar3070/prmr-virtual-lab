@@ -467,3 +467,10 @@ test('Approfondissement absolu, lot 4 : cancers du sein, de la prostate et du fo
  assert.ok(g('cancer_prostate','prostatectomie_spcg4')&&s('cancer_prostate','darolutamide')&&s('cancer_prostate','radiotherapie_oligometastases'));
  assert.ok(s('cancer_foie','stride_himalaya')&&s('cancer_foie','antiviraux_vhc_chc'));
 });
+
+test('Approfondissement absolu, lot 5 : col de l’utérus, côlon-rectum, fibromes',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>(m(id).guerison||[]).some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(g('cancer_col','col_interlace')&&s('cancer_col','depistage_hpv')&&s('cancer_col','depister_traiter_cryo'));
+ assert.ok(s('cancer_colorectal','folfox_adjuvant')&&s('cancer_colorectal','coloscopie_depistage')&&s('fibromes','elagolix'));
+});
