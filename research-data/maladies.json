@@ -2500,6 +2500,18 @@
   "zhao2017_acupuncture": {
    "source": "Zhao et coll. · JAMA Intern Med 2017, acupuncture préventive de la migraine sans aura (essai randomisé contre fausse acupuncture)",
    "url": "https://doi.org/10.1001/jamainternmed.2016.9378"
+  },
+  "beep": {
+   "source": "Chalmers et coll. · Lancet 2020, essai BEEP, crème émolliente quotidienne la première année pour prévenir l'eczéma",
+   "url": "https://doi.org/10.1016/S0140-6736(19)32984-8"
+  },
+  "evra_long_terme": {
+   "source": "Gohel et coll. · JAMA Surg 2020, essai EVRA, traitement endoveineux précoce des varices dans l'ulcère de jambe (suivi long)",
+   "url": "https://doi.org/10.1001/jamasurg.2020.3845"
+  },
+  "almudimeegh2024_dutasteride": {
+   "source": "Almudimeegh et coll. · Dermatol Reports 2024, revue systématique, dutastéride contre finastéride dans la chute de cheveux androgénétique",
+   "url": "https://doi.org/10.4081/dr.2024.9909"
   }
  },
  "maladies": [
@@ -17390,6 +17402,11 @@
      "id": "modere_severe",
      "nom": "Modéré à sévère",
      "niveau": "modere"
+    },
+    {
+     "id": "prevention_nourrisson",
+     "nom": "Prévention chez le nourrisson à risque",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17427,9 +17444,30 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "emollient_prevention",
+     "nom": "Crème émolliente quotidienne dès la naissance",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "prevention_nourrisson"
+     ],
+     "dose": "Crème ou gel émollient chaque jour pendant la première année",
+     "duree": "2 ans de suivi",
+     "population": "1 394 nouveau-nés à risque (parent proche atopique)",
+     "effet": "Aucune prévention : eczéma à 2 ans chez 23 % contre 25 % (risque relatif 0,95, non significatif). Plus d'infections de la peau la première année (0,23 contre 0,15 par enfant).",
+     "mecanisme": "Hypothèse testée : renforcer la barrière de la peau préviendrait l'eczéma.",
+     "prudence": "Résultat négatif : les auteurs déconseillent cette pratique dans le seul but de prévenir l'eczéma.",
+     "zones": [
+      "skin"
+     ],
+     "source": "beep",
+     "resume": "Pas de prévention, plus d'infections"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "acne",
@@ -18412,9 +18450,30 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "dutasteride_finasteride",
+     "nom": "Dutastéride ou finastéride",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "androgenetique"
+     ],
+     "dose": "Dutastéride 0,5 ou 2,5 mg, ou finastéride 1 mg par jour",
+     "duree": "Variable selon les études",
+     "population": "9 études (dont 4 essais randomisés), surtout des hommes",
+     "effet": "Tous augmentent le nombre de cheveux par rapport au placebo ; le dutastéride fait mieux que le finastéride 1 mg. Effets indésirables comparables.",
+     "mecanisme": "Bloquent la transformation de la testostérone en DHT, hormone qui miniaturise les follicules.",
+     "prudence": "Très peu d'études chez la femme ; preuves encore discutées chez elle selon la revue. Avis médical avant toute prise.",
+     "zones": [
+      "skin"
+     ],
+     "source": "almudimeegh2024_dutasteride",
+     "resume": "Repousse ; dutastéride plus puissant"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "insomnie",
@@ -18784,6 +18843,11 @@
      "id": "symptomatiques",
      "nom": "Varices gênantes",
      "niveau": "faible"
+    },
+    {
+     "id": "ulcere",
+     "nom": "Ulcère de jambe d'origine veineuse",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -18822,9 +18886,30 @@
       "knee_l",
       "knee_r"
      ]
+    },
+    {
+     "id": "ablation_endoveineuse_precoce",
+     "nom": "Traitement endoveineux précoce des varices (avec compression)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "ulcere"
+     ],
+     "dose": "Ablation de la veine malade dans les 2 semaines, en plus du bandage compressif",
+     "duree": "Environ 3 ans",
+     "population": "450 patients avec ulcère de jambe de moins de 6 mois",
+     "effet": "Ulcères qui guérissent plus vite (HR 1,36) et récidivent moins souvent (0,11 contre 0,16 par personne et par an). Très probablement rentable.",
+     "mecanisme": "Supprimer le reflux de sang dans la veine superficielle fait baisser la pression qui empêche la peau de cicatriser.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "evra_long_terme",
+     "resume": "Guérison plus rapide, moins de récidives"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "ulcere",
