@@ -40,7 +40,7 @@ test('Recherche par nom courant et stades du diabète',()=>{
  assert.equal(chercherMaladies(registre,'insuffisance renale')[0].id,'mrc');
  assert.ok(chercherMaladies(registre,'Diabète').length>=2);
  const dt2=registre.maladies.find(m=>m.id==='dt2');
- assert.deepEqual(ids(dt2,'prediabete').sort(),['metformine_prevention','mode_de_vie','moringa_dt2']);
+ assert.deepEqual(ids(dt2,'prediabete').sort(),['aloe_vera_dt2','curcuma_prevention','metformine_prevention','mode_de_vie','moringa_dt2','pioglitazone_prevention']);
  assert.ok(zonesPour(dt2,'diabete_rein').zones.includes('kidney_l'));
 });
 
@@ -429,4 +429,15 @@ test('Rein, autres disciplines : dentisterie, sommeil, génétique, acupuncture,
  const mrc=registre.maladies.find(m=>m.id==='mrc');const l=substancesPour(mrc,'');
  for(const id of ['soins_gencives','ppc_apnee','inaxaplin_apol1','acupuncture_rein','denervation_renale','baricitinib_dkd','tirzepatide_rein','antiretroviraux_hivan','perte_poids_rein','oxygene_hyperbare'])assert.ok(pourTestes(l).some(s=>s.id===id),id);
  assert.ok(pourPistes(mrc,l,'').combinaisons.some(h=>h.id==='h_mrc_foyers_caches'));
+});
+
+test('Approfondissement absolu, lot 1 : diabète de type 2, diabète de type 1, drépanocytose',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const g=(id,k)=>m(id).guerison.some(x=>x.id===k), s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(g('dt2','chirurgie_metabolique')&&g('dt2','diadem1')&&g('dt2','jeune_intermittent_cmnt'));
+ assert.ok(s('dt2','tirzepatide_dt2')&&s('dt2','finerenone_dt2')&&s('dt2','curcuma_prevention'));
+ assert.ok(g('dt1','greffe_ilots')&&g('dt1','autogreffe_cellules_souches')&&s('dt1','baricitinib_dt1')&&s('dt1','sans_gluten_dt1_cas'));
+ assert.equal(m('dt1').substances.find(x=>x.id==='sans_gluten_dt1_cas').force,'cas');
+ assert.ok(g('drepanocytose','lovocel')&&s('drepanocytose','transfusion_avc')&&s('drepanocytose','arginine_crise'));
+ for(const id of ['dt2','dt1','drepanocytose'])for(const h of m(id).guerison.filter(x=>x.type==='hypothese'))for(const c of h.composants.filter(c=>c.ref))assert.ok(m(id).substances.some(x=>x.id===c.ref),id+' '+c.ref);
 });
