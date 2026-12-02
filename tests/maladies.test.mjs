@@ -582,3 +582,8 @@ test('Approfondissement absolu, lot 21 : acné, hémorroïdes, otite',()=>{
  assert.ok(m('acne').substances.some(x=>x.id==='regime_faible_ig_acne')&&m('hemorroides').substances.some(x=>x.id==='fibres_hemorroides'));
  assert.ok(ids(m('otite'),'recidivante').includes('aerateurs_transtympaniques'));
 });
+
+test('Approfondissement absolu, lot 22 : HSF, SOPK',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('hsf').substances.some(x=>x.id==='dapagliflozine_hsf')&&m('sopk').substances.some(x=>x.id==='perte_poids_preconception'));
+});
