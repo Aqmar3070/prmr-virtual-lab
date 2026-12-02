@@ -603,3 +603,9 @@ test('Approfondissement absolu, lot 25 : rhume, angine, myopie',()=>{
  assert.ok(ids(m('rhume'),'prevention').includes('vitd_infections_resp')&&m('angine').substances.some(x=>x.id==='penicilline_5_jours'));
  assert.equal(m('myopie').substances.find(x=>x.id==='atropine_001_premyopie').force,'faible');
 });
+
+test('Approfondissement absolu, lot 26 : insomnie, conjonctivite, cataracte, mucoviscidose, pied d\'athlète',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('insomnie').substances.some(x=>x.id==='tcc_numerique')&&m('conjonctivite').substances.some(x=>x.id==='antibio_differe_conj'));
+ assert.ok(ids(m('cataracte'),'prevention').includes('vitamines_antiox_cataracte')&&m('mucoviscidose').substances.some(x=>x.id==='vanzacaftor')&&m('pied_athlete').substances.some(x=>x.id==='terbinafine_film'));
+});
