@@ -1582,7 +1582,7 @@
    "url": "https://doi.org/10.1002/14651858.CD009790.pub2"
   },
   "doherty2018_goutte": {
-   "source": "Doherty et al., Lancet 2018 — goutte prise en charge par infirmières avec objectif d'acide urique (517 patients)",
+   "source": "Doherty et coll. · Lancet 2018, suivi infirmier avec objectif d'acide urique dans la goutte (essai randomisé)",
    "url": "https://doi.org/10.1016/S0140-6736(18)32158-5"
   },
   "brittenden2015_class": {
@@ -2480,6 +2480,26 @@
   "endtb": {
    "source": "Guglielmetti et coll. · N Engl J Med 2025, essai endTB, traitements oraux de 9 mois de la tuberculose résistante à la rifampicine",
    "url": "https://doi.org/10.1056/NEJMoa2400327"
+  },
+  "ashar2022_prt": {
+   "source": "Ashar et coll. · JAMA Psychiatry 2022, thérapie de retraitement de la douleur dans le mal de dos chronique (essai randomisé)",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2021.2669"
+  },
+  "lotus": {
+   "source": "Galmiche et coll. · JAMA 2011, essai LOTUS, chirurgie antireflux contre ésoméprazole (5 ans)",
+   "url": "https://doi.org/10.1001/jama.2011.626"
+  },
+  "amazes": {
+   "source": "Gibson et coll. · Lancet 2017, essai AMAZES, azithromycine dans l'asthme persistant non contrôlé",
+   "url": "https://doi.org/10.1016/S0140-6736(17)31281-3"
+  },
+  "cobra": {
+   "source": "Richards et coll. · Lancet 2016, essai COBRA, activation comportementale contre thérapie cognitive et comportementale dans la dépression",
+   "url": "https://doi.org/10.1016/S0140-6736(16)31140-0"
+  },
+  "zhao2017_acupuncture": {
+   "source": "Zhao et coll. · JAMA Intern Med 2017, acupuncture préventive de la migraine sans aura (essai randomisé contre fausse acupuncture)",
+   "url": "https://doi.org/10.1001/jamainternmed.2016.9378"
   }
  },
  "maladies": [
@@ -17551,6 +17571,25 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "acupuncture_migraine",
+     "nom": "Acupuncture",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "20 séances : 5 par semaine pendant 4 semaines",
+     "duree": "24 semaines",
+     "population": "249 adultes avec migraine sans aura (Chine)",
+     "effet": "Crises en moins à 16 semaines : 3,2 contre 2,1 avec une fausse acupuncture et 1,4 sans traitement (différence 1,1 crise par mois avec la fausse).",
+     "mecanisme": "Mécanisme discuté : modulation des voies de la douleur.",
+     "zones": [
+      "brain"
+     ],
+     "source": "zhao2017_acupuncture",
+     "resume": "Une crise de moins par mois que le faux traitement"
     }
    ],
    "guerison": [],
@@ -17632,9 +17671,30 @@
       "esophagus",
       "stomach"
      ]
+    },
+    {
+     "id": "chirurgie_antireflux",
+     "nom": "Chirurgie antireflux par cœlioscopie (fundoplicature)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Intervention unique",
+     "duree": "5 ans",
+     "population": "554 patients avec reflux chronique répondant aux médicaments",
+     "effet": "En rémission à 5 ans : 85 % après chirurgie contre 92 % sous ésoméprazole ajusté. Moins de régurgitations après chirurgie (2 % contre 13 %), mais plus de difficultés à avaler, de ballonnements et de gaz.",
+     "mecanisme": "Renforce la valve entre l'œsophage et l'estomac.",
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "lotus",
+     "resume": "Rémission 85 % à 5 ans sans médicament"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "hemorroides",
@@ -17773,6 +17833,11 @@
      "id": "leger",
      "nom": "Asthme léger",
      "niveau": "modere"
+    },
+    {
+     "id": "persistant",
+     "nom": "Asthme persistant non contrôlé",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -17810,9 +17875,34 @@
       "lung_l",
       "lung_r"
      ]
+    },
+    {
+     "id": "azithromycine_asthme",
+     "nom": "Azithromycine 3 fois par semaine",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "500 mg trois fois par semaine, en plus des inhalateurs",
+     "duree": "48 semaines",
+     "population": "420 adultes avec asthme non contrôlé malgré corticoïde inhalé + bronchodilatateur",
+     "effet": "Crises d'asthme − 41 % (1,07 contre 1,86 par an) ; au moins une crise chez 44 % contre 61 % ; qualité de vie meilleure.",
+     "mecanisme": "Antibiotique aux effets anti-inflammatoires sur les bronches.",
+     "prudence": "Diarrhée 34 % contre 19 % ; vérifier l'audition et l'électrocardiogramme (QT) ; risque de résistance bactérienne.",
+     "rr": 0.59,
+     "bas": 0.47,
+     "haut": 0.74,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "amazes",
+     "resume": "Crises − 41 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "rhinite_allergique",
@@ -18485,9 +18575,29 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "activation_comportementale",
+     "nom": "Activation comportementale",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Séances avec des intervenants en santé mentale moins spécialisés",
+     "duree": "12 mois",
+     "population": "440 adultes avec dépression majeure",
+     "effet": "Aussi efficace que la thérapie cognitive et comportementale (score de dépression 8,4 dans les deux groupes), pour un coût plus faible.",
+     "mecanisme": "Reprendre peu à peu des activités qui ont du sens rompt le cercle repli-tristesse.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cobra",
+     "resume": "Aussi efficace que la TCC, moins coûteuse"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "lombalgie",
@@ -18549,7 +18659,28 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "retraitement_douleur",
+     "type": "obtenue",
+     "titre": "Mal de dos chronique disparu ou presque après thérapie de retraitement de la douleur",
+     "objectif": "Faire disparaître une douleur sans lésion grave identifiée",
+     "resultat": "Chez 151 adultes souffrant depuis 10 ans en moyenne : 66 % sans douleur ou presque (0 ou 1 sur 10) après 4 semaines, contre 20 % après une injection placebo et 10 % avec les soins habituels. Effet maintenu à 1 an (douleur moyenne 1,5 contre 3,0).",
+     "composants": [
+      {
+       "nom": "Une consultation médicale",
+       "role": "rassure : la douleur ne signale pas une lésion dangereuse"
+      },
+      {
+       "nom": "8 séances psychologiques en 4 semaines",
+       "role": "apprend au cerveau à ne plus interpréter les sensations comme une menace"
+      }
+     ],
+     "risques": "Concerne la douleur « primaire », sans cause grave identifiée : un examen médical reste nécessaire avant.",
+     "source": "ashar2022_prt"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "goutte",
@@ -18607,9 +18738,30 @@
       "knee_l",
       "knee_r"
      ]
+    },
+    {
+     "id": "goutte_suivi_cible",
+     "nom": "Suivi infirmier + allopurinol ajusté jusqu'à l'objectif",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Éducation du patient et augmentation progressive du traitement jusqu'à un acide urique < 360 µmol/L (6 mg/dL)",
+     "duree": "2 ans",
+     "population": "517 patients ayant eu une crise dans l'année",
+     "effet": "Acide urique à l'objectif chez 95 % contre 30 % avec les soins habituels ; moins de crises, moins de tophus et meilleure qualité de vie la deuxième année.",
+     "mecanisme": "Faire baisser durablement l'acide urique dissout les cristaux qui provoquent les crises.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "doherty2018_goutte",
+     "resume": "Objectif atteint 95 % contre 30 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "varices",
