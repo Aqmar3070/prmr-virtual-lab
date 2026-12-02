@@ -564,3 +564,9 @@ test('Approfondissement absolu, lot 18 : DMLA, grippe, rhinite allergique',()=>{
  assert.ok(ids(m('dmla'),'atrophique').includes('pegcetacoplan')&&ids(m('grippe'),'prevention').includes('vaccin_forte_dose'));
  assert.ok(m('rhinite_allergique').substances.some(x=>x.id==='desensibilisation_sublinguale'));
 });
+
+test('Approfondissement absolu, lot 19 : HTAP, thalassémie, Duchenne',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('htap').substances.some(x=>x.id==='ambrisentan_tadalafil')&&m('thalassemie').guerison.some(x=>x.id==='exacel_thalassemie'));
+ assert.equal(m('duchenne').substances.find(x=>x.id==='delandistrogene_embark').force,'faible');
+});
