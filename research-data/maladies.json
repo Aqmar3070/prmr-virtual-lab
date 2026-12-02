@@ -2608,6 +2608,26 @@
   "atom3": {
    "source": "Chia et coll. · Br J Ophthalmol 2026, essai ATOM3, atropine 0,01 % chez les enfants prémyopes ou faiblement myopes (Singapour)",
    "url": "https://doi.org/10.1136/bjo-2025-328221"
+  },
+  "espie2019_dtcc": {
+   "source": "Espie et coll. · JAMA Psychiatry 2019, TCC de l'insomnie en version numérique contre conseils d'hygiène du sommeil (1 711 participants)",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2018.2745"
+  },
+  "everitt2006_conj": {
+   "source": "Everitt et coll. · BMJ 2006, stratégies d'antibiotiques dans la conjonctivite infectieuse aiguë en médecine générale (307 patients)",
+   "url": "https://doi.org/10.1136/bmj.38891.551088.7c"
+  },
+  "mathew2012_cataracte": {
+   "source": "Mathew et coll. · Cochrane 2012, vitamines antioxydantes pour prévenir ou ralentir la cataracte liée à l'âge (9 essais, 117 272 personnes)",
+   "url": "https://doi.org/10.1002/14651858.cd004567.pub2"
+  },
+  "skyline2025": {
+   "source": "Keating et coll. · Lancet Respir Med 2025, essais SKYLINE, vanzacaftor-tézacaftor-deutivacaftor contre élexacaftor-tézacaftor-ivacaftor",
+   "url": "https://doi.org/10.1016/s2213-2600(24)00411-9"
+  },
+  "li2014_terbinafine": {
+   "source": "Li et coll. · Clin Drug Investig 2014, terbinafine 1 % en solution filmogène, application unique dans le pied d'athlète (290 patients, Chine)",
+   "url": "https://doi.org/10.1007/s40261-014-0171-8"
   }
  },
  "maladies": [
@@ -15615,9 +15635,31 @@
       "lung_r",
       "pancreas"
      ]
+    },
+    {
+     "id": "vanzacaftor",
+     "nom": "Vanzacaftor-tézacaftor-deutivacaftor (une prise par jour)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Vanzacaftor 20 mg, tézacaftor 100 mg, deutivacaftor 250 mg une fois par jour",
+     "duree": "52 semaines",
+     "population": "971 patients de 12 ans et plus (2 essais de phase 3)",
+     "effet": "Aussi efficace que l'élexacaftor-tézacaftor-ivacaftor sur le souffle (différence de VEMS + 0,2 point dans chaque essai), avec une seule prise par jour au lieu de deux.",
+     "mecanisme": "Modulateurs qui restaurent le fonctionnement de la protéine CFTR.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "pancreas"
+     ],
+     "source": "skyline2025",
+     "resume": "Non inférieur, une prise par jour"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "duchenne",
@@ -17624,6 +17666,11 @@
      "id": "installee",
      "nom": "Cataracte gênante",
      "niveau": "modere"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17643,6 +17690,30 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "vitamines_antiox_cataracte",
+     "nom": "Vitamines antioxydantes (bêta-carotène, C, E)",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Doses supérieures aux apports recommandés",
+     "duree": "2,1 à 12 ans",
+     "population": "9 essais, 117 272 personnes de 35 ans et plus",
+     "effet": "Aucun effet : ni moins de cataractes (bêta-carotène RR 0,99 ; vitamine E RR 0,97), ni moins d'opérations, ni ralentissement de la perte de vue.",
+     "mecanisme": "Hypothèse d'un rôle du stress oxydatif, non confirmée par les essais.",
+     "prudence": "Le bêta-carotène a jauni la peau chez 7,4 à 15,8 % des participants.",
+     "rr": 0.97,
+     "bas": 0.91,
+     "haut": 1.04,
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "mathew2012_cataracte",
+     "resume": "Aucun effet préventif"
     }
    ],
    "guerison": [
@@ -17656,7 +17727,8 @@
      "risques": "Choix de l'implant à discuter selon les yeux et les besoins.",
      "source": "kang2026_monovision"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "rhume",
@@ -18861,6 +18933,26 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "antibio_differe_conj",
+     "nom": "Antibiotique différé (ordonnance à utiliser seulement si pas d'amélioration)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "bacterienne"
+     ],
+     "dose": "Collyre au chloramphénicol, à commencer seulement si les symptômes persistent",
+     "duree": "Suivi des symptômes et des reconsultations à 2 semaines",
+     "population": "307 adultes et enfants en médecine générale (Angleterre)",
+     "effet": "Symptômes modérés 3,9 jours contre 4,8 sans antibiotique et 3,3 avec antibiotique immédiat ; même sévérité ; antibiotique utilisé par 53 % des patients au lieu de 99 % ; moins de reconsultations.",
+     "mecanisme": "La plupart des conjonctivites guérissent seules ; on réserve l'antibiotique aux cas qui traînent.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "everitt2006_conj",
+     "resume": "Moitié moins d'antibiotiques"
     }
    ],
    "guerison": [
@@ -18880,7 +18972,8 @@
      "risques": "Consulter si douleur, baisse de vision ou lentilles.",
      "source": "chen2023_conjonctivite"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "herpes_labial",
@@ -19189,6 +19282,25 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "tcc_numerique",
+     "nom": "TCC de l'insomnie en version numérique (application ou site)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Programme numérique guidé, en plus des soins habituels",
+     "duree": "Programme terminé en 12 semaines ; suivi 24 semaines",
+     "population": "1 711 adultes avec des symptômes d'insomnie",
+     "effet": "Amélioration nette de la qualité de vie liée au sommeil (−18,7 points sur 100 à 24 semaines) et amélioration plus modeste de la santé fonctionnelle et du bien-être psychologique, comparée à de simples conseils d'hygiène du sommeil.",
+     "mecanisme": "Corrige les habitudes et pensées qui entretiennent l'insomnie ; l'amélioration du sommeil explique 45 à 84 % des bénéfices de jour.",
+     "zones": [
+      "brain"
+     ],
+     "source": "espie2019_dtcc",
+     "resume": "Effet net sur la qualité de vie"
     }
    ],
    "guerison": [
@@ -19208,7 +19320,8 @@
      "risques": "Peu d'effets indésirables ; fatigue passagère au début de la restriction du sommeil.",
      "source": "furukawa2024_tcci"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "depression",
@@ -19714,6 +19827,25 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "terbinafine_film",
+     "nom": "Terbinafine 1 % en solution filmogène (une seule application)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "peau"
+     ],
+     "dose": "Une seule application sur le ou les pieds atteints",
+     "duree": "Évaluation à 6 semaines",
+     "population": "290 patients (Chine)",
+     "effet": "Guérison du champignon 86 % contre 12 % sous placebo ; guérison clinique complète 30 % contre 6 %.",
+     "mecanisme": "La terbinafine bloque la fabrication de la paroi du champignon ; le film la maintient sur la peau.",
+     "zones": [
+      "skin"
+     ],
+     "source": "li2014_terbinafine",
+     "resume": "Une application, 86 % de guérison fongique"
     }
    ],
    "guerison": [
@@ -19733,7 +19865,8 @@
      "risques": "Récidive possible ; garder les pieds secs.",
      "source": "crawford2007_pied"
     }
-   ]
+   ],
+   "pistes": []
   }
  ],
  "regle_appui": {
