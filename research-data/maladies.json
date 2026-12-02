@@ -2556,6 +2556,18 @@
   "keynote689": {
    "source": "Uppaluri et coll. · N Engl J Med 2025, essai KEYNOTE-689, pembrolizumab avant et après chirurgie des cancers de la tête et du cou",
    "url": "https://doi.org/10.1056/NEJMoa2415434"
+  },
+  "smith2007_acne": {
+   "source": "Smith et coll. · Am J Clin Nutr 2007, alimentation à faible charge glycémique dans l'acné (essai randomisé)",
+   "url": "https://doi.org/10.1093/ajcn/86.1.107"
+  },
+  "alonso2006_fibres": {
+   "source": "Alonso-Coello et coll. · Am J Gastroenterol 2006, méta-analyse, fibres alimentaires et hémorroïdes",
+   "url": "https://doi.org/10.1111/j.1572-0241.2005.00359.x"
+  },
+  "hoberman2021_aerateurs": {
+   "source": "Hoberman et coll. · N Engl J Med 2021, aérateurs transtympaniques ou traitement médical des otites à répétition",
+   "url": "https://doi.org/10.1056/NEJMoa2027278"
   }
  },
  "maladies": [
@@ -17828,9 +17840,30 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "regime_faible_ig_acne",
+     "nom": "Alimentation à faible charge glycémique",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "25 % des calories en protéines, 45 % en glucides à index glycémique bas",
+     "duree": "12 semaines",
+     "population": "43 jeunes hommes de 15 à 25 ans",
+     "effet": "Lésions d'acné − 23,5 contre − 12,0 avec l'alimentation habituelle riche en glucides ; perte de poids et meilleure sensibilité à l'insuline.",
+     "mecanisme": "Moins de pics d'insuline, qui stimulent les glandes sébacées.",
+     "prudence": "Petit essai ; l'effet de la perte de poids ne peut pas être séparé de celui du régime.",
+     "zones": [
+      "skin"
+     ],
+     "source": "smith2007_acne",
+     "resume": "Lésions presque 2 fois plus réduites"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "migraine",
@@ -18079,9 +18112,32 @@
       "colon",
       "pelvis"
      ]
+    },
+    {
+     "id": "fibres_hemorroides",
+     "nom": "Fibres alimentaires (son, psyllium…)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "crise"
+     ],
+     "dose": "Supplément de fibres quotidien",
+     "duree": "6 semaines à 3 mois",
+     "population": "7 essais, 378 patients",
+     "effet": "Symptômes persistants − 47 % (RR 0,53 ; IC 95 % 0,38 à 0,73) ; saignements − 50 % (RR 0,50).",
+     "mecanisme": "Selles plus molles et plus faciles à évacuer : moins de poussée sur les veines de l'anus.",
+     "rr": 0.53,
+     "bas": 0.38,
+     "haut": 0.73,
+     "zones": [
+      "colon"
+     ],
+     "source": "alonso2006_fibres",
+     "resume": "Symptômes − 47 %, saignements − 50 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "anemie_fer",
@@ -18405,6 +18461,11 @@
      "id": "aigu",
      "nom": "Otite aiguë",
      "niveau": "faible"
+    },
+    {
+     "id": "recidivante",
+     "nom": "Otites à répétition (6 à 35 mois)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -18454,9 +18515,30 @@
      "zones": [
       "pharynx"
      ]
+    },
+    {
+     "id": "aerateurs_transtympaniques",
+     "nom": "Aérateurs transtympaniques (« yoyos »)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Pose chirurgicale de petits tubes dans les tympans",
+     "duree": "2 ans",
+     "population": "Enfants de 6 à 35 mois avec otites répétées",
+     "effet": "Pas moins d'otites qu'avec un antibiotique à chaque épisode : 1,48 contre 1,56 par an (non significatif).",
+     "mecanisme": "Aère l'oreille moyenne.",
+     "prudence": "Résultat négatif : la pose systématique n'est pas justifiée par cet essai ; plus de jours d'écoulement d'oreille.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "hoberman2021_aerateurs",
+     "resume": "Pas moins d'otites"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "conjonctivite",
