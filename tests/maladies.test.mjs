@@ -539,3 +539,11 @@ test('Approfondissement absolu, lot 14 : paludisme, infection urinaire, diarrhé
  assert.ok(ids(m('paludisme'),'prevention').includes('vaccin_r21')&&ids(m('diarrhee_aigue'),'prevention').includes('vaccin_rotavirus'));
  assert.ok(m('infection_urinaire').substances.some(x=>x.id==='eau_cystites')&&m('tuberculose_mr').guerison.some(x=>x.id==='endtb_guerison'));
 });
+
+test('Approfondissement absolu, lot 15 : lombalgie, goutte, reflux, asthme, dépression, migraine',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const s=(id,k)=>m(id).substances.some(x=>x.id===k);
+ assert.ok(m('lombalgie').guerison.some(x=>x.id==='retraitement_douleur'));
+ assert.ok(s('goutte','goutte_suivi_cible')&&s('reflux','chirurgie_antireflux')&&ids(m('asthme'),'persistant').includes('azithromycine_asthme'));
+ assert.ok(s('depression','activation_comportementale')&&s('migraine','acupuncture_migraine'));
+});
