@@ -2172,6 +2172,54 @@
   "schultz2022_terazosine": {
    "source": "Schultz et coll. · Parkinsonism Relat Disord 2022, essai pilote de la térazosine (énergie du cerveau)",
    "url": "https://doi.org/10.1016/j.parkreldis.2021.11.022"
+  },
+  "birks2006_dav": {
+   "source": "Birks et coll. · N Engl J Med 2006, assistance ventriculaire gauche + médicaments pour faire récupérer le cœur",
+   "url": "https://doi.org/10.1056/NEJMoa053063"
+  },
+  "hilfiker2017_bromocriptine": {
+   "source": "Hilfiker-Kleiner et coll. · Eur Heart J 2017, bromocriptine dans la cardiomyopathie du péripartum (essai randomisé multicentrique)",
+   "url": "https://doi.org/10.1093/eurheartj/ehx355"
+  },
+  "emperor_preserved": {
+   "source": "Anker et coll. · N Engl J Med 2021, essai EMPEROR-Preserved, empagliflozine et insuffisance cardiaque à fraction d'éjection préservée",
+   "url": "https://doi.org/10.1056/NEJMoa2107038"
+  },
+  "finearts": {
+   "source": "Solomon et coll. · N Engl J Med 2024, essai FINEARTS-HF, finérénone et insuffisance cardiaque à fraction d'éjection modérément réduite ou préservée",
+   "url": "https://doi.org/10.1056/NEJMoa2407107"
+  },
+  "step_hfpef": {
+   "source": "Kosiborod et coll. · N Engl J Med 2023, essai STEP-HFpEF, sémaglutide chez l'obèse avec insuffisance cardiaque à fraction préservée",
+   "url": "https://doi.org/10.1056/NEJMoa2306963"
+  },
+  "care_hf": {
+   "source": "Cleland et coll. · N Engl J Med 2005, essai CARE-HF, resynchronisation cardiaque",
+   "url": "https://doi.org/10.1056/NEJMoa050496"
+  },
+  "finite_tdf": {
+   "source": "Berg et coll. · J Hepatol 2017, essai FINITE, arrêt du ténofovir dans l'hépatite B chronique AgHBe négative",
+   "url": "https://doi.org/10.1016/j.jhep.2017.07.012"
+  },
+  "chang2010_entecavir": {
+   "source": "Chang et coll. · Hepatology 2010, entécavir au long cours et régression de la fibrose ou de la cirrhose",
+   "url": "https://doi.org/10.1002/hep.23785"
+  },
+  "jensen2023_dusseldorf": {
+   "source": "Jensen et coll. · Nat Med 2023, guérison du VIH après greffe de cellules souches CCR5Δ32/Δ32 (patient de Düsseldorf)",
+   "url": "https://doi.org/10.1038/s41591-023-02213-x"
+  },
+  "turk2022_esperanza": {
+   "source": "Turk et coll. · Ann Intern Med 2022, possible guérison stérilisante naturelle du VIH sans greffe (contrôleuse d'élite)",
+   "url": "https://doi.org/10.7326/L21-0297"
+  },
+  "visconti": {
+   "source": "Sáez-Cirión et coll. · PLoS Pathog 2013, étude ANRS VISCONTI, contrôle durable du VIH après arrêt d'un traitement commencé tôt",
+   "url": "https://doi.org/10.1371/journal.ppat.1003211"
+  },
+  "purpose1": {
+   "source": "Bekker et coll. · N Engl J Med 2024, essai PURPOSE 1, lénacapavir deux fois par an pour prévenir le VIH chez les femmes (Afrique du Sud, Ouganda)",
+   "url": "https://doi.org/10.1056/NEJMoa2407001"
   }
  },
  "maladies": [
@@ -7296,6 +7344,93 @@
      "zones": [
       "heart"
      ]
+    },
+    {
+     "id": "empagliflozine_ic_preservee",
+     "nom": "Empagliflozine (fraction d'éjection préservée)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "autre"
+     ],
+     "dose": "10 mg une fois par jour",
+     "duree": "26 mois (médiane)",
+     "population": "5 988 patients, fraction d'éjection > 40 %",
+     "effet": "Décès cardiovasculaire ou hospitalisation pour insuffisance cardiaque − 21 % (HR 0,79 ; IC 95 % 0,69 à 0,90), surtout par moins d'hospitalisations. Même effet avec ou sans diabète.",
+     "mecanisme": "Bloque le SGLT2 : élimine sel et eau, soulage le cœur.",
+     "prudence": "Infections génitales et urinaires, tension basse.",
+     "rr": 0.79,
+     "bas": 0.69,
+     "haut": 0.9,
+     "zones": [
+      "heart"
+     ],
+     "source": "emperor_preserved",
+     "resume": "Aggravation ou décès − 21 %"
+    },
+    {
+     "id": "finerenone_ic",
+     "nom": "Finérénone",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "autre"
+     ],
+     "dose": "Selon la fonction rénale, une fois par jour",
+     "duree": "32 mois (médiane)",
+     "population": "6 001 patients, fraction d'éjection ≥ 40 %",
+     "effet": "Aggravations de l'insuffisance cardiaque et décès cardiovasculaires − 16 % (rapport 0,84 ; IC 95 % 0,74 à 0,95). Décès cardiovasculaires seuls non réduits significativement.",
+     "mecanisme": "Bloque le récepteur de l'aldostérone : moins de fibrose du cœur.",
+     "prudence": "Potassium élevé plus fréquent.",
+     "rr": 0.84,
+     "bas": 0.74,
+     "haut": 0.95,
+     "zones": [
+      "heart"
+     ],
+     "source": "finearts",
+     "resume": "Aggravations − 16 %"
+    },
+    {
+     "id": "semaglutide_ic_obesite",
+     "nom": "Sémaglutide 2,4 mg (obésité)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "autre"
+     ],
+     "dose": "2,4 mg une injection par semaine",
+     "duree": "52 semaines",
+     "population": "529 patients obèses avec insuffisance cardiaque à fraction préservée",
+     "effet": "Symptômes et limitations physiques améliorés de 7,8 points de plus (score KCCQ) ; poids − 13,3 % contre − 2,6 % ; marche de 6 minutes + 20 m ; inflammation (CRP) − 43,5 %. Effets indésirables graves 13,3 % contre 26,7 %.",
+     "mecanisme": "Perte de poids et baisse de l'inflammation qui raidit le cœur.",
+     "zones": [
+      "heart"
+     ],
+     "source": "step_hfpef",
+     "resume": "Symptômes et marche améliorés"
+    },
+    {
+     "id": "resynchronisation",
+     "nom": "Resynchronisation cardiaque (stimulateur à 3 sondes)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Stimulateur implanté qui fait battre les deux ventricules ensemble",
+     "duree": "29,4 mois (moyenne)",
+     "population": "813 patients avec cœur désynchronisé (QRS large)",
+     "effet": "Décès ou hospitalisation cardiovasculaire 39 % contre 55 % (HR 0,63 ; IC 95 % 0,51 à 0,77). Décès 20 % contre 30 % (HR 0,64 ; IC 95 % 0,48 à 0,85). Fraction d'éjection améliorée.",
+     "mecanisme": "Recoordonne la contraction des deux ventricules.",
+     "rr": 0.64,
+     "bas": 0.48,
+     "haut": 0.85,
+     "zones": [
+      "heart"
+     ],
+     "source": "care_hf",
+     "resume": "Décès − 36 %"
     }
    ],
    "guerison": [
@@ -7336,8 +7471,47 @@
      "risques": "Tension basse, potassium, fonction rénale ; titration sous surveillance rapprochée.",
      "source": "stronghf",
      "source2": "qsymbio"
+    },
+    {
+     "id": "dav_recuperation",
+     "type": "obtenue",
+     "titre": "Récupération du cœur avec une assistance ventriculaire puis retrait de la machine",
+     "objectif": "Rendre au cœur une fonction normale",
+     "resultat": "Chez 15 patients avec insuffisance cardiaque sévère non liée à un infarctus : 11 ont récupéré assez pour qu'on retire l'assistance (après 320 jours en moyenne). Parmi les survivants, aucune rechute à 1 an et 88,9 % sans rechute à 4 ans. Près de 5 ans après le retrait, fraction d'éjection moyenne 64 % (normale) et qualité de vie presque normale.",
+     "composants": [
+      {
+       "nom": "Assistance ventriculaire gauche (pompe implantée)",
+       "role": "met le cœur au repos"
+      },
+      {
+       "nom": "Lisinopril, carvédilol, spironolactone et losartan, puis clenbutérol",
+       "role": "font régresser la dilatation du cœur puis évitent son atrophie"
+      }
+     ],
+     "risques": "Un décès par trouble du rythme 24 heures après le retrait. Un seul centre, petit nombre ; pas valable pour les cœurs abîmés par un infarctus.",
+     "source": "birks2006_dav"
+    },
+    {
+     "id": "bromocriptine_peripartum",
+     "type": "obtenue",
+     "titre": "Récupération complète de la cardiomyopathie du péripartum (bromocriptine + traitement habituel)",
+     "objectif": "Retrouver un cœur normal après une insuffisance cardiaque survenue autour de l'accouchement",
+     "resultat": "Chez 63 femmes avec fraction d'éjection ≤ 35 % : elle passe de 27-28 % à 49-51 % en 6 mois. Récupération complète (≥ 50 %) chez 52 % avec 1 semaine de bromocriptine et 68 % avec 8 semaines.",
+     "composants": [
+      {
+       "nom": "Bromocriptine (1 ou 8 semaines)",
+       "role": "bloque la prolactine, dont un fragment abîme le cœur"
+      },
+      {
+       "nom": "Traitement standard de l'insuffisance cardiaque",
+       "role": "soulage le cœur"
+      }
+     ],
+     "risques": "Pas de groupe sans bromocriptine : on ne peut pas séparer l'effet du médicament de la récupération naturelle. La bromocriptine arrête la lactation.",
+     "source": "hilfiker2017_bromocriptine"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "hepatite_b",
@@ -7449,6 +7623,27 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "entecavir_fibrose",
+     "nom": "Entécavir au long cours",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique",
+      "cirrhose"
+     ],
+     "dose": "Entécavir 0,5 mg par jour",
+     "duree": "Au moins 3 ans ; biopsie après 6 ans en médiane",
+     "population": "57 patients avec biopsies du foie avant et après traitement",
+     "effet": "Virus indétectable chez tous ; amélioration de l'inflammation chez 96 % ; fibrose diminuée chez 88 %, y compris chez les 10 patients qui avaient une fibrose avancée ou une cirrhose au départ.",
+     "mecanisme": "Bloque la copie du virus ; le foie, débarrassé de l'agression, se répare.",
+     "prudence": "Pas de groupe témoin (suivi de patients d'essais).",
+     "zones": [
+      "liver"
+     ],
+     "source": "chang2010_entecavir",
+     "resume": "Cirrhose régressée chez 10 sur 10"
     }
    ],
    "guerison": [
@@ -7498,8 +7693,28 @@
      "risques": "Mauvaise tolérance de l'interféron (moelle osseuse, humeur).",
      "source": "bepirovirsen",
      "source2": "revueVhb"
+    },
+    {
+     "id": "arret_tenofovir_finite",
+     "type": "obtenue",
+     "titre": "Disparition de l'antigène HBs après arrêt contrôlé du ténofovir (sans cirrhose)",
+     "objectif": "Guérison fonctionnelle : le virus ne se manifeste plus sans traitement",
+     "resultat": "Chez 42 patients AgHBe négatifs traités au moins 4 ans : sur 21 qui ont arrêté le ténofovir, 62 % sont restés sans traitement à 144 semaines et 4 (19 %) ont perdu l'antigène HBs. À 144 semaines, 43 % avaient perdu l'antigène HBs ou gardaient un virus très bas.",
+     "composants": [
+      {
+       "nom": "Ténofovir au moins 4 ans avec virus indétectable",
+       "role": "met le virus au repos"
+      },
+      {
+       "nom": "Arrêt sous surveillance étroite",
+       "role": "réveille la défense immunitaire contre le virus"
+      }
+     ],
+     "risques": "Poussées d'hépatite après l'arrêt : uniquement sans cirrhose et avec surveillance rapprochée (reprise du traitement si besoin). Petit essai.",
+     "source": "finite_tdf"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "vih",
@@ -7634,8 +7849,79 @@
      "zones": [
       "spleen"
      ]
+    },
+    {
+     "id": "lenacapavir_prep",
+     "nom": "Lénacapavir (injection 2 fois par an)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Une injection sous la peau tous les 6 mois",
+     "duree": "Analyse principale de l'essai (environ 1 an)",
+     "population": "5 338 jeunes femmes (Afrique du Sud, Ouganda)",
+     "effet": "Aucune infection par le VIH chez 2 134 femmes sous lénacapavir (0 pour 100 personnes-années), contre 2,02 sous F/TAF quotidien et 1,69 sous F/TDF.",
+     "mecanisme": "Bloque la capside, l'enveloppe interne du virus.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "purpose1",
+     "resume": "0 infection sur 2 134 femmes"
     }
-   ]
+   ],
+   "guerison": [
+    {
+     "id": "dusseldorf_ccr5",
+     "type": "obtenue",
+     "titre": "Guérison après greffe de cellules souches résistantes au VIH (patient de Düsseldorf)",
+     "objectif": "Éliminer définitivement le virus",
+     "resultat": "Homme de 53 ans greffé pour une leucémie avec des cellules d'un donneur porteur de la double mutation CCR5Δ32. Suivi plus de 9 ans ; 4 ans après l'arrêt des antirétroviraux, aucun retour du virus et aucun virus capable de se multiplier retrouvé. Les auteurs parlent de guérison.",
+     "composants": [
+      {
+       "nom": "Greffe de cellules souches d'un donneur CCR5Δ32/Δ32",
+       "role": "les nouvelles cellules immunitaires n'ont plus la porte d'entrée du virus"
+      }
+     ],
+     "risques": "Greffe réservée aux cancers du sang (mortalité importante) ; donneurs porteurs de cette mutation très rares.",
+     "source": "jensen2023_dusseldorf"
+    },
+    {
+     "id": "esperanza_naturelle",
+     "type": "obtenue",
+     "titre": "Guérison naturelle possible sans traitement (« patiente d'Esperanza », Argentine)",
+     "objectif": "Comprendre comment le corps peut éliminer le virus seul",
+     "resultat": "Personne sans virus détectable dans le sang depuis plus de 8 ans sans antirétroviraux. Dans 1,19 milliard de cellules du sang et 503 millions de cellules du placenta, aucun virus intact retrouvé ; aucune culture n'a fait repousser le virus.",
+     "composants": [
+      {
+       "nom": "Système immunitaire du patient",
+       "role": "contrôle puis élimination du virus"
+      }
+     ],
+     "risques": "Un seul cas ; les auteurs rappellent qu'une absence de preuve n'est pas une preuve d'absence.",
+     "source": "turk2022_esperanza"
+    },
+    {
+     "id": "visconti_controle",
+     "type": "obtenue",
+     "titre": "Rémission après arrêt d'un traitement commencé très tôt (étude VISCONTI)",
+     "objectif": "Contrôler le virus sans médicament (guérison fonctionnelle)",
+     "resultat": "14 patients traités dès la primo-infection pendant plusieurs années ont gardé un virus contrôlé pendant des années après l'arrêt du traitement, avec un réservoir de virus extrêmement bas, parfois en baisse.",
+     "composants": [
+      {
+       "nom": "Antirétroviraux commencés dans les semaines suivant la contamination",
+       "role": "limite la taille du réservoir"
+      },
+      {
+       "nom": "Traitement prolongé plusieurs années",
+       "role": "réservoir encore plus réduit"
+      }
+     ],
+     "risques": "Ne concerne qu'une petite minorité de patients traités tôt ; ne jamais arrêter son traitement sans suivi médical (rebond du virus).",
+     "source": "visconti"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "cancer_sein",
