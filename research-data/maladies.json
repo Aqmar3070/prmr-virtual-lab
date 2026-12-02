@@ -2432,6 +2432,26 @@
   "dwivedi2017_epilepsie": {
    "source": "Dwivedi et coll. · N Engl J Med 2017, chirurgie de l'épilepsie résistante chez l'enfant (Inde, essai randomisé)",
    "url": "https://doi.org/10.1056/NEJMoa1615335"
+  },
+  "senza_pdn": {
+   "source": "Petersen et coll. · JAMA Neurol 2021, essai SENZA-PDN, stimulation médullaire à 10 kHz dans la neuropathie diabétique douloureuse",
+   "url": "https://doi.org/10.1001/jamaneurol.2021.0538"
+  },
+  "enhance_seladelpar": {
+   "source": "Hirschfield et coll. · Hepatology 2023, essai ENHANCE, séladelpar dans la cholangite biliaire primitive",
+   "url": "https://doi.org/10.1097/HEP.0000000000000395"
+  },
+  "fibroneer_ipf": {
+   "source": "Richeldi et coll. · N Engl J Med 2025, essai FIBRONEER-IPF, nérandomilast dans la fibrose pulmonaire idiopathique",
+   "url": "https://doi.org/10.1056/NEJMoa2414108"
+  },
+  "lung_health_study": {
+   "source": "Anthonisen et coll. · Ann Intern Med 2005, Lung Health Study, programme d'arrêt du tabac et mortalité à 14,5 ans",
+   "url": "https://doi.org/10.7326/0003-4819-142-4-200502150-00005"
+  },
+  "dupilumab_bpco_winratio": {
+   "source": "Ramakrishnan et coll. · Chest 2026, analyse des essais BOREAS et NOTUS, dupilumab dans la BPCO avec inflammation de type 2",
+   "url": "https://doi.org/10.1016/j.chest.2026.02.005"
   }
  },
  "maladies": [
@@ -14418,9 +14438,31 @@
       "eye_r"
      ],
      "critere": 1
+    },
+    {
+     "id": "stimulation_medullaire",
+     "nom": "Stimulation de la moelle épinière à 10 kHz",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Électrode implantée près de la moelle épinière, reliée à un boîtier",
+     "duree": "6 mois",
+     "population": "216 patients avec douleurs résistantes aux traitements habituels",
+     "effet": "Douleur réduite d'au moins moitié chez 79 % contre 5 % avec les médicaments seuls ; douleur moyenne de 7,6 à 1,7 sur 10. Sensibilité des pieds améliorée à l'examen chez 62 % contre 3 %.",
+     "mecanisme": "Des impulsions électriques à haute fréquence bloquent la transmission de la douleur.",
+     "prudence": "Infections imposant le retrait de l'appareil chez 2 % ; intervention coûteuse ; essai sans placebo.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "senza_pdn",
+     "resume": "Douleur divisée par 2 chez 79 % contre 5 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cbp",
@@ -14484,9 +14526,29 @@
      "zones": [
       "liver"
      ]
+    },
+    {
+     "id": "seladelpar",
+     "nom": "Séladelpar",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "residuelle"
+     ],
+     "dose": "5 ou 10 mg par jour, avec l'acide ursodésoxycholique",
+     "duree": "3 mois (essai arrêté tôt)",
+     "population": "265 patients répondant mal à l'acide ursodésoxycholique",
+     "effet": "Réponse biologique : 78,2 % (10 mg) contre 12,5 % sous placebo ; phosphatases alcalines normalisées chez 27,3 % ; démangeaisons nettement diminuées.",
+     "mecanisme": "Active le récepteur PPAR-δ : moins d'acides biliaires toxiques et moins d'inflammation.",
+     "zones": [
+      "liver"
+     ],
+     "source": "enhance_seladelpar",
+     "resume": "Réponse 78 % contre 13 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "hepatite_d",
@@ -14611,6 +14673,27 @@
       "lung_l",
       "lung_r"
      ]
+    },
+    {
+     "id": "nerandomilast",
+     "nom": "Nérandomilast",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "9 ou 18 mg deux fois par jour, avec ou sans nintédanib ou pirfénidone",
+     "duree": "52 semaines",
+     "population": "1 177 patients",
+     "effet": "Perte de capacité vitale de 114,7 mL (18 mg) contre 183,5 mL sous placebo : 68,8 mL préservés en un an.",
+     "mecanisme": "Freine la phosphodiestérase 4B : moins d'inflammation et de fibrose.",
+     "prudence": "Diarrhée chez 41 % (18 mg) contre 16 %.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "fibroneer_ipf",
+     "resume": "Perte de souffle réduite d'un tiers"
     }
    ],
    "guerison": [],
@@ -14737,9 +14820,51 @@
       "lung_l",
       "lung_r"
      ]
+    },
+    {
+     "id": "arret_tabac_bpco",
+     "nom": "Programme d'arrêt du tabac",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "severe"
+     ],
+     "dose": "10 semaines : message fort du médecin, 12 séances de groupe, gommes à la nicotine",
+     "duree": "14,5 ans de suivi",
+     "population": "5 887 fumeurs avec obstruction des bronches débutante",
+     "effet": "Décès toutes causes plus bas dans le groupe aidé (8,83 contre 10,38 pour 1 000 personnes-années ; HR 1,18 en défaveur des soins habituels), alors que seuls 21,7 % avaient arrêté à 5 ans.",
+     "mecanisme": "Arrêter de fumer stoppe l'accélération de la perte de souffle.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "lung_health_study",
+     "resume": "Décès : 8,8 contre 10,4 pour 1 000 par an"
+    },
+    {
+     "id": "dupilumab_bpco",
+     "nom": "Dupilumab (BPCO avec éosinophiles élevés)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "severe"
+     ],
+     "dose": "300 mg toutes les 2 semaines, en plus des inhalateurs",
+     "duree": "52 semaines",
+     "population": "1 872 patients avec éosinophiles ≥ 300/µL (2 essais)",
+     "effet": "Résultats cliniques importants (décès, hospitalisations, poussées, souffle, symptômes) meilleurs : rapport de gains 1,31 (IC 95 % 1,15 à 1,48) ; 57 % de chances d'un meilleur résultat qu'avec le placebo.",
+     "mecanisme": "Bloque les signaux IL-4 et IL-13 de l'inflammation de type 2.",
+     "prudence": "Ne concerne que la BPCO avec beaucoup d'éosinophiles ; médicament très coûteux.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "dupilumab_bpco_winratio",
+     "resume": "Meilleurs résultats cliniques (gain 1,31)"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "htap",
