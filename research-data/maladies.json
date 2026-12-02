@@ -2568,6 +2568,14 @@
   "hoberman2021_aerateurs": {
    "source": "Hoberman et coll. · N Engl J Med 2021, aérateurs transtympaniques ou traitement médical des otites à répétition",
    "url": "https://doi.org/10.1056/NEJMoa2027278"
+  },
+  "dapackd_hsf": {
+   "source": "Wheeler et coll. · Nephrol Dial Transplant 2022, dapagliflozine chez les patients avec HSF de l'essai DAPA-CKD",
+   "url": "https://doi.org/10.1093/ndt/gfab335"
+  },
+  "legro2015_sopk": {
+   "source": "Legro et coll. · J Clin Endocrinol Metab 2015, perte de poids avant conception dans le SOPK avec infertilité (essai randomisé)",
+   "url": "https://doi.org/10.1210/jc.2015-2778"
   }
  },
  "maladies": [
@@ -11926,9 +11934,30 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "dapagliflozine_hsf",
+     "nom": "Dapagliflozine",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "10 mg une fois par jour, en plus du traitement standard",
+     "duree": "2,4 ans (médiane)",
+     "population": "104 patients avec HSF prouvée par biopsie (sous-groupe d'un grand essai)",
+     "effet": "Perte de DFG ralentie de moitié après les 2 premières semaines (− 1,9 contre − 4,0 mL/min par an) ; événements rénaux graves 8,9 % contre 11,9 %, différence non significative dans ce petit sous-groupe.",
+     "mecanisme": "Bloque le SGLT2 : moins de pression dans les glomérules.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "dapackd_hsf",
+     "resume": "Perte de DFG ralentie de moitié"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "rein_drepanocytaire",
@@ -15857,9 +15886,31 @@
       "ovary_l",
       "ovary_r"
      ]
+    },
+    {
+     "id": "perte_poids_preconception",
+     "nom": "Perte de poids avant le traitement de l'ovulation",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "infertilite"
+     ],
+     "dose": "16 semaines : restriction calorique, substituts de repas, activité physique (objectif − 7 %)",
+     "duree": "16 semaines puis 4 cycles de clomifène",
+     "population": "149 femmes en surpoids ou obèses avec SOPK et infertilité",
+     "effet": "Ovulation 60 à 67 % après perte de poids contre 46 % après pilule seule ; naissances 24 à 26 % contre 12 % (différence non significative). Pas d'aggravation du syndrome métabolique, contrairement à la pilule.",
+     "mecanisme": "Perdre du poids baisse l'insuline et les hormones mâles qui bloquent l'ovulation.",
+     "prudence": "L'essai associait des médicaments amaigrissants (sibutramine ou orlistat) : effet du régime seul non isolé.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "legro2015_sopk",
+     "resume": "Ovulation 60-67 % contre 46 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "arthrose",
