@@ -2340,6 +2340,30 @@
   "nlst": {
    "source": "National Lung Screening Trial · N Engl J Med 2011, scanner faible dose et mortalité par cancer du poumon",
    "url": "https://doi.org/10.1056/NEJMoa1102873"
+  },
+  "halt_pkd": {
+   "source": "Schrier et coll. · N Engl J Med 2014, essai HALT-PKD, tension très basse au début de la polykystose",
+   "url": "https://doi.org/10.1056/NEJMoa1402685"
+  },
+  "keto_adpkd": {
+   "source": "Cukoski et coll. · Cell Rep Med 2023, essai KETO-ADPKD, régime cétogène ou jeûne hydrique dans la polykystose",
+   "url": "https://doi.org/10.1016/j.xcrm.2023.101283"
+  },
+  "align_atrasentan": {
+   "source": "Heerspink et coll. · N Engl J Med 2025, essai ALIGN, atrasentan dans la néphropathie à IgA",
+   "url": "https://doi.org/10.1056/NEJMoa2409415"
+  },
+  "applause_iptacopan": {
+   "source": "Perkovic et coll. · N Engl J Med 2025, essai APPLAUSE-IgAN, iptacopan dans la néphropathie à IgA",
+   "url": "https://doi.org/10.1056/NEJMoa2410316"
+  },
+  "komatsu2016_amygdalectomie": {
+   "source": "Komatsu et coll. · Clin Exp Nephrol 2016, amygdalectomie + bolus de corticoïdes dans la néphropathie à IgA avec protéinurie légère",
+   "url": "https://doi.org/10.1007/s10157-015-1138-7"
+  },
+  "regency": {
+   "source": "Furie et coll. · N Engl J Med 2025, essai REGENCY, obinutuzumab dans la néphrite lupique active",
+   "url": "https://doi.org/10.1056/NEJMoa2410965"
   }
  },
  "maladies": [
@@ -11399,9 +11423,53 @@
       "kidney_r"
      ],
      "critere": 1
+    },
+    {
+     "id": "tension_basse_pkd",
+     "nom": "Tension très basse (95/60 à 110/75)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Lisinopril (± telmisartan) ajusté pour une tension de 95/60 à 110/75 mm Hg",
+     "duree": "Plusieurs années (suivi annuel du volume des reins)",
+     "population": "558 hypertendus de 15 à 49 ans, DFG > 60",
+     "effet": "Volume des reins qui augmente moins vite (5,6 % contre 6,6 % par an) ; albumine urinaire en baisse ; cœur moins épaissi. DFG sans différence globale. Ajouter le telmisartan n'apporte rien.",
+     "mecanisme": "Moins de pression et moins d'activation des hormones qui font grossir les kystes.",
+     "prudence": "Vertiges plus fréquents (80,7 % contre 69,4 %).",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "halt_pkd",
+     "resume": "Kystes qui grossissent moins vite"
+    },
+    {
+     "id": "cetogene_pkd",
+     "nom": "Régime cétogène",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "avance"
+     ],
+     "dose": "Régime cétogène, ou jeûne hydrique répété (bras séparés)",
+     "duree": "Quelques mois (durée détaillée non reprise du résumé)",
+     "population": "66 patients (essai exploratoire, Allemagne)",
+     "effet": "Fonction rénale améliorée à la fin du régime cétogène, alors qu'elle baissait dans le groupe témoin et le groupe jeûne ; moins de graisse et un foie plus petit ; volume des reins en baisse non significative. Régime jugé faisable par 95 %.",
+     "mecanisme": "Les cellules des kystes dépendent du glucose ; les corps cétoniques les freinent chez l'animal.",
+     "prudence": "Essai exploratoire ; symptômes grippaux au début ; à faire avec un médecin et un diététicien.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "keto_adpkd",
+     "resume": "Fonction rénale améliorée (petit essai)"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "nephropathie_iga",
@@ -11526,9 +11594,71 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "atrasentan_iga",
+     "nom": "Atrasentan",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "0,75 mg par jour, en plus d'un bloqueur de l'angiotensine",
+     "duree": "36 semaines (analyse intermédiaire)",
+     "population": "270 patients avec protéinurie ≥ 1 g/jour",
+     "effet": "Protéinurie − 38,1 % contre − 3,1 % (différence − 36,1 points ; IC 95 % − 44,6 à − 26,4).",
+     "mecanisme": "Bloque le récepteur de l'endothéline A, qui favorise fuite de protéines, inflammation et fibrose.",
+     "prudence": "Rétention d'eau 11,2 % contre 8,2 %. Effet sur la fonction rénale attendu à la fin de l'essai.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "align_atrasentan",
+     "resume": "Protéinurie − 36 %"
+    },
+    {
+     "id": "iptacopan_iga",
+     "nom": "Iptacopan",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "200 mg deux fois par jour",
+     "duree": "9 mois (analyse intermédiaire)",
+     "population": "250 patients avec protéinurie ≥ 1 g/g",
+     "effet": "Protéinurie 38,3 % plus basse qu'avec le placebo (IC 95 % 26,0 à 48,6). Pas plus d'infections.",
+     "mecanisme": "Bloque la voie alterne du complément, qui abîme les glomérules.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "applause_iptacopan",
+     "resume": "Protéinurie − 38 %"
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "iga_amygdalectomie",
+     "type": "obtenue",
+     "titre": "Rémission clinique après amygdalectomie + bolus de corticoïdes (Japon)",
+     "objectif": "Faire disparaître le sang et les protéines dans l'urine",
+     "resultat": "Chez 79 patients avec protéinurie légère suivis 4,7 ans : rémission clinique (plus de sang ni de protéines dans l'urine) chez 71,7 % après amygdalectomie + corticoïdes, contre 44,4 % sous corticoïdes seuls et 41,7 % sans corticoïdes. Rémission environ 3 fois plus probable (HR 2,74).",
+     "composants": [
+      {
+       "nom": "Ablation des amygdales",
+       "role": "retire un foyer qui produit les IgA anormales"
+      },
+      {
+       "nom": "Bolus de méthylprednisolone",
+       "role": "calme l'inflammation des reins"
+      }
+     ],
+     "risques": "Étude observationnelle (pas de tirage au sort) ; corticoïdes : infections, diabète, os fragiles ; pratique surtout japonaise.",
+     "source": "komatsu2016_amygdalectomie"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "hsf",
@@ -11768,7 +11898,28 @@
      ]
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "ln_obinutuzumab",
+     "type": "obtenue",
+     "titre": "Rémission rénale complète (obinutuzumab + traitement standard)",
+     "objectif": "Faire disparaître l'atteinte du rein",
+     "resultat": "Chez 271 patients : réponse rénale complète à 76 semaines (protéines urinaires < 0,5 g/g, fonction rénale conservée) chez 46,4 % contre 33,1 % avec le traitement standard seul ; 42,7 % contre 30,9 % avec une faible dose de cortisone.",
+     "composants": [
+      {
+       "nom": "Obinutuzumab",
+       "role": "élimine les lymphocytes B qui fabriquent les auto-anticorps"
+      },
+      {
+       "nom": "Mycophénolate mofétil + faible dose de prednisone",
+       "role": "traitement standard"
+      }
+     ],
+     "risques": "Plus d'effets graves, surtout infections (dont COVID-19).",
+     "source": "regency"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "myelome",
