@@ -2532,6 +2532,18 @@
   "gap_slit": {
    "source": "Valovirta et coll. · J Allergy Clin Immunol 2018, essai GAP, comprimé de désensibilisation aux graminées chez l'enfant (5 ans)",
    "url": "https://doi.org/10.1016/j.jaci.2017.06.014"
+  },
+  "ambition": {
+   "source": "Galiè et coll. · N Engl J Med 2015, essai AMBITION, ambrisentan + tadalafil d'emblée dans l'hypertension artérielle pulmonaire",
+   "url": "https://doi.org/10.1056/NEJMoa1413687"
+  },
+  "exacel_thal": {
+   "source": "Locatelli et coll. · N Engl J Med 2024, exa-cel (édition génétique CRISPR) dans la bêta-thalassémie dépendante des transfusions",
+   "url": "https://doi.org/10.1056/NEJMoa2309673"
+  },
+  "embark": {
+   "source": "Mendell et coll. · Nat Med 2025, essai EMBARK, thérapie génique délandistrogène moxéparvovec dans la myopathie de Duchenne",
+   "url": "https://doi.org/10.1038/s41591-024-03304-z"
   }
  },
  "maladies": [
@@ -15106,9 +15118,35 @@
       "lung_r",
       "heart"
      ]
+    },
+    {
+     "id": "ambrisentan_tadalafil",
+     "nom": "Ambrisentan + tadalafil d'emblée",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Ambrisentan 10 mg + tadalafil 40 mg une fois par jour, dès le diagnostic",
+     "duree": "Jusqu'à l'événement (étude longue)",
+     "population": "500 patients jamais traités, classe fonctionnelle II ou III",
+     "effet": "Échec clinique (décès, hospitalisation, progression) 18 % contre 31 % avec un seul médicament (HR 0,50 ; IC 95 % 0,35 à 0,72) ; marche de 6 minutes + 49 m contre + 24 m.",
+     "mecanisme": "Deux voies complémentaires qui dilatent les artères des poumons.",
+     "prudence": "Œdèmes, maux de tête, nez bouché, anémie plus fréquents.",
+     "rr": 0.5,
+     "bas": 0.35,
+     "haut": 0.72,
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "heart"
+     ],
+     "source": "ambition",
+     "resume": "Échec clinique − 50 %"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "thalassemie",
@@ -15207,8 +15245,28 @@
       }
      ],
      "source": "betical"
+    },
+    {
+     "id": "exacel_thalassemie",
+     "type": "obtenue",
+     "titre": "Édition génétique exa-cel : plus besoin de transfusions",
+     "objectif": "Faire fabriquer à nouveau de l'hémoglobine fœtale en quantité",
+     "resultat": "Chez 35 patients de 12 à 35 ans évaluables : 32 (91 %) n'ont plus eu besoin de transfusion pendant au moins 12 mois, avec une hémoglobine moyenne de 13,1 g/dL. Aucun décès ni cancer.",
+     "composants": [
+      {
+       "nom": "Cellules souches du patient modifiées par CRISPR (gène BCL11A)",
+       "role": "réveillent l'hémoglobine fœtale"
+      },
+      {
+       "nom": "Chimiothérapie de conditionnement (busulfan)",
+       "role": "fait de la place dans la moelle"
+      }
+     ],
+     "risques": "Effets du conditionnement (infections, infertilité possible) ; suivi médian de 20 mois seulement ; coût très élevé.",
+     "source": "exacel_thal"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "hemophilie",
@@ -15484,9 +15542,31 @@
       "femur_l",
       "femur_r"
      ]
+    },
+    {
+     "id": "delandistrogene_embark",
+     "nom": "Thérapie génique délandistrogène moxéparvovec",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "jeune"
+     ],
+     "dose": "Une perfusion unique",
+     "duree": "52 semaines",
+     "population": "125 garçons de 4 à 7 ans qui marchent",
+     "effet": "Critère principal non atteint : score moteur + 2,57 contre + 1,92 points (différence non significative). Micro-dystrophine produite (34 %) ; quelques tests chronométrés en faveur du traitement, sans preuve statistique.",
+     "mecanisme": "Un virus inactivé apporte un gène raccourci de la dystrophine.",
+     "prudence": "Résultat négatif sur le critère principal ; 11 % d'effets graves liés au traitement.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "embark",
+     "resume": "Échec du critère principal"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "endometriose",
