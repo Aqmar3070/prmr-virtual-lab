@@ -4,6 +4,7 @@
 import {FORCES,TYPES,chercherMaladies,substancesPour,zonesPour,plageEtudiee,rapportPublie,CHAMPS_PROFIL,evaluerProfil,decrireProfil,profilActif,pourGueris,pourTestes,pourPistes} from "./maladies.mjs";
 
 import {lecturesMaladie,monterRecherche} from "./references-internationales.mjs";
+import {rendreBibliotheque,rendrePistesAuto} from "./maladies-bibliotheque.mjs";
 
 const $=id=>document.getElementById(id);
 const el=(tag,cls,texte)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(texte!==undefined)n.textContent=texte;return n;};
@@ -174,7 +175,7 @@ function cartePiste(h,a){
 }
 function rendrePistes(zone,{pistes,combinaisons,theoriques}){
  zone.append(el("p","mx-etiq mx-hyp-avert","Propositions jamais testées pour cette maladie, ni chez l’humain ni chez l’animal. Chacune part de faits publiés (ce que fait la molécule, ce qui est abîmé dans la maladie) et dit « pourrait éventuellement », jamais « guérit ». Elles orientent la recherche et la discussion avec le médecin ; elles ne servent pas à se soigner."));
- if(!pistes.length&&!combinaisons.length&&!theoriques.length){zone.append(el("p","mx-etiq","Pistes en cours de construction pour cette maladie."));return;}
+ if(!pistes.length&&!combinaisons.length&&!theoriques.length){zone.append(el("p","mx-etiq","Aucune piste rédigée et vérifiée à la main pour l’instant."));return;}
  if(pistes.length){
   zone.append(el("h3","mx-niveau","Molécules à explorer"));
   const pp=maladie.profil_patient,actif=pp&&profilActif(patient);
@@ -201,9 +202,11 @@ function rendreDroite(){
  const gueris=pourGueris(maladie,liste),testes=pourTestes(liste),pistes=pourPistes(maladie,liste,maladie.profil_patient&&profilActif(patient)?"":stade);
  $("mx-n-guerison").textContent=gueris.obtenues.length+gueris.cas.length;
  $("mx-n-substances").textContent=testes.length;
- $("mx-n-pistes").textContent=pistes.pistes.length+pistes.combinaisons.length+pistes.theoriques.length;
+ const pa=registre.pistesAuto?.[maladie.id];
+ $("mx-n-pistes").textContent=pistes.pistes.length+pistes.combinaisons.length+pistes.theoriques.length+(pa?pa.jamais+pa.peu:0);
  for(const b of document.querySelectorAll("[data-onglet]"))b.setAttribute("aria-pressed",String(b.dataset.onglet===onglet));
- if(onglet==="guerison")rendreGueris(zone,gueris);else if(onglet==="pistes")rendrePistes(zone,pistes);else rendreSubstancesListe(zone,testes);
+ if(onglet==="guerison")rendreGueris(zone,gueris);else if(onglet==="pistes"){rendrePistes(zone,pistes);rendrePistesAuto(zone,maladie);}else if(onglet==="bibliotheque")rendreBibliotheque(zone,maladie);else rendreSubstancesListe(zone,testes);
+ $("mx-n-biblio").textContent=registre.biblio?.[maladie.id]?.toLocaleString("fr-FR")||"";
  rendreGraphes(liste);
 }
 
@@ -265,6 +268,8 @@ function choisir(id){
 async function demarrer(){
  try{registre=await (await fetch("./research-data/maladies.json")).json();}
  catch{$("mx-liste").textContent="Registre indisponible.";return;}
+ try{registre.biblio=(await (await fetch("./research-data/essais/index.json")).json()).total;}catch{}
+ try{registre.pistesAuto=await (await fetch("./research-data/pistes-auto/index.json")).json();}catch{}
  const regle=$("mx-regle");
  for(const [cle,f] of Object.entries(APPUI)){const p=el("p","mx-legende");p.dataset.appui=cle;p.append(el("b","",f.libelle+" — "),registre.regle_appui?.[cle]||"");regle.append(p);}
  for(const [cle,f] of Object.entries(FORCES)){const p=el("p","mx-legende");p.dataset.force=cle;p.append(el("b","",f.libelle+" — "),registre.regle_force[cle]);regle.append(p);}

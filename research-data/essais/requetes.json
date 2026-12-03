@@ -1,0 +1,513 @@
+{
+ "_note": "Requêtes PubMed (pm) et ClinicalTrials.gov (ct) utilisées par scripts/collecte_essais.py pour chaque maladie du registre.",
+ "mrc": {
+  "pm": "\"renal insufficiency, chronic\"[mh] OR \"chronic kidney disease\"[tiab] OR \"diabetic nephropathies\"[mh]",
+  "ct": "Chronic Kidney Disease",
+  "ot": "MONDO_0005300"
+ },
+ "dt2": {
+  "pm": "\"diabetes mellitus, type 2\"[mh] OR \"type 2 diabetes\"[tiab]",
+  "ct": "Type 2 Diabetes",
+  "ot": "MONDO_0005148"
+ },
+ "dt1": {
+  "pm": "\"diabetes mellitus, type 1\"[mh] OR \"type 1 diabetes\"[tiab]",
+  "ct": "Type 1 Diabetes",
+  "ot": "MONDO_0005147"
+ },
+ "drepanocytose": {
+  "pm": "\"anemia, sickle cell\"[mh] OR \"sickle cell\"[tiab]",
+  "ct": "Sickle Cell Disease",
+  "ot": "MONDO_0011382"
+ },
+ "hta": {
+  "pm": "hypertension[mh] OR hypertension[tiab] NOT \"hypertension, pulmonary\"[mh]",
+  "ct": "Hypertension",
+  "ot": "MONDO_0005044"
+ },
+ "alzheimer": {
+  "pm": "\"alzheimer disease\"[mh] OR alzheimer*[tiab]",
+  "ct": "Alzheimer Disease",
+  "ot": "MONDO_0004975"
+ },
+ "parkinson": {
+  "pm": "\"parkinson disease\"[mh] OR parkinson*[tiab]",
+  "ct": "Parkinson Disease",
+  "ot": "MONDO_0005180"
+ },
+ "insuffisance_cardiaque": {
+  "pm": "\"heart failure\"[mh] OR \"heart failure\"[tiab]",
+  "ct": "Heart Failure",
+  "ot": "MONDO_0005252"
+ },
+ "hepatite_b": {
+  "pm": "\"hepatitis b, chronic\"[mh] OR \"chronic hepatitis b\"[tiab]",
+  "ct": "Hepatitis B, Chronic",
+  "ot": "MONDO_0005366"
+ },
+ "vih": {
+  "pm": "\"hiv infections\"[mh] OR HIV[tiab]",
+  "ct": "HIV Infections",
+  "ot": "MONDO_0005109"
+ },
+ "cancer_sein": {
+  "pm": "\"breast neoplasms\"[mh] OR \"breast cancer\"[tiab]",
+  "ct": "Breast Cancer",
+  "ot": "MONDO_0007254"
+ },
+ "cancer_prostate": {
+  "pm": "\"prostatic neoplasms\"[mh] OR \"prostate cancer\"[tiab]",
+  "ct": "Prostate Cancer",
+  "ot": "MONDO_0008315"
+ },
+ "cancer_foie": {
+  "pm": "\"carcinoma, hepatocellular\"[mh] OR \"hepatocellular carcinoma\"[tiab]",
+  "ct": "Hepatocellular Carcinoma",
+  "ot": "MONDO_0007256"
+ },
+ "cancer_col": {
+  "pm": "\"uterine cervical neoplasms\"[mh] OR \"cervical cancer\"[tiab]",
+  "ct": "Cervical Cancer",
+  "ot": "MONDO_0002974"
+ },
+ "cancer_colorectal": {
+  "pm": "\"colorectal neoplasms\"[mh] OR \"colorectal cancer\"[tiab]",
+  "ct": "Colorectal Cancer",
+  "ot": "MONDO_0005575"
+ },
+ "fibromes": {
+  "pm": "leiomyoma[mh] OR \"uterine fibroid*\"[tiab]",
+  "ct": "Uterine Fibroids",
+  "ot": "MONDO_0007886"
+ },
+ "mash": {
+  "pm": "\"non-alcoholic fatty liver disease\"[mh] OR NAFLD[tiab] OR NASH[tiab] OR MASLD[tiab] OR MASH[tiab]",
+  "ct": "NASH",
+  "ot": "MONDO_0007027"
+ },
+ "cirrhose": {
+  "pm": "\"liver cirrhosis\"[mh] OR cirrhosis[tiab]",
+  "ct": "Liver Cirrhosis",
+  "ot": "MONDO_0005155"
+ },
+ "hepatite_c": {
+  "pm": "\"hepatitis c, chronic\"[mh] OR \"hepatitis c\"[tiab]",
+  "ct": "Hepatitis C",
+  "ot": "MONDO_0005231"
+ },
+ "glioblastome": {
+  "pm": "glioblastoma[mh] OR glioblastoma[tiab]",
+  "ct": "Glioblastoma",
+  "ot": "MONDO_0018177"
+ },
+ "cancer_pancreas": {
+  "pm": "\"pancreatic neoplasms\"[mh] OR \"pancreatic cancer\"[tiab]",
+  "ct": "Pancreatic Cancer",
+  "ot": "MONDO_0009831"
+ },
+ "melanome": {
+  "pm": "melanoma[mh] OR melanoma[tiab]",
+  "ct": "Melanoma",
+  "ot": "MONDO_0005105"
+ },
+ "cancer_poumon": {
+  "pm": "\"lung neoplasms\"[mh] OR \"lung cancer\"[tiab]",
+  "ct": "Lung Cancer",
+  "ot": "MONDO_0008903"
+ },
+ "cancers_rares": {
+  "pm": "\"adrenocortical carcinoma\"[mh] OR \"rare cancer*\"[tiab] OR sarcoma[mh] OR ((mebendazole[tiab] OR fenbendazole[tiab] OR ivermectin[tiab] OR albendazole[tiab]) AND neoplasms[mh])",
+  "ct": "Rare Cancer",
+  "ot": "MONDO_0006639"
+ },
+ "rein_obstrue": {
+  "pm": "hydronephrosis[mh] OR \"ureteral obstruction\"[mh] OR \"obstructive uropathy\"[tiab]",
+  "ct": "Hydronephrosis",
+  "ot": "MONDO_0005510"
+ },
+ "polykystose": {
+  "pm": "\"polycystic kidney, autosomal dominant\"[mh] OR ADPKD[tiab]",
+  "ct": "Polycystic Kidney, Autosomal Dominant",
+  "ot": "MONDO_0004691"
+ },
+ "nephropathie_iga": {
+  "pm": "\"glomerulonephritis, iga\"[mh] OR \"IgA nephropathy\"[tiab]",
+  "ct": "IgA Nephropathy",
+  "ot": "MONDO_0005342"
+ },
+ "hsf": {
+  "pm": "\"glomerulosclerosis, focal segmental\"[mh] OR FSGS[tiab]",
+  "ct": "Focal Segmental Glomerulosclerosis",
+  "ot": "MONDO_0100313"
+ },
+ "rein_drepanocytaire": {
+  "pm": "(\"anemia, sickle cell\"[mh] OR \"sickle cell\"[tiab]) AND (kidney[tiab] OR renal[tiab] OR nephropathy[tiab] OR albuminuria[tiab])",
+  "ct": "Sickle Cell Nephropathy",
+  "ot": "MONDO_0011382"
+ },
+ "nephrite_lupique": {
+  "pm": "\"lupus nephritis\"[mh] OR \"lupus nephritis\"[tiab]",
+  "ct": "Lupus Nephritis",
+  "ot": "MONDO_0005556"
+ },
+ "myelome": {
+  "pm": "\"multiple myeloma\"[mh] OR myeloma[tiab]",
+  "ct": "Multiple Myeloma",
+  "ot": "MONDO_0009693"
+ },
+ "leucemies": {
+  "pm": "leukemia[mh] OR leukemia[tiab] OR leukaemia[tiab]",
+  "ct": "Leukemia",
+  "ot": "MONDO_0005059"
+ },
+ "cancer_ovaire": {
+  "pm": "\"ovarian neoplasms\"[mh] OR \"ovarian cancer\"[tiab]",
+  "ct": "Ovarian Cancer",
+  "ot": "MONDO_0008170"
+ },
+ "cancer_estomac": {
+  "pm": "\"stomach neoplasms\"[mh] OR \"gastric cancer\"[tiab]",
+  "ct": "Gastric Cancer",
+  "ot": "MONDO_0001056"
+ },
+ "cancer_oesophage": {
+  "pm": "\"esophageal neoplasms\"[mh] OR \"esophageal cancer\"[tiab] OR \"oesophageal cancer\"[tiab]",
+  "ct": "Esophageal Cancer",
+  "ot": "MONDO_0007576"
+ },
+ "cancer_orl": {
+  "pm": "\"head and neck neoplasms\"[mh] OR \"head and neck cancer\"[tiab] OR \"nasopharyngeal carcinoma\"[tiab]",
+  "ct": "Head and Neck Cancer",
+  "ot": "MONDO_0005627"
+ },
+ "lymphome": {
+  "pm": "lymphoma[mh] OR lymphoma[tiab]",
+  "ct": "Lymphoma",
+  "ot": "MONDO_0005062"
+ },
+ "lupus": {
+  "pm": "\"lupus erythematosus, systemic\"[mh] OR \"systemic lupus\"[tiab]",
+  "ct": "Systemic Lupus Erythematosus",
+  "ot": "MONDO_0007915"
+ },
+ "polyarthrite": {
+  "pm": "\"arthritis, rheumatoid\"[mh] OR \"rheumatoid arthritis\"[tiab]",
+  "ct": "Rheumatoid Arthritis",
+  "ot": "MONDO_0008383"
+ },
+ "crohn": {
+  "pm": "\"crohn disease\"[mh] OR crohn*[tiab]",
+  "ct": "Crohn Disease",
+  "ot": "MONDO_0005011"
+ },
+ "rch": {
+  "pm": "\"colitis, ulcerative\"[mh] OR \"ulcerative colitis\"[tiab]",
+  "ct": "Ulcerative Colitis",
+  "ot": "MONDO_0005101"
+ },
+ "sep": {
+  "pm": "\"multiple sclerosis\"[mh] OR \"multiple sclerosis\"[tiab]",
+  "ct": "Multiple Sclerosis",
+  "ot": "MONDO_0005314"
+ },
+ "psoriasis": {
+  "pm": "psoriasis[mh] OR psoriasis[tiab]",
+  "ct": "Psoriasis",
+  "ot": "MONDO_0005083"
+ },
+ "vitiligo": {
+  "pm": "vitiligo[mh] OR vitiligo[tiab]",
+  "ct": "Vitiligo",
+  "ot": "MONDO_0008661"
+ },
+ "intestin_irritable": {
+  "pm": "\"irritable bowel syndrome\"[mh] OR \"irritable bowel\"[tiab]",
+  "ct": "Irritable Bowel Syndrome",
+  "ot": "MONDO_0005052"
+ },
+ "constipation": {
+  "pm": "constipation[mh] OR constipation[tiab]",
+  "ct": "Constipation",
+  "ot": "MONDO_0002203"
+ },
+ "diverticulite": {
+  "pm": "\"diverticular diseases\"[mh] OR diverticulitis[tiab] OR diverticular[tiab]",
+  "ct": "Diverticulitis",
+  "ot": "MONDO_0004235"
+ },
+ "coeliaque": {
+  "pm": "\"celiac disease\"[mh] OR celiac[tiab] OR coeliac[tiab]",
+  "ct": "Celiac Disease",
+  "ot": "MONDO_0005130"
+ },
+ "sla": {
+  "pm": "\"amyotrophic lateral sclerosis\"[mh] OR \"amyotrophic lateral sclerosis\"[tiab]",
+  "ct": "Amyotrophic Lateral Sclerosis",
+  "ot": "MONDO_0004976"
+ },
+ "epilepsie": {
+  "pm": "epilepsy[mh] OR epilepsy[tiab]",
+  "ct": "Epilepsy",
+  "ot": "MONDO_0005027"
+ },
+ "huntington": {
+  "pm": "\"huntington disease\"[mh] OR huntington*[tiab]",
+  "ct": "Huntington Disease",
+  "ot": "MONDO_0007739"
+ },
+ "neuropathie_diabetique": {
+  "pm": "\"diabetic neuropathies\"[mh] OR \"diabetic neuropathy\"[tiab] OR \"diabetic peripheral neuropathy\"[tiab]",
+  "ct": "Diabetic Neuropathy",
+  "ot": "MONDO_0006626"
+ },
+ "cbp": {
+  "pm": "\"liver cirrhosis, biliary\"[mh] OR \"primary biliary\"[tiab]",
+  "ct": "Primary Biliary Cholangitis",
+  "ot": "MONDO_0005388"
+ },
+ "hepatite_d": {
+  "pm": "\"hepatitis d\"[mh] OR \"hepatitis delta\"[tiab] OR \"hepatitis D\"[tiab]",
+  "ct": "Hepatitis D",
+  "ot": "MONDO_0005789"
+ },
+ "fibrose_pulmonaire": {
+  "pm": "\"idiopathic pulmonary fibrosis\"[mh] OR \"idiopathic pulmonary fibrosis\"[tiab]",
+  "ct": "Idiopathic Pulmonary Fibrosis",
+  "ot": "EFO_0000768"
+ },
+ "bpco": {
+  "pm": "\"pulmonary disease, chronic obstructive\"[mh] OR COPD[tiab]",
+  "ct": "COPD",
+  "ot": "MONDO_0005002"
+ },
+ "htap": {
+  "pm": "\"pulmonary arterial hypertension\"[mh] OR \"pulmonary arterial hypertension\"[tiab]",
+  "ct": "Pulmonary Arterial Hypertension",
+  "ot": "MONDO_0015924"
+ },
+ "thalassemie": {
+  "pm": "\"beta-thalassemia\"[mh] OR thalassemia[tiab] OR thalassaemia[tiab]",
+  "ct": "Beta-Thalassemia",
+  "ot": "MONDO_0019402"
+ },
+ "hemophilie": {
+  "pm": "hemophilia a[mh] OR hemophilia b[mh] OR hemophilia[tiab] OR haemophilia[tiab]",
+  "ct": "Hemophilia",
+  "ot": "MONDO_0018660"
+ },
+ "mucoviscidose": {
+  "pm": "\"cystic fibrosis\"[mh] OR \"cystic fibrosis\"[tiab]",
+  "ct": "Cystic Fibrosis",
+  "ot": "MONDO_0009061"
+ },
+ "duchenne": {
+  "pm": "\"muscular dystrophy, duchenne\"[mh] OR duchenne[tiab]",
+  "ct": "Duchenne Muscular Dystrophy",
+  "ot": "MONDO_0010679"
+ },
+ "endometriose": {
+  "pm": "endometriosis[mh] OR endometriosis[tiab]",
+  "ct": "Endometriosis",
+  "ot": "MONDO_0005133"
+ },
+ "sopk": {
+  "pm": "\"polycystic ovary syndrome\"[mh] OR \"polycystic ovary\"[tiab] OR PCOS[tiab]",
+  "ct": "Polycystic Ovary Syndrome",
+  "ot": "MONDO_0008487"
+ },
+ "arthrose": {
+  "pm": "osteoarthritis[mh] OR osteoarthritis[tiab]",
+  "ct": "Osteoarthritis",
+  "ot": "MONDO_0005178"
+ },
+ "osteoporose": {
+  "pm": "osteoporosis[mh] OR osteoporosis[tiab]",
+  "ct": "Osteoporosis",
+  "ot": "MONDO_0005298"
+ },
+ "glaucome": {
+  "pm": "glaucoma[mh] OR glaucoma[tiab]",
+  "ct": "Glaucoma",
+  "ot": "MONDO_0005041"
+ },
+ "dmla": {
+  "pm": "\"macular degeneration\"[mh] OR \"macular degeneration\"[tiab]",
+  "ct": "Age-Related Macular Degeneration",
+  "ot": "MONDO_0005150"
+ },
+ "tuberculose_mr": {
+  "pm": "\"tuberculosis, multidrug-resistant\"[mh] OR \"drug-resistant tuberculosis\"[tiab] OR MDR-TB[tiab]",
+  "ct": "Multidrug Resistant Tuberculosis",
+  "ot": "MONDO_0005861"
+ },
+ "hernie_discale": {
+  "pm": "\"intervertebral disc displacement\"[mh] OR sciatica[mh] OR \"disc herniation\"[tiab] OR sciatica[tiab]",
+  "ct": "Sciatica",
+  "ot": "MONDO_0011385"
+ },
+ "paludisme": {
+  "pm": "malaria[mh] OR malaria[tiab]",
+  "ct": "Malaria",
+  "ot": "MONDO_0005136"
+ },
+ "typhoide": {
+  "pm": "\"typhoid fever\"[mh] OR typhoid[tiab]",
+  "ct": "Typhoid Fever",
+  "ot": "MONDO_0005619"
+ },
+ "dengue": {
+  "pm": "dengue[mh] OR dengue[tiab]",
+  "ct": "Dengue",
+  "ot": "MONDO_0005502"
+ },
+ "grippe": {
+  "pm": "\"influenza, human\"[mh] OR influenza[tiab]",
+  "ct": "Influenza",
+  "ot": "EFO_0007411"
+ },
+ "infection_urinaire": {
+  "pm": "\"urinary tract infections\"[mh] OR \"urinary tract infection*\"[tiab] OR cystitis[tiab]",
+  "ct": "Urinary Tract Infection",
+  "ot": "MONDO_0100338"
+ },
+ "diarrhee_aigue": {
+  "pm": "(diarrhea[mh] OR gastroenteritis[mh] OR diarrhea[tiab] OR diarrhoea[tiab]) AND (acute[tiab] OR infectious[tiab] OR rotavirus[tiab] OR cholera[tiab])",
+  "ct": "Acute Diarrhea",
+  "ot": "MONDO_0000257"
+ },
+ "myopie": {
+  "pm": "myopia[mh] OR myopia[tiab]",
+  "ct": "Myopia",
+  "ot": "MONDO_0001384"
+ },
+ "presbytie": {
+  "pm": "presbyopia[mh] OR presbyopia[tiab]",
+  "ct": "Presbyopia",
+  "ot": "MONDO_0001330"
+ },
+ "cataracte": {
+  "pm": "cataract[mh] OR cataract[tiab]",
+  "ct": "Cataract",
+  "ot": "MONDO_0005129"
+ },
+ "rhume": {
+  "pm": "\"common cold\"[mh] OR \"common cold\"[tiab] OR \"upper respiratory tract infection*\"[tiab]",
+  "ct": "Common Cold",
+  "ot": "MONDO_0005709"
+ },
+ "gale": {
+  "pm": "scabies[mh] OR scabies[tiab]",
+  "ct": "Scabies",
+  "ot": "MONDO_0021201"
+ },
+ "mycose_ongles": {
+  "pm": "onychomycosis[mh] OR onychomycosis[tiab]",
+  "ct": "Onychomycosis",
+  "ot": "MONDO_0001628"
+ },
+ "eczema": {
+  "pm": "\"dermatitis, atopic\"[mh] OR \"atopic dermatitis\"[tiab] OR eczema[tiab]",
+  "ct": "Atopic Dermatitis",
+  "ot": "MONDO_0004980"
+ },
+ "acne": {
+  "pm": "\"acne vulgaris\"[mh] OR acne[tiab]",
+  "ct": "Acne Vulgaris",
+  "ot": "MONDO_0011438"
+ },
+ "migraine": {
+  "pm": "\"migraine disorders\"[mh] OR migraine[tiab]",
+  "ct": "Migraine",
+  "ot": "MONDO_0005277"
+ },
+ "reflux": {
+  "pm": "\"gastroesophageal reflux\"[mh] OR GERD[tiab] OR \"gastroesophageal reflux\"[tiab] OR \"gastro-oesophageal reflux\"[tiab]",
+  "ct": "Gastroesophageal Reflux",
+  "ot": "MONDO_0007186"
+ },
+ "hemorroides": {
+  "pm": "hemorrhoids[mh] OR hemorrhoid*[tiab] OR haemorrhoid*[tiab]",
+  "ct": "Hemorrhoids",
+  "ot": "MONDO_0004872"
+ },
+ "anemie_fer": {
+  "pm": "\"anemia, iron-deficiency\"[mh] OR \"iron deficiency\"[tiab]",
+  "ct": "Iron Deficiency Anemia",
+  "ot": "HP_0001891"
+ },
+ "asthme": {
+  "pm": "asthma[mh] OR asthma[tiab]",
+  "ct": "Asthma",
+  "ot": "MONDO_0004979"
+ },
+ "rhinite_allergique": {
+  "pm": "\"rhinitis, allergic\"[mh] OR \"allergic rhinitis\"[tiab] OR \"hay fever\"[tiab]",
+  "ct": "Allergic Rhinitis",
+  "ot": "MONDO_0011786"
+ },
+ "angine": {
+  "pm": "pharyngitis[mh] OR tonsillitis[mh] OR pharyngitis[tiab] OR \"sore throat\"[tiab] OR tonsillitis[tiab]",
+  "ct": "Pharyngitis",
+  "ot": "MONDO_0002258"
+ },
+ "otite": {
+  "pm": "\"otitis media\"[mh] OR \"otitis media\"[tiab]",
+  "ct": "Otitis Media",
+  "ot": "MONDO_0005441"
+ },
+ "conjonctivite": {
+  "pm": "conjunctivitis[mh] OR conjunctivitis[tiab]",
+  "ct": "Conjunctivitis",
+  "ot": "MONDO_0003799"
+ },
+ "herpes_labial": {
+  "pm": "\"herpes labialis\"[mh] OR \"herpes labialis\"[tiab] OR \"cold sore*\"[tiab]",
+  "ct": "Herpes Labialis",
+  "ot": "MONDO_0043653"
+ },
+ "verrues": {
+  "pm": "warts[mh] OR wart*[tiab] OR verruca[tiab]",
+  "ct": "Warts",
+  "ot": "MONDO_0001209"
+ },
+ "alopecie": {
+  "pm": "alopecia[mh] OR alopecia[tiab] OR \"hair loss\"[tiab]",
+  "ct": "Androgenetic Alopecia",
+  "ot": "MONDO_0005339"
+ },
+ "insomnie": {
+  "pm": "\"sleep initiation and maintenance disorders\"[mh] OR insomnia[tiab]",
+  "ct": "Insomnia",
+  "ot": "MONDO_0013600"
+ },
+ "depression": {
+  "pm": "\"depressive disorder\"[mh] OR depression[mh] OR depress*[ti]",
+  "ct": "Depression",
+  "ot": "MONDO_0002009"
+ },
+ "lombalgie": {
+  "pm": "\"low back pain\"[mh] OR \"low back pain\"[tiab]",
+  "ct": "Low Back Pain",
+  "ot": "HP_0003419"
+ },
+ "goutte": {
+  "pm": "gout[mh] OR gout[tiab] OR hyperuricemia[tiab]",
+  "ct": "Gout",
+  "ot": "MONDO_0005393"
+ },
+ "varices": {
+  "pm": "\"varicose veins\"[mh] OR \"varicose vein*\"[tiab] OR \"venous insufficiency\"[mh] OR \"venous ulcer\"[tiab]",
+  "ct": "Varicose Veins",
+  "ot": "MONDO_0008638"
+ },
+ "ulcere": {
+  "pm": "\"peptic ulcer\"[mh] OR \"peptic ulcer\"[tiab] OR \"helicobacter pylori\"[tiab]",
+  "ct": "Peptic Ulcer",
+  "ot": "MONDO_0004247"
+ },
+ "pied_athlete": {
+  "pm": "\"tinea pedis\"[mh] OR \"tinea pedis\"[tiab] OR \"athlete's foot\"[tiab]",
+  "ct": "Tinea Pedis",
+  "ot": "MONDO_0005984"
+ }
+}
