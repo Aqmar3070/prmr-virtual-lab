@@ -653,3 +653,12 @@ test('Approfondissement total, lots 35-36 : constipation, asthme, goutte, insomn
  for(const [id,s] of [['asthme','ics_formoterol_secours'],['goutte','pegloticase_tophus'],['insomnie','yoga_insomnie'],['fibrose_pulmonaire','pirfenidone_survie'],['thalassemie','biphosphonates_thal'],['hemophilie','prophylaxie_sans_facteur'],['cbp','cbp_aucun_traitement_prouve']])
   assert.ok(m(id).substances.some(x=>x.id===s),id+' '+s);
 });
+
+test('Approfondissement total, lot 37 : repositionnements venus d’autres disciplines (preuve préclinique)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [id,s] of [['drepanocytose','dmf_drepanocytose'],['polykystose','deoxyglucose_pkd'],['fibrose_pulmonaire','metformine_fibrose'],['endometriose','dca_endometriose']]){
+  const x=m(id).substances.find(y=>y.id===s);
+  assert.ok(x,id+' '+s);assert.equal(x.force,'preclinique');assert.ok(x.prudence,id);
+ }
+ assert.ok(!registre.maladies.some(mm=>mm.substances.some(s=>s.source2==='')));
+});
