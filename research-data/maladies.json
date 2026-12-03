@@ -2756,6 +2756,58 @@
   "batool2024_vaccins_typhoide": {
    "source": "Lancet Glob Health 2024, efficacité des vaccins typhoïdiques en pays d'endémie (revue systématique et méta-analyse)",
    "url": "https://doi.org/10.1016/S2214-109X(23)00606-X"
+  },
+  "peg_enfant2025": {
+   "source": "Lancet Child Adolesc Health 2025, traitements médicamenteux de la constipation fonctionnelle de l'enfant (59 essais, 7 045 enfants)",
+   "url": "https://doi.org/10.1016/S2352-4642(25)00219-6"
+  },
+  "relievers2025": {
+   "source": "JAMA 2024, traitements de secours inhalés dans l'asthme (27 essais, 50 496 patients)",
+   "url": "https://doi.org/10.1001/jama.2024.22700"
+  },
+  "remission_biologiques_asthme": {
+   "source": "Lancet Respir Med 2025, rémission clinique sous biothérapie dans l'asthme sévère (revue systématique et méta-analyse)",
+   "url": "https://doi.org/10.1016/S2213-2600(24)00293-5"
+  },
+  "tophus_cochrane2021": {
+   "source": "Cochrane 2021, traitements des tophus goutteux (5 essais, 1 796 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD010069.pub3"
+  },
+  "exercice_insomnie2026": {
+   "source": "BMJ Evid Based Med 2026, exercices physiques dans l'insomnie (22 essais, 1 348 participants, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1136/bmjebm-2024-113512"
+  },
+  "cannabis_insomnie2026": {
+   "source": "Cochrane 2026, cannabis médical dans le traitement de l'insomnie",
+   "url": "https://doi.org/10.1002/14651858.CD016216.pub2"
+  },
+  "jak_pelade2023": {
+   "source": "JAMA Netw Open 2023, inhibiteurs de JAK dans la pelade (7 essais, 1 710 patients)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2023.20351"
+  },
+  "prp_alopecie2023": {
+   "source": "Blood Transfus 2023, plasma riche en plaquettes dans l'alopécie (revue systématique et méta-analyse)",
+   "url": "https://doi.org/10.2450/2021.0216-21"
+  },
+  "rehab_ild2021": {
+   "source": "Dowman et coll. · Cochrane 2021, réadaptation respiratoire dans les maladies pulmonaires interstitielles (21 essais)",
+   "url": "https://doi.org/10.1002/14651858.CD006322.pub4"
+  },
+  "pirfenidone_meta2021": {
+   "source": "BMJ Open 2021, pirfénidone dans la fibrose pulmonaire idiopathique (9 essais, 1 923 patients)",
+   "url": "https://doi.org/10.1136/bmjopen-2021-050004"
+  },
+  "osteo_thal2023": {
+   "source": "Cochrane 2023, traitement de l'ostéoporose dans la bêta-thalassémie (6 essais, 298 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD010429.pub3"
+  },
+  "hemo_non_facteur2026": {
+   "source": "Cochrane 2026, traitements préventifs sans facteur de coagulation dans l'hémophilie A ou B (6 essais, 397 patients)",
+   "url": "https://doi.org/10.1002/14651858.CD014544.pub3"
+  },
+  "cbp_reseau2017": {
+   "source": "Cochrane 2017, médicaments de la cholangite biliaire primitive (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1002/14651858.CD011648.pub2"
   }
  },
  "maladies": [
@@ -14671,6 +14723,11 @@
      "id": "chronique",
      "nom": "Chronique",
      "niveau": "faible"
+    },
+    {
+     "id": "enfant",
+     "nom": "Enfant",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -14729,6 +14786,28 @@
      ],
      "source": "morishita2021_sene",
      "resume": "Amélioration : 69 % contre 12 %"
+    },
+    {
+     "id": "peg_enfant",
+     "nom": "Macrogol (polyéthylène glycol)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "Au moins 2 semaines",
+     "population": "7 045 enfants de moins de 18 ans (59 essais)",
+     "effet": "Succès du traitement 1,74 fois plus fréquent qu'avec un placebo et 1,35 fois plus fréquent qu'avec le lactulose. Le linaclotide augmente le nombre de selles sans améliorer le succès global ; le prucalopride n'est pas plus efficace que le placebo chez l'enfant.",
+     "mecanisme": "Retient l'eau dans l'intestin et ramollit les selles, sans être absorbé.",
+     "rr": 1.74,
+     "bas": 1.25,
+     "haut": 2.41,
+     "zones": [
+      "colon"
+     ],
+     "source": "peg_enfant2025",
+     "resume": "Premier choix chez l'enfant"
     }
    ],
    "guerison": [],
@@ -15496,6 +15575,26 @@
      ],
      "source": "enhance_seladelpar",
      "resume": "Réponse 78 % contre 13 %"
+    },
+    {
+     "id": "cbp_aucun_traitement_prouve",
+     "nom": "Ensemble des médicaments comparés entre eux",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "residuelle"
+     ],
+     "dose": "Selon les médicaments comparés",
+     "duree": "Essais de courte durée",
+     "population": "Essais randomisés disponibles (méta-analyse en réseau Cochrane, 2017)",
+     "effet": "À cette date, aucun médicament n'avait démontré de bénéfice sur la survie ou les complications du foie dans la cholangite biliaire primitive.",
+     "mecanisme": "Comparaison indirecte de tous les traitements entre eux.",
+     "prudence": "Preuves de très faible qualité et essais trop courts ; ce constat de 2017 est antérieur aux essais récents de l'acide obéticholique et du séladelpar, déjà présents dans ce registre.",
+     "zones": [
+      "liver"
+     ],
+     "source": "cbp_reseau2017",
+     "resume": "Aucun bénéfice démontré en 2017"
     }
    ],
    "guerison": [],
@@ -15683,6 +15782,49 @@
      ],
      "source": "fibroneer_ipf",
      "resume": "Perte de souffle réduite d'un tiers"
+    },
+    {
+     "id": "readaptation_respiratoire",
+     "nom": "Réadaptation respiratoire (exercice encadré)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Programme encadré, le plus souvent en ambulatoire",
+     "duree": "3 à 48 semaines selon les essais",
+     "population": "675 participants (16 essais analysés) avec maladie pulmonaire interstitielle, dont fibrose idiopathique",
+     "effet": "Distance parcourue en 6 minutes augmentée de 40 mètres en moyenne ; essoufflement et qualité de vie améliorés à court terme, bénéfices maintenus à plus long terme.",
+     "mecanisme": "Entraînement des muscles et de la tolérance à l'effort, sans agir sur la fibrose elle-même.",
+     "prudence": "Niveau de preuve faible à modéré ; la durée idéale du programme n'est pas établie.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "rehab_ild2021",
+     "resume": "+40 mètres au test de marche"
+    },
+    {
+     "id": "pirfenidone_survie",
+     "nom": "Pirfénidone : effet sur la survie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "Durée des essais non reprise du résumé consulté",
+     "population": "1 923 patients (9 essais randomisés)",
+     "effet": "Décès, toutes causes confondues, réduits d'environ la moitié (rapport de risque 0,51) ; survie sans progression plus longue et moins de poussées aiguës.",
+     "mecanisme": "Freine la production de collagène et l'inflammation qui épaississent le poumon.",
+     "prudence": "Effets indésirables nettement plus fréquents (rapport de risque 3,89) : troubles digestifs, réactions au soleil.",
+     "rr": 0.51,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pirfenidone_meta2021",
+     "resume": "Décès divisés par deux"
     }
    ],
    "guerison": [],
@@ -16068,6 +16210,28 @@
       "spleen",
       "liver"
      ]
+    },
+    {
+     "id": "biphosphonates_thal",
+     "nom": "Bisphosphonates et zinc contre l'ostéoporose de la thalassémie",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "dependante"
+     ],
+     "dose": "Alendronate, clodronate ou néridronate ; zinc en complément",
+     "duree": "12 mois à 2 ans",
+     "population": "298 participants (6 essais)",
+     "effet": "Les bisphosphonates augmentent la densité osseuse du col du fémur, du rachis lombaire et de l'avant-bras après 2 ans. Le zinc augmente probablement la densité du rachis et de la hanche en 12 mois. Le dénosumab ne change probablement rien.",
+     "mecanisme": "Les bisphosphonates freinent la destruction osseuse ; le zinc intervient dans la formation de l'os.",
+     "prudence": "Petits effectifs, niveau de preuve modéré à très faible.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "pelvis"
+     ],
+     "source": "osteo_thal2023",
+     "resume": "Os renforcé ; le zinc aussi"
     }
    ],
    "guerison": [
@@ -16200,6 +16364,30 @@
      ],
      "source": "atlas_ole",
      "resume": "Saignements − 71 %, 6 injections par an"
+    },
+    {
+     "id": "prophylaxie_sans_facteur",
+     "nom": "Prévention sans facteur de coagulation (émicizumab, fitusiran, concizumab)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "a_inhibiteurs",
+      "b_severe"
+     ],
+     "dose": "Injections régulières, en prévention plutôt qu'au moment des saignements",
+     "duree": "Durée des essais non reprise du résumé consulté",
+     "population": "397 hommes de 12 à 75 ans (6 essais), dont 189 avec inhibiteurs",
+     "effet": "Émicizumab : 22,8 saignements de moins par an que le traitement à la demande. Fitusiran : 28,8 saignements de moins par an, dont 12,5 saignements articulaires de moins. Plus de patients sans aucun saignement et meilleure qualité de vie.",
+     "mecanisme": "Ces traitements rétablissent la coagulation sans apporter le facteur manquant : l'émicizumab remplace le rôle du facteur VIII, le fitusiran et le concizumab lèvent les freins naturels de la coagulation.",
+     "prudence": "Plus d'effets indésirables non graves. L'effet à long terme sur les articulations n'est pas encore établi.",
+     "zones": [
+      "knee_l",
+      "knee_r",
+      "hip_l",
+      "hip_r"
+     ],
+     "source": "hemo_non_facteur2026",
+     "resume": "Jusqu'à 29 saignements de moins par an"
     }
    ],
    "guerison": [
@@ -19509,6 +19697,51 @@
      ],
      "source": "amazes",
      "resume": "Crises − 41 %"
+    },
+    {
+     "id": "ics_formoterol_secours",
+     "nom": "Corticoïde inhalé associé au formotérol comme traitement de secours",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "leger",
+      "persistant"
+     ],
+     "dose": "À la demande, en remplacement du bronchodilatateur seul",
+     "duree": "Variable",
+     "population": "50 496 adultes et enfants (27 essais)",
+     "effet": "Crises graves réduites de 35 % par rapport au bronchodilatateur seul (RR 0,65, soit 10 crises de moins pour 100 patients) et meilleur contrôle de l'asthme. Mieux que l'association corticoïde + bronchodilatateur court (RR 0,78). Pas plus d'effets indésirables graves.",
+     "mecanisme": "Chaque bouffée de secours apporte aussi l'anti-inflammatoire, au moment même où l'inflammation monte.",
+     "rr": 0.65,
+     "bas": 0.6,
+     "haut": 0.72,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "relievers2025",
+     "resume": "Crises graves − 35 %"
+    },
+    {
+     "id": "biotherapies_remission",
+     "nom": "Biothérapies dans l'asthme sévère (objectif de rémission)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "Selon la biothérapie",
+     "duree": "Variable",
+     "population": "Patients avec asthme sévère sous biothérapie (revue systématique et méta-analyse)",
+     "effet": "La rémission clinique est atteinte par une minorité de patients. Les obstacles : maladie ancienne, asthme plus sévère, autres maladies associées.",
+     "mecanisme": "Anticorps dirigés contre les molécules de l'inflammation de l'asthme.",
+     "prudence": "Les définitions de la rémission varient beaucoup d'une étude à l'autre et changent les chiffres ; les auteurs demandent une définition commune.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "remission_biologiques_asthme",
+     "resume": "Rémission possible, pour une minorité"
     }
    ],
    "guerison": [],
@@ -20077,6 +20310,11 @@
      "id": "androgenetique",
      "nom": "Calvitie androgénétique",
      "niveau": "faible"
+    },
+    {
+     "id": "pelade",
+     "nom": "Pelade (alopecia areata)",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -20130,6 +20368,47 @@
      ],
      "source": "almudimeegh2024_dutasteride",
      "resume": "Repousse ; dutastéride plus puissant"
+    },
+    {
+     "id": "jak_pelade",
+     "nom": "Inhibiteurs de JAK par voie orale (pelade)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "pelade"
+     ],
+     "dose": "Voie orale ; doses non reprises du résumé consulté",
+     "duree": "Durée des essais non reprise du résumé consulté",
+     "population": "1 710 patients (7 essais)",
+     "effet": "Repousse : amélioration d'au moins 50 % du score SALT 5,3 fois plus fréquente et d'au moins 90 % 8,2 fois plus fréquente qu'avec un placebo ; score SALT abaissé de 34,5 points. La voie orale fait mieux que l'application locale, qui n'a pas montré de différence avec le placebo.",
+     "mecanisme": "Bloque la voie JAK-STAT par laquelle l'immunité attaque le follicule pileux.",
+     "prudence": "Pas plus d'effets indésirables graves que sous placebo dans ces essais ; les auteurs demandent des essais plus longs.",
+     "zones": [
+      "skin"
+     ],
+     "source": "jak_pelade2023",
+     "resume": "Repousse ≥ 90 % : 8 fois plus fréquente"
+    },
+    {
+     "id": "prp_alopecie",
+     "nom": "Plasma riche en plaquettes (injections dans le cuir chevelu)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "androgenetique",
+      "pelade"
+     ],
+     "dose": "Protocoles variables selon les essais",
+     "duree": "Variable",
+     "population": "Revue systématique et méta-analyse",
+     "effet": "Bénéfice limité : les preuves existent mais sont de faible qualité.",
+     "mecanisme": "Facteurs de croissance contenus dans les plaquettes du patient.",
+     "prudence": "Procédure coûteuse, non standardisée d'un centre à l'autre.",
+     "zones": [
+      "skin"
+     ],
+     "source": "prp_alopecie2023",
+     "resume": "Preuves limitées et de faible qualité"
     }
    ],
    "guerison": [],
@@ -20207,6 +20486,46 @@
      ],
      "source": "espie2019_dtcc",
      "resume": "Effet net sur la qualité de vie"
+    },
+    {
+     "id": "yoga_insomnie",
+     "nom": "Yoga, tai-chi, marche ou jogging",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Selon les programmes des essais",
+     "duree": "Variable",
+     "population": "1 348 participants (22 essais, 13 interventions comparées)",
+     "effet": "Yoga : environ 111 minutes de sommeil en plus par nuit, endormissement raccourci de 29 minutes et moins de réveils (carnets de sommeil). Marche ou jogging : index de sévérité de l'insomnie réduit de 9,6 points. Tai-chi : qualité du sommeil améliorée de 4,6 points.",
+     "mecanisme": "Régulation de l'éveil, de la respiration et du rythme veille-sommeil.",
+     "prudence": "Niveau de preuve faible à modéré ; comparaison à des soins habituels, pas à une TCC.",
+     "zones": [
+      "brain"
+     ],
+     "source": "exercice_insomnie2026",
+     "resume": "Yoga : +111 minutes de sommeil"
+    },
+    {
+     "id": "cannabis_insomnie",
+     "nom": "Cannabis médical",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "Variable",
+     "population": "Revue Cochrane des essais disponibles",
+     "effet": "Peu ou pas d'effet utile sur la qualité du sommeil, la durée totale de sommeil ni le fonctionnement de la journée. Amélioration possible de la qualité de vie, mais preuve très incertaine.",
+     "mecanisme": "Action des cannabinoïdes sur les récepteurs du système nerveux central.",
+     "prudence": "Légère augmentation des effets indésirables ; les auteurs réclament des essais plus longs et mieux construits.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cannabis_insomnie2026",
+     "resume": "Pas d'effet utile démontré"
     }
    ],
    "guerison": [
@@ -20574,6 +20893,32 @@
      ],
      "source": "doherty2018_goutte",
      "resume": "Objectif atteint 95 % contre 30 %"
+    },
+    {
+     "id": "pegloticase_tophus",
+     "nom": "Pégloticase (tophus goutteux)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Perfusion toutes les 2 semaines",
+     "duree": "Variable",
+     "population": "79 participants avec tophus (essai inclus dans la revue)",
+     "effet": "Disparition des tophus chez 21 patients sur 52 contre 2 sur 27 sous placebo (RR 5,45) : environ 1 patient sur 3 traités en bénéficie.",
+     "mecanisme": "Enzyme qui transforme l'acide urique en allantoïne, éliminée par le rein.",
+     "prudence": "Autant d'effets indésirables que sous placebo, mais plus d'arrêts de traitement à cause d'eux. La lésinurad ajoutée à l'allopurinol n'apporte probablement rien sur les tophus.",
+     "rr": 5.45,
+     "bas": 1.38,
+     "haut": 21.54,
+     "zones": [
+      "knee_l",
+      "knee_r",
+      "hip_l",
+      "hip_r"
+     ],
+     "source": "tophus_cochrane2021",
+     "resume": "Tophus résorbés chez 1 sur 3"
     }
    ],
    "guerison": [],
