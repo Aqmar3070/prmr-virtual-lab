@@ -705,3 +705,9 @@ test('Lot 44 : otite, goutte, rein drépanocytaire, cancer de l’estomac',()=>{
  assert.equal(m('rein_drepanocytaire').substances.find(s=>s.id==='hydroxyuree_albuminurie_ma').rr,0.42);
  assert.ok(ids(m('cancer_estomac'),'avance').includes('paclitaxel_intraperitoneal'));
 });
+
+test('Lot 45 : neuropathie diabétique, cœliaque, BPCO, HTAP',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('neuropathie_diabetique').guerison.some(g=>g.id==='scs_sensibilite')&&m('coeliaque').substances.some(s=>s.id==='budesonide_coeliaque'));
+ assert.ok(ids(m('bpco'),'moderee').includes('aerobie_bpco')&&m('htap').substances.some(s=>s.id==='ralinepag'));
+});

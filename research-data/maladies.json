@@ -3544,6 +3544,94 @@
   "capital2026": {
    "source": "Nie et coll. · Med 2026, CAPITAL, oxaliplatine + S-1 contre S-1 seul après chirurgie (stade II-III)",
    "url": "https://doi.org/10.1016/j.medj.2026.101258"
+  },
+  "shen2026_exercice_ndp": {
+   "source": "Shen et coll. · Pain Manag Nurs 2026, exercice contre la douleur de la neuropathie diabétique (18 essais, 1 121 patients)",
+   "url": "https://doi.org/10.1016/j.pmn.2026.04.012"
+  },
+  "gilbody2025_vitd": {
+   "source": "Gilbody et coll. · Endocrinol Diabetes Metab 2025, vitamine D et neuropathie diabétique douloureuse (méta-analyse)",
+   "url": "https://doi.org/10.1002/edm2.70118"
+  },
+  "alhajaji2026_vite": {
+   "source": "Alhajaji et coll. · Hormones 2026, vitamine E (tocotriénols) dans la neuropathie diabétique (5 essais, 660 patients)",
+   "url": "https://doi.org/10.1007/s42000-025-00753-0"
+  },
+  "li2026_crisugabaline": {
+   "source": "Li et coll. · Diabetes Obes Metab 2026, crisugabaline contre prégabaline (phase 2, 93 patients)",
+   "url": "https://doi.org/10.1111/dom.71401"
+  },
+  "franco2026_laser": {
+   "source": "Franco et coll. · Pain Res Manag 2026, laser à double longueur d'onde contre traitement simulé",
+   "url": "https://doi.org/10.1155/prm/8710857"
+  },
+  "hurley2026_scs": {
+   "source": "Hurley et coll. · Diabetes Care 2026, PDN-Sensory, stimulation médullaire à 10 kHz (91 patients)",
+   "url": "https://doi.org/10.2337/dc26-0758"
+  },
+  "nese2026_reflexologie": {
+   "source": "Neşe et coll. · Pain Manag Nurs 2026, réflexologie plantaire chez la femme diabétique (essai randomisé)",
+   "url": "https://doi.org/10.1016/j.pmn.2025.11.002"
+  },
+  "sherman2026_cannabis": {
+   "source": "Sherman et coll. · Cannabis Cannabinoid Res 2026, cannabis médical dans la neuropathie diabétique (4 essais)",
+   "url": "https://doi.org/10.1177/25785125261425444"
+  },
+  "newnham2021_budesonide": {
+   "source": "Newnham et coll. · Aliment Pharmacol Ther 2021, budésonide en plus du régime sans gluten au diagnostic (37 patients)",
+   "url": "https://doi.org/10.1111/apt.16446"
+  },
+  "shahzil2026_prebiotiques": {
+   "source": "Shahzil et coll. · J Gastrointestin Liver Dis 2026, prébiotiques et avoine dans la maladie cœliaque (12 études, 1 066 participants)",
+   "url": "https://doi.org/10.15403/jgld-6655"
+  },
+  "pace2026": {
+   "source": "Jenkins et coll. · Lancet Respir Med 2026, PACE, bisoprolol dans la BPCO (280 patients)",
+   "url": "https://doi.org/10.1016/S2213-2600(25)00390-X"
+  },
+  "zhou2026_theophylline": {
+   "source": "Zhou et coll. · Pulmonology 2026, théophylline à faible dose dans la BPCO légère à modérée (734 patients, Chine)",
+   "url": "https://doi.org/10.1080/25310429.2026.2652159"
+  },
+  "aliento_arnasa2026": {
+   "source": "Papi et coll. · Lancet 2026, ALIENTO et ARNASA, astégolimab dans la BPCO avec exacerbations fréquentes (2 676 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)00637-9"
+  },
+  "huanzhang2026_mtc": {
+   "source": "Huanzhang et coll. · J Tradit Chin Med 2026, médecine chinoise selon le profil dans la BPCO stable (270 patients)",
+   "url": "https://doi.org/10.19852/j.cnki.jtcm.20260206.001"
+  },
+  "chen2026_aerobie": {
+   "source": "Chen et coll. · Int J Chron Obstruct Pulmon Dis 2026, exercice aérobie dans la BPCO (26 essais, 2 043 participants)",
+   "url": "https://doi.org/10.2147/COPD.S629681"
+  },
+  "wei2026_baduanjin": {
+   "source": "Wei et coll. · Front Med 2026, Baduanjin, yoga, tai-chi et télé-réadaptation dans la BPCO (47 essais, 4 720 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1871103"
+  },
+  "chen2026_opioides": {
+   "source": "Chen et coll. · Medicine 2026, opioïdes contre l'essoufflement de la BPCO (10 essais)",
+   "url": "https://doi.org/10.1097/MD.0000000000051568"
+  },
+  "advance_outcomes2026": {
+   "source": "McLaughlin et coll. · Lancet 2026, ADVANCE OUTCOMES, ralinépag (687 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01011-1"
+  },
+  "grunig2024_mt": {
+   "source": "Grünig et coll. · J Am Coll Cardiol 2024, macitentan/tadalafil en un seul comprimé (187 patients)",
+   "url": "https://doi.org/10.1016/j.jacc.2023.10.045"
+  },
+  "torrey2024": {
+   "source": "Frantz et coll. · Lancet Respir Med 2024, TORREY, sérali­tinib inhalé (phase 2, 86 patients)",
+   "url": "https://doi.org/10.1016/S2213-2600(24)00072-9"
+  },
+  "kan2023_padn": {
+   "source": "Kan et coll. · EuroIntervention 2023, PADN-CFDA, dénervation de l'artère pulmonaire contre geste simulé (1 an)",
+   "url": "https://doi.org/10.4244/EIJ-D-23-00349"
+  },
+  "hua2026_exercice_htap": {
+   "source": "Hua et coll. · BMC Sports Sci Med Rehabil 2026, programmes d'exercice dans l'HTAP (16 essais, 644 participants)",
+   "url": "https://doi.org/10.1186/s13102-026-01864-w"
   }
  },
  "maladies": [
@@ -17343,6 +17431,46 @@
      "zones": [
       "small_intestine"
      ]
+    },
+    {
+     "id": "budesonide_coeliaque",
+     "nom": "Budésonide en plus du régime au diagnostic",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "diagnostiquee"
+     ],
+     "dose": "Comprimés effervescents",
+     "duree": "8 semaines (suivi 52)",
+     "population": "37 patients nouvellement diagnostiqués",
+     "effet": "Pas de cicatrisation plus rapide : rémission à 8 semaines 32 % contre 17 %, à 52 semaines 42 % contre 33 % (non significatif).",
+     "mecanisme": "Corticoïde local qui calme l'inflammation de l'intestin.",
+     "prudence": "Résultat négatif.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "newnham2021_budesonide",
+     "resume": "N'accélère pas la guérison"
+    },
+    {
+     "id": "inuline_avoine",
+     "nom": "Inuline enrichie (Synergy 1) et avoine pure",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "diagnostiquee"
+     ],
+     "dose": "Inuline ; avoine 50 à 70 g par jour",
+     "duree": "Jusqu'à 24 mois",
+     "population": "12 études, 1 066 participants",
+     "effet": "L'inuline augmente les bifidobactéries et les vitamines D et E et baisse l'hepcidine de 61 % ; l'avoine pure garde la rémission et améliore les apports en fer, fibres et thiamine.",
+     "mecanisme": "Nourrit la bonne flore et diversifie une alimentation sans gluten souvent pauvre.",
+     "prudence": "Avoine certifiée sans gluten seulement ; quelques patients réagissent à l'avoine.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "shahzil2026_prebiotiques",
+     "resume": "Régime sans gluten enrichi"
     }
    ],
    "guerison": [
@@ -17360,6 +17488,30 @@
      ],
      "risques": "Se sentir mieux ne prouve pas que l'intestin a guéri (82 % améliorés cliniquement) : un contrôle par biopsie peut être utile ; un régime mal suivi empêche la cicatrisation.",
      "source": "rubiotapia2010_coeliaque"
+    },
+    {
+     "id": "h_coeliaque_complet",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Régime sans gluten strict + avoine pure + inuline",
+     "objectif": "Cicatrisation complète de l'intestin plus rapide",
+     "raisonnement": "Le régime sans gluten guérit l'intestin mais lentement et laisse des carences ; l'avoine pure et l'inuline restaurent la flore, le fer et les vitamines sans réactiver la maladie.",
+     "a_tester": "Essai d'un an : régime seul contre régime + avoine + inuline, biopsie (Marsh 0) et carences.",
+     "risques": "Contamination de l'avoine par le gluten ; ballonnements avec l'inuline.",
+     "composants": [
+      {
+       "nom": "Régime sans gluten",
+       "role": "supprime la cause",
+       "ref": "sans_gluten"
+      },
+      {
+       "nom": "Avoine pure et inuline",
+       "role": "flore et nutriments",
+       "ref": "inuline_avoine"
+      }
+     ],
+     "source": "shahzil2026_prebiotiques",
+     "source2": "newnham2021_budesonide"
     }
    ],
    "pistes": []
@@ -18018,9 +18170,187 @@
      ],
      "source": "senza_pdn",
      "resume": "Douleur divisée par 2 chez 79 % contre 5 %"
+    },
+    {
+     "id": "scs_10khz",
+     "nom": "Stimulation médullaire à 10 kHz",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Électrode implantée",
+     "duree": "6 mois",
+     "population": "91 patients",
+     "effet": "Objectif atteint chez 27 sur 34 contre 2 sur 50 ; sensibilité améliorée.",
+     "mecanisme": "Courant à haute fréquence sur la moelle épinière.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "hurley2026_scs",
+     "resume": "8 patients sur 10 soulagés"
+    },
+    {
+     "id": "vitd_ndp",
+     "nom": "Vitamine D",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Court terme",
+     "population": "4 essais, 320 patients",
+     "effet": "Douleur réduite à court terme (DMS −0,85, environ 11 points sur 100).",
+     "mecanisme": "Protège les nerfs et module la douleur.",
+     "prudence": "Aucune donnée au-delà du court terme.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "gilbody2025_vitd",
+     "resume": "Douleur − 11 points"
+    },
+    {
+     "id": "tocotrienols_ndp",
+     "nom": "Vitamine E riche en tocotriénols",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "5 essais, 660 patients",
+     "effet": "Vitesse de conduction des nerfs améliorée (+1,5 à +1,8 m/s).",
+     "mecanisme": "Antioxydant qui protège la gaine des nerfs.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "alhajaji2026_vite",
+     "resume": "Nerfs qui conduisent mieux"
+    },
+    {
+     "id": "exercice_ndp",
+     "nom": "Exercice (renforcement, vibrations, multi-composantes)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Programmes réguliers",
+     "duree": "Selon les essais",
+     "population": "18 essais, 1 121 patients",
+     "effet": "Exercice multi-composantes et vibrations du corps entier réduisent la douleur ; le renforcement arrive en tête du classement.",
+     "mecanisme": "Meilleure circulation et nerfs mieux nourris.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "shen2026_exercice_ndp",
+     "resume": "Douleur réduite"
+    },
+    {
+     "id": "crisugabaline",
+     "nom": "Crisugabaline",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Comprimés",
+     "duree": "Phase 2",
+     "population": "93 patients mal soulagés",
+     "effet": "Douleur plus réduite qu'avec la prégabaline (−7,2 points de plus).",
+     "mecanisme": "Ligand de la sous-unité α2δ, plus sélectif.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "li2026_crisugabaline",
+     "resume": "Mieux que la prégabaline"
+    },
+    {
+     "id": "laser_double_onde",
+     "nom": "Laser à double longueur d'onde",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Séances",
+     "duree": "3 à 7 semaines",
+     "population": "Essai contre traitement simulé",
+     "effet": "Répondeurs 72,7 % contre 32,3 % ; douleur −33,4 contre −20,0 points, effet maintenu jusqu'à la semaine 7.",
+     "mecanisme": "Photobiomodulation des nerfs.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "franco2026_laser",
+     "resume": "7 patients sur 10 soulagés"
+    },
+    {
+     "id": "reflexologie_ndp",
+     "nom": "Réflexologie plantaire",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Massages des pieds",
+     "duree": "Selon l'essai",
+     "population": "Femmes avec diabète de type 2",
+     "effet": "Scores de douleur neuropathique nettement plus bas ; aucun effet indésirable.",
+     "mecanisme": "Stimulation et circulation des pieds.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "nese2026_reflexologie",
+     "resume": "Douleur réduite"
+    },
+    {
+     "id": "cannabis_ndp",
+     "nom": "Cannabis médical (THC)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "THC vaporisé ou sublingual, environ 16-18 mg",
+     "duree": "Selon les essais",
+     "population": "4 petits essais",
+     "effet": "3 essais sur 4 montrent une douleur réduite.",
+     "mecanisme": "Récepteurs cannabinoïdes de la douleur.",
+     "prudence": "Effets psychiques ; statut légal variable.",
+     "zones": [
+      "brain"
+     ],
+     "source": "sherman2026_cannabis",
+     "resume": "Soulage dans 3 essais sur 4"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "scs_sensibilite",
+     "type": "obtenue",
+     "titre": "Douleur soulagée et sensibilité retrouvée par stimulation à 10 kHz",
+     "objectif": "Soulagement durable et récupération des nerfs",
+     "resultat": "27 des 34 patients ayant eu l'essai temporaire de stimulation atteignent l'objectif contre 2 sur 50 sous traitement médical seul ; la sensibilité des pieds s'améliore aussi à 6 mois.",
+     "composants": [
+      {
+       "nom": "Stimulation médullaire haute fréquence",
+       "role": "bloque les messages douloureux et améliore la sensibilité",
+       "ref": "scs_10khz"
+      }
+     ],
+     "risques": "Implantation chirurgicale : infection, déplacement du boîtier.",
+     "source": "hurley2026_scs"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18589,6 +18919,11 @@
      "id": "severe",
      "nom": "Modérée à très sévère, avec poussées",
      "niveau": "eleve"
+    },
+    {
+     "id": "moderee",
+     "nom": "Légère à modérée",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -18690,9 +19025,191 @@
      ],
      "source": "dupilumab_bpco_winratio",
      "resume": "Meilleurs résultats cliniques (gain 1,31)"
+    },
+    {
+     "id": "aerobie_bpco",
+     "nom": "Exercice aérobie",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "moderee",
+      "severe"
+     ],
+     "dose": "Marche, vélo, programmes supervisés",
+     "duree": "Selon les essais",
+     "population": "26 essais, 2 043 patients",
+     "effet": "Marche de 6 minutes +38,8 m, qualité de vie (SGRQ −9,0), VEMS +6 % de la théorique.",
+     "mecanisme": "Muscles plus efficaces, moins essoufflés.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "chen2026_aerobie",
+     "resume": "Souffle et qualité de vie améliorés"
+    },
+    {
+     "id": "baduanjin_yoga",
+     "nom": "Baduanjin, yoga, tai-chi",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "moderee",
+      "severe"
+     ],
+     "dose": "Pratique régulière",
+     "duree": "Selon les essais",
+     "population": "47 essais, 4 720 patients",
+     "effet": "Baduanjin et yoga augmentent la distance de marche, le VEMS et la CVF ; tai-chi et Baduanjin améliorent la qualité de vie.",
+     "mecanisme": "Respiration contrôlée et effort doux.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "wei2026_baduanjin",
+     "resume": "Gymnastiques traditionnelles efficaces"
+    },
+    {
+     "id": "astegolimab",
+     "nom": "Astégolimab (anti-ST2)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Injection toutes les 2 ou 4 semaines",
+     "duree": "52 semaines",
+     "population": "2 676 patients avec exacerbations fréquentes",
+     "effet": "Exacerbations réduites de 7 à 18 % selon l'essai et le rythme (RR 0,82 à 0,93), résultat net seulement pour certains bras.",
+     "mecanisme": "Bloque le récepteur de l'IL-33, une alarme inflammatoire des bronches.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "aliento_arnasa2026",
+     "resume": "Effet modeste et inconstant"
+    },
+    {
+     "id": "theophylline_faible_dose",
+     "nom": "Théophylline à faible dose",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "moderee"
+     ],
+     "dose": "Faible dose quotidienne",
+     "duree": "12 mois",
+     "population": "734 patients en Chine",
+     "effet": "VEMS +30 mL à 12 mois ; pas de baisse des exacerbations.",
+     "mecanisme": "Bronchodilatateur peu coûteux, anti-inflammatoire à faible dose.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "zhou2026_theophylline",
+     "resume": "Petit gain de souffle"
+    },
+    {
+     "id": "bisoprolol_bpco",
+     "nom": "Bisoprolol (bêtabloquant)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Comprimés",
+     "duree": "2 ans",
+     "population": "280 patients",
+     "effet": "Aucun bénéfice cardiorespiratoire (rapport de victoires 0,95), pas de différence de décès ni d'exacerbations, et sans danger pour les bronches.",
+     "mecanisme": "Protéger le cœur.",
+     "prudence": "Résultat neutre.",
+     "zones": [
+      "heart",
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pace2026",
+     "resume": "Ni bénéfice ni danger"
+    },
+    {
+     "id": "mtc_bpco",
+     "nom": "Médecine chinoise selon le profil",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "moderee",
+      "severe"
+     ],
+     "dose": "Prescriptions individualisées",
+     "duree": "52 semaines",
+     "population": "270 patients",
+     "effet": "Moins d'exacerbations, symptômes et marche améliorés ; pas d'effet sur la fonction respiratoire.",
+     "mecanisme": "Plantes adaptées au profil.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "huanzhang2026_mtc",
+     "resume": "Moins d'exacerbations"
+    },
+    {
+     "id": "opioides_dyspnee",
+     "nom": "Opioïdes à faible dose contre l'essoufflement",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Faibles doses",
+     "duree": "Selon les essais",
+     "population": "10 essais",
+     "effet": "Essoufflement nettement réduit (au-delà du seuil d'importance clinique) ; pas d'effet sur le VEMS.",
+     "mecanisme": "Diminuent la sensation de manque d'air.",
+     "prudence": "Somnolence, constipation ; surveillance médicale.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "brain"
+     ],
+     "source": "chen2026_opioides",
+     "resume": "Soulage le manque d'air"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_bpco_stabilite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Arrêt du tabac + trithérapie + réadaptation (Baduanjin ou aérobie) + NAC",
+     "objectif": "BPCO stabilisée sans exacerbation",
+     "raisonnement": "L'arrêt du tabac stoppe la cause, la trithérapie réduit les exacerbations, l'exercice améliore le souffle et les muscles, la NAC réduit encore les exacerbations. Quatre leviers indépendants.",
+     "a_tester": "Cohorte : part des patients sans exacerbation et avec VEMS stable à 2 ans.",
+     "risques": "Pneumonies sous corticoïde inhalé ; adapter l'effort aux patients sévères.",
+     "composants": [
+      {
+       "nom": "Arrêt du tabac",
+       "role": "supprime la cause",
+       "ref": "arret_tabac_bpco"
+      },
+      {
+       "nom": "Trithérapie inhalée",
+       "role": "bronches ouvertes",
+       "ref": "triple_inhalee"
+      },
+      {
+       "nom": "Exercice aérobie ou Baduanjin",
+       "role": "souffle et muscles",
+       "ref": "aerobie_bpco"
+      },
+      {
+       "nom": "N-acétylcystéine",
+       "role": "mucus et exacerbations",
+       "ref": "nac_bpco"
+      }
+     ],
+     "source": "chen2026_aerobie",
+     "source2": "wei2026_baduanjin"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18823,9 +19340,144 @@
      ],
      "source": "ambition",
      "resume": "Échec clinique − 50 %"
+    },
+    {
+     "id": "ralinepag",
+     "nom": "Ralinépag (en plus de la bithérapie)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Comprimé, dose ajustée",
+     "duree": "Suivi médian environ 85 semaines",
+     "population": "687 patients, 80 % déjà sous bithérapie",
+     "effet": "Aggravation clinique 18 % contre 36 % sous placebo (HR 0,45).",
+     "mecanisme": "Agoniste du récepteur de la prostacycline : dilate les artères pulmonaires.",
+     "rr": 0.45,
+     "bas": 0.33,
+     "haut": 0.62,
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "heart"
+     ],
+     "source": "advance_outcomes2026",
+     "resume": "Aggravations divisées par 2"
+    },
+    {
+     "id": "macitentan_tadalafil_comprime",
+     "nom": "Macitentan + tadalafil en un seul comprimé",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Un comprimé par jour",
+     "duree": "16 semaines",
+     "population": "187 patients",
+     "effet": "Résistance des vaisseaux pulmonaires −29 % par rapport au macitentan seul et −28 % par rapport au tadalafil seul.",
+     "mecanisme": "Deux voies bloquées à la fois (endothéline et PDE5).",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "grunig2024_mt",
+     "resume": "Deux médicaments, un comprimé"
+    },
+    {
+     "id": "seralutinib",
+     "nom": "Séralutinib inhalé",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Inhalation deux fois par jour",
+     "duree": "24 semaines",
+     "population": "86 patients sous traitement de fond",
+     "effet": "Résistance vasculaire pulmonaire −96 dyn·s/cm⁵ par rapport au placebo.",
+     "mecanisme": "Bloque PDGFR, CSF1R et c-KIT : vise le remodelage des artères, pas seulement leur dilatation.",
+     "prudence": "Phase 2 ; toux fréquente.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "torrey2024",
+     "resume": "Vise le remodelage des vaisseaux"
+    },
+    {
+     "id": "denervation_pulmonaire",
+     "nom": "Dénervation de l'artère pulmonaire",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Geste par cathéter",
+     "duree": "1 an",
+     "population": "Patients sous inhibiteur de PDE5",
+     "effet": "Aggravation clinique 4,8 % contre 23,1 % après geste simulé (HR 0,17).",
+     "mecanisme": "Coupe les nerfs qui resserrent les artères pulmonaires.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "heart"
+     ],
+     "source": "kan2023_padn",
+     "resume": "Aggravations divisées par 5"
+    },
+    {
+     "id": "exercice_htap",
+     "nom": "Réadaptation par l'exercice",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Supervisée",
+     "duree": "Selon les essais",
+     "population": "16 essais, 644 participants",
+     "effet": "Signaux favorables sur la marche de 6 minutes et la qualité de vie, mais preuves imprécises.",
+     "mecanisme": "Entraîner les muscles réduit le travail du cœur droit.",
+     "zones": [
+      "heart"
+     ],
+     "source": "hua2026_exercice_htap",
+     "resume": "Probablement utile, à préciser"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_htap_remodelage",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Bithérapie en un comprimé + sotatercept + ralinépag",
+     "objectif": "Faible risque durable, peut-être régression du remodelage",
+     "raisonnement": "La bithérapie et le ralinépag dilatent par trois voies ; le sotatercept agit sur le remodelage des vaisseaux. Associer dilatation maximale et anti-remodelage pourrait ramener les patients en faible risque stable.",
+     "a_tester": "Essai : résistance vasculaire et classe de risque à 1 an sous quadrithérapie contre trithérapie.",
+     "risques": "Saignements et télangiectasies sous sotatercept ; hypotension.",
+     "composants": [
+      {
+       "nom": "Macitentan/tadalafil",
+       "role": "dilatation",
+       "ref": "macitentan_tadalafil_comprime"
+      },
+      {
+       "nom": "Ralinépag",
+       "role": "voie de la prostacycline",
+       "ref": "ralinepag"
+      },
+      {
+       "nom": "Sotatercept",
+       "role": "anti-remodelage",
+       "ref": "sotatercept"
+      }
+     ],
+     "source": "advance_outcomes2026",
+     "source2": "grunig2024_mt"
+    }
+   ],
    "pistes": []
   },
   {
