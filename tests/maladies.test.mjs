@@ -798,3 +798,8 @@ test('Lot 59 : guérisons rapportées (Crohn, rectocolite, pelade, HTAP) et pist
  assert.ok(m('rch').substances.some(s=>s.id==='ceto_rch_cas'));
  for(const [d,p] of [['htap','p_dapansutrile_htap'],['drepanocytose','p_dapansutrile_drepano']]) assert.ok(pourPistes(m(d),[],'').pistes.some(x=>x.id===p),p);
 });
+
+test('Lot 60 : guérisons rapportées (mélanome, col, prostate, MALT, ORL, poumon, DT1, épilepsie, SOPK)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,g] of [['melanome','melanome_gui_5ans'],['cancer_col','col_tislelizumab_5ans'],['cancer_prostate','prostate_curie_gueri'],['lymphome','malt_hp_neg_gueri'],['cancer_orl','orl_pembro_rc'],['cancer_poumon','poumon_bev_iode_rc'],['dt1','dt1_sitagliptine_6ans'],['epilepsie','epilepsie_cbd_sans_crise'],['sopk','sopk_sleeve_resolu']]) assert.ok(m(d).guerison.some(x=>x.id===g),g);
+});
