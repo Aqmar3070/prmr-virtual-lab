@@ -828,3 +828,7 @@ test('Lot 63 : guérisons rapportées (ovaire, estomac) et études ajoutées (mi
  assert.ok(m('cancer_estomac').guerison.some(g=>g.id==='estomac_nivo_6ans'));
  assert.ok(m('migraine').substances.some(s=>s.id==='fermeture_fop'));
 });
+
+test('Lot 64 : chaque maladie a au moins une proposition propre (combinaison ou piste)',()=>{
+ for(const m of registre.maladies) assert.ok((m.pistes||[]).length||(m.guerison||[]).some(g=>g.type==='hypothese'),m.id);
+});
