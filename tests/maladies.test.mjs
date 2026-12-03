@@ -839,9 +839,9 @@ test('Lot 66 : études humaines repérées par les matrices de repositionnement 
 });
 
 test('Lot 67 : 60 études de laboratoire (repositionnement) classées « préclinique » avec précaution',()=>{
- const pre=registre.maladies.flatMap(m=>m.substances.filter(s=>/^pm\d+$/.test(s.source)));
+ const pre=registre.maladies.flatMap(m=>m.substances.filter(s=>/^pm\d+$/.test(s.source)&&s.force==='preclinique'));
  assert.ok(pre.length>=60);
- for(const s of pre){assert.equal(s.force,'preclinique');assert.ok(s.prudence.length>40);}
+ for(const s of pre){assert.ok(s.prudence.length>40);}
 });
 
 test('Lot 68 : pistes baricitinib (cœliaque réfractaire), dapansutrile (myélodysplasie) ; fénofibrate défavorable dans la tuberculose',async()=>{
@@ -850,4 +850,9 @@ test('Lot 68 : pistes baricitinib (cœliaque réfractaire), dapansutrile (myélo
  assert.ok(pourPistes(m('coeliaque'),[],'').pistes.some(p=>p.id==='p_baricitinib_coeliaque_refractaire'));
  assert.ok(pourPistes(m('leucemies'),[],'').pistes.some(p=>p.id==='p_dapansutrile_smd'));
  assert.ok(m('tuberculose_mr').substances.some(s=>s.id==='fenofibrate_tb'));
+});
+
+test('Lot 69 : fénofibrate (rectocolite), glycine-tryptophane (goutte), clémastine (rhume), baricitinib (CBP) + 12 études de laboratoire',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['rch','fenofibrate_rch'],['goutte','glycine_tryptophane'],['rhume','clemastine_rhume'],['cbp','baricitinib_cbp_cas'],['sep','senolytique_myeline']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
 });

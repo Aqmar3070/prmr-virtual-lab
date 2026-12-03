@@ -5364,6 +5364,78 @@
   "basiorka2016_nlrp3_smd": {
    "source": "Basiorka et coll. · Blood 2016, l'inflammasome NLRP3 est un moteur des syndromes myélodysplasiques",
    "url": "https://doi.org/10.1182/blood-2016-07-730556"
+  },
+  "pm37290049": {
+   "source": "Étude (2023) · « Cotreatment With Clofazimine and Rapamycin Eliminates Drug-Resistant Tuberculosis by Inducing Polyfunctional Central Memory T-Cell Responses »",
+   "url": "https://doi.org/10.1093/infdis/jiad214"
+  },
+  "pm38518604": {
+   "source": "Étude (2024) · « Senolytic drugs dasatinib and quercetin combined with Carboplatin or Olaparib reduced the peritoneal and adipose tissue metastasis of ovarian cancer »",
+   "url": "https://doi.org/10.1016/j.biopha.2024.116474"
+  },
+  "pm25524816": {
+   "source": "Étude (2015) · « Phosphodiesterase type 5 inhibitor Tadalafil increases Rituximab treatment efficacy in a mouse brain lymphoma model »",
+   "url": "https://doi.org/10.1007/s11060-014-1690-0"
+  },
+  "pm41232356": {
+   "source": "Étude (2025) · « Apremilast attenuates hepatic steatosis and metabolic dysfunction in a murine model of MASLD: Implications for patients with Psoriatic disease »",
+   "url": "https://doi.org/10.1016/j.biopha.2025.118757"
+  },
+  "pm33927721": {
+   "source": "Étude (2021) · « Baricitinib Ameliorates Experimental Autoimmune Encephalomyelitis by Modulating the Janus Kinase/Signal Transducer and Activator of Transcription Signaling Pathway »",
+   "url": "https://doi.org/10.3389/fimmu.2021.650708"
+  },
+  "pm41843680": {
+   "source": "Étude (2026) · « Senolytic treatment induces oligodendrocyte dysfunction and demyelination in the corpus callosum »",
+   "url": "https://doi.org/10.1073/pnas.2524897123"
+  },
+  "pm42871051": {
+   "source": "Étude (2026) · « Clemastine alleviates Parkinson's disease pathology by activating the AMPK/mTOR pathway and enhancing autophagic flux »",
+   "url": "https://doi.org/10.3389/fnagi.2026.1915475"
+  },
+  "pm36734707": {
+   "source": "Étude (2023) · « Dimethyl fumarate attenuates MSU-induced gouty arthritis by inhibiting NLRP3 inflammasome activation and oxidative stress »",
+   "url": "https://doi.org/10.26355/eurrev_202301_31064"
+  },
+  "pm40428815": {
+   "source": "Étude (2025) · « Baricitinib Mitigates Methotrexate-Induced Liver Fibrosis Model via YAP Pathway »",
+   "url": "https://doi.org/10.3390/medicina61050857"
+  },
+  "pm40890443": {
+   "source": "Étude (2026) · « PDE4 inhibitor apremilast ameliorates TNBS-induced irritable bowel syndrome in mice by activating the Nrf-2 signaling pathway in enteric glial cells »",
+   "url": "https://doi.org/10.1038/s41401-025-01649-w"
+  },
+  "pm17631136": {
+   "source": "Étude (2007) · « Fenofibrate represses interleukin-17 and interferon-gamma expression and improves colitis in interleukin-10-deficient mice »",
+   "url": "https://doi.org/10.1053/j.gastro.2007.03.113"
+  },
+  "pm36662053": {
+   "source": "Étude (2022) · « Reduction in Lens Epithelial Cell Senescence Burden through Dasatinib Plus Quercetin or Rapamycin Alleviates D-Galactose-Induced Cataract Progression »",
+   "url": "https://doi.org/10.3390/jfb14010006"
+  },
+  "pm39575188": {
+   "source": "Étude (2024) · « Fenofibrate as an Adjunct Therapy for Ulcerative Colitis: Targeting Inflammation via SIRT1, NLRP3, and AMPK Pathways: A Randomized Controlled Pilot Study »",
+   "url": "https://doi.org/10.2147/DDDT.S490772"
+  },
+  "pm41330887": {
+   "source": "Étude (2025) · « Therapeutic Modulation of IL-6/STAT-3 and Nitric Oxide by Fenofibrate in Patients With Ulcerative Colitis: A Randomized Controlled Pilot Study »",
+   "url": "https://doi.org/10.1002/phar.70088"
+  },
+  "pm30845731": {
+   "source": "Étude (2019) · « Serum Uric Acid-Lowering Effects of Combined Glycine and Tryptophan Treatments in Subjects with Mild Hyperuricemia: A Randomized, Double-Blind, Placebo-Controlled, Crossover Study »",
+   "url": "https://doi.org/10.3390/nu11030564"
+  },
+  "pm8729205": {
+   "source": "Étude (1996) · « Randomized controlled trial of clemastine fumarate for treatment of experimental rhinovirus colds »",
+   "url": "https://doi.org/10.1093/clinids/22.4.656"
+  },
+  "pm9356796": {
+   "source": "Étude (1997) · « Effectiveness of clemastine fumarate for treatment of rhinorrhea and sneezing associated with the common cold »",
+   "url": "https://doi.org/10.1086/515546"
+  },
+  "pm41473694": {
+   "source": "Étude (2025) · « Primary Biliary Cholangitis With Incomplete Response to Conventional Therapies But Had Complete Response to Baricitinib: A Case Report »",
+   "url": "https://doi.org/10.1155/crhe/9033401"
   }
  },
  "maladies": [
@@ -11660,6 +11732,27 @@
      ],
      "source": "pm28798236",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "clemastine_parkinson",
+     "nom": "Clémastine",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Animal",
+     "effet": "Atténue la pathologie du Parkinson.",
+     "mecanisme": "Active l'autophagie (AMPK/mTOR).",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "brain"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm42871051"
     }
    ],
    "lacune": "La lévodopa du commerce reste la référence des symptômes ; la source qui la classe n'a pas encore été intégrée au registre.",
@@ -15552,6 +15645,27 @@
      ],
      "source": "xiong2021_exercice_foie",
      "resume": "Efficace en peu de temps"
+    },
+    {
+     "id": "apremilast_foie",
+     "nom": "Aprémilast",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "steatose",
+      "mash"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Moins de graisse dans le foie et meilleur métabolisme.",
+     "mecanisme": "Inhibiteur de PDE4.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "liver"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm41232356"
     }
    ],
    "guerison": [
@@ -15952,6 +16066,28 @@
      ],
      "source": "pm30928408",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "baricitinib_fibrose_foie",
+     "nom": "Baricitinib",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "compensee",
+      "decompensee"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Animal",
+     "effet": "Atténue la fibrose du foie.",
+     "mecanisme": "Voie YAP.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "liver",
+      "spleen"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm40428815"
     }
    ],
    "guerison": [
@@ -20746,6 +20882,29 @@
      ],
      "source": "pm39084502",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "senolytique_carboplatine",
+     "nom": "Dasatinib + quercétine avec carboplatine ou olaparib",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "avance",
+      "prevention_brca",
+      "resistant"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Moins de métastases du péritoine et du tissu adipeux.",
+     "mecanisme": "Élimine les cellules sénescentes qui protègent la tumeur.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm38518604"
     }
    ],
    "guerison": [
@@ -22160,6 +22319,30 @@
      ],
      "source": "berkson2007_ldn_lymphome",
      "resume": "Régression rapportée"
+    },
+    {
+     "id": "tadalafil_rituximab",
+     "nom": "Tadalafil + rituximab (lymphome du cerveau)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "malt",
+      "non_traite",
+      "hodgkin",
+      "rechute",
+      "lymphome_t"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Le tadalafil augmente l'efficacité du rituximab.",
+     "mecanisme": "Ouvre la barrière du cerveau aux anticorps.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "spleen"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm25524816"
     }
    ],
    "guerison": [
@@ -23109,6 +23292,30 @@
      ],
      "source": "pm40390697",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "fenofibrate_colite",
+     "nom": "Fénofibrate",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "legere",
+      "moderee_severe",
+      "opere",
+      "fistule"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris IL-10 déficientes",
+     "effet": "Réduit l'IL-17 et l'interféron-γ et améliore la colite.",
+     "mecanisme": "Activation de PPAR-α.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm17631136"
     }
    ],
    "guerison": [
@@ -23531,6 +23738,26 @@
      ],
      "source": "pm37414241",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "fenofibrate_rch",
+     "type": "medicament",
+     "nom": "Fénofibrate ajouté au traitement (rectocolite légère à modérée)",
+     "force": "faible",
+     "stades": [
+      "active"
+     ],
+     "dose": "Comprimé",
+     "duree": "Selon les essais",
+     "population": "2 essais pilotes randomisés",
+     "effet": "Activité de la maladie, CRP, IL-6 et calprotectine plus réduites qu'avec le traitement seul ; plus de réponses et de rémissions ; meilleure qualité de vie.",
+     "mecanisme": "Active PPAR-α, freine NLRP3 et STAT3.",
+     "zones": [
+      "colon"
+     ],
+     "resume": "Prometteur en appoint",
+     "source2": "pm39575188",
+     "source": "pm41330887"
     }
    ],
    "guerison": [
@@ -23831,6 +24058,48 @@
      ],
      "source": "guo2026_msc_sep",
      "resume": "Pas d'effet"
+    },
+    {
+     "id": "baricitinib_eae",
+     "nom": "Baricitinib",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "poussees",
+      "progressive"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Atténue la sclérose en plaques expérimentale.",
+     "mecanisme": "Bloque JAK/STAT.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "brain"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm33927721"
+    },
+    {
+     "id": "senolytique_myeline",
+     "nom": "Sénolytiques (dasatinib + quercétine) : attention",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "poussees",
+      "progressive"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Induisent une perte de myéline et un dysfonctionnement des oligodendrocytes.",
+     "mecanisme": "Les cellules visées seraient utiles à la myéline.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "brain"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm41843680"
     }
    ],
    "guerison": [
@@ -24806,6 +25075,26 @@
      ],
      "source": "pm35013876",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "apremilast_sii",
+     "nom": "Aprémilast",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Améliore un intestin irritable expérimental.",
+     "mecanisme": "Active Nrf2.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "colon"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm40890443"
     }
    ],
    "guerison": [
@@ -27033,6 +27322,26 @@
      ],
      "source": "kalambokis2021_empa_cbp",
      "resume": "Ascite disparue"
+    },
+    {
+     "id": "baricitinib_cbp_cas",
+     "type": "medicament",
+     "nom": "Baricitinib (CBP résistante à l'AUDC, à l'acide obéticholique et au fénofibrate)",
+     "force": "cas",
+     "stades": [
+      "residuelle"
+     ],
+     "dose": "Comprimé",
+     "duree": "Au long cours",
+     "population": "Cas rapporté",
+     "effet": "Réponse complète avec normalisation durable des phosphatases alcalines.",
+     "mecanisme": "Bloque JAK1/JAK2 et l'attaque immunitaire des canaux biliaires.",
+     "prudence": "Un seul cas ; infections et thromboses possibles avec les anti-JAK ; avis d'un hépatologue indispensable.",
+     "zones": [
+      "liver"
+     ],
+     "resume": "Bilan normalisé",
+     "source": "pm41473694"
     }
    ],
    "guerison": [
@@ -31608,6 +31917,27 @@
      ],
      "source": "liu2020_fenofibrate_tb",
      "resume": "À éviter"
+    },
+    {
+     "id": "clofazimine_rapamycine",
+     "nom": "Clofazimine + rapamycine",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Élimine la tuberculose résistante en induisant des lymphocytes T mémoire efficaces.",
+     "mecanisme": "La rapamycine renforce la mémoire immunitaire.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm37290049"
     }
    ],
    "guerison": [
@@ -34155,6 +34485,28 @@
      ],
      "source": "pm30958922",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "senolytique_cristallin",
+     "nom": "Dasatinib + quercétine ou rapamycine",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "installee",
+      "prevention"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Moins de cellules sénescentes du cristallin et cataracte atténuée.",
+     "mecanisme": "Élimine les cellules sénescentes.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm36662053"
     }
    ],
    "guerison": [
@@ -34399,6 +34751,26 @@
      ],
      "source": "nakashima2026_euglene",
      "resume": "Immunité stimulée"
+    },
+    {
+     "id": "clemastine_rhume",
+     "type": "medicament",
+     "nom": "Clémastine (antihistaminique de première génération)",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Comprimé",
+     "duree": "4 jours",
+     "population": "2 essais randomisés",
+     "effet": "Moins d'écoulement nasal (−27 %) et d'éternuements (−50 %) ; somnolence chez 14 %, bouche et nez secs.",
+     "mecanisme": "Bloque l'histamine et effet anticholinergique.",
+     "zones": [
+      "pharynx"
+     ],
+     "resume": "Nez qui coule moins",
+     "source2": "pm8729205",
+     "source": "pm9356796"
     }
    ],
    "guerison": [
@@ -39134,6 +39506,48 @@
      ],
      "source": "pm33158257",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "dmf_goutte",
+     "nom": "Fumarate de diméthyle",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "recidivante",
+      "crise"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Souris",
+     "effet": "Atténue l'arthrite goutteuse.",
+     "mecanisme": "Bloque l'inflammasome NLRP3 et le stress oxydatif.",
+     "prudence": "Étude chez l'animal ou sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "resume": "Laboratoire",
+     "source": "pm36734707"
+    },
+    {
+     "id": "glycine_tryptophane",
+     "type": "naturel",
+     "nom": "Glycine + tryptophane (hyperuricémie légère)",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Mélange d'acides aminés",
+     "duree": "Selon l'essai",
+     "population": "Essai croisé en double aveugle",
+     "effet": "Acide urique de 7,1 à 6,7 mg/dL, mieux que le placebo ; triglycérides en baisse.",
+     "mecanisme": "Urine moins acide, l'acide urique se dissout mieux.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "resume": "Petite baisse",
+     "source": "pm30845731"
     }
    ],
    "guerison": [
