@@ -3472,6 +3472,78 @@
   "abedin2026_lacto": {
    "source": "Abedin et coll. · J Cosmet Dermatol 2026, lactobacilles dans l'acné (5 essais, 332 participants)",
    "url": "https://doi.org/10.1111/jocd.70792"
+  },
+  "na2026_autoinflation": {
+   "source": "Na et coll. · JAMA Otolaryngol Head Neck Surg 2026, auto-insufflation après chute des aérateurs (otite séreuse, 54 enfants)",
+   "url": "https://doi.org/10.1001/jamaoto.2026.0044"
+  },
+  "watch2026": {
+   "source": "Reath et coll. · Med J Aust 2026, WATCH, attente surveillée ou antibiotiques immédiats chez les enfants aborigènes",
+   "url": "https://doi.org/10.5694/mja2.70260"
+  },
+  "varanasi2025_homeo": {
+   "source": "Varanasi et coll. · Complement Med Res 2025, homéopathie contre allopathie dans l'otite aiguë de l'enfant (222 enfants)",
+   "url": "https://doi.org/10.1159/000542800"
+  },
+  "shi2025_k12": {
+   "source": "Shi et coll. · Front Cell Infect Microbiol 2025, pastilles probiotiques S. salivarius K12 dans l'otite séreuse (essai contre placebo)",
+   "url": "https://doi.org/10.3389/fcimb.2025.1736602"
+  },
+  "ye2026_probio_otite": {
+   "source": "Ye et coll. · Front Nutr 2026, souches probiotiques pour prévenir l'otite aiguë de l'enfant (18 essais, 4 462 enfants)",
+   "url": "https://doi.org/10.3389/fnut.2026.1847652"
+  },
+  "guo2026_charbon": {
+   "source": "Guo et coll. · Am J Med 2026, charbon activé avec le fébuxostat dans la goutte (348 patients)",
+   "url": "https://doi.org/10.1016/j.amjmed.2025.12.026"
+  },
+  "gotest2026": {
+   "source": "Moses et coll. · Lancet Rheumatol 2026, GO TEST Overture, traiter jusqu'à la cible contre traiter selon les symptômes (308 patients)",
+   "url": "https://doi.org/10.1016/S2665-9913(26)00034-2"
+  },
+  "abdelsadek2026_metformine": {
+   "source": "Abdel-Sadek et coll. · Inflammopharmacology 2026, metformine ajoutée au fébuxostat dans la goutte (essai en double aveugle)",
+   "url": "https://doi.org/10.1007/s10787-026-02255-w"
+  },
+  "zhao2026_regime_goutte": {
+   "source": "Zhao et coll. · Nutrients 2026, régime pauvre en purines et en calories dans la goutte (essai randomisé)",
+   "url": "https://doi.org/10.3390/nu18132047"
+  },
+  "zhu2025_electroacup": {
+   "source": "Zhu et coll. · Zhongguo Gu Shang 2025, électro-acupuncture dans l'arthrite goutteuse (évaluation GRADE)",
+   "url": "https://doi.org/10.12200/j.issn.1003-0034.20250654"
+  },
+  "roy2023_cochrane_rein_drep": {
+   "source": "Roy et coll. · Cochrane 2023, traitements de la maladie rénale chronique dans la drépanocytose (3 essais, 385 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD012380.pub3"
+  },
+  "khargekar2024_hu": {
+   "source": "Khargekar et coll. · Syst Rev 2024, hydroxyurée et prévention des atteintes d'organes dans la drépanocytose (méta-analyse)",
+   "url": "https://doi.org/10.1186/s13643-024-02461-z"
+  },
+  "sasongko2021_iec": {
+   "source": "Sasongko et coll. · Cochrane 2021, inhibiteurs de l'enzyme de conversion contre la protéinurie dans la drépanocytose",
+   "url": "https://doi.org/10.1002/14651858.CD009191.pub4"
+  },
+  "yan2026_paclitaxel_ip": {
+   "source": "Yan et coll. · JAMA Oncol 2026, paclitaxel dans le ventre et en perfusion + S-1, métastases péritonéales (phase 3, 238 patients)",
+   "url": "https://doi.org/10.1001/jamaoncol.2026.1347"
+  },
+  "astrum006": {
+   "source": "Shen et coll. · Lancet 2026, ASTRUM-006, serplulimab autour de la chirurgie, cancer PD-L1 positif (588 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)00974-8"
+  },
+  "liu2026_endoscopie_estomac": {
+   "source": "Liu et coll. · BMC Med 2026, dépistage endoscopique du cancer de l'estomac, 12 ans (33 847 participants)",
+   "url": "https://doi.org/10.1186/s12916-026-05043-z"
+  },
+  "periscope2": {
+   "source": "Quik et coll. · Lancet Oncol 2026, PERISCOPE II, chirurgie + HIPEC dans les métastases péritonéales limitées (102 patients)",
+   "url": "https://doi.org/10.1016/S1470-2045(26)00144-0"
+  },
+  "capital2026": {
+   "source": "Nie et coll. · Med 2026, CAPITAL, oxaliplatine + S-1 contre S-1 seul après chirurgie (stade II-III)",
+   "url": "https://doi.org/10.1016/j.medj.2026.101258"
   }
  },
  "maladies": [
@@ -13435,9 +13507,101 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "hydroxyuree_albuminurie_ma",
+     "nom": "Hydroxyurée (méta-analyse des atteintes d'organes)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "hyperfiltration",
+      "albuminurie"
+     ],
+     "dose": "Plus de 20 mg/kg/j",
+     "duree": "Selon les études",
+     "population": "Méta-analyse",
+     "effet": "Risque d'albuminurie réduit de 58 % (RR 0,42) ; vitesses au Doppler cérébral et pression pulmonaire aussi abaissées.",
+     "mecanisme": "Plus d'hémoglobine fœtale, moins de falciformation dans les petits vaisseaux du rein.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "khargekar2024_hu",
+     "resume": "Albuminurie − 58 %",
+     "rr": 0.42,
+     "bas": 0.28,
+     "haut": 0.63
+    },
+    {
+     "id": "captopril_cochrane",
+     "nom": "Captopril (Cochrane)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "albuminurie"
+     ],
+     "dose": "Comprimés",
+     "duree": "6 mois",
+     "population": "1 essai, 22 participants",
+     "effet": "Un seul petit essai : preuve de très faible certitude, impossible de conclure.",
+     "mecanisme": "Baisse la pression dans les glomérules.",
+     "prudence": "Preuves insuffisantes ; le losartan a été mieux étudié.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "sasongko2021_iec",
+     "resume": "Preuves trop faibles"
+    },
+    {
+     "id": "cochrane_rein_drepano",
+     "nom": "Ensemble des traitements testés (Cochrane 2023)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "hyperfiltration",
+      "albuminurie"
+     ],
+     "dose": "Hydroxyurée, IEC, autres",
+     "duree": "Selon les essais",
+     "population": "3 essais, 385 participants",
+     "effet": "Certitude faible à très faible : on ne sait pas encore si l'hydroxyurée ou les IEC protègent durablement la fonction rénale.",
+     "mecanisme": "—",
+     "prudence": "Grand manque d'essais : domaine prioritaire pour la recherche.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "roy2023_cochrane_rein_drep",
+     "resume": "Presque aucun essai solide"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_rein_drep_double",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Hydroxyurée + losartan dès l'albuminurie",
+     "objectif": "Faire disparaître l'albuminurie et garder un DFG normal",
+     "raisonnement": "L'hydroxyurée agit en amont (moins de falciformation dans le rein, albuminurie −58 %) ; le losartan agit en aval (moins de pression et de fuite de protéines dans les glomérules). Deux mécanismes différents qui s'additionnent probablement.",
+     "a_tester": "Essai chez les jeunes adultes drépanocytaires avec albuminurie : hydroxyurée seule contre hydroxyurée + losartan, albuminurie et DFG à 2 ans.",
+     "risques": "Tension basse et potassium élevé sous losartan ; baisse des globules blancs sous hydroxyurée ; contraception nécessaire.",
+     "composants": [
+      {
+       "nom": "Hydroxyurée",
+       "role": "moins de falciformation",
+       "ref": "hydroxyuree_albuminurie_ma"
+      },
+      {
+       "nom": "Losartan",
+       "role": "moins de fuite de protéines",
+       "ref": "losartan_drepano"
+      }
+     ],
+     "source": "khargekar2024_hu",
+     "source2": "roy2023_cochrane_rein_drep"
+    }
+   ],
    "pistes": [
     {
      "id": "p_finerenone_drepano",
@@ -14375,9 +14539,146 @@
      ],
      "source": "checkmate649",
      "resume": "Décès − 29 % (PD-L1 ≥ 5)"
+    },
+    {
+     "id": "sox_adjuvant",
+     "nom": "Oxaliplatine + S-1 après chirurgie (SOX)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Chimiothérapie après l'opération",
+     "duree": "Suivi médian 74 mois",
+     "population": "Stade II-III",
+     "effet": "Vivants à 5 ans 70,9 % contre 62,9 % avec le S-1 seul (HR 0,74).",
+     "mecanisme": "Deux chimiothérapies complémentaires.",
+     "rr": 0.74,
+     "bas": 0.58,
+     "haut": 0.95,
+     "zones": [
+      "stomach"
+     ],
+     "source": "capital2026",
+     "resume": "Vivants à 5 ans : 71 % contre 63 %"
+    },
+    {
+     "id": "serplulimab_periop",
+     "nom": "Serplulimab autour de la chirurgie (PD-L1 positif)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Avec la chimiothérapie avant et après",
+     "duree": "Suivi médian 42,7 mois",
+     "population": "588 patients en Chine",
+     "effet": "Survie sans événement non atteinte contre 35,9 mois (HR 0,73) ; HR 0,65 si PD-L1 ≥ 10.",
+     "mecanisme": "Anticorps anti-PD-1.",
+     "prudence": "Effets graves liés au traitement chez 47 %.",
+     "rr": 0.73,
+     "bas": 0.56,
+     "haut": 0.94,
+     "zones": [
+      "stomach"
+     ],
+     "source": "astrum006",
+     "resume": "Rechutes réduites"
+    },
+    {
+     "id": "paclitaxel_intraperitoneal",
+     "nom": "Paclitaxel dans le ventre et en perfusion + S-1 (métastases du péritoine)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Paclitaxel intrapéritonéal et intraveineux + S-1 oral",
+     "duree": "Suivi médian 72,2 mois",
+     "population": "238 patients avec métastases péritonéales",
+     "effet": "Survie médiane 19,4 contre 13,9 mois (HR 0,67) ; sans progression 11,2 contre 7,2 mois ; pas de décès lié au traitement.",
+     "mecanisme": "La chimiothérapie va directement au contact du péritoine.",
+     "rr": 0.67,
+     "bas": 0.5,
+     "haut": 0.9,
+     "zones": [
+      "stomach",
+      "pelvis"
+     ],
+     "source": "yan2026_paclitaxel_ip",
+     "resume": "5,5 mois de vie en plus"
+    },
+    {
+     "id": "hipec_estomac",
+     "nom": "Chirurgie + chimiothérapie chauffée intrapéritonéale (métastases limitées)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Gastrectomie, cytoréduction et HIPEC",
+     "duree": "Suivi médian 67 mois",
+     "population": "102 patients",
+     "effet": "Pas de gain de survie : 15,7 contre 16,6 mois avec la chimiothérapie seule (HR 1,10).",
+     "mecanisme": "Retirer et chauffer les dépôts du péritoine.",
+     "prudence": "Résultat négatif : chirurgie lourde sans bénéfice.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "periscope2",
+     "resume": "Pas mieux que la chimiothérapie seule"
+    },
+    {
+     "id": "endoscopie_estomac_12ans",
+     "nom": "Dépistage par endoscopie (12 ans de suivi)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Endoscopie de dépistage",
+     "duree": "12 ans",
+     "population": "33 847 participants",
+     "effet": "Mortalité par cancer de l'estomac (hors cardia) réduite de 15 % en intention de dépister.",
+     "mecanisme": "Trouver les cancers tôt.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "liu2026_endoscopie_estomac",
+     "resume": "Décès − 15 %"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_estomac_prevention_totale",
+     "type": "hypothese",
+     "appui": "fort",
+     "titre": "Éradiquer H. pylori + ail et vitamines + endoscopie",
+     "objectif": "Empêcher le cancer de l'estomac d'apparaître",
+     "raisonnement": "L'éradication d'H. pylori et l'ail/vitamines ont réduit la mortalité dans l'essai de Shandong ; l'endoscopie de dépistage réduit encore la mortalité en trouvant les lésions tôt. Trois niveaux : cause, terrain, détection.",
+     "a_tester": "Programme régional dans une zone à haut risque : incidence et mortalité à 10 ans.",
+     "risques": "Antibiotiques : résistances, troubles digestifs ; endoscopie : rares complications.",
+     "composants": [
+      {
+       "nom": "Éradication d'H. pylori",
+       "role": "supprime la cause principale",
+       "ref": "eradication_hp"
+      },
+      {
+       "nom": "Ail et vitamines",
+       "role": "terrain",
+       "ref": "vitamines_ail"
+      },
+      {
+       "nom": "Endoscopie",
+       "role": "détection précoce",
+       "ref": "endoscopie_estomac_12ans"
+      }
+     ],
+     "source": "liu2026_endoscopie_estomac",
+     "source2": "capital2026"
+    }
+   ],
    "pistes": []
   },
   {
@@ -24400,6 +24701,11 @@
      "id": "recidivante",
      "nom": "Otites à répétition (6 à 35 mois)",
      "niveau": "faible"
+    },
+    {
+     "id": "sereuse",
+     "nom": "Otite séreuse (liquide derrière le tympan)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -24469,6 +24775,105 @@
      ],
      "source": "hoberman2021_aerateurs",
      "resume": "Pas moins d'otites"
+    },
+    {
+     "id": "attente_surveillee_otite",
+     "nom": "Attente surveillée au lieu d'antibiotiques immédiats",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Antibiotique seulement si pas d'amélioration",
+     "duree": "7 jours",
+     "population": "Enfants aborigènes, otite aiguë non compliquée",
+     "effet": "Guérison à 7 jours un peu moins fréquente (50,5 % contre 59,8 %, non-infériorité non démontrée) mais moins de diarrhée (3,3 % contre 14,0 %).",
+     "mecanisme": "Beaucoup d'otites guérissent seules.",
+     "prudence": "Dans cette population à haut risque, l'attente fait un peu moins bien.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "watch2026",
+     "resume": "Moins de diarrhée, guérison un peu moins rapide"
+    },
+    {
+     "id": "autoinflation",
+     "nom": "Auto-insufflation (ballon par le nez)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "sereuse"
+     ],
+     "dose": "Exercices quotidiens",
+     "duree": "5 semaines",
+     "population": "54 enfants après chute des aérateurs",
+     "effet": "Réopérations 7,7 % contre 28,6 % ; récidives moins fréquentes (35,7 % sans auto-insufflation).",
+     "mecanisme": "Ouvre la trompe d'Eustache et aère l'oreille moyenne.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "na2026_autoinflation",
+     "resume": "Évite des réopérations"
+    },
+    {
+     "id": "k12_otite_sereuse",
+     "nom": "Pastilles probiotiques S. salivarius K12",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "sereuse",
+      "recidivante"
+     ],
+     "dose": "Une pastille par jour",
+     "duree": "12 semaines",
+     "population": "Enfants de 3 à 6 ans avec otite séreuse et grosses végétations",
+     "effet": "Tympanogramme amélioré plus souvent (aOR 1,87).",
+     "mecanisme": "Bonne bactérie qui chasse les microbes de la gorge et du nez.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "shi2025_k12",
+     "resume": "Oreille moyenne qui s'assèche mieux"
+    },
+    {
+     "id": "probiotiques_prevention_otite",
+     "nom": "Probiotiques en prévention (souches CBA-L74 et K12)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Selon les souches",
+     "duree": "Selon les essais",
+     "population": "18 essais, 4 462 enfants",
+     "effet": "Seules deux souches réduisent les otites : CBA-L74 (OR 0,27) et S. salivarius K12 (OR 0,44).",
+     "mecanisme": "Protègent la flore du nez et de la gorge.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "ye2026_probio_otite",
+     "resume": "Deux souches efficaces"
+    },
+    {
+     "id": "homeopathie_otite",
+     "nom": "Homéopathie",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "aigu",
+      "recidivante"
+     ],
+     "dose": "Remèdes individualisés",
+     "duree": "Selon l'essai",
+     "population": "222 enfants (Inde)",
+     "effet": "Symptômes plus bas qu'avec le traitement classique aux jours 3 et 7, selon les auteurs.",
+     "mecanisme": "Aucun mécanisme scientifiquement établi.",
+     "prudence": "Essai non masqué ; résultat isolé contraire aux connaissances : à confirmer.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "varanasi2025_homeo",
+     "resume": "Résultat isolé, à confirmer"
     }
    ],
    "guerison": [],
@@ -25294,6 +25699,11 @@
      "id": "recidivante",
      "nom": "Goutte avec crises répétées",
      "niveau": "modere"
+    },
+    {
+     "id": "crise",
+     "nom": "Crise aiguë",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -25376,9 +25786,125 @@
      ],
      "source": "tophus_cochrane2021",
      "resume": "Tophus résorbés chez 1 sur 3"
+    },
+    {
+     "id": "cible_vs_symptomes",
+     "nom": "Traiter jusqu'à la cible contre traiter les crises",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Doses augmentées jusqu'à l'objectif",
+     "duree": "24 mois",
+     "population": "308 patients (Pays-Bas)",
+     "effet": "Rémission 39,4 % contre 24,0 % ; moins d'effets indésirables (42 % contre 53 %).",
+     "mecanisme": "Sous la cible, les cristaux d'urate se dissolvent.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "gotest2026",
+     "resume": "Rémission chez 4 sur 10"
+    },
+    {
+     "id": "metformine_goutte",
+     "nom": "Metformine ajoutée au fébuxostat",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Avec le fébuxostat",
+     "duree": "Selon l'essai",
+     "population": "Essai en double aveugle",
+     "effet": "Douleur −33,3 %, inflammation (TNF-α −45,3 %) et acide urique (−12,5 %) plus bas qu'avec le fébuxostat seul.",
+     "mecanisme": "Anti-inflammatoire et métabolique (AMPK).",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "abdelsadek2026_metformine",
+     "resume": "Moins de douleur et d'inflammation"
+    },
+    {
+     "id": "regime_purines",
+     "nom": "Régime pauvre en purines et en calories",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Alimentation équilibrée et contrôlée",
+     "duree": "Selon l'essai",
+     "population": "Patients goutteux",
+     "effet": "Acide urique en baisse par une meilleure élimination urinaire ; graisse du ventre −12,1 cm².",
+     "mecanisme": "Moins de purines et moins de résistance à l'insuline, qui retient l'acide urique.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "zhao2026_regime_goutte",
+     "resume": "Acide urique et ventre en baisse"
+    },
+    {
+     "id": "charbon_active_goutte",
+     "nom": "Charbon activé avec le fébuxostat",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Avec le fébuxostat",
+     "duree": "Selon l'essai",
+     "population": "348 patients",
+     "effet": "Acide urique pas mieux contrôlé, mais moins de crises qu'avec le fébuxostat seul.",
+     "mecanisme": "Fixe dans l'intestin des substances qui favorisent l'inflammation.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "guo2026_charbon",
+     "resume": "Moins de crises"
+    },
+    {
+     "id": "electroacupuncture_goutte",
+     "nom": "Électro-acupuncture",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "crise"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "Évaluation GRADE des essais",
+     "effet": "Associée aux médicaments, acide urique et inflammation réduits ; preuve de faible qualité pour l'acupuncture seule.",
+     "mecanisme": "Modulation de la douleur et de l'inflammation.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "zhu2025_electroacup",
+     "resume": "Complément possible"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "remission_goutte_cible",
+     "type": "obtenue",
+     "titre": "Goutte en rémission par traitement jusqu'à la cible",
+     "objectif": "Plus de crises, acide urique bas",
+     "resultat": "Entre 18 et 24 mois, 39,4 % des patients traités jusqu'à la cible d'acide urique sont en rémission, contre 24,0 % quand on traite seulement les crises.",
+     "composants": [
+      {
+       "nom": "Hypo-uricémiant augmenté jusqu'à la cible",
+       "role": "dissout les cristaux",
+       "ref": "allopurinol_cible"
+      }
+     ],
+     "risques": "Crises possibles au début du traitement.",
+     "source": "gotest2026"
+    }
+   ],
    "pistes": []
   },
   {
