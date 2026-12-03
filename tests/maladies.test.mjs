@@ -803,3 +803,13 @@ test('Lot 60 : guérisons rapportées (mélanome, col, prostate, MALT, ORL, poum
  const m=id=>registre.maladies.find(x=>x.id===id);
  for(const [d,g] of [['melanome','melanome_gui_5ans'],['cancer_col','col_tislelizumab_5ans'],['cancer_prostate','prostate_curie_gueri'],['lymphome','malt_hp_neg_gueri'],['cancer_orl','orl_pembro_rc'],['cancer_poumon','poumon_bev_iode_rc'],['dt1','dt1_sitagliptine_6ans'],['epilepsie','epilepsie_cbd_sans_crise'],['sopk','sopk_sleeve_resolu']]) assert.ok(m(d).guerison.some(x=>x.id===g),g);
 });
+
+test('Lot 61 : pistes nouvelles jamais testées (sulforaphane, spermidine, urolithine, losartan, dapansutrile, satralizumab, mirabégron)',async()=>{
+ const {pourPistes}=await import('../src/maladies.mjs');
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,p] of [['thalassemie','p_sulforaphane_thal'],['polykystose','p_spermidine_pkd'],['neuropathie_diabetique','p_urolithine_neuropathie'],['fibromes','p_losartan_fibromes'],['duchenne','p_dapansutrile_dmd'],['nephropathie_iga','p_satralizumab_iga'],['sopk','p_mirabegron_sopk']]){
+  const h=pourPistes(m(d),[],'').pistes.find(x=>x.id===p);assert.ok(h,p);
+  assert.match(h.formulation,/pourrait éventuellement/);assert.match(h.recherche,/Aucune étude/);
+  for(const s of [h.source,h.source2])assert.match(registre.sources[s].url,/^https:\/\/doi\.org\//);
+ }
+});
