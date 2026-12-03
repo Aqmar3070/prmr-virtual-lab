@@ -692,3 +692,9 @@ test('Lot 42 : CBP, mucoviscidose, SOPK, ostéoporose',()=>{
  assert.ok(ids(m('cbp'),'debut').includes('fenofibrate_debut')&&m('mucoviscidose').substances.some(s=>s.id==='dha_mucoviscidose'));
  assert.ok(m('sopk').guerison.some(g=>g.id==='cycles_regulier_multimodal')&&m('osteoporose').substances.some(s=>s.id==='zol_10ans'));
 });
+
+test('Lot 43 : DMLA, infection urinaire, mycose des ongles, acné',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('dmla').substances.some(s=>s.id==='avacincaptad')&&m('infection_urinaire').substances.some(s=>s.id==='mannose_vs_antibio'));
+ assert.ok(m('mycose_ongles').guerison.some(g=>g.id==='ongle_gueri_laser_pdt')&&m('acne').guerison.some(g=>g.id==='acne_80pct'));
+});
