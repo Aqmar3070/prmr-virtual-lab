@@ -686,3 +686,9 @@ test('Lot 41 : rectocolite, psoriasis, intestin irritable, constipation',()=>{
  assert.ok(ids(m('rch'),'remission').includes('montelukast_rch')&&m('psoriasis').guerison.some(g=>g.id==='peau_blanchie_bimekizumab'));
  assert.ok(m('intestin_irritable').substances.some(s=>s.id==='melatonine_sii')&&m('constipation').guerison.some(g=>g.id==='h_constipation_flore'));
 });
+
+test('Lot 42 : CBP, mucoviscidose, SOPK, ostéoporose',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('cbp'),'debut').includes('fenofibrate_debut')&&m('mucoviscidose').substances.some(s=>s.id==='dha_mucoviscidose'));
+ assert.ok(m('sopk').guerison.some(g=>g.id==='cycles_regulier_multimodal')&&m('osteoporose').substances.some(s=>s.id==='zol_10ans'));
+});

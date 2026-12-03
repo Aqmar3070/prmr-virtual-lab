@@ -3264,6 +3264,114 @@
   "liu2026_acupuncture_opioides": {
    "source": "Liu et coll. · Front Med 2026, acupuncture et constipation due aux opioïdes chez les patients atteints de cancer (36 essais, 3 351 patients)",
    "url": "https://doi.org/10.3389/fmed.2026.1869529"
+  },
+  "glisten2026": {
+   "source": "Hirschfield et coll. · Lancet Gastroenterol Hepatol 2026, GLISTEN, linérixibat contre les démangeaisons de la CBP (238 patients)",
+   "url": "https://doi.org/10.1016/S2468-1253(25)00192-X"
+  },
+  "he2026_udca_reduction": {
+   "source": "He et coll. · J Gastroenterol Hepatol 2026, baisser la dose d'AUDC après réponse complète (essai ouvert)",
+   "url": "https://doi.org/10.1111/jgh.70554"
+  },
+  "abulitifu2025_vitd": {
+   "source": "Abulitifu et coll. · BMC Gastroenterol 2025, AUDC + vitamine D dans la CBP et fibrose du foie (essai randomisé)",
+   "url": "https://doi.org/10.1186/s12876-025-04118-0"
+  },
+  "liu2023_fenofibrate": {
+   "source": "Liu et coll. · Am J Gastroenterol 2023, fénofibrate dès le départ avec l'AUDC (essai randomisé)",
+   "url": "https://doi.org/10.14309/ajg.0000000000002238"
+  },
+  "hirschfield2021_budesonide": {
+   "source": "Hirschfield et coll. · J Hepatol 2021, budésonide après réponse insuffisante à l'AUDC (essai contre placebo)",
+   "url": "https://doi.org/10.1016/j.jhep.2020.09.011"
+  },
+  "zhao2026_2eligne": {
+   "source": "Zhao et coll. · Front Pharmacol 2026, traitements de 2e ligne de la CBP (12 essais, 1 540 patients, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fphar.2026.1859342"
+  },
+  "zhang2026_fibrates": {
+   "source": "Zhang et coll. · Front Pharmacol 2026, AUDC, fibrates et association (23 méta-analyses, 45 essais, 3 276 patients)",
+   "url": "https://doi.org/10.3389/fphar.2026.1797227"
+  },
+  "cfidea2025": {
+   "source": "Hameed et coll. · Lancet Child Adolesc Health 2025, CF-IDEA, insuline précoce chez l'enfant avec troubles glycémiques débutants (109 enfants)",
+   "url": "https://doi.org/10.1016/S2352-4642(25)00099-9"
+  },
+  "cfmatters2025": {
+   "source": "Plant et coll. · Eur Respir J 2025, CFMATTERS, antibiotiques guidés par le microbiome lors des exacerbations (149 patients)",
+   "url": "https://doi.org/10.1183/13993003.02443-2024"
+  },
+  "ayats2024_dha": {
+   "source": "Ayats-Vidal et coll. · Nutrients 2024, DHA à forte dose pendant 1 an chez l'enfant (essai contre placebo)",
+   "url": "https://doi.org/10.3390/nu16070970"
+  },
+  "waters2024_prednisone": {
+   "source": "Waters et coll. · Eur Respir J 2024, prednisone orale lors des exacerbations pulmonaires (76 patients)",
+   "url": "https://doi.org/10.1183/13993003.02278-2023"
+  },
+  "rowe2023_arnm": {
+   "source": "Rowe et coll. · J Cyst Fibros 2023, ARN messager inhalé MRT5005 (phase 1/2, 42 patients)",
+   "url": "https://doi.org/10.1016/j.jcf.2023.04.008"
+  },
+  "alghamdi2026_exercice_cf": {
+   "source": "Alghamdi et coll. · Saudi Med J 2026, exercice et fonction respiratoire dans la mucoviscidose (4 essais)",
+   "url": "https://doi.org/10.15537/1658-3175.8798"
+  },
+  "yang2026_enzymes": {
+   "source": "Yang et coll. · Eur J Gastroenterol Hepatol 2026, enzymes pancréatiques dans l'insuffisance pancréatique (méta-analyse)",
+   "url": "https://doi.org/10.1097/MEG.0000000000003225"
+  },
+  "hu2026_vitd_fiv": {
+   "source": "Hu et coll. · BMJ 2026, vitamine D avant la FIV dans le SOPK (876 femmes, contre placebo)",
+   "url": "https://doi.org/10.1136/bmj-2025-087438"
+  },
+  "mashhadi2026_jujube": {
+   "source": "Mashhadi et coll. · J Ovarian Res 2026, jujube, metformine et myo-inositol chez les femmes infertiles atteintes de SOPK",
+   "url": "https://doi.org/10.1186/s13048-025-01867-0"
+  },
+  "najafi2026_vinaigre": {
+   "source": "Najafi et coll. · Sci Rep 2026, vinaigre de cidre en plus de la metformine dans le SOPK (essai randomisé)",
+   "url": "https://doi.org/10.1038/s41598-026-55087-7"
+  },
+  "abdelaziz2026_letrozole": {
+   "source": "Abd El-Aziz et coll. · Endocr Res 2026, L-arginine, myo-inositol ou chrome avec le létrozole pour l'ovulation",
+   "url": "https://doi.org/10.1080/07435800.2026.2713536"
+  },
+  "zou2026_exercice_sopk": {
+   "source": "Zou et coll. · J Obstet Gynaecol Res 2026, exercice dans le SOPK (22 essais, 1 044 femmes)",
+   "url": "https://doi.org/10.1111/jog.70477"
+  },
+  "yang2026_acupuncture_sopk": {
+   "source": "Yang et coll. · Front Med 2026, acupuncture dans le SOPK (92 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fmed.2026.1895421"
+  },
+  "irfan2026_multimodal": {
+   "source": "Irfan et coll. · Clin Endocrinol 2026, metformine + inositol + restriction alimentaire dans le SOPK (essai randomisé)",
+   "url": "https://doi.org/10.1111/cen.70188"
+  },
+  "bolland2026_zol": {
+   "source": "Bolland et coll. · J Clin Endocrinol Metab 2026, zolédronate tous les 5 ou 10 ans chez la femme de 50 à 60 ans",
+   "url": "https://doi.org/10.1210/clinem/dgaf569"
+  },
+  "crandall2025_cosmos": {
+   "source": "Crandall et coll. · J Bone Miner Res 2025, COSMOS, extrait de cacao et multivitamines contre les fractures (essai randomisé)",
+   "url": "https://doi.org/10.1093/jbmr/zjaf030"
+  },
+  "sharifan2026_calcium": {
+   "source": "Sharifan et coll. · Appl Physiol Nutr Metab 2026, compléments de calcium, densité osseuse et fractures (revue de méta-analyses)",
+   "url": "https://doi.org/10.1139/apnm-2026-0023"
+  },
+  "jones2026_impact": {
+   "source": "Jones et coll. · Menopause 2026, entraînement intense, à impact et en force sur la densité osseuse des femmes (8 essais)",
+   "url": "https://doi.org/10.1097/GME.0000000000002839"
+  },
+  "luo2026_taichi": {
+   "source": "Luo et coll. · Exp Gerontol 2026, exercices corps-esprit chinois (tai-chi, qi gong) et densité osseuse (20 essais)",
+   "url": "https://doi.org/10.1016/j.exger.2026.113355"
+  },
+  "zhuang2026_acupuncture_os": {
+   "source": "Zhuang et coll. · Front Endocrinol 2026, acupuncture et moxibustion avec les traitements de l'ostéoporose (112 essais, 9 908 femmes)",
+   "url": "https://doi.org/10.3389/fendo.2026.1784394"
   }
  },
  "maladies": [
@@ -17533,6 +17641,11 @@
      "id": "residuelle",
      "nom": "Réponse insuffisante à l'acide ursodésoxycholique",
      "niveau": "modere"
+    },
+    {
+     "id": "debut",
+     "nom": "Au diagnostic (1re ligne)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17615,9 +17728,151 @@
      ],
      "source": "cbp_reseau2017",
      "resume": "Aucun bénéfice démontré en 2017"
+    },
+    {
+     "id": "udca_pleine_dose",
+     "nom": "Garder la pleine dose d'AUDC après réponse complète",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "debut",
+      "residuelle"
+     ],
+     "dose": "13-15 mg/kg/j contre doses réduites",
+     "duree": "12 mois",
+     "population": "96 patients en réponse complète",
+     "effet": "Rechutes 0 %, 2,9 % et 19,4 % selon la dose (pleine, peu réduite, très réduite) ; reprendre la dose standard rattrape la rechute.",
+     "mecanisme": "L'acide ursodésoxycholique protège les canaux biliaires.",
+     "zones": [
+      "liver"
+     ],
+     "source": "he2026_udca_reduction",
+     "resume": "Ne pas trop baisser la dose"
+    },
+    {
+     "id": "fenofibrate_debut",
+     "nom": "Fénofibrate dès le diagnostic avec l'AUDC",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Avec l'AUDC",
+     "duree": "12 mois",
+     "population": "Patients jamais traités",
+     "effet": "Réponse biochimique 81,4 % contre 64,3 % avec l'AUDC seul ; pas de différence sur la fibrose mesurée sans biopsie.",
+     "mecanisme": "Active PPAR-alpha, ce qui réduit la toxicité de la bile.",
+     "zones": [
+      "liver"
+     ],
+     "source": "liu2023_fenofibrate",
+     "resume": "Plus de réponses dès le départ"
+    },
+    {
+     "id": "fibrates_ma",
+     "nom": "Fibrates + AUDC (méta-analyse de méta-analyses)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "residuelle"
+     ],
+     "dose": "Bézafibrate ou fénofibrate avec l'AUDC",
+     "duree": "Selon les essais",
+     "population": "45 essais, 3 276 patients",
+     "effet": "Phosphatases alcalines −85,4 U/L et bilirubine −0,45 mg/dL de plus qu'avec l'AUDC seul.",
+     "mecanisme": "Agonistes PPAR.",
+     "zones": [
+      "liver"
+     ],
+     "source": "zhang2026_fibrates",
+     "resume": "Bilan nettement meilleur"
+    },
+    {
+     "id": "linerixibat",
+     "nom": "Linérixibat contre les démangeaisons",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "debut",
+      "residuelle"
+     ],
+     "dose": "Comprimés",
+     "duree": "24 semaines",
+     "population": "238 patients avec démangeaisons",
+     "effet": "Démangeaisons réduites de −2,86 points de plus que sous placebo.",
+     "mecanisme": "Bloque la réabsorption des acides biliaires dans l'intestin.",
+     "zones": [
+      "liver",
+      "skin"
+     ],
+     "source": "glisten2026",
+     "resume": "Démangeaisons nettement réduites"
+    },
+    {
+     "id": "vitd_udca",
+     "nom": "Vitamine D ajoutée à l'AUDC",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "residuelle"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "1 an",
+     "population": "Essai randomisé",
+     "effet": "Bilan du foie, IgM et rigidité du foie améliorés par rapport à l'AUDC seul ; plus la vitamine D monte, moins le foie est rigide.",
+     "mecanisme": "La vitamine D module l'immunité et la fibrose.",
+     "zones": [
+      "liver"
+     ],
+     "source": "abulitifu2025_vitd",
+     "resume": "Foie moins rigide"
+    },
+    {
+     "id": "budesonide_cbp",
+     "nom": "Budésonide après réponse insuffisante",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "residuelle"
+     ],
+     "dose": "Comprimés",
+     "duree": "36 mois",
+     "population": "Patients après échec de l'AUDC (essai sous-dimensionné)",
+     "effet": "Critère principal sur la biopsie non atteint ; bilan biochimique amélioré plus souvent qu'avec le placebo.",
+     "mecanisme": "Corticoïde à action surtout sur le foie.",
+     "prudence": "Résultat principal négatif.",
+     "zones": [
+      "liver"
+     ],
+     "source": "hirschfield2021_budesonide",
+     "resume": "Échec sur la biopsie"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "cbp_normalisation",
+     "type": "obtenue",
+     "titre": "Bilan du foie normalisé et stable",
+     "objectif": "Réponse biochimique complète durable",
+     "resultat": "Après une réponse complète, garder la pleine dose d'AUDC : 0 % de rechute à 12 mois, contre 19,4 % quand la dose est fortement baissée. En 2e ligne, le séladelpar 10 mg est le plus efficace pour normaliser complètement les phosphatases alcalines (OR 44,1).",
+     "composants": [
+      {
+       "nom": "AUDC à pleine dose",
+       "role": "traitement de fond",
+       "ref": "udca_pleine_dose"
+      },
+      {
+       "nom": "Séladelpar si réponse insuffisante",
+       "role": "normalise les PAL",
+       "ref": "seladelpar"
+      }
+     ],
+     "risques": "Traitement à vie ; la normalisation n'est pas une guérison histologique prouvée.",
+     "source": "he2026_udca_reduction",
+     "source2": "zhao2026_2eligne"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18554,9 +18809,185 @@
      ],
      "source": "skyline2025",
      "resume": "Non inférieur, une prise par jour"
+    },
+    {
+     "id": "dha_mucoviscidose",
+     "nom": "DHA (oméga-3) à forte dose chez l'enfant",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Supplément très concentré en DHA",
+     "duree": "1 an",
+     "population": "Enfants atteints, contre placebo",
+     "effet": "Fonction respiratoire améliorée, moins d'exacerbations, meilleure croissance (poids et taille) ; bien toléré.",
+     "mecanisme": "Les oméga-3 calment l'inflammation des bronches.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "ayats2024_dha",
+     "resume": "Moins d'exacerbations"
+    },
+    {
+     "id": "enzymes_pancreatiques",
+     "nom": "Enzymes pancréatiques avec les repas",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Avec chaque repas",
+     "duree": "Au long cours",
+     "population": "Méta-analyse, insuffisance pancréatique de causes diverses",
+     "effet": "Absorption des graisses et des protéines nettement améliorée dans toutes les causes.",
+     "mecanisme": "Remplacent les enzymes que le pancréas ne libère plus.",
+     "zones": [
+      "pancreas",
+      "small_intestine"
+     ],
+     "source": "yang2026_enzymes",
+     "resume": "Graisses et protéines mieux absorbées"
+    },
+    {
+     "id": "exercice_mucoviscidose",
+     "nom": "Exercice supervisé ou suivi par montre connectée",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Programmes réguliers",
+     "duree": "Selon les essais",
+     "population": "4 essais, 156 participants",
+     "effet": "Capacité d'effort (VO2 max, marche de 6 minutes) nettement améliorée.",
+     "mecanisme": "Aide à drainer les bronches et renforce le corps.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "alghamdi2026_exercice_cf",
+     "resume": "Souffle et endurance améliorés"
+    },
+    {
+     "id": "insuline_precoce_cf",
+     "nom": "Insuline précoce avant le diabète",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Insuline à faible dose",
+     "duree": "12 mois",
+     "population": "109 enfants avec glycémies anormales débutantes",
+     "effet": "Pas de bénéfice démontré dans le résumé consulté par rapport à la simple surveillance.",
+     "mecanisme": "Corriger tôt le manque d'insuline qui fait perdre du poids et du souffle.",
+     "prudence": "Résultats détaillés non repris du résumé consulté.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "cfidea2025",
+     "resume": "Bénéfice non démontré"
+    },
+    {
+     "id": "antibio_microbiome",
+     "nom": "Antibiotiques choisis selon le microbiome lors des exacerbations",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Antibiotiques guidés par le séquençage",
+     "duree": "14 jours",
+     "population": "149 patients",
+     "effet": "Pas mieux que les antibiotiques habituels (VEMS −1,1 % ; délai avant l'exacerbation suivante HR 0,91).",
+     "mecanisme": "Viser toutes les bactéries présentes.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "cfmatters2025",
+     "resume": "Pas mieux"
+    },
+    {
+     "id": "prednisone_exacerbation",
+     "nom": "Prednisone orale lors des exacerbations",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Comprimés pendant l'exacerbation",
+     "duree": "14 jours",
+     "population": "76 patients",
+     "effet": "VEMS retrouvé chez 50 % contre 39 % sous placebo, différence non significative.",
+     "mecanisme": "Anti-inflammatoire.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "waters2024_prednisone",
+     "resume": "Pas de bénéfice net"
+    },
+    {
+     "id": "arnm_inhale",
+     "nom": "ARN messager CFTR inhalé (MRT5005)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "f508del"
+     ],
+     "dose": "Nébulisation",
+     "duree": "Phase 1/2",
+     "population": "42 patients",
+     "effet": "Réactions fébriles chez 10 patients traités et 2 réactions d'hypersensibilité ; efficacité non démontrée à ce stade.",
+     "mecanisme": "Apporte aux poumons le mode d'emploi d'une protéine CFTR normale, quelle que soit la mutation.",
+     "prudence": "Phase précoce.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "rowe2023_arnm",
+     "resume": "Phase précoce, fièvres fréquentes"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_cf_complet",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Modulateur CFTR + DHA + exercice + enzymes",
+     "objectif": "Fonction respiratoire et croissance proches de la normale",
+     "raisonnement": "Les modulateurs corrigent la protéine ; le DHA réduit les exacerbations restantes ; l'exercice améliore la capacité d'effort que les modulateurs seuls n'améliorent pas toujours ; les enzymes assurent la nutrition.",
+     "a_tester": "Cohorte sous modulateur : ajout de DHA et d'exercice supervisé, exacerbations et VEMS à 1 an.",
+     "risques": "Coût des modulateurs ; surveillance hépatique.",
+     "composants": [
+      {
+       "nom": "Vanzacaftor ou élexacaftor",
+       "role": "corrige CFTR",
+       "ref": "vanzacaftor"
+      },
+      {
+       "nom": "DHA",
+       "role": "inflammation",
+       "ref": "dha_mucoviscidose"
+      },
+      {
+       "nom": "Exercice",
+       "role": "endurance",
+       "ref": "exercice_mucoviscidose"
+      },
+      {
+       "nom": "Enzymes pancréatiques",
+       "role": "nutrition",
+       "ref": "enzymes_pancreatiques"
+      }
+     ],
+     "source": "ayats2024_dha",
+     "source2": "alghamdi2026_exercice_cf"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18862,6 +19293,11 @@
      "id": "infertilite",
      "nom": "Désir de grossesse",
      "niveau": "modere"
+    },
+    {
+     "id": "metabolique",
+     "nom": "Règles irrégulières et troubles métaboliques",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -18943,9 +19379,184 @@
      ],
      "source": "legro2015_sopk",
      "resume": "Ovulation 60-67 % contre 46 %"
+    },
+    {
+     "id": "multimodal_sopk",
+     "nom": "Metformine + inositol + restriction alimentaire",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "metabolique"
+     ],
+     "dose": "Association des trois",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé",
+     "effet": "Plus forte baisse du HOMA-IR (−2,64) et de l'IMC (−2,8) ; cycles réguliers chez 85,4 %.",
+     "mecanisme": "Moins d'insuline, donc moins d'hormones mâles produites par l'ovaire.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "irfan2026_multimodal",
+     "resume": "Cycles réguliers chez 85 %"
+    },
+    {
+     "id": "exercice_sopk",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "metabolique",
+      "infertilite"
+     ],
+     "dose": "Intensité faible à modérée",
+     "duree": "Selon les essais",
+     "population": "22 essais, 1 044 femmes",
+     "effet": "Testostérone, insuline à jeun et résistance à l'insuline en baisse ; bon cholestérol en hausse.",
+     "mecanisme": "Le muscle utilise mieux le sucre.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "zou2026_exercice_sopk",
+     "resume": "Hormones et insuline améliorées"
+    },
+    {
+     "id": "myoinositol_letrozole",
+     "nom": "Myo-inositol (ou chrome, L-arginine) avec le létrozole",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "infertilite"
+     ],
+     "dose": "Avec le létrozole",
+     "duree": "3 mois",
+     "population": "Essai comparatif",
+     "effet": "Myo-inositol : meilleur taux de grossesse (36,7 % puis 41,9 % aux mois 1 et 2) ; chrome et myo-inositol : poids, insuline et pilosité en baisse.",
+     "mecanisme": "Améliorent la réponse de l'ovaire à l'insuline.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "abdelaziz2026_letrozole",
+     "resume": "Plus de grossesses avec le myo-inositol"
+    },
+    {
+     "id": "vitd_fiv_sopk",
+     "nom": "Vitamine D avant la FIV",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "infertilite"
+     ],
+     "dose": "4 000 UI par jour jusqu'à 90 jours",
+     "duree": "Jusqu'au premier transfert",
+     "population": "865 femmes",
+     "effet": "Naissances vivantes 52,0 % contre 50,2 % : pas de différence (RR 1,03).",
+     "mecanisme": "Corrige le manque de vitamine D.",
+     "prudence": "Résultat négatif sur les naissances.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "rr": 1.03,
+     "bas": 0.91,
+     "haut": 1.18,
+     "source": "hu2026_vitd_fiv",
+     "resume": "N'augmente pas les naissances"
+    },
+    {
+     "id": "jujube_sopk",
+     "nom": "Jujube (Ziziphus jujuba)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "infertilite",
+      "metabolique"
+     ],
+     "dose": "Extrait",
+     "duree": "Selon l'essai",
+     "population": "Femmes infertiles atteintes de SOPK",
+     "effet": "Pas plus de grossesses (10 contre 4 sous placebo, non significatif) ; glycémie et graisses du sang améliorées.",
+     "mecanisme": "Antioxydant et hypoglycémiant.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "mashhadi2026_jujube",
+     "resume": "Métabolisme amélioré"
+    },
+    {
+     "id": "vinaigre_cidre_sopk",
+     "nom": "Vinaigre de cidre (avec la metformine)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "metabolique"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "Selon l'essai",
+     "population": "Femmes avec SOPK, syndrome métabolique et résistance à l'insuline",
+     "effet": "Résistance à l'insuline et pilosité réduites ; qualité de vie et vie sexuelle améliorées.",
+     "mecanisme": "L'acide acétique ralentit l'absorption du sucre.",
+     "prudence": "Diluer : acide pour les dents et l'œsophage.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "najafi2026_vinaigre",
+     "resume": "Insuline et pilosité réduites"
+    },
+    {
+     "id": "electroacupuncture_sopk",
+     "nom": "Électro-acupuncture",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "infertilite",
+      "metabolique"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "92 essais",
+     "effet": "En tête du classement pour l'efficacité globale.",
+     "mecanisme": "Module l'axe hormonal et l'ovulation.",
+     "prudence": "Essais de qualité variable.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "yang2026_acupuncture_sopk",
+     "resume": "La mieux classée des acupunctures"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "cycles_regulier_multimodal",
+     "type": "obtenue",
+     "titre": "Cycles redevenus réguliers",
+     "objectif": "Retour de règles régulières",
+     "resultat": "Avec metformine + inositol + restriction alimentaire, 85,4 % des femmes retrouvent des cycles réguliers, avec la plus forte baisse de la résistance à l'insuline (HOMA-IR −2,64) et de l'IMC (−2,8).",
+     "composants": [
+      {
+       "nom": "Metformine",
+       "role": "sensibilité à l'insuline"
+      },
+      {
+       "nom": "Inositol",
+       "role": "signal de l'insuline dans l'ovaire",
+       "ref": "inositol_sopk"
+      },
+      {
+       "nom": "Restriction calorique",
+       "role": "perte de poids",
+       "ref": "perte_poids_sopk"
+      }
+     ],
+     "risques": "Troubles digestifs sous metformine ; à poursuivre pour garder l'effet.",
+     "source": "irfan2026_multimodal"
+    }
+   ],
    "pistes": []
   },
   {
@@ -19300,9 +19911,166 @@
      ],
      "source": "freedom_denosumab",
      "resume": "Fractures vertébrales − 68 %"
+    },
+    {
+     "id": "zol_10ans",
+     "nom": "Zolédronate une fois tous les 5 ou 10 ans (femme de 50 à 60 ans)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "osteopenie"
+     ],
+     "dose": "Une perfusion, renouvelée ou non à 5 ans",
+     "duree": "10 ans",
+     "population": "Femmes de 50 à 60 ans (essai randomisé)",
+     "effet": "Fractures vertébrales réduites de 58 % entre 5 et 10 ans après la première perfusion, même sans deuxième dose (57 %).",
+     "mecanisme": "Le zolédronate se fixe dans l'os et freine sa destruction pendant des années.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "pelvis"
+     ],
+     "source": "bolland2026_zol",
+     "resume": "Une perfusion protège 10 ans"
+    },
+    {
+     "id": "impact_force",
+     "nom": "Entraînement intense : sauts, impacts, musculation",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "osteopenie",
+      "osteoporose"
+     ],
+     "dose": "Séances supervisées",
+     "duree": "Selon les essais",
+     "population": "8 essais, 379 femmes",
+     "effet": "Densité osseuse améliorée au col du fémur (taille d'effet 0,47) et à la colonne (0,36).",
+     "mecanisme": "Les chocs et la traction des muscles stimulent la fabrication d'os.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "pelvis"
+     ],
+     "source": "jones2026_impact",
+     "resume": "L'os se renforce par l'impact"
+    },
+    {
+     "id": "taichi_os",
+     "nom": "Tai-chi, qi gong (exercices corps-esprit chinois)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "osteopenie",
+      "osteoporose"
+     ],
+     "dose": "Pratique régulière",
+     "duree": "Selon les essais",
+     "population": "20 essais, femmes d'âge moyen et âgées",
+     "effet": "Densité osseuse augmentée selon l'analyse principale.",
+     "mecanisme": "Mise en charge douce et équilibre.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "luo2026_taichi",
+     "resume": "Os un peu plus dense"
+    },
+    {
+     "id": "acupuncture_moxibustion_os",
+     "nom": "Acupuncture ou moxibustion avec le traitement médical",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "osteoporose"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "112 essais, 9 908 femmes chinoises",
+     "effet": "Calcitriol + électro-acupuncture en tête pour la colonne ; moxibustion « dragon de feu » avec calcium et vitamine D en tête pour le col du fémur.",
+     "mecanisme": "Hypothèses hormonales et circulatoires.",
+     "prudence": "Essais chinois de qualité variable.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "zhuang2026_acupuncture_os",
+     "resume": "Complément possible"
+    },
+    {
+     "id": "calcium_seul",
+     "nom": "Compléments de calcium",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "osteopenie",
+      "osteoporose"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Revue de méta-analyses",
+     "effet": "Bénéfice modeste sur l'os et les fractures (preuve moyenne pour les fractures vertébrales et non vertébrales).",
+     "mecanisme": "Matière première de l'os.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "sharifan2026_calcium",
+     "resume": "Effet modeste"
+    },
+    {
+     "id": "cacao_multivitamines",
+     "nom": "Extrait de cacao ou multivitamines",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "osteopenie"
+     ],
+     "dose": "Quotidien",
+     "duree": "Plusieurs années",
+     "population": "Personnes âgées non sélectionnées (COSMOS)",
+     "effet": "Aucune baisse des fractures (multivitamines : HR 1,09 pour toutes les fractures ; hanche HR 1,06).",
+     "mecanisme": "Hypothèse antioxydante.",
+     "prudence": "Résultat négatif.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "crandall2025_cosmos",
+     "resume": "Inutile contre les fractures"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_os_sequentiel",
+     "type": "hypothese",
+     "appui": "fort",
+     "titre": "Romosozumab court puis zolédronate, avec exercice à impact",
+     "objectif": "Densité osseuse ramenée hors de la zone d'ostéoporose",
+     "raisonnement": "Le romosozumab fabrique de l'os rapidement ; le zolédronate fixe ce gain et protège jusqu'à 10 ans ; l'exercice à impact renforce l'os de façon indépendante. Construire, consolider, entretenir.",
+     "a_tester": "Cohorte : romosozumab 12 mois → zolédronate → programme d'impact ; part des femmes qui sortent de la zone d'ostéoporose (T-score > −2,5) à 3 ans.",
+     "risques": "Romosozumab contre-indiqué après infarctus ou AVC récent ; exercice d'impact à adapter en cas de fracture vertébrale.",
+     "composants": [
+      {
+       "nom": "Romosozumab",
+       "role": "construit l'os",
+       "ref": "romosozumab"
+      },
+      {
+       "nom": "Zolédronate",
+       "role": "fixe le gain",
+       "ref": "zol_10ans"
+      },
+      {
+       "nom": "Exercice à impact",
+       "role": "entretient",
+       "ref": "impact_force"
+      }
+     ],
+     "source": "bolland2026_zol",
+     "source2": "jones2026_impact"
+    }
+   ],
    "pistes": []
   },
   {
