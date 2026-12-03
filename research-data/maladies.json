@@ -5556,6 +5556,62 @@
   "fib_matrice": {
    "source": "Islam et coll. (2018) · Hum Reprod Update · la matrice fibreuse dans les fibromes",
    "url": "https://doi.org/10.1093/humupd/dmx032"
+  },
+  "foie_symmetry": {
+   "source": "Noureddin et coll. (2025) · N Engl J Med · essai SYMMETRY (efruxifermin, cirrhose)",
+   "url": "https://doi.org/10.1056/NEJMoa2502242"
+  },
+  "foie_harmony": {
+   "source": "Noureddin et coll. (2025) · Lancet · essai HARMONY à 96 semaines (efruxifermin)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)01073-6"
+  },
+  "foie_enliven": {
+   "source": "Loomba et coll. (2023) · N Engl J Med · essai ENLIVEN (pégozafermin)",
+   "url": "https://doi.org/10.1056/NEJMoa2304286"
+  },
+  "foie_survodutide": {
+   "source": "Sanyal et coll. (2024) · N Engl J Med · essai de phase 2 (survodutide)",
+   "url": "https://doi.org/10.1056/NEJMoa2401755"
+  },
+  "foie_denifanstat": {
+   "source": "Loomba et coll. (2024) · Lancet Gastroenterol Hepatol · essai FASCINATE-2 (dénifanstat)",
+   "url": "https://doi.org/10.1016/S2468-1253(24)00246-2"
+  },
+  "foie_dapagliflozine": {
+   "source": "Lin et coll. (2025) · BMJ · essai randomisé (dapagliflozine)",
+   "url": "https://doi.org/10.1136/bmj-2024-083735"
+  },
+  "foie_cafe": {
+   "source": "Kennedy et coll. (2016) · Aliment Pharmacol Ther · café et cirrhose (méta-analyse)",
+   "url": "https://doi.org/10.1111/apt.13523"
+  },
+  "foie_thematic": {
+   "source": "Bajaj et coll. (2025) · J Hepatol · essai THEMATIC (transplantation fécale)",
+   "url": "https://doi.org/10.1016/j.jhep.2024.12.047"
+  },
+  "foie_bcaa": {
+   "source": "Konstantis et coll. (2022) · Clin Nutr · acides aminés ramifiés (méta-analyse de 20 essais)",
+   "url": "https://doi.org/10.1016/j.clnu.2022.03.027"
+  },
+  "foie_collation": {
+   "source": "Chen et coll. (2019) · J Gastroenterol Hepatol · collation du soir (méta-analyse de 8 essais)",
+   "url": "https://doi.org/10.1111/jgh.14665"
+  },
+  "foie_statines_hvpg": {
+   "source": "Abdulrazzak et coll. (2025) · Liver Int · statines et pression portale (méta-analyse)",
+   "url": "https://doi.org/10.1111/liv.70326"
+  },
+  "foie_pyrvinium": {
+   "source": "Étude de laboratoire (2020) · Biochem Pharmacol · pyrvinium et stéatohépatite",
+   "url": "https://doi.org/10.1016/j.bcp.2020.113942"
+  },
+  "foie_bimagrumab": {
+   "source": "Heymsfield et coll. (2021) · JAMA Netw Open · essai de phase 2 (bimagrumab)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2020.33457"
+  },
+  "foie_sarcopenie": {
+   "source": "Tantai et coll. (2022) · J Hepatol · fonte musculaire et survie dans la cirrhose (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.jhep.2021.11.006"
   }
  },
  "maladies": [
@@ -16336,6 +16392,126 @@
      ],
      "resume": "Laboratoire",
      "source": "pm41232356"
+    },
+    {
+     "id": "efruxifermin_mash",
+     "nom": "Efruxifermin",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "Injection hebdomadaire (50 mg)",
+     "duree": "96 semaines",
+     "population": "Essai randomisé de 126 patients",
+     "effet": "Fibrose améliorée chez 49 % contre 19 % sous placebo.",
+     "mecanisme": "Analogue de l'hormone FGF21.",
+     "prudence": "Troubles digestifs ; non disponible en pharmacie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_harmony",
+     "resume": "Fibrose −1 stade chez 49 %"
+    },
+    {
+     "id": "pegozafermin",
+     "nom": "Pégozafermin",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "Injection (15 à 44 mg)",
+     "duree": "24 semaines",
+     "population": "Essai randomisé de 219 patients",
+     "effet": "Fibrose améliorée chez 26 à 27 % contre 7 % ; stéatohépatite disparue chez 23 à 37 % contre 2 %.",
+     "mecanisme": "Analogue de l'hormone FGF21.",
+     "prudence": "Non disponible en pharmacie ; troubles digestifs.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_enliven",
+     "resume": "Stéatohépatite disparue"
+    },
+    {
+     "id": "survodutide",
+     "nom": "Survodutide",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "Injection hebdomadaire",
+     "duree": "48 semaines",
+     "population": "Essai randomisé de 293 patients",
+     "effet": "Stéatohépatite améliorée chez 47 à 62 % contre 14 % ; graisse du foie −30 % ou plus chez 57 à 67 % contre 14 %.",
+     "mecanisme": "Agit sur deux hormones (glucagon et GLP-1).",
+     "prudence": "Nausées, vomissements ; non disponible en pharmacie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_survodutide",
+     "resume": "Jusqu'à 62 % améliorés"
+    },
+    {
+     "id": "denifanstat",
+     "nom": "Dénifanstat",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "50 mg par jour",
+     "duree": "52 semaines",
+     "population": "Essai randomisé de 168 patients",
+     "effet": "Stéatohépatite disparue chez 26 % contre 11 %.",
+     "mecanisme": "Bloque la fabrication des graisses dans le foie (FASN).",
+     "prudence": "Non disponible en pharmacie ; effets sur la peau et les yeux signalés avec cette classe.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_denifanstat",
+     "resume": "Graisse du foie en baisse"
+    },
+    {
+     "id": "dapagliflozine_mash",
+     "nom": "Dapagliflozine",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mash"
+     ],
+     "dose": "10 mg par jour",
+     "duree": "48 semaines",
+     "population": "Essai randomisé de 154 patients",
+     "effet": "Stéatohépatite améliorée chez 53 % contre 30 % (RR 1,73).",
+     "mecanisme": "Élimine le sucre par l'urine, perte de poids et moins de graisse dans le foie.",
+     "prudence": "Infections génitales ; déshydratation.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_dapagliflozine",
+     "resume": "53 % améliorés"
+    },
+    {
+     "id": "pyrvinium_mash",
+     "nom": "Pyrvinium",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "mash"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Animal",
+     "effet": "Atténue la stéatohépatite.",
+     "mecanisme": "Bloque les voies Wnt/β-caténine et Hedgehog.",
+     "prudence": "Étude chez l'animal uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_pyrvinium",
+     "resume": "Laboratoire"
     }
    ],
    "guerison": [
@@ -16432,6 +16608,22 @@
      ],
      "source": "kawaguchi2021_mediterraneen_foie",
      "source2": "xiong2021_exercice_foie"
+    },
+    {
+     "id": "mash_semaglutide_obtenue",
+     "type": "obtenue",
+     "titre": "Stéatohépatite disparue sous sémaglutide",
+     "objectif": "Faire disparaître l'inflammation du foie",
+     "resultat": "Disparition de la stéatohépatite sans aggravation de la fibrose chez 62,9 % contre 34,3 % sous placebo ; fibrose réduite chez 36,8 % contre 22,4 %.",
+     "composants": [
+      {
+       "nom": "Sémaglutide",
+       "role": "perte de poids et action sur le foie",
+       "ref": "semaglutide_foie"
+      }
+     ],
+     "risques": "Nausées ; reprise de poids à l'arrêt.",
+     "source": "essence"
     }
    ],
    "pistes": []
@@ -16758,6 +16950,129 @@
      ],
      "resume": "Laboratoire",
      "source": "pm40428815"
+    },
+    {
+     "id": "efruxifermin_cirrhose",
+     "nom": "Efruxifermin (cirrhose due à la stéatohépatite)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "compensee"
+     ],
+     "dose": "Injection hebdomadaire (28 ou 50 mg)",
+     "duree": "96 semaines",
+     "population": "Essai randomisé de 181 patients",
+     "effet": "À 36 semaines, pas mieux que le placebo ; à 96 semaines, fibrose réduite chez 29 % (50 mg) contre 11 % sous placebo.",
+     "mecanisme": "Analogue de l'hormone FGF21 : métabolisme des graisses et fibrose.",
+     "prudence": "Critère principal non atteint ; troubles digestifs fréquents ; non disponible en pharmacie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_symmetry",
+     "resume": "Fibrose réduite à 2 ans"
+    },
+    {
+     "id": "cafe_cirrhose",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "compensee"
+     ],
+     "dose": "Tasses quotidiennes",
+     "duree": "Habitude",
+     "population": "Méta-analyse de 9 études (432 133 personnes)",
+     "effet": "Pour 2 tasses de plus par jour : risque de cirrhose −44 % (RR 0,56) et de décès par cirrhose −45 %.",
+     "mecanisme": "Hypothèse : composés antioxydants et antifibrose.",
+     "prudence": "Association observée, pas une preuve de cause ; sucre ajouté à éviter.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_cafe",
+     "resume": "Moins de cirrhoses"
+    },
+    {
+     "id": "transplantation_fecale_cirrhose",
+     "nom": "Transplantation de microbiote fécal (encéphalopathie)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "decompensee"
+     ],
+     "dose": "Capsules ou lavement",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé de 60 patients",
+     "effet": "Récidive de l'encéphalopathie 9 % contre 40 % sans transplantation (analyse secondaire) ; meilleure qualité de vie.",
+     "mecanisme": "Remplace les bactéries intestinales qui produisent l'ammoniac.",
+     "prudence": "Petit essai ; donneurs sélectionnés et contrôlés ; centre spécialisé.",
+     "zones": [
+      "colon",
+      "liver"
+     ],
+     "source": "foie_thematic",
+     "resume": "Moins de rechutes"
+    },
+    {
+     "id": "bcaa_cirrhose",
+     "nom": "Acides aminés ramifiés (BCAA)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "compensee",
+      "decompensee"
+     ],
+     "dose": "Complément",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse de 20 essais",
+     "effet": "Plus de muscle et d'albumine ; moins de complications graves ; pas d'effet sur la mortalité.",
+     "mecanisme": "Apportent les acides aminés qui manquent au muscle.",
+     "prudence": "Avis médical ; à associer à des apports suffisants en protéines.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_bcaa",
+     "resume": "Plus de muscle"
+    },
+    {
+     "id": "collation_soir_cirrhose",
+     "nom": "Collation du soir",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "compensee",
+      "decompensee"
+     ],
+     "dose": "Collation avant le coucher",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse de 8 essais (341 patients)",
+     "effet": "Albumine plus haute, ammoniac plus bas, moins d'ascite et d'encéphalopathie ; score de Child-Pugh inchangé.",
+     "mecanisme": "Évite le jeûne nocturne qui fait fondre le muscle.",
+     "prudence": "Adapter en cas de diabète.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_collation",
+     "resume": "Foie mieux préservé"
+    },
+    {
+     "id": "statines_cirrhose",
+     "nom": "Statines (hypertension portale)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "compensee"
+     ],
+     "dose": "Comprimé",
+     "duree": "Court terme",
+     "population": "Méta-analyse de 6 essais (492 patients)",
+     "effet": "Pression portale réduite de 1,1 mmHg, davantage avec un bêtabloquant ; pas d'effet démontré sur hémorragies, ascite ou décès.",
+     "mecanisme": "Améliorent la paroi des vaisseaux du foie.",
+     "prudence": "Douleurs musculaires ; prudence et doses réduites en cirrhose avancée.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_statines_hvpg",
+     "resume": "Pression portale en baisse"
     }
    ],
    "guerison": [
@@ -16837,9 +17152,103 @@
      ],
      "source": "yang2024_probio_cirrhose",
      "source2": "wang2026_exercice_cirrhose"
+    },
+    {
+     "id": "cirrhose_hbv_regression",
+     "type": "obtenue",
+     "titre": "Cirrhose de l'hépatite B qui disparaît sous ténofovir",
+     "objectif": "Faire reculer la cirrhose",
+     "resultat": "Sur 96 patients avec cirrhose à la biopsie, 71 (74 %) n'avaient plus de cirrhose après 5 ans de traitement.",
+     "composants": [
+      {
+       "nom": "Ténofovir",
+       "role": "bloque le virus",
+       "ref": "tenofovir_cirrhose"
+      }
+     ],
+     "risques": "Traitement à vie le plus souvent ; surveiller les reins et les os.",
+     "source": "marcellin"
+    },
+    {
+     "id": "h_cirrhose_statine_albumine",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Bêtabloquant + statine + albumine dans la cirrhose",
+     "objectif": "Baisser la pression portale et éviter les décompensations",
+     "composants": [
+      {
+       "nom": "Bêtabloquant",
+       "role": "moins de décompensation",
+       "ref": "betabloquant"
+      },
+      {
+       "nom": "Statine",
+       "role": "baisse supplémentaire de la pression portale",
+       "ref": "statines_cirrhose"
+      },
+      {
+       "nom": "Albumine",
+       "role": "moins de décès",
+       "ref": "albumine"
+      }
+     ],
+     "raisonnement": "Chacun agit sur un mécanisme différent : vaisseaux, cœur, volume sanguin. L'association de ces trois traitements n'a jamais été évaluée dans un essai (aucun essai randomisé trouvé sur PubMed le 03/12/2026).",
+     "a_tester": "Essai de 2 ans dans la cirrhose avec ascite : décompensations, pression portale, survie.",
+     "risques": "Douleurs musculaires et atteinte des muscles avec les statines à forte dose ; baisse de tension.",
+     "source": "predesci",
+     "source2": "foie_statines_hvpg"
+    },
+    {
+     "id": "h_cirrhose_muscle",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Contre la fonte musculaire : BCAA + collation du soir + exercice",
+     "objectif": "Reconstruire le muscle, facteur de survie",
+     "composants": [
+      {
+       "nom": "BCAA",
+       "role": "plus de muscle",
+       "ref": "bcaa_cirrhose"
+      },
+      {
+       "nom": "Collation du soir",
+       "role": "évite le jeûne nocturne",
+       "ref": "collation_soir_cirrhose"
+      },
+      {
+       "nom": "Exercice",
+       "role": "force",
+       "ref": "exercice_cirrhose"
+      }
+     ],
+     "raisonnement": "Chacun améliore le muscle ou les bilans séparément ; leur réunion en un seul programme reste à évaluer.",
+     "a_tester": "Essai de 6 mois : masse musculaire au scanner, force, hospitalisations.",
+     "risques": "Exercice adapté en cas de varices ; diabète.",
+     "source": "foie_bcaa",
+     "source2": "foie_collation"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "id": "p_bimagrumab_cirrhose",
+     "nom": "Bimagrumab contre la fonte musculaire de la cirrhose",
+     "situation": "Cirrhose avec fonte musculaire (sarcopénie).",
+     "lesion": "Dans la cirrhose, le muscle fond, en partie sous l'effet de la myostatine.",
+     "fait_molecule": "Le bimagrumab, anticorps contre les récepteurs de l'activine, a fait perdre 20,5 % de graisse et gagner 3,6 % de muscle en 48 semaines (contre −0,5 % et −0,8 % sous placebo).",
+     "fait_maladie": "La fonte musculaire touche 37,5 % des cirrhoses et double le risque de décès (HR 2,30).",
+     "lien": "En levant le frein naturel de la croissance musculaire, le bimagrumab pourrait reconstruire le muscle des malades du foie.",
+     "formulation": "Chez un patient atteint de cirrhose avec fonte musculaire, le bimagrumab pourrait éventuellement reconstruire le muscle et améliorer la survie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant bimagrumab et cirrhose (recherche du 03/12/2026).",
+     "a_verifier": "Petit essai : masse musculaire au scanner, force, tolérance.",
+     "prudence": "Jamais testé dans la cirrhose ; non disponible en pharmacie ; diarrhées et spasmes musculaires dans les essais.",
+     "zones": [
+      "liver"
+     ],
+     "source": "foie_bimagrumab",
+     "source2": "foie_sarcopenie"
+    }
+   ]
   },
   {
    "id": "hepatite_c",

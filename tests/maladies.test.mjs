@@ -864,3 +864,10 @@ test('Lot 70 : fibromes approfondis (16 traitements testés, 3 guérisons, 2 com
  assert.ok(m.guerison.filter(g=>g.type==='obtenue').length>=4);
  assert.ok(m.pistes.length>=6);
 });
+
+test('Lot 71 : foie approfondi (cirrhose et stéatohépatite)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const s of ['efruxifermin_cirrhose','cafe_cirrhose','bcaa_cirrhose','statines_cirrhose']) assert.ok(m('cirrhose').substances.some(x=>x.id===s),s);
+ for(const s of ['efruxifermin_mash','survodutide','dapagliflozine_mash']) assert.ok(m('mash').substances.some(x=>x.id===s),s);
+ assert.ok(m('cirrhose').pistes.some(p=>p.id==='p_bimagrumab_cirrhose'));
+});
