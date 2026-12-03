@@ -813,3 +813,11 @@ test('Lot 61 : pistes nouvelles jamais testées (sulforaphane, spermidine, uroli
   for(const s of [h.source,h.source2])assert.match(registre.sources[s].url,/^https:\/\/doi\.org\//);
  }
 });
+
+test('Lot 62 : pistes NLRP3 jamais testées dans 9 maladies (acné, épilepsie, os, endométriose, mucoviscidose, disque, HTA, BPCO, dépression)',async()=>{
+ const {pourPistes}=await import('../src/maladies.mjs');
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,p] of [['acne','p_dapansutrile_acne'],['epilepsie','p_dapansutrile_epilepsie'],['osteoporose','p_dapansutrile_os'],['endometriose','p_dapansutrile_endo'],['mucoviscidose','p_dapansutrile_cf'],['hernie_discale','p_dapansutrile_disque'],['hta','p_dapansutrile_hta'],['bpco','p_dapansutrile_bpco'],['depression','p_dapansutrile_depression']]){
+  const h=pourPistes(m(d),[],'').pistes.find(x=>x.id===p);assert.ok(h,p);assert.match(h.recherche,/Aucune étude/);
+ }
+});

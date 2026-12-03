@@ -4948,6 +4948,42 @@
   "omara2020_mirabegron": {
    "source": "O'Mara et coll. · J Clin Invest 2020, le mirabégron augmente la graisse brune humaine et la sensibilité à l'insuline",
    "url": "https://doi.org/10.1172/JCI131126"
+  },
+  "qin2014_acne_nlrp3": {
+   "source": "Qin et coll. · J Invest Dermatol 2014, la bactérie de l'acné déclenche l'IL-1β par l'inflammasome NLRP3",
+   "url": "https://doi.org/10.1038/jid.2013.309"
+  },
+  "mcc950_epilepsie2024": {
+   "source": "Int Immunopharmacol 2024, le MCC950 (inhibiteur de NLRP3) réduit la gravité des crises chez la souris épileptique",
+   "url": "https://doi.org/10.1016/j.intimp.2023.111236"
+  },
+  "alippe2017_os_nlrp3": {
+   "source": "Alippe et coll. · Sci Rep 2017, les composants de l'os activent NLRP3 et favorisent les ostéoclastes",
+   "url": "https://doi.org/10.1038/s41598-017-07014-0"
+  },
+  "tlr4_endo2026": {
+   "source": "Int J Mol Sci 2026, bloquer TLR4/NF-κB/NLRP3 freine l'endométriose et ses vaisseaux",
+   "url": "https://doi.org/10.3390/ijms27094151"
+  },
+  "scambler2019_cf_nlrp3": {
+   "source": "Scambler et coll. · eLife 2019, l'entrée de sodium par ENaC aggrave l'inflammation NLRP3 dans la mucoviscidose",
+   "url": "https://doi.org/10.7554/eLife.49248"
+  },
+  "zhang2022_disque_nlrp3": {
+   "source": "Zhang et coll. · Exp Mol Med 2022, l'axe cGAS-STING-NLRP3 tue les cellules du disque intervertébral par pyroptose",
+   "url": "https://doi.org/10.1038/s12276-022-00729-9"
+  },
+  "krishnan2019_nlrp3_hta": {
+   "source": "Krishnan et coll. · Cardiovasc Res 2019, bloquer NLRP3 baisse la tension et protège le rein dans l'hypertension sensible au sel",
+   "url": "https://doi.org/10.1093/cvr/cvy252"
+  },
+  "melatonine_bpco2026": {
+   "source": "Tissue Cell 2026, pyroptose des macrophages alvéolaires par NLRP3 dans la BPCO",
+   "url": "https://doi.org/10.1016/j.tice.2025.103305"
+  },
+  "li2022_nlrp3_depression": {
+   "source": "Li et coll. · Cell Rep 2022, le NLRP3 de la microglie active des astrocytes toxiques chez la souris déprimée",
+   "url": "https://doi.org/10.1016/j.celrep.2022.111532"
   }
  },
  "maladies": [
@@ -10279,7 +10315,30 @@
      "source": "schneider2023_exercice_ta"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_hta",
+     "nom": "Dapansutrile dans l'hypertension sensible au sel",
+     "situation": "Hypertension résistante ou sensible au sel, souvent avec atteinte du rein (fréquente chez les personnes d'origine africaine).",
+     "lesion": "Le sel active l'inflammasome NLRP3 dans le rein et les vaisseaux ; l'IL-1β fait monter la tension et abîme le rein.",
+     "fait_maladie": "Chez la souris, bloquer NLRP3 baisse la tension, réduit les dégâts du rein et améliore les vaisseaux dans l'hypertension sensible au sel (Krishnan 2019).",
+     "lien": "Le dapansutrile, utilisable chez l'humain, pourrait reproduire cet effet en plus des antihypertenseurs.",
+     "formulation": "Chez un malade dont l'hypertension sensible au sel résiste au traitement, le dapansutrile pourrait éventuellement baisser la tension et protéger le rein.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et hypertension (recherche du 03/12/2026).",
+     "a_verifier": "Essai pilote : tension sur 24 heures et albumine urinaire à 12 semaines.",
+     "prudence": "Jamais testé dans l'hypertension ; ne remplace pas les antihypertenseurs.",
+     "zones": [
+      "heart",
+      "aorta",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source2": "krishnan2019_nlrp3_hta"
+    }
+   ]
   },
   {
    "id": "alzheimer",
@@ -24357,7 +24416,27 @@
      "source": "sarnacki2025_cbd_emas"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_epilepsie",
+     "nom": "Dapansutrile en appoint dans l'épilepsie résistante",
+     "situation": "Épilepsie résistante aux médicaments, notamment temporale.",
+     "lesion": "Les crises répétées activent NLRP3 dans le cerveau ; l'IL-1β rend les neurones plus excitables et favorise de nouvelles crises.",
+     "fait_maladie": "Chez la souris épileptique, un inhibiteur de NLRP3 (MCC950) a réduit la gravité des crises et la mort des cellules par pyroptose (2024).",
+     "lien": "Le dapansutrile, utilisable chez l'humain, pourrait reproduire cet effet anti-inflammatoire et anticonvulsivant.",
+     "formulation": "Chez un malade dont l'épilepsie résiste aux médicaments, le dapansutrile pourrait éventuellement réduire la fréquence des crises.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et épilepsie (recherche du 03/12/2026).",
+     "a_verifier": "Modèle animal de crises (kaïnate) puis essai d'appoint sur le nombre de crises.",
+     "prudence": "Jamais testé dans l'épilepsie ; interactions avec les antiépileptiques inconnues.",
+     "zones": [
+      "brain"
+     ],
+     "source2": "mcc950_epilepsie2024"
+    }
+   ]
   },
   {
    "id": "huntington",
@@ -26028,7 +26107,28 @@
      "source2": "wei2026_baduanjin"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_bpco",
+     "nom": "Dapansutrile contre l'inflammation de la BPCO",
+     "situation": "BPCO avec exacerbations répétées malgré les inhalateurs.",
+     "lesion": "La fumée active NLRP3 dans les macrophages des alvéoles, qui meurent par pyroptose et entretiennent l'inflammation et l'emphysème.",
+     "fait_maladie": "Dans la BPCO, la pyroptose des macrophages alvéolaires dépend de NLRP3 ; la réduire atténue la maladie chez l'animal (2026).",
+     "lien": "Bloquer NLRP3 pourrait réduire l'inflammation bronchique et les exacerbations.",
+     "formulation": "Chez un malade atteint de BPCO avec exacerbations fréquentes, le dapansutrile pourrait éventuellement réduire l'inflammation des bronches.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et BPCO (recherche du 03/12/2026).",
+     "a_verifier": "Essai pilote : IL-1β dans les crachats et exacerbations sur 6 mois.",
+     "prudence": "Jamais testé dans la BPCO ; surveiller les infections pulmonaires.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source2": "melatonine_bpco2026"
+    }
+   ]
   },
   {
    "id": "htap",
@@ -27114,7 +27214,28 @@
      "source2": "alghamdi2026_exercice_cf"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_cf",
+     "nom": "Dapansutrile avec les modulateurs CFTR contre l'inflammation des bronches",
+     "situation": "Mucoviscidose avec inflammation bronchique persistante malgré les modulateurs CFTR.",
+     "lesion": "L'entrée excessive de sodium dans les cellules des bronches active NLRP3, qui entretient l'inflammation à neutrophiles.",
+     "fait_maladie": "Dans la mucoviscidose, l'entrée de sodium par ENaC aggrave l'inflammation dépendante de NLRP3 ; la bloquer la réduit (Scambler 2019).",
+     "lien": "Les modulateurs CFTR corrigent le canal mais l'inflammation persiste souvent ; le dapansutrile pourrait la réduire.",
+     "formulation": "Chez un malade atteint de mucoviscidose, le dapansutrile pourrait éventuellement réduire l'inflammation des bronches.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et mucoviscidose (recherche du 03/12/2026).",
+     "a_verifier": "Cellules bronchiques de patients ; puis IL-1β et neutrophiles dans les crachats.",
+     "prudence": "Jamais testé dans la mucoviscidose ; l'inflammation aide aussi à combattre les infections.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source2": "scambler2019_cf_nlrp3"
+    }
+   ]
   },
   {
    "id": "duchenne",
@@ -27670,7 +27791,29 @@
      "source2": "mena2026_kine_endo"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_endo",
+     "nom": "Dapansutrile contre l'inflammation des lésions d'endométriose",
+     "situation": "Endométriose douloureuse, en complément des traitements hormonaux.",
+     "lesion": "Dans les lésions, la voie TLR4/NF-κB/NLRP3 entretient l'inflammation, la douleur et la formation de vaisseaux.",
+     "fait_maladie": "Bloquer la voie TLR4/NLRP3 réduit la progression de l'endométriose et ses vaisseaux chez l'animal (2026).",
+     "lien": "Un inhibiteur direct de NLRP3 pourrait calmer l'inflammation sans bloquer les hormones (donc compatible avec un désir de grossesse).",
+     "formulation": "Chez une femme atteinte d'endométriose douloureuse, le dapansutrile pourrait éventuellement réduire la douleur et la croissance des lésions.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et endométriose (recherche du 03/12/2026).",
+     "a_verifier": "Modèle de souris ; puis essai pilote sur la douleur pelvienne.",
+     "prudence": "Jamais testé dans l'endométriose ; non étudié pendant la grossesse.",
+     "zones": [
+      "uterus",
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source2": "tlr4_endo2026"
+    }
+   ]
   },
   {
    "id": "sopk",
@@ -28640,7 +28783,29 @@
      "source2": "jones2026_impact"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_os",
+     "nom": "Dapansutrile pour freiner les ostéoclastes",
+     "situation": "Ostéoporose après la ménopause.",
+     "lesion": "Les ostéoclastes détruisent l'os plus vite qu'il n'est reconstruit ; l'inflammasome NLRP3 favorise leur formation.",
+     "fait_maladie": "Les composants de l'os activent NLRP3 et favorisent la différenciation des ostéoclastes ; sans NLRP3 la perte osseuse est moindre chez la souris (Alippe 2017).",
+     "lien": "Bloquer NLRP3 pourrait réduire le nombre d'ostéoclastes et ralentir la perte osseuse.",
+     "formulation": "Chez une femme ménopausée ostéoporotique, le dapansutrile pourrait éventuellement ralentir la perte osseuse.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et ostéoporose (recherche du 03/12/2026).",
+     "a_verifier": "Souris ovariectomisée : densité osseuse ; puis marqueurs de résorption (CTX) chez la femme.",
+     "prudence": "Jamais testé dans l'ostéoporose ; ne remplace pas les traitements prouvés contre les fractures.",
+     "zones": [
+      "hip_l",
+      "hip_r",
+      "pelvis"
+     ],
+     "source2": "alippe2017_os_nlrp3"
+    }
+   ]
   },
   {
    "id": "glaucome",
@@ -29575,7 +29740,27 @@
      "source": "matsuyama2026_condoliase"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_disque",
+     "nom": "Dapansutrile pour protéger le disque",
+     "situation": "Hernie discale persistante avec disque qui dégénère.",
+     "lesion": "Les cellules du centre du disque meurent par pyroptose, une mort inflammatoire déclenchée par l'axe cGAS-STING-NLRP3.",
+     "fait_maladie": "La fuite d'ADN mitochondrial active l'axe cGAS-STING-NLRP3 et tue les cellules du noyau pulpeux ; le bloquer protège le disque chez l'animal (Zhang 2022).",
+     "lien": "Bloquer NLRP3 pourrait limiter la dégénérescence et l'inflammation autour de la racine nerveuse.",
+     "formulation": "Chez un malade avec une hernie discale qui ne guérit pas, le dapansutrile pourrait éventuellement réduire l'inflammation et protéger le disque.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et disque intervertébral (recherche du 03/12/2026).",
+     "a_verifier": "Modèle de dégénérescence discale chez l'animal ; puis douleur et IRM chez l'humain.",
+     "prudence": "Jamais testé ; ne remplace pas la chirurgie en cas de déficit neurologique.",
+     "zones": [
+      "pelvis"
+     ],
+     "source2": "zhang2022_disque_nlrp3"
+    }
+   ]
   },
   {
    "id": "paludisme",
@@ -32736,7 +32921,27 @@
      "source": "disphanurat2026_fmrf"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_acne",
+     "nom": "Dapansutrile contre l'inflammation de l'acné",
+     "situation": "Acné inflammatoire modérée à sévère, quand on veut éviter l'isotrétinoïne ou les antibiotiques prolongés.",
+     "lesion": "La bactérie de l'acné (Cutibacterium acnes) active l'inflammasome NLRP3 des cellules immunitaires, d'où l'IL-1β qui rend les boutons rouges et douloureux.",
+     "fait_maladie": "Cutibacterium acnes déclenche la sécrétion d'IL-1β par l'inflammasome NLRP3 dans les monocytes humains (Qin 2014).",
+     "lien": "Bloquer NLRP3 pourrait calmer l'inflammation sans tuer les bactéries, donc sans résistance aux antibiotiques.",
+     "formulation": "Chez un malade avec une acné inflammatoire, le dapansutrile pourrait éventuellement réduire les lésions rouges.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et acné (recherche du 03/12/2026).",
+     "a_verifier": "Gel de dapansutrile (une forme cutanée existe) puis essai sur le nombre de lésions inflammatoires à 12 semaines.",
+     "prudence": "Jamais testé dans l'acné.",
+     "zones": [
+      "skin"
+     ],
+     "source2": "qin2014_acne_nlrp3"
+    }
+   ]
   },
   {
    "id": "migraine",
@@ -35725,7 +35930,27 @@
      "source2": "osullivan2026_musculation"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "source": "marchetti2018_olt1177",
+     "id": "p_dapansutrile_depression",
+     "nom": "Dapansutrile dans la dépression avec inflammation",
+     "situation": "Dépression résistante aux antidépresseurs, avec marqueurs d'inflammation élevés (CRP).",
+     "lesion": "Le stress chronique active NLRP3 dans la microglie du cerveau, ce qui rend les astrocytes toxiques et entretient la dépression.",
+     "fait_maladie": "Chez la souris, le NLRP3 de la microglie active des astrocytes toxiques et provoque un comportement dépressif ; sans NLRP3 ce comportement disparaît (Li 2022).",
+     "lien": "Chez les malades dont la dépression est inflammatoire, bloquer NLRP3 pourrait agir là où les antidépresseurs échouent.",
+     "formulation": "Chez un malade dont la dépression résiste aux traitements et s'accompagne d'inflammation, le dapansutrile pourrait éventuellement améliorer l'humeur.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et dépression (recherche du 03/12/2026).",
+     "a_verifier": "Essai d'appoint chez des déprimés avec CRP élevée : score de Hamilton à 8 semaines.",
+     "prudence": "Jamais testé dans la dépression ; passage dans le cerveau non démontré ; ne jamais arrêter un antidépresseur brutalement.",
+     "zones": [
+      "brain"
+     ],
+     "source2": "li2022_nlrp3_depression"
+    }
+   ]
   },
   {
    "id": "lombalgie",
