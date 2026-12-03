@@ -10922,7 +10922,8 @@
        "ref": "vaccin_zona_demence"
       }
      ],
-     "source": "xu2026_exercice_alz"
+     "source": "finger2015",
+     "source2": "akhondzadeh2010_safran"
     }
    ],
    "pistes": [
@@ -11369,7 +11370,8 @@
        "ref": "tai_chi_parkinson"
       }
      ],
-     "source": "cai2019_terazosine_pgk1"
+     "source": "mucunaAfrique",
+     "source2": "cai2019_terazosine"
     }
    ],
    "pistes": []
@@ -15936,7 +15938,8 @@
        "ref": "ceto_gbm_meta"
       }
      ],
-     "source": "bai2011_mebendazole_gbm"
+     "source": "stupp2005_tmz",
+     "source2": "stupp2017_ttfields"
     }
    ],
    "pistes": [
@@ -16727,7 +16730,8 @@
        "ref": "gui_fievre_melanome"
       }
      ],
-     "source": "werthmann2017_gui_melanome"
+     "source": "long2024_kn006",
+     "source2": "werthmann2017_gui_melanome"
     }
    ],
    "pistes": []
@@ -21426,7 +21430,8 @@
        "ref": "vitd_lupus"
       }
      ],
-     "source": "lu2026_vitd_lupus"
+     "source": "tulip2",
+     "source2": "sun2020_metformine_lupus"
     }
    ],
    "pistes": [
@@ -22294,7 +22299,8 @@
        "ref": "curcumine_rch"
       }
      ],
-     "source": "calabrese2025_ceto_rch"
+     "source": "huang2026_tmf",
+     "source2": "singh2026_medit"
     }
    ],
    "pistes": []
@@ -22869,7 +22875,8 @@
        "ref": "vitd_autoimmun_pso"
       }
      ],
-     "source": "tsuji2020_nlrp3_pso"
+     "source": "beradiant3ans",
+     "source2": "jensen_pso"
     }
    ],
    "pistes": [
@@ -24419,7 +24426,8 @@
        "ref": "edaravone"
       }
      ],
-     "source": "johann2015_nlrp3_sla"
+     "source": "oki2022_jetals",
+     "source2": "centaur2020"
     }
    ],
    "pistes": [
@@ -29575,7 +29583,8 @@
        "ref": "zinc_lutéine"
       }
      ],
-     "source": "tarallo2012_dicer1"
+     "source": "gather2_2ans",
+     "source2": "areds"
     }
    ],
    "pistes": [
