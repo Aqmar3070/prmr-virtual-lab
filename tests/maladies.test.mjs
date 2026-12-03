@@ -778,3 +778,15 @@ test('Lot 56 : prostate, HTA, drépanocytose, Alzheimer, côlon, poumon, sein, D
  for(const [d,s] of [['cancer_prostate','darolutamide_docetaxel'],['hta','aerobie_muscu_ta'],['drepanocytose','greffe_moelle_drepano'],['alzheimer','exercice_alz'],['cancer_colorectal','probio_chirurgie_ccr'],['cancer_poumon','alectinib_alk'],['cancer_sein','exercice_sein_meta'],['dt2','insuline_intensive_met_pio']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lots 57-58 : deuxième passage — guérisons (CAR-T lupus, pancréas MSI-H) et pistes nouvelles (NLRP3, térazosine, chlorpromazine)',async()=>{
+ const {pourPistes}=await import('../src/maladies.mjs');
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('lupus').guerison.some(g=>g.id==='lupus_ccart_6ans'));
+ assert.ok(m('cancer_pancreas').guerison.some(g=>g.id==='pancreas_msi_rc'));
+ for(const [d,p] of [['lupus','p_dapansutrile_nephrite'],['sla','p_dapansutrile_sla'],['glioblastome','p_cpz_mebendazole_tmz'],['huntington','p_terazosine_hd'],['dmla','p_dapansutrile_dmla'],['psoriasis','p_dapansutrile_pso']]){
+  const h=pourPistes(m(d),[],'').pistes.find(x=>x.id===p);assert.ok(h,p);
+  assert.match(h.formulation,/pourrait éventuellement/);assert.match(h.recherche,/Aucune étude/);
+  for(const s of [h.source,h.source2])assert.match(registre.sources[s].url,/^https:\/\/doi\.org\//);
+ }
+});
