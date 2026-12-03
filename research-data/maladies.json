@@ -4892,6 +4892,62 @@
   "alshaikh2023_vitiligo": {
    "source": "Alshaikh et coll. · Medicina (Kaunas) 2023, repigmentation spontanée d'un vitiligo",
    "url": "https://doi.org/10.3390/medicina59030427"
+  },
+  "macari2011_nrf2_hbf": {
+   "source": "Macari et coll. · Blood 2011, induction de l'hémoglobine fœtale par la voie NRF2",
+   "url": "https://doi.org/10.1182/blood-2010-10-314096"
+  },
+  "doss2016_sulforaphane": {
+   "source": "Doss et coll. · PLoS One 2016, essai de phase 1 : sulforaphane (pousses de brocoli) dans la drépanocytose",
+   "url": "https://doi.org/10.1371/journal.pone.0152895"
+  },
+  "musallam2012_hbf_thal": {
+   "source": "Musallam et coll. · Blood 2012, taux d'hémoglobine fœtale et complications de la thalassémie intermédiaire",
+   "url": "https://doi.org/10.1182/blood-2011-09-382408"
+  },
+  "eisenberg2016_spermidine": {
+   "source": "Eisenberg et coll. · Nat Med 2016, la spermidine protège le cœur et allonge la vie par l'autophagie",
+   "url": "https://doi.org/10.1038/nm.4222"
+  },
+  "zhu2017_autophagie_pkd": {
+   "source": "Zhu et coll. · Hum Mol Genet 2017, les activateurs de l'autophagie freinent les kystes dans un modèle de polykystose",
+   "url": "https://doi.org/10.1093/hmg/ddw376"
+  },
+  "ryu2016_urolithine": {
+   "source": "Ryu et coll. · Nat Med 2016, l'urolithine A induit la mitophagie et améliore la fonction musculaire",
+   "url": "https://doi.org/10.1038/nm.4132"
+  },
+  "fernyhough2015_mito_neuropathie": {
+   "source": "Fernyhough · Curr Diab Rep 2015, dysfonction des mitochondries dans la neuropathie diabétique",
+   "url": "https://doi.org/10.1007/s11892-015-0671-9"
+  },
+  "arici2000_tgfb3_myome": {
+   "source": "Arici et Sozen · Fertil Steril 2000, TGF-β3 très élevé dans les fibromes, stimule fibronectine et prolifération",
+   "url": "https://doi.org/10.1016/s0015-0282(00)00418-0"
+  },
+  "habashi2006_losartan": {
+   "source": "Habashi et coll. · Science 2006, le losartan bloque la voie TGF-β et prévient l'anévrisme (souris Marfan)",
+   "url": "https://doi.org/10.1126/science.1124287"
+  },
+  "boursereau2018_nlrp3_dmd": {
+   "source": "Boursereau et coll. · BMC Biol 2018, réduire l'inflammasome NLRP3 améliore la dystrophie de Duchenne (souris mdx)",
+   "url": "https://doi.org/10.1186/s12915-018-0501-z"
+  },
+  "makita2020_il6_iga": {
+   "source": "Makita et coll. · Kidney Int 2020, APRIL et IL-6 commandent la fabrication d'IgA1 anormales dans la néphropathie à IgA",
+   "url": "https://doi.org/10.1016/j.kint.2019.08.022"
+  },
+  "heo2023_satralizumab": {
+   "source": "Heo · CNS Drugs 2023, satralizumab (anti-récepteur de l'IL-6) : revue",
+   "url": "https://doi.org/10.1007/s40263-023-00995-9"
+  },
+  "yuan2016_graisse_brune_sopk": {
+   "source": "Yuan et coll. · PNAS 2016, la graisse brune améliore le syndrome des ovaires polykystiques (rat)",
+   "url": "https://doi.org/10.1073/pnas.1523236113"
+  },
+  "omara2020_mirabegron": {
+   "source": "O'Mara et coll. · J Clin Invest 2020, le mirabégron augmente la graisse brune humaine et la sensibilité à l'insuline",
+   "url": "https://doi.org/10.1172/JCI131126"
   }
  },
  "maladies": [
@@ -14574,7 +14630,27 @@
      "source2": "liu2027_recidive_fibromes"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "id": "p_losartan_fibromes",
+     "nom": "Losartan pour freiner la fibrose des fibromes",
+     "situation": "Fibromes qui grossissent, chez une femme qui veut éviter la chirurgie.",
+     "lesion": "Les fibromes sont faits de cellules musculaires et de beaucoup de tissu fibreux, entretenu par le TGF-β3.",
+     "fait_molecule": "Le losartan, médicament de la tension, freine la voie TGF-β et a prévenu l'anévrisme chez la souris Marfan (Habashi 2006).",
+     "fait_maladie": "Le TGF-β3 est très élevé dans les fibromes et y stimule la fibronectine et la prolifération (Arici 2000).",
+     "lien": "En freinant la voie TGF-β, le losartan pourrait réduire le tissu fibreux qui fait grossir les fibromes.",
+     "formulation": "Chez une femme ayant des fibromes, le losartan pourrait éventuellement freiner leur croissance.",
+     "recherche": "Aucune étude trouvée sur PubMed associant losartan et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Sur cellules de fibromes en culture, puis volume à l'échographie chez des femmes hypertendues ayant des fibromes.",
+     "prudence": "Jamais testé dans les fibromes ; interdit pendant la grossesse ; baisse de tension chez les femmes à tension normale.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "habashi2006_losartan",
+     "source2": "arici2000_tgfb3_myome"
+    }
+   ]
   },
   {
    "id": "mash",
@@ -17743,7 +17819,28 @@
      "source": "greffeRein"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "naturel",
+     "id": "p_spermidine_pkd",
+     "nom": "Spermidine (activateur naturel de l'autophagie) contre les kystes",
+     "situation": "Polykystose rénale autosomique dominante au début.",
+     "lesion": "L'autophagie (nettoyage interne des cellules) est défaillante dans les cellules qui forment les kystes.",
+     "fait_molecule": "La spermidine, présente dans l'alimentation (germe de blé, soja, fromages affinés), active l'autophagie et protège le cœur chez l'animal (Eisenberg 2016).",
+     "fait_maladie": "Les activateurs de l'autophagie freinent la formation des kystes et restaurent la fonction rénale dans un modèle de polykystose (Zhu 2017).",
+     "lien": "La spermidine, sûre et alimentaire, pourrait relancer l'autophagie dans le rein polykystique.",
+     "formulation": "Chez un malade atteint de polykystose rénale, la spermidine pourrait éventuellement ralentir la croissance des kystes.",
+     "recherche": "Aucune étude trouvée sur PubMed associant spermidine et polykystose rénale (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris Pkd1 : volume des reins ; puis volume rénal à l'IRM chez l'humain.",
+     "prudence": "Jamais testée dans la polykystose ; à associer au traitement habituel (tolvaptan), jamais à sa place.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "eisenberg2016_spermidine",
+     "source2": "zhu2017_autophagie_pkd"
+    }
+   ]
   },
   {
    "id": "nephropathie_iga",
@@ -18026,7 +18123,28 @@
      "source": "chen2025_iga_nma"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "id": "p_satralizumab_iga",
+     "nom": "Satralizumab (anti-récepteur de l'IL-6) contre les IgA anormales",
+     "situation": "Néphropathie à IgA avec protéinurie persistante.",
+     "lesion": "Les IgA1 mal glycosylées forment des dépôts dans le rein ; leur fabrication est poussée par APRIL et par l'IL-6.",
+     "fait_molecule": "Le satralizumab bloque le récepteur de l'IL-6 ; il est autorisé dans la neuromyélite optique en injection mensuelle (Heo 2023).",
+     "fait_maladie": "L'IL-6 augmente, indépendamment d'APRIL, la fabrication d'IgA1 anormales ; la neutraliser la réduit (Makita 2020).",
+     "lien": "Bloquer la voie IL-6, à côté des anti-APRIL, pourrait réduire la source des dépôts.",
+     "formulation": "Chez un malade atteint de néphropathie à IgA, le satralizumab pourrait éventuellement réduire les IgA anormales et la protéinurie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant satralizumab et néphropathie à IgA (recherche du 03/12/2026).",
+     "a_verifier": "Mesurer les IgA1 anormales sous satralizumab ; puis essai pilote sur la protéinurie.",
+     "prudence": "Jamais testé dans cette maladie ; infections possibles.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "heo2023_satralizumab",
+     "source2": "makita2020_il6_iga"
+    }
+   ]
   },
   {
    "id": "hsf",
@@ -24834,7 +24952,28 @@
      "source": "hurley2026_scs"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "naturel",
+     "id": "p_urolithine_neuropathie",
+     "nom": "Urolithine A pour réparer les mitochondries des nerfs",
+     "situation": "Neuropathie diabétique douloureuse ou avec perte de sensibilité.",
+     "lesion": "Les mitochondries des nerfs périphériques fonctionnent mal, les fibres manquent d'énergie et dégénèrent.",
+     "fait_molecule": "L'urolithine A (issue des grenades et des noix via l'intestin) déclenche la mitophagie, le renouvellement des mitochondries, et améliore la fonction musculaire chez l'animal (Ryu 2016).",
+     "fait_maladie": "Dans la neuropathie diabétique, la dysfonction des mitochondries des nerfs est un mécanisme central de la dégénérescence (Fernyhough 2015).",
+     "lien": "Renouveler les mitochondries pourrait redonner de l'énergie aux fibres nerveuses.",
+     "formulation": "Chez un diabétique atteint de neuropathie, l'urolithine A pourrait éventuellement ralentir la perte des fibres nerveuses.",
+     "recherche": "Aucune étude trouvée sur PubMed associant urolithine et neuropathie diabétique (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris diabétique : vitesse de conduction nerveuse ; puis densité des fibres nerveuses de la peau chez l'humain.",
+     "prudence": "Jamais testée dans la neuropathie ; complément alimentaire dont les doses ne sont pas standardisées.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "ryu2016_urolithine",
+     "source2": "fernyhough2015_mito_neuropathie"
+    }
+   ]
   },
   {
    "id": "cbp",
@@ -26447,7 +26586,28 @@
      "source2": "septian2026_thal_support"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "naturel",
+     "id": "p_sulforaphane_thal",
+     "nom": "Sulforaphane (pousses de brocoli) pour relancer l'hémoglobine fœtale",
+     "situation": "Thalassémie intermédiaire ou dépendante des transfusions.",
+     "lesion": "La chaîne bêta de l'hémoglobine manque ; l'hémoglobine fœtale, qui n'en a pas besoin, pourrait la remplacer.",
+     "fait_molecule": "Le sulforaphane active NRF2 chez l'humain et a tendance à augmenter l'ARN de la gamma-globine (Doss 2016) ; activer NRF2 multiplie par plus de 3 l'hémoglobine fœtale dans les cellules humaines (Macari 2011).",
+     "fait_maladie": "Dans la thalassémie intermédiaire, chaque hausse d'hémoglobine fœtale s'accompagne de moins de complications (Musallam 2012).",
+     "lien": "Un aliment-médicament bon marché qui active NRF2 pourrait augmenter un peu l'hémoglobine fœtale et réduire les besoins en transfusion.",
+     "formulation": "Chez un malade thalassémique, le sulforaphane pourrait éventuellement augmenter l'hémoglobine fœtale, seul ou avec l'hydroxyurée.",
+     "recherche": "Aucune étude trouvée sur PubMed associant sulforaphane et thalassémie (recherche du 03/12/2026).",
+     "a_verifier": "Sur cellules souches de thalassémiques, puis essai pilote mesurant l'hémoglobine fœtale à 12 semaines.",
+     "prudence": "Jamais testé dans la thalassémie ; dans la drépanocytose, l'effet sur l'hémoglobine fœtale n'a pas été significatif à faible dose.",
+     "zones": [
+      "spleen",
+      "liver"
+     ],
+     "source": "doss2016_sulforaphane",
+     "source2": "musallam2012_hbf_thal"
+    }
+   ]
   },
   {
    "id": "hemophilie",
@@ -27199,7 +27359,28 @@
      "source2": "ren2022_antioxydants"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "id": "p_dapansutrile_dmd",
+     "nom": "Dapansutrile contre l'inflammation des muscles dystrophiques",
+     "situation": "Dystrophie de Duchenne, en plus de la cortisone, pour réduire l'inflammation des muscles.",
+     "lesion": "Les muscles sans dystrophine se déchirent, ce qui active l'inflammasome NLRP3 et entretient l'inflammation et la fibrose.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Chez la souris mdx, réduire l'inflammasome NLRP3 améliore la force et diminue l'inflammation des muscles (Boursereau 2018).",
+     "lien": "Un inhibiteur direct de NLRP3 pourrait réduire l'inflammation musculaire avec moins d'effets que la cortisone.",
+     "formulation": "Chez un enfant atteint de Duchenne, le dapansutrile pourrait éventuellement réduire l'inflammation des muscles.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et dystrophie de Duchenne (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris mdx : force, fibrose ; données de sécurité chez l'enfant indispensables.",
+     "prudence": "Jamais testé dans la Duchenne ni chez l'enfant.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "boursereau2018_nlrp3_dmd"
+    }
+   ]
   },
   {
    "id": "endometriose",
@@ -27814,7 +27995,28 @@
      "source": "lewin2023_hairan"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "type": "medicament",
+     "id": "p_mirabegron_sopk",
+     "nom": "Mirabégron pour activer la graisse brune",
+     "situation": "SOPK avec résistance à l'insuline.",
+     "lesion": "La résistance à l'insuline pousse l'ovaire à fabriquer trop d'androgènes et bloque l'ovulation.",
+     "fait_molecule": "Le mirabégron (médicament de la vessie) augmente la graisse brune humaine, le bon cholestérol et la sensibilité à l'insuline (O'Mara 2020).",
+     "fait_maladie": "Chez le rat, activer la graisse brune (par greffe) rétablit les cycles et la fertilité et réduit les androgènes du SOPK (Yuan 2016).",
+     "lien": "Le mirabégron pourrait reproduire, par un comprimé, l'effet de la graisse brune.",
+     "formulation": "Chez une femme atteinte de SOPK avec résistance à l'insuline, le mirabégron pourrait éventuellement améliorer les cycles et les androgènes.",
+     "recherche": "Aucune étude trouvée sur PubMed associant mirabégron et syndrome des ovaires polykystiques (recherche du 03/12/2026).",
+     "a_verifier": "Essai pilote : sensibilité à l'insuline, testostérone et cycles à 12 semaines.",
+     "prudence": "Jamais testé dans le SOPK ; hausse possible de la tension et du pouls ; non étudié pendant la grossesse.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "omara2020_mirabegron",
+     "source2": "yuan2016_graisse_brune_sopk"
+    }
+   ]
   },
   {
    "id": "arthrose",
