@@ -5436,6 +5436,126 @@
   "pm41473694": {
    "source": "Étude (2025) · « Primary Biliary Cholangitis With Incomplete Response to Conventional Therapies But Had Complete Response to Baricitinib: A Case Report »",
    "url": "https://doi.org/10.1155/crhe/9033401"
+  },
+  "fib_primrose": {
+   "source": "Donnez et coll. (2022) · Lancet · essais PRIMROSE 1 et 2 (linzagolix)",
+   "url": "https://doi.org/10.1016/S0140-6736(22)01475-1"
+  },
+  "fib_pearl1": {
+   "source": "Donnez et coll. (2012) · N Engl J Med · essai PEARL I (ulipristal)",
+   "url": "https://doi.org/10.1056/NEJMoa1103182"
+  },
+  "fib_cochrane_preop": {
+   "source": "Puscasiu et coll. (2025) · Cochrane · traitements avant chirurgie des fibromes",
+   "url": "https://doi.org/10.1002/14651858.CD000547.pub3"
+  },
+  "fib_asoprisnil": {
+   "source": "Stewart et coll. (2019) · Hum Reprod · 2 essais randomisés de 12 mois (asoprisnil)",
+   "url": "https://doi.org/10.1093/humrep/dez007"
+  },
+  "fib_asteroid1": {
+   "source": "Bradley et coll. (2019) · Fertil Steril · essai ASTEROID 1 (vilaprisan)",
+   "url": "https://doi.org/10.1016/j.fertnstert.2018.10.012"
+  },
+  "fib_mife_meta": {
+   "source": "Ebrahimi et coll. (2026) · BMC Womens Health · méta-analyse de 14 essais (mifépristone)",
+   "url": "https://doi.org/10.1186/s12905-026-04262-z"
+  },
+  "fib_ai_cochrane": {
+   "source": "Song et coll. (2013) · Cochrane · inhibiteurs de l'aromatase et fibromes",
+   "url": "https://doi.org/10.1002/14651858.CD009505.pub2"
+  },
+  "fib_cabergoline": {
+   "source": "Melli et coll. (2007) · Saudi Med J · cabergoline contre agoniste GnRH",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17334477/"
+  },
+  "fib_porcaro": {
+   "source": "Porcaro et coll. (2020) · Eur Rev Med Pharmacol Sci · vitamine D + EGCG + vitamine B6",
+   "url": "https://doi.org/10.26355/eurrev_202003_20702"
+  },
+  "fib_grandi": {
+   "source": "Grandi et coll. (2022) · Gynecol Endocrinol · vitamine D + extrait de thé vert",
+   "url": "https://doi.org/10.1080/09513590.2021.1991909"
+  },
+  "fib_diu_cochrane": {
+   "source": "Sangkomkamhang et coll. (2013) · Cochrane · progestatifs et stérilet hormonal",
+   "url": "https://doi.org/10.1002/14651858.CD008994.pub2"
+  },
+  "fib_raloxifene": {
+   "source": "Palomba et coll. (2002) · J Clin Endocrinol Metab · raloxifène avant la ménopause",
+   "url": "https://doi.org/10.1210/jcem.87.8.8747"
+  },
+  "fib_collagenase": {
+   "source": "Singh et coll. (2021) · Reprod Sci · essai de phase I (collagénase injectée)",
+   "url": "https://doi.org/10.1007/s43032-021-00573-8"
+  },
+  "fib_sonata": {
+   "source": "Miller et coll. (2019) · J Gynecol Surg · essai SONATA à 2 ans",
+   "url": "https://doi.org/10.1089/gyn.2019.0012"
+  },
+  "fib_mrgfus": {
+   "source": "Mohr-Sasson et coll. (2018) · Am J Obstet Gynecol · ultrasons focalisés contre myomectomie",
+   "url": "https://doi.org/10.1016/j.ajog.2018.09.002"
+  },
+  "fib_metformine": {
+   "source": "Tseng (2019) · Ther Adv Endocrinol Metab · metformine et fibromes (cohorte de diabétiques)",
+   "url": "https://doi.org/10.1177/2042018819895159"
+  },
+  "fib_statines": {
+   "source": "Borahay et coll. (2016) · Am J Obstet Gynecol · statines et fibromes (étude cas-témoins)",
+   "url": "https://doi.org/10.1016/j.ajog.2016.06.036"
+  },
+  "fib_simva_wnt": {
+   "source": "El Sabeh et coll. (2021) · Endocrinology · simvastatine et voie Wnt dans les fibromes",
+   "url": "https://doi.org/10.1210/endocr/bqab211"
+  },
+  "fib_gnrh_cas": {
+   "source": "Volpe et coll. (1991) · Eur J Obstet Gynecol Reprod Biol · disparition d'un fibrome sous agoniste GnRH puis grossesse",
+   "url": "https://doi.org/10.1016/0028-2243(91)90062-p"
+  },
+  "fib_postpartum_kim": {
+   "source": "Kim et coll. (2018) · Medicine · disparition complète d'un gros fibrome après accouchement",
+   "url": "https://doi.org/10.1097/MD.0000000000013092"
+  },
+  "fib_postpartum_zhu": {
+   "source": "Zhu-Ge et coll. (2024) · BMC Pregnancy Childbirth · régression d'un fibrome géant après accouchement",
+   "url": "https://doi.org/10.1186/s12884-024-06324-2"
+  },
+  "fib_itra_hh": {
+   "source": "Revue (2020) · J Cancer Res Clin Oncol · l'itraconazole bloque la voie Hedgehog",
+   "url": "https://doi.org/10.1007/s00432-019-03117-5"
+  },
+  "fib_shh_wnt": {
+   "source": "Purcino et coll. (2026) · Mol Genet Genomics · voies SHH et Wnt dérégulées dans les fibromes",
+   "url": "https://doi.org/10.1007/s00438-026-02491-3"
+  },
+  "fib_mbz_hh": {
+   "source": "Larsen et coll. (2015) · Mol Cancer Ther · le mébendazole bloque la voie Hedgehog",
+   "url": "https://doi.org/10.1158/1535-7163.MCT-14-0755-T"
+  },
+  "fib_pyrvinium": {
+   "source": "Thorne et coll. (2010) · Nat Chem Biol · le pyrvinium bloque la voie Wnt",
+   "url": "https://doi.org/10.1038/nchembio.453"
+  },
+  "fib_betacat_souris": {
+   "source": "Tanwar et coll. (2009) · Biol Reprod · β-caténine activée et tumeurs du muscle utérin chez la souris",
+   "url": "https://doi.org/10.1095/biolreprod.108.075648"
+  },
+  "fib_step1": {
+   "source": "Wilding et coll. (2021) · N Engl J Med · essai STEP 1 (sémaglutide)",
+   "url": "https://doi.org/10.1056/NEJMoa2032183"
+  },
+  "fib_obesite": {
+   "source": "Qin et coll. (2021) · J Epidemiol Community Health · obésité et fibromes (méta-analyse)",
+   "url": "https://doi.org/10.1136/jech-2019-213364"
+  },
+  "fib_ptx_vite": {
+   "source": "Delanian et coll. (2003) · J Clin Oncol · pentoxifylline + vitamine E contre la fibrose",
+   "url": "https://doi.org/10.1200/JCO.2003.06.064"
+  },
+  "fib_matrice": {
+   "source": "Islam et coll. (2018) · Hum Reprod Update · la matrice fibreuse dans les fibromes",
+   "url": "https://doi.org/10.1093/humupd/dmx032"
   }
  },
  "maladies": [
@@ -15139,6 +15259,16 @@
      "id": "symptomatique",
      "nom": "Fibromes avec symptômes",
      "niveau": "modere"
+    },
+    {
+     "id": "desir_grossesse",
+     "nom": "Fibromes et désir de grossesse",
+     "niveau": "modere"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention et récidive",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -15282,6 +15412,351 @@
      ],
      "source": "liu2027_recidive_fibromes",
      "resume": "Moins de récidives"
+    },
+    {
+     "id": "linzagolix",
+     "nom": "Linzagolix (avec ou sans hormones d'appoint)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "100 ou 200 mg par jour",
+     "duree": "24 semaines",
+     "population": "2 grands essais randomisés (1 012 femmes)",
+     "effet": "Réduction des règles abondantes chez 56,4 % à 75,5 % des femmes selon la dose, contre 35,0 % sous placebo (PRIMROSE 1).",
+     "mecanisme": "Bloque l'hormone GnRH : moins d'estrogènes, les fibromes et les règles diminuent.",
+     "prudence": "Baisse des estrogènes : bouffées de chaleur et perte osseuse possible, surtout à forte dose sans hormones d'appoint ; contraceptif, pas pendant la grossesse.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_primrose",
+     "resume": "Saignements maîtrisés"
+    },
+    {
+     "id": "ulipristal",
+     "nom": "Acétate d'ulipristal",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "5 ou 10 mg par jour",
+     "duree": "13 semaines",
+     "population": "Essai randomisé contre placebo",
+     "effet": "Saignements maîtrisés chez 91 % et 92 % des femmes contre 19 % ; plus de règles chez 73 % et 82 % ; volume des fibromes −21 % et −12 % contre +3 %.",
+     "mecanisme": "Module le récepteur de la progestérone, qui fait grossir les fibromes.",
+     "prudence": "Utilisation suspendue (mars 2025) après des cas d'insuffisance du foie ; ne pas utiliser.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_pearl1",
+     "resume": "Suspendu (foie)",
+     "source2": "fib_cochrane_preop"
+    },
+    {
+     "id": "agoniste_gnrh_preop",
+     "nom": "Agoniste GnRH (leuproréline…) avant l'opération",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique",
+      "desir_grossesse"
+     ],
+     "dose": "Injection mensuelle ou trimestrielle",
+     "duree": "Quelques mois avant la chirurgie",
+     "population": "Revue Cochrane de 41 essais (3 982 femmes)",
+     "effet": "Volume de l'utérus réduit (−175 mL en moyenne contre aucun traitement) ; preuves de faible certitude.",
+     "mecanisme": "Met les ovaires au repos : ménopause temporaire.",
+     "prudence": "Bouffées de chaleur, perte osseuse ; effet temporaire, les fibromes regrossissent à l'arrêt.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_cochrane_preop",
+     "resume": "Utérus plus petit avant chirurgie"
+    },
+    {
+     "id": "asoprisnil",
+     "nom": "Asoprisnil",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "10 ou 25 mg par jour",
+     "duree": "12 mois",
+     "population": "2 essais randomisés contre placebo",
+     "effet": "Saignements maîtrisés chez 90 % et 93 % contre 35 % ; volume du fibrome principal jusqu'à −48 % et −63 % contre +16 % sous placebo.",
+     "mecanisme": "Module le récepteur de la progestérone.",
+     "prudence": "Non disponible en pharmacie ; modifications de l'endomètre liées à la dose.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_asoprisnil",
+     "resume": "Fibrome jusqu'à −63 %"
+    },
+    {
+     "id": "vilaprisan",
+     "nom": "Vilaprisan",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "0,5 à 4 mg par jour",
+     "duree": "12 semaines",
+     "population": "Essai randomisé de phase 2 (300 femmes)",
+     "effet": "Plus de règles chez plus de 83 % des femmes à partir de 1 mg contre 9 % ; volume des fibromes jusqu'à −41 %.",
+     "mecanisme": "Module le récepteur de la progestérone.",
+     "prudence": "Non disponible en pharmacie ; les saignements reviennent à l'arrêt.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_asteroid1",
+     "resume": "Règles arrêtées"
+    },
+    {
+     "id": "mifepristone_fibromes",
+     "nom": "Mifépristone à faible dose",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "5 ou 10 mg par jour",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse de 14 essais (1 260 femmes)",
+     "effet": "Baisse du volume de l'utérus non significative ; la dose de 10 mg soulage mieux les douleurs pendant les rapports (RR 1,87).",
+     "mecanisme": "Bloque le récepteur de la progestérone.",
+     "prudence": "Épaississement possible de l'endomètre ; avis gynécologique indispensable.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_mife_meta",
+     "resume": "Effet modeste"
+    },
+    {
+     "id": "letrozole_fibromes",
+     "nom": "Létrozole (anti-aromatase)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Comprimé",
+     "duree": "12 semaines",
+     "population": "1 essai non masqué de 70 femmes",
+     "effet": "Volume des fibromes −46 % contre −32 % avec un agoniste GnRH (différence non significative) ; aucune bouffée de chaleur contre 26 sur 27.",
+     "mecanisme": "Bloque la fabrication d'estrogènes, y compris dans le fibrome.",
+     "prudence": "Preuves insuffisantes selon Cochrane ; perte osseuse possible au long cours.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_ai_cochrane",
+     "resume": "Fibromes réduits"
+    },
+    {
+     "id": "cabergoline_fibromes",
+     "nom": "Cabergoline",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Comprimé",
+     "duree": "Selon l'essai",
+     "population": "Petit essai comparatif",
+     "effet": "Volume de chaque fibrome réduit de 46 à 53 %, avec moins d'effets indésirables que l'agoniste GnRH.",
+     "mecanisme": "Agoniste de la dopamine (mécanisme dans le fibrome non établi).",
+     "prudence": "Petit essai sans placebo ; nausées, vertiges ; avis médical indispensable.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_cabergoline",
+     "resume": "Fibromes −46 à −53 %"
+    },
+    {
+     "id": "vitd_egcg_b6",
+     "nom": "Vitamine D + EGCG (thé vert) + vitamine B6",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Complément associé",
+     "duree": "4 mois",
+     "population": "Études prospectives non masquées",
+     "effet": "Volume total des fibromes −34,7 % contre +6,9 % sans traitement ; dans une 2e étude, taille moyenne −17,8 % et règles plus courtes.",
+     "mecanisme": "La vitamine D et l'EGCG freinent la croissance des cellules du fibrome.",
+     "prudence": "Petites études non randomisées ; EGCG à forte dose toxique pour le foie.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_porcaro",
+     "resume": "Volume −34,7 %",
+     "source2": "fib_grandi"
+    },
+    {
+     "id": "diu_levonorgestrel",
+     "nom": "Stérilet hormonal au lévonorgestrel",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Stérilet",
+     "duree": "Années",
+     "population": "1 essai de 58 femmes contre la pilule",
+     "effet": "Pertes de sang réduites de 77,5 % de plus qu'avec la pilule.",
+     "mecanisme": "Amincit l'endomètre localement.",
+     "prudence": "Peu efficace sur la taille des fibromes ; expulsion possible si le fibrome déforme la cavité.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_diu_cochrane",
+     "resume": "Moins de saignements"
+    },
+    {
+     "id": "raloxifene_fibromes",
+     "nom": "Raloxifène (avant la ménopause)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Comprimé",
+     "duree": "6 cycles",
+     "population": "Essai contre placebo",
+     "effet": "Aucun effet sur la taille des fibromes ni sur les règles.",
+     "mecanisme": "Modulateur des récepteurs des estrogènes.",
+     "prudence": "Inefficace avant la ménopause d'après cet essai.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_raloxifene",
+     "resume": "Sans effet"
+    },
+    {
+     "id": "collagenase_fibromes",
+     "nom": "Collagénase injectée dans le fibrome",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Injection dans le fibrome",
+     "duree": "Une injection",
+     "population": "Essai de phase I",
+     "effet": "Collagène du fibrome réduit de 39 %, douleur diminuée ; aucun effet indésirable grave.",
+     "mecanisme": "Enzyme qui digère le collagène qui rend le fibrome dur.",
+     "prudence": "Essai de tolérance uniquement ; efficacité à démontrer.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_collagenase",
+     "resume": "Fibrome ramolli"
+    },
+    {
+     "id": "radiofrequence_sonata",
+     "nom": "Ablation par radiofréquence par les voies naturelles",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique",
+      "desir_grossesse"
+     ],
+     "dose": "Geste ambulatoire",
+     "duree": "Une séance",
+     "population": "Essai SONATA (2 ans)",
+     "effet": "Gravité des symptômes de 55 à 24 ; qualité de vie de 40 à 83 ; satisfaction 94 % ; nouvelle intervention 5,5 % à 2 ans.",
+     "mecanisme": "Chauffe et détruit le fibrome par une sonde passée par le col.",
+     "prudence": "Essai sans groupe témoin ; données de grossesse limitées.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_sonata",
+     "resume": "Satisfaction 94 %"
+    },
+    {
+     "id": "ultrasons_focalises",
+     "nom": "Ultrasons focalisés guidés par IRM",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Une séance sans incision",
+     "duree": "Une séance",
+     "population": "Suivi de 132 femmes (environ 3 ans)",
+     "effet": "Symptômes comparables à la myomectomie ; nouvelle intervention 13,2 % contre 7,8 % (différence non significative).",
+     "mecanisme": "Détruit le fibrome par la chaleur sans ouvrir.",
+     "prudence": "Étude non randomisée ; tous les fibromes ne sont pas accessibles.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_mrgfus",
+     "resume": "Comparable à la chirurgie"
+    },
+    {
+     "id": "metformine_fibromes",
+     "nom": "Metformine (diabétiques)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Traitement du diabète",
+     "duree": "Années",
+     "population": "Cohorte de femmes diabétiques",
+     "effet": "Risque de fibrome réduit de moitié (HR 0,47), et jusqu'à 0,20 après plus de 53 mois.",
+     "mecanisme": "Hypothèse : freine la croissance cellulaire (voie AMPK).",
+     "prudence": "Association observée chez des diabétiques, pas une preuve de cause.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_metformine",
+     "resume": "Moins de fibromes"
+    },
+    {
+     "id": "statines_fibromes",
+     "nom": "Statines (cholestérol)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Traitement du cholestérol",
+     "duree": "2 ans avant",
+     "population": "Étude cas-témoins chez des femmes avec cholestérol élevé",
+     "effet": "Risque de fibromes plus bas (OR 0,85) ; moins de règles abondantes, d'anémie et de douleurs chez les femmes qui en ont.",
+     "mecanisme": "Freinent la voie Wnt/β-caténine dans les cellules du fibrome (études de laboratoire).",
+     "prudence": "Association observée, pas une preuve de cause.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_statines",
+     "resume": "Moins de fibromes",
+     "source2": "fib_simva_wnt"
+    },
+    {
+     "id": "simvastatine_fibromes_labo",
+     "nom": "Simvastatine (études de laboratoire)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Cellules et tissus de fibromes",
+     "effet": "Freine la voie Wnt/β-caténine et c-Myc dans les cellules de fibromes.",
+     "mecanisme": "Bloque la voie Wnt.",
+     "prudence": "Étude sur cellules et tissus uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_simva_wnt",
+     "resume": "Laboratoire"
     }
    ],
    "guerison": [
@@ -15356,6 +15831,106 @@
      ],
      "source": "capozzi2024_coelio_myome",
      "source2": "liu2027_recidive_fibromes"
+    },
+    {
+     "id": "fib_disparition_gnrh",
+     "type": "obtenue",
+     "titre": "Disparition complète d'un fibrome sous agoniste GnRH, puis grossesse",
+     "objectif": "Permettre une grossesse sans chirurgie",
+     "resultat": "Un fibrome sous-muqueux de 56 mm a disparu après 10 mois de traitement ; une grossesse a ensuite été obtenue.",
+     "composants": [
+      {
+       "nom": "Agoniste GnRH",
+       "role": "mise au repos des ovaires",
+       "ref": "agoniste_gnrh_preop"
+      }
+     ],
+     "risques": "Un seul cas ; l'effet est souvent temporaire.",
+     "source": "fib_gnrh_cas"
+    },
+    {
+     "id": "fib_regression_postpartum",
+     "type": "obtenue",
+     "titre": "Disparition spontanée d'un gros fibrome après accouchement",
+     "objectif": "Comprendre les régressions naturelles",
+     "resultat": "Disparition complète après un 2e accouchement ; dans un autre cas, régression d'un fibrome géant poursuivie plus de 3 ans après l'accouchement.",
+     "composants": [
+      {
+       "nom": "Grossesse puis accouchement",
+       "role": "remodelage de l'utérus (mécanisme non établi)"
+      }
+     ],
+     "risques": "Rare ; ne pas compter dessus.",
+     "source": "fib_postpartum_kim"
+    },
+    {
+     "id": "fib_radiofrequence",
+     "type": "obtenue",
+     "titre": "Ablation par radiofréquence sans incision",
+     "objectif": "Supprimer les symptômes en gardant l'utérus",
+     "resultat": "Satisfaction 94 % à 2 ans, nouvelle intervention 5,5 % ; une grossesse normale rapportée.",
+     "composants": [
+      {
+       "nom": "Radiofréquence",
+       "role": "détruit le fibrome",
+       "ref": "radiofrequence_sonata"
+      }
+     ],
+     "risques": "Essai sans groupe témoin.",
+     "source": "fib_sonata"
+    },
+    {
+     "id": "h_fib_metabolique",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Anti-récidive : metformine + vitamine D + EGCG",
+     "objectif": "Empêcher les fibromes de revenir ou de grossir",
+     "composants": [
+      {
+       "nom": "Metformine",
+       "role": "moins de fibromes chez les utilisatrices",
+       "ref": "metformine_fibromes"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "freine la croissance",
+       "ref": "vitamine_d_fibromes"
+      },
+      {
+       "nom": "EGCG",
+       "role": "réduit le volume",
+       "ref": "egcg"
+      }
+     ],
+     "raisonnement": "La metformine est associée à moitié moins de fibromes ; la vitamine D et l'EGCG ont réduit le volume dans de petits essais. Ces trois produits n'ont jamais été associés (aucune étude trouvée sur PubMed le 03/12/2026).",
+     "a_tester": "Essai randomisé de 12 mois après myomectomie ou chez des femmes en surpoids : nouveaux fibromes à l'échographie, volume, enzymes du foie.",
+     "risques": "Troubles digestifs (metformine) ; foie (EGCG) ; ne pas utiliser la metformine sans avis médical.",
+     "source": "fib_metformine",
+     "source2": "roshdy"
+    },
+    {
+     "id": "h_fib_statine_vitd",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Statine + vitamine D pour freiner des fibromes qui grossissent",
+     "objectif": "Ralentir la croissance avant la ménopause sans bloquer les hormones",
+     "composants": [
+      {
+       "nom": "Statine",
+       "role": "freine la voie Wnt",
+       "ref": "statines_fibromes"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "freine la croissance",
+       "ref": "vitamine_d_fibromes"
+      }
+     ],
+     "raisonnement": "Les statines freinent la voie Wnt/β-caténine des fibromes et sont associées à moins de fibromes ; la vitamine D réduit leur taille. Aucune étude n'associe les deux (PubMed, 03/12/2026).",
+     "a_tester": "Essai de 6 mois : volume à l'IRM, saignements, cholestérol.",
+     "risques": "Douleurs musculaires des statines ; contre-indiquées pendant la grossesse.",
+     "source": "fib_statines",
+     "source2": "vitd_fibrome_meta"
     }
    ],
    "pistes": [
@@ -15377,6 +15952,101 @@
      ],
      "source": "habashi2006_losartan",
      "source2": "arici2000_tgfb3_myome"
+    },
+    {
+     "type": "medicament",
+     "id": "p_itraconazole_fibromes",
+     "nom": "Itraconazole pour couper la voie Hedgehog des fibromes",
+     "situation": "Fibromes qui grossissent chez une femme qui veut éviter la chirurgie.",
+     "lesion": "Les voies de signalisation Hedgehog (SHH) et Wnt sont dérégulées dans les fibromes.",
+     "fait_molecule": "L'itraconazole, antifongique ancien, bloque la voie Hedgehog (au niveau de SMO).",
+     "fait_maladie": "Dans les fibromes, les gènes PTCH1, SMO, GLI1 et GLI3 de la voie SHH sont anormalement méthylés, en lien avec la voie Wnt (Purcino 2026).",
+     "lien": "En coupant la voie Hedgehog, l'itraconazole pourrait freiner la croissance des cellules du fibrome.",
+     "formulation": "Chez une femme ayant des fibromes, l'itraconazole pourrait éventuellement ralentir leur croissance.",
+     "recherche": "Aucune étude trouvée sur PubMed associant itraconazole et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Cellules de fibromes en culture (GLI1, prolifération), puis petit essai avec volume à l'IRM.",
+     "prudence": "Jamais testé dans les fibromes ; nombreuses interactions médicamenteuses ; toxicité pour le foie ; déconseillé en cas d'insuffisance cardiaque.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_itra_hh",
+     "source2": "fib_shh_wnt"
+    },
+    {
+     "type": "medicament",
+     "id": "p_mebendazole_fibromes",
+     "nom": "Mébendazole (vermifuge) contre la voie Hedgehog",
+     "situation": "Fibromes multiples, femme qui cherche un traitement oral peu coûteux.",
+     "lesion": "La voie Hedgehog est dérégulée dans les fibromes.",
+     "fait_molecule": "Le mébendazole bloque la voie Hedgehog par une action sur le cil primaire, même quand SMO résiste (Larsen 2015).",
+     "fait_maladie": "Gènes de la voie SHH anormalement méthylés dans les fibromes (Purcino 2026).",
+     "lien": "Un vermifuge bien toléré pourrait freiner une voie de croissance du fibrome.",
+     "formulation": "Chez une femme ayant des fibromes, le mébendazole pourrait éventuellement freiner leur croissance.",
+     "recherche": "Aucune étude trouvée sur PubMed associant mébendazole et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Culture de cellules de fibromes, puis essai pilote de 6 mois.",
+     "prudence": "Jamais testé dans les fibromes ; usage prolongé à forte dose : surveiller le sang et le foie ; pas pendant la grossesse.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_mbz_hh",
+     "source2": "fib_shh_wnt"
+    },
+    {
+     "type": "medicament",
+     "id": "p_pyrvinium_fibromes",
+     "nom": "Pyrvinium contre la voie Wnt/β-caténine",
+     "situation": "Fibromes qui reviennent après chirurgie.",
+     "lesion": "La voie Wnt/β-caténine fait naître et grossir les fibromes.",
+     "fait_molecule": "Le pyrvinium, ancien vermifuge, bloque la voie Wnt en activant la caséine kinase 1α (Thorne 2010).",
+     "fait_maladie": "Chez la souris, activer la β-caténine dans le muscle de l'utérus fait apparaître des tumeurs semblables aux fibromes (Tanwar 2009).",
+     "lien": "Bloquer la voie Wnt pourrait couper un moteur de la croissance des fibromes.",
+     "formulation": "Chez une femme ayant des fibromes, le pyrvinium pourrait éventuellement freiner leur réapparition.",
+     "recherche": "Aucune étude trouvée sur PubMed associant pyrvinium et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Culture de cellules de fibromes (β-caténine active), puis modèle animal.",
+     "prudence": "Jamais testé dans les fibromes ; peu absorbé par l'intestin, ce qui pourrait limiter son effet sur l'utérus ; colore les selles en rouge.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_pyrvinium",
+     "source2": "fib_betacat_souris"
+    },
+    {
+     "type": "medicament",
+     "id": "p_semaglutide_fibromes",
+     "nom": "Sémaglutide chez les femmes en surpoids ayant des fibromes",
+     "situation": "Femme en surpoids ou obèse avec des fibromes.",
+     "lesion": "L'excès de graisse s'accompagne de plus d'estrogènes, qui nourrissent les fibromes.",
+     "fait_molecule": "Le sémaglutide fait perdre 14,9 % du poids en 68 semaines contre 2,4 % sous placebo (STEP 1).",
+     "fait_maladie": "L'obésité est associée à plus de fibromes (OR 1,19) et la prise de poids depuis 18 ans aussi (OR 1,26) (Qin 2021).",
+     "lien": "Une perte de poids importante pourrait réduire le terrain hormonal qui fait grossir les fibromes.",
+     "formulation": "Chez une femme en surpoids ayant des fibromes, le sémaglutide pourrait éventuellement ralentir leur croissance.",
+     "recherche": "Aucune étude trouvée sur PubMed associant sémaglutide et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Suivi du volume des fibromes chez des femmes traitées pour obésité, puis essai.",
+     "prudence": "Jamais étudié dans les fibromes ; nausées ; contre-indiqué pendant la grossesse ; prescription médicale.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_step1",
+     "source2": "fib_obesite"
+    },
+    {
+     "type": "medicament",
+     "id": "p_ptx_vite_fibromes",
+     "nom": "Pentoxifylline + vitamine E pour ramollir le fibrome",
+     "situation": "Fibromes durs, très fibreux, douloureux.",
+     "lesion": "Les fibromes contiennent un excès de collagène et de matrice fibreuse qui les fait grossir et durcir.",
+     "fait_molecule": "L'association pentoxifylline + vitamine E a fait régresser une fibrose après radiothérapie (−60 % contre −43 %), alors que chacun seul était inefficace (Delanian 2003).",
+     "fait_maladie": "La matrice fibreuse est au cœur de la formation des fibromes et constitue une cible de traitement (Islam 2018).",
+     "lien": "Un traitement antifibrose déjà utilisé ailleurs pourrait réduire la part fibreuse des fibromes.",
+     "formulation": "Chez une femme ayant des fibromes très fibreux, la pentoxifylline associée à la vitamine E pourrait éventuellement réduire leur taille.",
+     "recherche": "Aucune étude trouvée sur PubMed associant pentoxifylline et vitamine E et fibromes utérins (recherche du 03/12/2026).",
+     "a_verifier": "Culture de cellules de fibromes (collagène), puis essai de 6 mois à l'IRM.",
+     "prudence": "Jamais testé dans les fibromes ; risque de saignement accru, surtout avec anticoagulants ; troubles digestifs.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_ptx_vite",
+     "source2": "fib_matrice"
     }
    ]
   },

@@ -856,3 +856,11 @@ test('Lot 69 : fénofibrate (rectocolite), glycine-tryptophane (goutte), clémas
  const m=id=>registre.maladies.find(x=>x.id===id);
  for(const [d,s] of [['rch','fenofibrate_rch'],['goutte','glycine_tryptophane'],['rhume','clemastine_rhume'],['cbp','baricitinib_cbp_cas'],['sep','senolytique_myeline']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
 });
+
+test('Lot 70 : fibromes approfondis (16 traitements testés, 3 guérisons, 2 combinaisons, 5 pistes)',()=>{
+ const m=registre.maladies.find(x=>x.id==='fibromes');
+ for(const s of ['linzagolix','ulipristal','asoprisnil','vitd_egcg_b6','radiofrequence_sonata','metformine_fibromes']) assert.ok(m.substances.some(x=>x.id===s),s);
+ assert.match(m.substances.find(x=>x.id==='ulipristal').prudence,/suspendue/);
+ assert.ok(m.guerison.filter(g=>g.type==='obtenue').length>=4);
+ assert.ok(m.pistes.length>=6);
+});
