@@ -718,3 +718,9 @@ test('Lot 46 : Duchenne, tuberculose résistante, rhume, gale, asthme, alopécie
  assert.ok(m('gale').substances.some(s=>s.id==='permethrine_vs_ivermectine_bmj')&&m('asthme').guerison.some(g=>g.id==='remission_trilogie'));
  assert.ok(ids(m('alopecie'),'chimiotherapie').includes('casque_refrigerant')&&m('rhume').substances.some(s=>s.id==='bencycloquidium'));
 });
+
+test('Lot 47 : HSF, néphrite lupique, Crohn, diverticulite',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('hsf'),'resistante').includes('coq10_srns')&&ids(m('nephrite_lupique'),'entretien').includes('dapagliflozine_ln'));
+ assert.ok(m('crohn').guerison.some(g=>g.id==='remission_sans_medicament_enfant')&&m('diverticulite').substances.some(s=>s.id==='resection_sigmoide'));
+});
