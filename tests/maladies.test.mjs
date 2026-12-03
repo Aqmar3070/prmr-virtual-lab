@@ -748,3 +748,9 @@ test('Lot 51 : typhoïde, grippe, myopie, migraine, fibromes, lupus, thalassémi
  for(const [d,s] of [['typhoide','tcv_efficacite'],['grippe','vaccin_greffes'],['myopie','ortho_atropine'],['migraine','melatonine_migraine'],['fibromes','myomectomie_coelio'],['lupus','vitd_lupus'],['thalassemie','crispr_bcl11a'],['endometriose','selenium_endo']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 52 : glaucome, insomnie, dépression, lombalgie, col, pancréas, SEP, cataracte',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['glaucome','ahmed_clearpath'],['insomnie','melatonine_horaire'],['depression','musculation_depression'],['lombalgie','baduanjin'],['cancer_col','autoprelevement_hpv'],['cancer_pancreas','neoadjuvant_gs'],['sep','ahsct_vs_alemtuzumab'],['cataracte','ciclosporine_postop']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});
