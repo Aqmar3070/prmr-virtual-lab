@@ -680,3 +680,9 @@ test('Lot 40 : diarrhée aiguë, reflux, rhinite allergique, cancer de l’ovair
  assert.ok(m('diarrhee_aigue').guerison.some(g=>g.id==='sro_guerison')&&ids(m('reflux'),'resistant').includes('arma_ablation'));
  assert.ok(ids(m('rhinite_allergique'),'refractaire').includes('neurectomie_nasale')&&ids(m('cancer_ovaire'),'resistant').includes('relacorilant_nab'));
 });
+
+test('Lot 41 : rectocolite, psoriasis, intestin irritable, constipation',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('rch'),'remission').includes('montelukast_rch')&&m('psoriasis').guerison.some(g=>g.id==='peau_blanchie_bimekizumab'));
+ assert.ok(m('intestin_irritable').substances.some(s=>s.id==='melatonine_sii')&&m('constipation').guerison.some(g=>g.id==='h_constipation_flore'));
+});
