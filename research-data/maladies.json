@@ -3716,6 +3716,70 @@
   "cohair2026": {
    "source": "Zhang et coll. · Breast 2026, COHAIR, casque réfrigérant contre bonnet chimique contre la chute des cheveux de la chimiothérapie (152 patientes)",
    "url": "https://doi.org/10.1016/j.breast.2026.104784"
+  },
+  "trachtman2026_trpc6": {
+   "source": "Trachtman et coll. · Lancet 2026, inhibiteur de TRPC6 (BI 764198) dans la HSF (phase 2, 62 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)02255-X"
+  },
+  "ren2013_tacrolimus": {
+   "source": "Ren et coll. · Am J Nephrol 2013, tacrolimus contre cyclophosphamide dans la HSF cortico-dépendante ou résistante (33 patients)",
+   "url": "https://doi.org/10.1159/000346256"
+  },
+  "wang2021_mtc_gs": {
+   "source": "Wang et coll. · Medicine 2021, médecine chinoise + occidentale dans la glomérulosclérose (16 essais)",
+   "url": "https://doi.org/10.1097/MD.0000000000024799"
+  },
+  "frehat2025_coq10": {
+   "source": "Frehat et coll. · Cureus 2025, coenzyme Q10 dans le syndrome néphrotique cortico-résistant (série de cas, Jordanie)",
+   "url": "https://doi.org/10.7759/cureus.83231"
+  },
+  "javanbakht2026_ldl": {
+   "source": "Javanbakht et coll. · Cureus 2026, aphérèse des LDL dans une récidive de HSF après greffe (cas)",
+   "url": "https://doi.org/10.7759/cureus.104388"
+  },
+  "rong2026_cortico_ln": {
+   "source": "Rong et coll. · Clin Rheumatol 2026, entretien sans corticoïde ou à faible dose dans la néphrite lupique (91 patients)",
+   "url": "https://doi.org/10.1007/s10067-025-07830-0"
+  },
+  "vajgel2026_dapa_ln": {
+   "source": "Vajgel et coll. · Nephrol Dial Transplant 2026, dapagliflozine dans la néphrite lupique inactive (essai croisé)",
+   "url": "https://doi.org/10.1093/ndt/gfaf257"
+  },
+  "li2024_astragale_ln": {
+   "source": "Li et coll. · Front Pharmacol 2024, plantes chinoises à base d'astragale dans la néphrite lupique (14 essais, 800 patients)",
+   "url": "https://doi.org/10.3389/fphar.2024.1395844"
+  },
+  "zhang2026_een_postop": {
+   "source": "Zhang et coll. · Clin Nutr 2026, nutrition entérale exclusive après résection intestinale dans la maladie de Crohn (100 patients)",
+   "url": "https://doi.org/10.1016/j.clnu.2025.106545"
+  },
+  "kulkarni2026_fmd": {
+   "source": "Kulkarni et coll. · Nat Med 2026, régime imitant le jeûne dans la maladie de Crohn légère à modérée (essai randomisé)",
+   "url": "https://doi.org/10.1038/s41591-025-04173-w"
+  },
+  "cdhope2026": {
+   "source": "Pigneur et coll. · Lancet Gastroenterol Hepatol 2026, CD-HOPE, nutrition entérale exclusive cyclique chez l'enfant (100 enfants)",
+   "url": "https://doi.org/10.1016/S2468-1253(25)00262-6"
+  },
+  "admire2_2026": {
+   "source": "Colombel et coll. · Gastroenterology 2026, ADMIRE CD II, darvadstrocel dans les fistules anales complexes (568 patients)",
+   "url": "https://doi.org/10.1053/j.gastro.2025.12.033"
+  },
+  "kaur2026_een_adulte": {
+   "source": "Kaur et coll. · Indian J Gastroenterol 2026, nutrition entérale exclusive chez l'adulte (40 études, 2 459 patients)",
+   "url": "https://doi.org/10.1007/s12664-026-01989-3"
+  },
+  "laser2025": {
+   "source": "Santos et coll. · JAMA Surg 2025, LASER à 4 ans, résection du sigmoïde contre traitement conservateur (90 patients)",
+   "url": "https://doi.org/10.1001/jamasurg.2025.0572"
+  },
+  "mizuki2019_bardane": {
+   "source": "Mizuki et coll. · Sci Rep 2019, thé de bardane contre les récidives de diverticulite (essai randomisé)",
+   "url": "https://doi.org/10.1038/s41598-019-43236-0"
+  },
+  "park2019_antibio_1j": {
+   "source": "Park et coll. · Turk J Gastroenterol 2019, antibiotique 1 jour contre 4 jours dans la diverticulite droite simple (176 patients)",
+   "url": "https://doi.org/10.5152/tjg.2019.17775"
   }
  },
  "maladies": [
@@ -13545,6 +13609,16 @@
      "id": "proteinurie",
      "nom": "Protéinurie importante",
      "niveau": "eleve"
+    },
+    {
+     "id": "resistante",
+     "nom": "Résistante aux corticoïdes",
+     "niveau": "eleve"
+    },
+    {
+     "id": "recidive_greffe",
+     "nom": "Récidive après greffe",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -13607,9 +13681,148 @@
      ],
      "source": "dapackd_hsf",
      "resume": "Perte de DFG ralentie de moitié"
+    },
+    {
+     "id": "trpc6_inhibiteur",
+     "nom": "Inhibiteur de TRPC6 (BI 764198)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "20 à 80 mg par jour",
+     "duree": "Phase 2",
+     "population": "62 patients",
+     "effet": "Réponse sur la protéinurie chez 35 % de l'ensemble des doses (44 % à 20 mg, 43 % à 80 mg) contre 7 % sous placebo.",
+     "mecanisme": "Bloque le canal TRPC6 des podocytes, dont l'hyperactivité abîme le filtre du rein.",
+     "prudence": "Phase 2 ; pas d'effet clair selon la dose.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "trachtman2026_trpc6",
+     "resume": "1 patient sur 3 répond"
+    },
+    {
+     "id": "tacrolimus_hsf",
+     "nom": "Tacrolimus (HSF résistante ou dépendante des corticoïdes)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "12 mois",
+     "population": "33 patients",
+     "effet": "Rémission plus rapide qu'avec le cyclophosphamide (1,2 contre 2,2 mois), différence non significative.",
+     "mecanisme": "Immunosuppresseur qui stabilise aussi les podocytes.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "ren2013_tacrolimus",
+     "resume": "Rémission plus rapide"
+    },
+    {
+     "id": "mtc_glomerulosclerose",
+     "nom": "Médecine chinoise + traitement occidental",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "16 essais",
+     "effet": "Protéinurie, créatinine et urée mieux réduites qu'avec le traitement occidental seul.",
+     "mecanisme": "Plantes néphroprotectrices.",
+     "prudence": "Essais de qualité variable.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "wang2021_mtc_gs",
+     "resume": "Protéinurie mieux réduite"
+    },
+    {
+     "id": "coq10_srns",
+     "nom": "Coenzyme Q10 (syndrome néphrotique cortico-résistant)",
+     "type": "naturel",
+     "force": "cas",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Supplément",
+     "duree": "Suivi",
+     "population": "Série de cas avec HSF",
+     "effet": "Disparition complète du syndrome néphrotique, fonction rénale restée normale.",
+     "mecanisme": "Certaines HSF sont dues à un défaut de fabrication de la CoQ10 (gènes COQ) : l'apporter corrige la cause.",
+     "prudence": "Série de cas : surtout utile dans les formes génétiques de la voie CoQ10 ; ne prouve rien pour les autres.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "frehat2025_coq10",
+     "resume": "Guérisons rapportées"
+    },
+    {
+     "id": "aphérese_ldl",
+     "nom": "Aphérèse des LDL (récidive après greffe)",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "recidive_greffe"
+     ],
+     "dose": "18 séances en 15 semaines",
+     "duree": "4 ans de suivi",
+     "population": "1 adulte greffé",
+     "effet": "Rémission depuis plus de 4 ans après une seule cure.",
+     "mecanisme": "Retire du sang des facteurs qui abîment le filtre rénal.",
+     "prudence": "Un seul cas rapporté : montre ce qui est possible, ne prouve pas que cela marche chez d'autres patients.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "javanbakht2026_ldl",
+     "resume": "Rémission de 4 ans"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_hsf_podocyte",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Sparsentan + dapagliflozine + inhibiteur de TRPC6 (+ CoQ10 si forme génétique)",
+     "objectif": "Rémission complète de la protéinurie",
+     "raisonnement": "Le sparsentan baisse la pression dans le glomérule, la dapagliflozine protège le rein par un autre mécanisme, l'inhibiteur de TRPC6 protège directement les podocytes. Dans les formes liées aux gènes de la CoQ10, l'apporter corrige la cause.",
+     "a_tester": "Essai de phase 2 : association contre sparsentan seul, rémission complète à 1 an ; dépistage génétique préalable.",
+     "risques": "Hypotension, hyperkaliémie ; inhibiteur de TRPC6 encore expérimental.",
+     "composants": [
+      {
+       "nom": "Sparsentan",
+       "role": "pression glomérulaire",
+       "ref": "sparsentan_hsf"
+      },
+      {
+       "nom": "Dapagliflozine",
+       "role": "protection rénale",
+       "ref": "dapagliflozine_hsf"
+      },
+      {
+       "nom": "Inhibiteur de TRPC6",
+       "role": "podocyte",
+       "ref": "trpc6_inhibiteur"
+      },
+      {
+       "nom": "Coenzyme Q10",
+       "role": "forme génétique",
+       "ref": "coq10_srns"
+      }
+     ],
+     "source": "trachtman2026_trpc6",
+     "source2": "frehat2025_coq10"
+    }
+   ],
    "pistes": []
   },
   {
@@ -13816,6 +14029,11 @@
      "id": "active",
      "nom": "Néphrite active",
      "niveau": "eleve"
+    },
+    {
+     "id": "entretien",
+     "nom": "Entretien après rémission",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -13874,6 +14092,69 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "cortico_faible_entretien",
+     "nom": "Garder une faible dose de corticoïde en entretien",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "entretien"
+     ],
+     "dose": "Faible dose contre arrêt complet",
+     "duree": "Suivi prolongé",
+     "population": "91 patients",
+     "effet": "Poussées 4,5 % avec faible dose contre 17,0 % sans corticoïde ; poussée plus tardive (39,3 contre 9,4 mois).",
+     "mecanisme": "Freine l'inflammation résiduelle.",
+     "prudence": "Essai pilote, différence non significative.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "rong2026_cortico_ln",
+     "resume": "Moins de poussées"
+    },
+    {
+     "id": "dapagliflozine_ln",
+     "nom": "Dapagliflozine (néphrite inactive avec protéinurie)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "entretien"
+     ],
+     "dose": "10 mg par jour",
+     "duree": "6 mois",
+     "population": "30 patients (essai croisé)",
+     "effet": "Protéinurie −36,1 % contre −3,5 %.",
+     "mecanisme": "Baisse la pression dans les glomérules.",
+     "prudence": "Hypotension ressentie chez 33 %.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "vajgel2026_dapa_ln",
+     "resume": "Protéinurie − 36 %"
+    },
+    {
+     "id": "astragale_ln",
+     "nom": "Plantes à base d'astragale + traitement occidental",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "active"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "14 essais, 800 patients",
+     "effet": "Meilleurs résultats qu'avec le traitement occidental seul selon la méta-analyse.",
+     "mecanisme": "Astragale immunomodulatrice et antifibrosante.",
+     "prudence": "Essais chinois de qualité variable.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "li2024_astragale_ln",
+     "resume": "Résultats améliorés"
     }
    ],
    "guerison": [
@@ -13895,6 +14176,40 @@
      ],
      "risques": "Plus d'effets graves, surtout infections (dont COVID-19).",
      "source": "regency"
+    },
+    {
+     "id": "h_ln_complet",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Bélimumab ou obinutuzumab + voclosporine + dapagliflozine, faible dose de corticoïde en entretien",
+     "objectif": "Rémission rénale complète et durable",
+     "raisonnement": "Les biothérapies et la voclosporine augmentent les rémissions ; la dapagliflozine réduit la protéinurie restante ; une faible dose de corticoïde réduit les poussées d'entretien. Agir sur l'immunité, le podocyte et l'hémodynamique.",
+     "a_tester": "Cohorte : rémission complète à 2 ans et poussées.",
+     "risques": "Infections ; hypotension.",
+     "composants": [
+      {
+       "nom": "Bélimumab",
+       "role": "immunité B",
+       "ref": "belimumab_ln"
+      },
+      {
+       "nom": "Voclosporine",
+       "role": "podocyte et immunité T",
+       "ref": "voclosporine_ln"
+      },
+      {
+       "nom": "Dapagliflozine",
+       "role": "protéinurie résiduelle",
+       "ref": "dapagliflozine_ln"
+      },
+      {
+       "nom": "Faible dose de corticoïde",
+       "role": "moins de poussées",
+       "ref": "cortico_faible_entretien"
+      }
+     ],
+     "source": "vajgel2026_dapa_ln",
+     "source2": "rong2026_cortico_ln"
     }
    ],
    "pistes": []
@@ -15919,6 +16234,16 @@
      "id": "moderee_severe",
      "nom": "Forme modérée à sévère",
      "niveau": "eleve"
+    },
+    {
+     "id": "opere",
+     "nom": "Après chirurgie intestinale",
+     "niveau": "modere"
+    },
+    {
+     "id": "fistule",
+     "nom": "Fistule anale",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -15979,6 +16304,109 @@
       "small_intestine",
       "colon"
      ]
+    },
+    {
+     "id": "een_cyclique",
+     "nom": "Nutrition entérale exclusive cyclique (enfant)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "legere",
+      "moderee_severe"
+     ],
+     "dose": "Périodes de formule liquide seule",
+     "duree": "12 mois",
+     "population": "100 enfants",
+     "effet": "Rechutes 49 % contre 76 % avec la nutrition partielle.",
+     "mecanisme": "Supprime les aliments qui entretiennent l'inflammation et modifie la flore.",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ],
+     "source": "cdhope2026",
+     "resume": "Rechutes réduites d'un tiers"
+    },
+    {
+     "id": "een_postop",
+     "nom": "Nutrition entérale exclusive après chirurgie",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "Au moins 2 mois",
+     "duree": "1 an",
+     "population": "100 patients opérés",
+     "effet": "Récidive vue en endoscopie 18 % contre 38 % avec un régime normal (RR 0,47).",
+     "mecanisme": "Laisse l'intestin cicatriser sans stimulation inflammatoire.",
+     "rr": 0.47,
+     "bas": 0.24,
+     "haut": 0.94,
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "zhang2026_een_postop",
+     "resume": "Récidive divisée par 2"
+    },
+    {
+     "id": "een_adulte",
+     "nom": "Nutrition entérale exclusive chez l'adulte",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "legere",
+      "moderee_severe"
+     ],
+     "dose": "Formule liquide seule",
+     "duree": "6 à 8 semaines",
+     "population": "40 études, 2 459 patients",
+     "effet": "Rémission clinique chez 66 % en vie réelle ; dans 5 essais, les corticoïdes font un peu mieux.",
+     "mecanisme": "Repos de l'intestin, flore modifiée.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "kaur2026_een_adulte",
+     "resume": "2 adultes sur 3 en rémission"
+    },
+    {
+     "id": "regime_jeune_crohn",
+     "nom": "Régime imitant le jeûne (quelques jours par mois)",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "legere"
+     ],
+     "dose": "Cycles de 5 jours",
+     "duree": "Selon l'essai",
+     "population": "Maladie légère à modérée",
+     "effet": "Plus de réponses et de rémissions cliniques, et meilleurs marqueurs biologiques qu'avec l'alimentation habituelle.",
+     "mecanisme": "Le jeûne relance le renouvellement de l'intestin et calme l'immunité.",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ],
+     "source": "kulkarni2026_fmd",
+     "resume": "Rémission plus fréquente"
+    },
+    {
+     "id": "darvadstrocel",
+     "nom": "Darvadstrocel (cellules souches) dans les fistules",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fistule"
+     ],
+     "dose": "Injection locale unique",
+     "duree": "24 semaines",
+     "population": "568 patients",
+     "effet": "Rémission combinée 48,8 % contre 46,3 % avec le placebo : pas de différence.",
+     "mecanisme": "Cellules souches adipeuses anti-inflammatoires.",
+     "prudence": "Résultat négatif dans ce grand essai.",
+     "zones": [
+      "colon"
+     ],
+     "source": "admire2_2026",
+     "resume": "Pas mieux que le placebo"
     }
    ],
    "guerison": [
@@ -16000,6 +16428,22 @@
      ],
      "risques": "Infections graves 3,9 % ; risque rare de lymphome avec l'association au long cours.",
      "source": "sonic"
+    },
+    {
+     "id": "remission_sans_medicament_enfant",
+     "type": "obtenue",
+     "titre": "Rémission sans médicament chez l'enfant par nutrition cyclique",
+     "objectif": "Rester en rémission sans traitement",
+     "resultat": "Avec une nutrition entérale exclusive cyclique, 49 % des enfants rechutent à 12 mois contre 76 % avec une nutrition partielle (OR 0,29) : la moitié reste en rémission sans médicament.",
+     "composants": [
+      {
+       "nom": "Nutrition entérale exclusive par cycles",
+       "role": "calme l'intestin sans médicament",
+       "ref": "een_cyclique"
+      }
+     ],
+     "risques": "Contrainte de ne manger que des formules liquides pendant les cycles.",
+     "source": "cdhope2026"
     }
    ],
    "pistes": []
@@ -17437,6 +17881,64 @@
      ],
      "source": "raina2017_mesalamine",
      "resume": "Ne prévient pas les récidives"
+    },
+    {
+     "id": "resection_sigmoide",
+     "nom": "Ablation du sigmoïde après diverticulites répétées",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Chirurgie",
+     "duree": "4 ans",
+     "population": "90 patients",
+     "effet": "Récidives 16 % contre 92 % avec le traitement conservateur ; qualité de vie un peu meilleure.",
+     "mecanisme": "Enlève la partie malade du côlon.",
+     "prudence": "Complications opératoires possibles.",
+     "zones": [
+      "colon"
+     ],
+     "source": "laser2025",
+     "resume": "Récidives quasi supprimées"
+    },
+    {
+     "id": "the_bardane",
+     "nom": "Thé de bardane quotidien",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Une tasse par jour",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé ouvert (Japon)",
+     "effet": "Moins de récidives de diverticulite ; pas d'effet sur les saignements diverticulaires.",
+     "mecanisme": "Fibres (inuline) et polyphénols de la racine de bardane.",
+     "zones": [
+      "colon"
+     ],
+     "source": "mizuki2019_bardane",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "antibio_1_jour",
+     "nom": "Antibiotique 1 jour au lieu de 4",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "simple"
+     ],
+     "dose": "1 jour",
+     "duree": "Suivi après la sortie",
+     "population": "176 patients (diverticulite du côlon droit)",
+     "effet": "Tous guéris dans les deux groupes ; hospitalisation plus courte (3,1 contre 3,8 jours).",
+     "mecanisme": "La plupart des diverticulites simples guérissent avec peu ou pas d'antibiotique.",
+     "zones": [
+      "colon"
+     ],
+     "source": "park2019_antibio_1j",
+     "resume": "Un jour suffit"
     }
    ],
    "guerison": [
