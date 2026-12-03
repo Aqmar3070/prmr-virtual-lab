@@ -645,3 +645,11 @@ test('Approfondissement total, lots 33-34 : études reprises de l’onglet Étud
   assert.ok(m(id).substances.some(x=>x.id===s),id+' '+s);
  assert.ok(m('cataracte').guerison.some(g=>g.id==='operation_cataracte'));
 });
+
+test('Approfondissement total, lots 35-36 : constipation, asthme, goutte, insomnie, alopécie, fibrose, thalassémie, hémophilie, CBP',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('constipation'),'enfant').includes('peg_enfant'));
+ assert.ok(ids(m('alopecie'),'pelade').includes('jak_pelade'));
+ for(const [id,s] of [['asthme','ics_formoterol_secours'],['goutte','pegloticase_tophus'],['insomnie','yoga_insomnie'],['fibrose_pulmonaire','pirfenidone_survie'],['thalassemie','biphosphonates_thal'],['hemophilie','prophylaxie_sans_facteur'],['cbp','cbp_aucun_traitement_prouve']])
+  assert.ok(m(id).substances.some(x=>x.id===s),id+' '+s);
+});
