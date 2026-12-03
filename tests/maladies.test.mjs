@@ -614,3 +614,10 @@ test('Approfondissement absolu, lot 27 : SLA, hépatite D',()=>{
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(ids(m('sla'),'debut').includes('phenylbutyrate_taurursodiol')&&m('hepatite_d').substances.some(x=>x.id==='lonafarnib_hdv'));
 });
+
+test('Approfondissement total, lot 28 : cancer du poumon',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ const p=m('cancer_poumon');
+ assert.ok(ids(p,'stade3').includes('durvalumab_pacific')&&ids(p,'opere').includes('pembro_perioperatoire')&&p.guerison.some(g=>g.id==='pacific_5ans'));
+ assert.ok(p.pistes.some(x=>x.id==='p_artesunate_osimertinib'));
+});
