@@ -5008,6 +5008,18 @@
   "jiang2026_upa_vitiligo": {
    "source": "Jiang et coll. · Clin Cosmet Investig Dermatol 2026, upadacitinib + photothérapie chez deux enfants atteints de vitiligo évolutif",
    "url": "https://doi.org/10.2147/CCID.S636036"
+  },
+  "rossman2018_mitoq": {
+   "source": "Rossman et coll. · Hypertension 2018, la MitoQ (antioxydant ciblant les mitochondries) améliore les vaisseaux chez l'humain âgé",
+   "url": "https://doi.org/10.1161/HYPERTENSIONAHA.117.10787"
+  },
+  "daehn2014_mito_hsf": {
+   "source": "Daehn et coll. · J Clin Invest 2014, le stress oxydatif des mitochondries de l'endothélium entraîne la perte des podocytes dans la HSF",
+   "url": "https://doi.org/10.1172/JCI71195"
+  },
+  "li2020_mitophagie_uuo": {
+   "source": "Li et coll. · Free Radic Biol Med 2020, la mitophagie protège contre la fibrose rénale après obstruction de l'uretère",
+   "url": "https://doi.org/10.1016/j.freeradbiomed.2019.12.005"
   }
  },
  "maladies": [
@@ -17648,7 +17660,27 @@
      "source2": "lee2026_embolisation"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_mitoq_obstruction",
+     "nom": "MitoQ après levée d'une obstruction pour limiter la fibrose",
+     "type": "naturel",
+     "situation": "Rein qui a été obstrué (calcul, rétrécissement) avec une fonction diminuée après la levée de l'obstruction.",
+     "lesion": "L'obstruction abîme les mitochondries des tubules ; les mitochondries endommagées entretiennent l'inflammation et la cicatrisation (fibrose).",
+     "fait_molecule": "La MitoQ, forme de coenzyme Q10 qui s'accumule dans les mitochondries, réduit le stress oxydatif mitochondrial chez l'humain (Rossman 2018).",
+     "fait_maladie": "Après obstruction de l'uretère chez la souris, le renouvellement des mitochondries (mitophagie) protège contre la fibrose rénale (Li 2020).",
+     "lien": "Protéger les mitochondries des tubules pourrait limiter la fibrose qui suit l'obstruction.",
+     "formulation": "Chez un malade dont le rein a été obstrué, la MitoQ pourrait éventuellement limiter la perte de fonction après la levée de l'obstruction.",
+     "recherche": "Aucune étude trouvée sur PubMed associant mitoquinone (MitoQ) et obstruction de l'uretère (recherche du 03/12/2026).",
+     "a_verifier": "Modèle d'obstruction chez la souris ; puis fonction du rein (scintigraphie) 6 mois après la levée.",
+     "prudence": "Jamais testée ; lever l'obstruction reste le traitement indispensable.",
+     "zones": [
+      "kidney_l"
+     ],
+     "source": "rossman2018_mitoq",
+     "source2": "li2020_mitophagie_uuo"
+    }
+   ]
   },
   {
    "id": "polykystose",
@@ -18491,7 +18523,28 @@
      "source2": "frehat2025_coq10"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_mitoq_hsf",
+     "nom": "MitoQ (antioxydant ciblant les mitochondries) pour protéger les podocytes",
+     "type": "naturel",
+     "situation": "Hyalinose segmentaire et focale avec protéinurie qui persiste.",
+     "lesion": "Les radicaux libres produits par les mitochondries des cellules des vaisseaux du glomérule entraînent la perte des podocytes.",
+     "fait_molecule": "La MitoQ, forme de coenzyme Q10 qui s'accumule dans les mitochondries, a amélioré la fonction des vaisseaux chez des humains âgés en réduisant le stress oxydatif mitochondrial (Rossman 2018).",
+     "fait_maladie": "Dans la HSF, le stress oxydatif des mitochondries de l'endothélium détermine la perte des podocytes ; un antioxydant mitochondrial l'empêche chez la souris (Daehn 2014).",
+     "lien": "Un antioxydant mitochondrial déjà utilisé chez l'humain pourrait protéger les podocytes.",
+     "formulation": "Chez un malade atteint de HSF, la MitoQ pourrait éventuellement réduire la perte de podocytes et la protéinurie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant mitoquinone (MitoQ) et hyalinose segmentaire et focale (recherche du 03/12/2026).",
+     "a_verifier": "Essai pilote ajouté au traitement habituel : protéinurie à 6 mois.",
+     "prudence": "Jamais testée dans la HSF ; complément sans effet démontré sur le rein.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "rossman2018_mitoq",
+     "source2": "daehn2014_mito_hsf"
+    }
+   ]
   },
   {
    "id": "rein_drepanocytaire",
