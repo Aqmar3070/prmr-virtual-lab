@@ -284,7 +284,7 @@ body[data-vue] {
   & .xa-controls input[type=checkbox] { accent-color: #39e2d6; width: 15px; height: 15px; }
 }
 body[data-vue="maladies"] {
-  & .mx-onglets { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); }
+  & .mx-onglets { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
   & .mx-onglets button { display: grid; justify-items: center; gap: 4px; padding: 7px 2px; border-radius: 8px; background: #103e50c9; }
   & .mx-onglets svg { width: 20px; height: 20px; }
   & .mx-onglets button[aria-pressed=true] { color: #fff; border-color: #55f9ea; background: linear-gradient(#087b81,#07515c); box-shadow: inset 0 0 8px #35f5de99; }
@@ -336,3 +336,7 @@ body[data-vue="maladies"] .mx-biblio-res input[type=checkbox] { width: auto; fle
 body[data-vue="maladies"] .mx-deja-liste { margin: 4px 0; padding-left: 16px; font-size: .74rem; max-height: 320px; overflow: auto; }
 body[data-vue="maladies"] .mx-deja-liste li { margin: 2px 0; }
 body[data-vue="maladies"] .mx-onglets button span { white-space: nowrap; }
+
+/* « Études » : rangée fine sous les trois onglets, qui gardent leur taille d'origine */
+body[data-vue="maladies"] .mx-droite .mx-onglets button[data-onglet="bibliotheque"] { grid-column: 1 / -1; display: flex; justify-content: center; align-items: center; gap: 8px; padding: 4px 8px; }
+body[data-vue="maladies"] .mx-droite .mx-onglets button[data-onglet="bibliotheque"] svg { width: 15px; height: 15px; }

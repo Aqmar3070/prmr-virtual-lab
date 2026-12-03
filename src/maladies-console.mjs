@@ -206,7 +206,7 @@ function rendreDroite(){
  $("mx-n-pistes").textContent=pistes.pistes.length+pistes.combinaisons.length+pistes.theoriques.length+(pa?pa.jamais+pa.peu:0);
  for(const b of document.querySelectorAll("[data-onglet]"))b.setAttribute("aria-pressed",String(b.dataset.onglet===onglet));
  if(onglet==="guerison")rendreGueris(zone,gueris);else if(onglet==="pistes"){rendrePistes(zone,pistes);rendrePistesAuto(zone,maladie);}else if(onglet==="bibliotheque")rendreBibliotheque(zone,maladie);else rendreSubstancesListe(zone,testes);
- $("mx-n-biblio").textContent=registre.biblio?.[maladie.id]?new Intl.NumberFormat("fr-FR",{notation:"compact",maximumFractionDigits:0}).format(registre.biblio[maladie.id]).replace(/\s/g,""):"";
+ $("mx-n-biblio").textContent=registre.biblio?.[maladie.id]?registre.biblio[maladie.id].toLocaleString("fr-FR"):"";
  rendreGraphes(liste);
 }
 
