@@ -674,3 +674,9 @@ test('Lot 39 : cancers ORL, Huntington, hernie discale, dengue',()=>{
  assert.ok(m('cancer_orl').substances.some(s=>s.id==='nimorazole_orl')&&m('huntington').substances.some(s=>s.id==='valbenazine_hd'));
  assert.ok(m('hernie_discale').guerison.some(g=>g.id==='condoliase_10ans')&&ids(m('dengue'),'prevention').includes('butantan_dv'));
 });
+
+test('Lot 40 : diarrhée aiguë, reflux, rhinite allergique, cancer de l’ovaire',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('diarrhee_aigue').guerison.some(g=>g.id==='sro_guerison')&&ids(m('reflux'),'resistant').includes('arma_ablation'));
+ assert.ok(ids(m('rhinite_allergique'),'refractaire').includes('neurectomie_nasale')&&ids(m('cancer_ovaire'),'resistant').includes('relacorilant_nab'));
+});
