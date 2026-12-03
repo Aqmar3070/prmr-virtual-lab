@@ -5020,6 +5020,94 @@
   "li2020_mitophagie_uuo": {
    "source": "Li et coll. · Free Radic Biol Med 2020, la mitophagie protège contre la fibrose rénale après obstruction de l'uretère",
    "url": "https://doi.org/10.1016/j.freeradbiomed.2019.12.005"
+  },
+  "norheim2024_nr_bpco": {
+   "source": "Norheim et coll. · Nat Aging 2024, nicotinamide riboside et inflammation des bronches dans la BPCO (essai contre placebo)",
+   "url": "https://doi.org/10.1038/s43587-024-00758-1"
+  },
+  "calvert2008_dca_bpco": {
+   "source": "Calvert et coll. · Am J Respir Crit Care Med 2008, dichloroacétate et effort dans la BPCO (essai randomisé)",
+   "url": "https://doi.org/10.1164/rccm.200707-1032OC"
+  },
+  "salgado2012_ptx_dengue": {
+   "source": "Salgado et coll. · Pediatr Infect Dis J 2012, pentoxifylline chez l'enfant atteint de dengue hémorragique (étude pilote, 55 enfants)",
+   "url": "https://doi.org/10.1097/INF.0b013e3182575e6a"
+  },
+  "weiss2022_niclosamide_da": {
+   "source": "Weiss et coll. · Clin Transl Med 2022, niclosamide en pommade dans la dermatite atopique (essai de phase 2)",
+   "url": "https://doi.org/10.1002/ctm2.790"
+  },
+  "gane2010_mitoq_vhc": {
+   "source": "Gane et coll. · Liver Int 2010, mitoquinone dans l'hépatite C (essai de phase 2)",
+   "url": "https://doi.org/10.1111/j.1478-3231.2010.02250.x"
+  },
+  "cho2007_pirfenidone_hsf": {
+   "source": "Cho et coll. · Clin J Am Soc Nephrol 2007, pirfénidone dans la HSF (21 patients)",
+   "url": "https://doi.org/10.2215/CJN.01050207"
+  },
+  "elhaggar2022_ptx_sii": {
+   "source": "El-Haggar et coll. · Biomed Pharmacother 2022, pentoxifylline ajoutée à la mébévérine dans l'intestin irritable (essai randomisé)",
+   "url": "https://doi.org/10.1016/j.biopha.2021.112399"
+  },
+  "coulombe2026_propranolol_dos": {
+   "source": "Coulombe-Lévêque et coll. · J Pain Res 2026, propranolol et reconsolidation dans la lombalgie chronique (essai pilote)",
+   "url": "https://doi.org/10.2147/JPR.S566843"
+  },
+  "berkson2007_ldn_lymphome": {
+   "source": "Berkson et coll. · Integr Cancer Ther 2007, régression d'un lymphome B sous naltrexone faible dose seule (cas)",
+   "url": "https://doi.org/10.1177/1534735407306358"
+  },
+  "berkson2009_ala_ldn": {
+   "source": "Berkson et coll. · Integr Cancer Ther 2009, acide alpha-lipoïque IV + naltrexone faible dose dans le cancer du pancréas (3 cas)",
+   "url": "https://doi.org/10.1177/1534735409352082"
+  },
+  "miskoff2018_ldn_poumon": {
+   "source": "Miskoff et coll. · Cureus 2018, naltrexone faible dose et cancer du poumon (cas)",
+   "url": "https://doi.org/10.7759/cureus.2924"
+  },
+  "smarsly2026_montelukast_uvea": {
+   "source": "Smarsly et coll. · ESMO Open 2026, montélukast dans un mélanome uvéal métastatique muté CYSLTR2 (cas)",
+   "url": "https://doi.org/10.1016/j.esmoop.2025.105921"
+  },
+  "hisamatsu1994_tranilast": {
+   "source": "Hisamatsu et coll. · Auris Nasus Larynx 1994, tranilast dans l'otite séreuse de l'enfant (essai comparatif)",
+   "url": "https://doi.org/10.1016/s0385-8146(12)80137-4"
+  },
+  "han2026_nr_psoriasis": {
+   "source": "Han et coll. · JCI Insight 2026, nicotinamide riboside et inflammation Th17 dans le psoriasis (essai)",
+   "url": "https://doi.org/10.1172/jci.insight.203826"
+  },
+  "marafini2024_niclosamide_rch": {
+   "source": "Marafini et coll. · Inflamm Bowel Dis 2024, lavement de niclosamide dans la rectocolite distale (phase 1, 17 patients)",
+   "url": "https://doi.org/10.1093/ibd/izad125"
+  },
+  "raknes2019_ldn_pr": {
+   "source": "Raknes et coll. · PLoS One 2019, naltrexone faible dose et consommation de médicaments dans la polyarthrite (registre national)",
+   "url": "https://doi.org/10.1371/journal.pone.0212460"
+  },
+  "ness2025_semaglutide_hp": {
+   "source": "Ness et coll. · Helicobacter 2025, éradication d'H. pylori chez les adultes sous sémaglutide",
+   "url": "https://doi.org/10.1111/hel.70014"
+  },
+  "sattar2026_tirzepatide_urique": {
+   "source": "Sattar et coll. · Ann Rheum Dis 2026, tirzépatide et acide urique (analyse de SURMOUNT-1)",
+   "url": "https://doi.org/10.1016/j.ard.2025.10.009"
+  },
+  "tsui2024_ldn_vih": {
+   "source": "Tsui et coll. · PLoS One 2024, naltrexone faible dose ou gabapentine contre la douleur chez les personnes vivant avec le VIH (essai pilote)",
+   "url": "https://doi.org/10.1371/journal.pone.0297948"
+  },
+  "osman2026_bempedoique_cirrhose": {
+   "source": "Osman et coll. · J Clin Lipidol 2026, acide bempédoïque chez les malades cirrhotiques (étude multicentrique)",
+   "url": "https://doi.org/10.1016/j.jacl.2026.06.026"
+  },
+  "kalambokis2021_empa_cbp": {
+   "source": "Kalambokis et coll. · Am J Gastroenterol 2021, empagliflozine et ascite réfractaire dans une cirrhose biliaire primitive (cas)",
+   "url": "https://doi.org/10.14309/ajg.0000000000000995"
+  },
+  "lin2021_arb_nasopharynx": {
+   "source": "Lin et coll. · Cancer 2021, sartans (valsartan, losartan) et survie dans le cancer du nasopharynx (927 patients)",
+   "url": "https://doi.org/10.1002/cncr.33391"
   }
  },
  "maladies": [
@@ -12260,6 +12348,25 @@
      ],
      "source": "zhang2026_muscu_vih",
      "resume": "Pas d'effet immunitaire"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ldn_douleur_vih",
+     "nom": "Naltrexone faible dose contre la douleur (VIH + alcool)",
+     "force": "faible",
+     "stades": [
+      "infection"
+     ],
+     "population": "45 participants",
+     "effet": "Pas mieux que le placebo sur la douleur.",
+     "mecanisme": "Modulation de la douleur.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "tsui2024_ldn_vih",
+     "resume": "Pas d'effet"
     }
    ],
    "guerison": [
@@ -15351,6 +15458,25 @@
      ],
      "source": "lee2026_silymarine",
      "resume": "Effet modeste"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "bempedoique_cirrhose",
+     "nom": "Acide bempédoïque (cholestérol) dans la cirrhose",
+     "force": "faible",
+     "stades": [
+      "compensee"
+     ],
+     "population": "325 paires appariées",
+     "effet": "Associé à moins de décès (HR 0,28) et d'hospitalisations (HR 0,52), sans plus de décompensations.",
+     "mecanisme": "Baisse du cholestérol sans toxicité musculaire.",
+     "zones": [
+      "liver"
+     ],
+     "source": "osman2026_bempedoique_cirrhose",
+     "resume": "Associé à moins de décès"
     }
    ],
    "guerison": [
@@ -15577,6 +15703,25 @@
      ],
      "source": "carnovale2019_vhc_diabete",
      "resume": "Bénéfice sur le sucre"
+    },
+    {
+     "type": "naturel",
+     "duree": "28 jours",
+     "dose": "40 ou 80 mg",
+     "id": "mitoq_vhc",
+     "nom": "Mitoquinone (MitoQ)",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "population": "Essai de phase 2",
+     "effet": "Baisse des transaminases (ALAT) dans les deux groupes traités, mais différence avec le placebo non significative.",
+     "mecanisme": "Antioxydant qui s'accumule dans les mitochondries du foie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "gane2010_mitoq_vhc",
+     "resume": "Effet limité"
     }
    ],
    "guerison": [
@@ -16245,6 +16390,27 @@
      "source": "turker2025_msi_pancreas",
      "source2": "martinez2024_pdac_rc",
      "resume": "Rémission complète possible"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ala_ldn_pancreas",
+     "nom": "Acide alpha-lipoïque IV + naltrexone faible dose (protocole ALA/N)",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "population": "4 cas rapportés",
+     "effet": "Survie prolongée rapportée, dont un malade avec métastases du foie en vie plusieurs années.",
+     "mecanisme": "Antioxydant pro-apoptotique + modulation immunitaire.",
+     "prudence": "Cas publiés par l'équipe qui a créé le protocole, sans groupe témoin ; aucun essai contrôlé à ce jour.",
+     "zones": [
+      "pancreas",
+      "liver"
+     ],
+     "source": "berkson2009_ala_ldn",
+     "resume": "Survies longues rapportées"
     }
    ],
    "guerison": [
@@ -16636,6 +16802,26 @@
      ],
      "source": "schlabe2018_regression",
      "resume": "Disparition spontanée"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "montelukast_uveal",
+     "nom": "Montélukast (mélanome uvéal muté CYSLTR2)",
+     "force": "cas",
+     "stades": [
+      "metastatique"
+     ],
+     "population": "Cas rapporté (analyse translationnelle)",
+     "effet": "Premier cas suggérant un effet du montélukast sur un mélanome uvéal métastatique porteur de la mutation CYSLTR2.",
+     "mecanisme": "La mutation active en permanence le récepteur des leucotriènes que le montélukast bloque.",
+     "prudence": "Un seul cas ; ne concerne qu'une rare mutation : faire analyser la tumeur.",
+     "zones": [
+      "liver"
+     ],
+     "source": "smarsly2026_montelukast_uvea",
+     "resume": "Médicament de l'asthme détourné"
     }
    ],
    "guerison": [
@@ -17175,6 +17361,27 @@
      ],
      "source": "ma2026_bev_iode125",
      "resume": "Rémission complète"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ldn_poumon_cas",
+     "nom": "Naltrexone faible dose (appoint)",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "population": "Cas rapporté",
+     "effet": "Survie prolongée chez un homme de 50 ans ayant eu un cancer de la prostate et du poumon.",
+     "mecanisme": "Stimulation immunitaire supposée.",
+     "prudence": "Un seul cas, sans preuve de causalité : appoint seulement, jamais à la place du traitement du cancer.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "miskoff2018_ldn_poumon",
+     "resume": "Survie prolongée"
     }
    ],
    "guerison": [
@@ -18485,6 +18692,27 @@
      ],
      "source": "javanbakht2026_ldl",
      "resume": "Rémission de 4 ans"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "pirfenidone_hsf",
+     "nom": "Pirfénidone (antifibrosant)",
+     "force": "faible",
+     "stades": [
+      "proteinurie",
+      "resistante"
+     ],
+     "population": "21 patients (avant/après)",
+     "effet": "Perte de filtration ralentie de 25 % (−0,45 contre −0,61 mL/min par mois) ; pas d'effet sur la protéinurie ; troubles digestifs, somnolence, sensibilité au soleil.",
+     "mecanisme": "Freine la fibrose.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "cho2007_pirfenidone_hsf",
+     "resume": "Ralentit la perte de fonction"
     }
    ],
    "guerison": [
@@ -20830,6 +21058,26 @@
      ],
      "source": "khoury2022_pembro_vzv",
      "resume": "Réponse complète"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "sartans_nasopharynx",
+     "nom": "Sartans (valsartan, losartan) chez les hypertendus",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "localement_avance"
+     ],
+     "population": "927 patients",
+     "effet": "Survie à 5 ans 87,8 % contre 75,1 % chez ceux qui prenaient un sartan ; effet anti-tumoral en laboratoire.",
+     "mecanisme": "Induit l'apoptose par la voie PI3K/AKT.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "lin2021_arb_nasopharynx",
+     "resume": "Associés à une meilleure survie"
     }
    ],
    "guerison": [
@@ -21083,6 +21331,26 @@
      ],
      "source": "chen2026_malt_hp_neg",
      "resume": "Rémission sans chimiothérapie"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Faible dose le soir",
+     "id": "ldn_lymphome_cas",
+     "nom": "Naltrexone faible dose seule (lymphome B)",
+     "force": "cas",
+     "stades": [
+      "non_traite"
+     ],
+     "population": "Cas rapporté",
+     "effet": "Régression des signes et symptômes d'un lymphome B sous naltrexone faible dose seule.",
+     "mecanisme": "Module l'immunité via les récepteurs opioïdes et le facteur de croissance opioïde.",
+     "prudence": "Un seul cas, publié par l'équipe qui promeut ce traitement ; ne remplace pas la chimio-immunothérapie qui guérit beaucoup de lymphomes.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "berkson2007_ldn_lymphome",
+     "resume": "Régression rapportée"
     }
    ],
    "guerison": [
@@ -21647,6 +21915,26 @@
      ],
      "source": "liao2022_sarcopenie_pr",
      "resume": "Commencer tôt"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ldn_pr",
+     "nom": "Naltrexone faible dose (polyarthrite)",
+     "force": "faible",
+     "stades": [
+      "recente"
+     ],
+     "population": "Registre national norvégien",
+     "effet": "Moins de recours aux anti-TNF, aux opioïdes et aux anti-inflammatoires chez les utilisateurs persistants.",
+     "mecanisme": "Module la microglie et l'immunité.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "raknes2019_ldn_pr",
+     "resume": "Moins de médicaments"
     }
    ],
    "guerison": [
@@ -22302,6 +22590,25 @@
      ],
      "source": "calabrese2025_ceto_rch",
      "resume": "Rémission en 3 semaines"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "niclosamide_lavement",
+     "nom": "Lavement de niclosamide (rectocolite distale)",
+     "force": "faible",
+     "stades": [
+      "active"
+     ],
+     "population": "17 patients (phase 1)",
+     "effet": "Rémission clinique chez 10 sur 17 (59 %) ; endoscopie améliorée chez 58 % ; bien toléré.",
+     "mecanisme": "Inhibe des voies inflammatoires (STAT3, NF-κB) dans la muqueuse.",
+     "zones": [
+      "colon"
+     ],
+     "source": "marafini2024_niclosamide_rch",
+     "resume": "Rémission chez 59 %"
     }
    ],
    "guerison": [
@@ -22882,6 +23189,25 @@
      ],
      "source": "guler2021_pso_greffe",
      "resume": "Disparition complète"
+    },
+    {
+     "type": "naturel",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "nr_psoriasis",
+     "nom": "Nicotinamide riboside",
+     "force": "faible",
+     "stades": [
+      "modere"
+     ],
+     "population": "Essai clinique et études mécanistiques",
+     "effet": "Augmenter le NAD+ réduit l'inflammation Th17 qui entretient le psoriasis.",
+     "mecanisme": "Dialogue fibroblastes-lymphocytes T par SLIT2/ROBO1.",
+     "zones": [
+      "skin"
+     ],
+     "source": "han2026_nr_psoriasis",
+     "resume": "Moins d'inflammation"
     }
    ],
    "guerison": [
@@ -23459,6 +23785,25 @@
      ],
      "source": "wang2024_tmf_sii",
      "resume": "Pas prouvée"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ptx_sii",
+     "nom": "Pentoxifylline ajoutée à la mébévérine",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "population": "Essai randomisé",
+     "effet": "Douleur abdominale et marqueurs d'inflammation nettement réduits.",
+     "mecanisme": "Anti-inflammatoire (inhibiteur des phosphodiestérases).",
+     "zones": [
+      "colon"
+     ],
+     "source": "elhaggar2022_ptx_sii",
+     "resume": "Moins de douleur"
     }
    ],
    "guerison": [
@@ -25605,6 +25950,26 @@
      ],
      "source": "hirschfield2021_budesonide",
      "resume": "Échec sur la biopsie"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "empa_ascite_cbp",
+     "nom": "Empagliflozine (ascite réfractaire)",
+     "force": "cas",
+     "stades": [
+      "residuelle"
+     ],
+     "population": "Cas rapporté",
+     "effet": "Disparition d'une ascite réfractaire et d'un épanchement pleural chez une malade cirrhotique de cause biliaire.",
+     "mecanisme": "Fait éliminer sel et eau par le rein.",
+     "prudence": "Un seul cas ; risque de déshydratation et d'atteinte rénale chez le cirrhotique ; avis hépatologue indispensable.",
+     "zones": [
+      "liver"
+     ],
+     "source": "kalambokis2021_empa_cbp",
+     "resume": "Ascite disparue"
     }
    ],
    "guerison": [
@@ -26424,6 +26789,48 @@
      ],
      "source": "chen2026_opioides",
      "resume": "Soulage le manque d'air"
+    },
+    {
+     "type": "naturel",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "nr_bpco",
+     "nom": "Nicotinamide riboside (précurseur du NAD+)",
+     "force": "moyenne",
+     "stades": [
+      "moderee",
+      "severe"
+     ],
+     "population": "Essai contre placebo",
+     "effet": "Le marqueur principal d'inflammation des bronches a baissé de 63,7 % par rapport au placebo ; NAD+ sanguin plus que doublé ; IL-6 inchangée.",
+     "mecanisme": "Recharge le NAD+ et pourrait réduire la sénescence des cellules des bronches.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "norheim2024_nr_bpco",
+     "resume": "Moins d'inflammation des bronches"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "dca_bpco",
+     "nom": "Dichloroacétate (perfusion avant l'effort)",
+     "force": "faible",
+     "stades": [
+      "moderee",
+      "severe"
+     ],
+     "population": "Essai randomisé",
+     "effet": "Lactate à l'effort −20 %, puissance maximale +8 W et consommation d'oxygène un peu meilleure.",
+     "mecanisme": "Active l'enzyme qui fait brûler le sucre dans les mitochondries.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "calvert2008_dca_bpco",
+     "resume": "Meilleure tolérance à l'effort"
     }
    ],
    "guerison": [
@@ -30877,6 +31284,26 @@
      ],
      "source": "low2026_vecteurs",
      "resume": "Mieux vaut combiner"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "ptx_dengue",
+     "nom": "Pentoxifylline (dengue hémorragique de l'enfant)",
+     "force": "faible",
+     "stades": [
+      "severe"
+     ],
+     "population": "Étude pilote, 55 enfants",
+     "effet": "Résultats jugés favorables par les auteurs, en accord avec les études antérieures ; pas de chiffre décisif dans le résumé.",
+     "mecanisme": "Freine le TNF-α, médiateur de la fuite des vaisseaux.",
+     "zones": [
+      "liver",
+      "skin"
+     ],
+     "source": "salgado2012_ptx_dengue",
+     "resume": "Signal favorable"
     }
    ],
    "guerison": [
@@ -33134,6 +33561,25 @@
      ],
      "source": "aljabri2026_omega3",
      "resume": "Prévention incertaine"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "niclosamide_creme_da",
+     "nom": "Niclosamide en pommade 2 %",
+     "force": "faible",
+     "stades": [
+      "modere_severe"
+     ],
+     "population": "Essai de phase 2 contre placebo",
+     "effet": "Réduit la colonisation de la peau par le staphylocoque doré et augmente la diversité du microbiote cutané.",
+     "mecanisme": "Antibactérien sans résistance rapide.",
+     "zones": [
+      "skin"
+     ],
+     "source": "weiss2022_niclosamide_da",
+     "resume": "Moins de staphylocoque"
     }
    ],
    "guerison": [
@@ -35233,6 +35679,25 @@
      ],
      "source": "varanasi2025_homeo",
      "resume": "Résultat isolé, à confirmer"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "tranilast_ose",
+     "nom": "Tranilast (antiallergique) dans l'otite séreuse",
+     "force": "faible",
+     "stades": [
+      "sereuse"
+     ],
+     "population": "Enfants (103 oreilles)",
+     "effet": "Amélioration 63,6 % contre 47,9 % ; si otite depuis plus de 2 mois : 50 % contre 15,4 %.",
+     "mecanisme": "Stabilise les mastocytes et réduit l'inflammation.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "hisamatsu1994_tranilast",
+     "resume": "Aide l'oreille à se vider"
     }
    ],
    "guerison": [
@@ -36748,6 +37213,25 @@
      ],
      "source": "zhang2026_baduanjin",
      "resume": "Utile en plus"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "propranolol_reconsolidation",
+     "nom": "Propranolol pour « effacer » la mémoire de la douleur (reconsolidation)",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "population": "24 participants (essai pilote)",
+     "effet": "Pas de différence sur la douleur à 4 semaines ; bien toléré.",
+     "mecanisme": "Bloquer la reconsolidation du souvenir douloureux.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "coulombe2026_propranolol_dos",
+     "resume": "Pas d'effet"
     }
    ],
    "guerison": [
@@ -37002,6 +37486,26 @@
      ],
      "source": "zhu2025_electroacup",
      "resume": "Complément possible"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "tirzepatide_urique",
+     "nom": "Tirzépatide (surpoids)",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "population": "Analyse de l'essai SURMOUNT-1",
+     "effet": "Acide urique −0,7 à −0,95 mg/dL à 72 semaines contre −0,18 sous placebo, en partie par la perte de poids.",
+     "mecanisme": "Perte de poids et meilleure élimination de l'acide urique.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "sattar2026_tirzepatide_urique",
+     "resume": "Baisse l'acide urique"
     }
    ],
    "guerison": [
@@ -37421,6 +37925,25 @@
      ],
      "source": "mishra2026_probio_seul",
      "resume": "Insuffisant seul"
+    },
+    {
+     "type": "medicament",
+     "duree": "Selon l'étude",
+     "dose": "Selon l'étude",
+     "id": "semaglutide_hp",
+     "nom": "Sémaglutide pendant l'éradication d'H. pylori",
+     "force": "faible",
+     "stades": [
+      "hp"
+     ],
+     "population": "Grande base de population",
+     "effet": "Éradication 93,8 % sous sémaglutide (OR 2,78), sans effet avec les autres analogues du GLP-1.",
+     "mecanisme": "Inconnu (vidange gastrique ralentie ? effets métaboliques ?).",
+     "zones": [
+      "stomach"
+     ],
+     "source": "ness2025_semaglutide_hp",
+     "resume": "Éradication plus fréquente"
     }
    ],
    "guerison": [
