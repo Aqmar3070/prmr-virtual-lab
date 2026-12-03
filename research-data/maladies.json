@@ -4304,6 +4304,130 @@
   "rakhimova2026_mix_match": {
    "source": "Rakhimova et coll. · Medicina (Kaunas) 2026, implants trifocal et à profondeur de champ étendue associés (méta-analyse)",
    "url": "https://doi.org/10.3390/medicina62061112"
+  },
+  "cao2025_tdf_etv": {
+   "source": "Cao et coll. · Front Pharmacol 2025, ténofovir contre entécavir dans la cirrhose B (14 études, 14 208 patients)",
+   "url": "https://doi.org/10.3389/fphar.2025.1507117"
+  },
+  "zhang2026_na_pegifn": {
+   "source": "Zhang et coll. · Ann Med 2026, analogues + peginterféron pour la guérison fonctionnelle de l'hépatite B (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1080/07853890.2026.2636319"
+  },
+  "gomez2026_arret_na": {
+   "source": "Gomez et coll. · J Viral Hepat 2026, arrêt programmé contre poursuite des analogues (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1111/jvh.70243"
+  },
+  "kong2022_hypertension_portale": {
+   "source": "Kong et coll. · Hepatol Int 2022, antiviraux et complications de la cirrhose B (39 études, 14 212 patients)",
+   "url": "https://doi.org/10.1007/s12072-022-10369-w"
+  },
+  "miyashita2026_immunoglobulines": {
+   "source": "Miyashita et coll. · Clin Lymphoma Myeloma Leuk 2026, immunoglobulines préventives dans le myélome (7 études, 2 345 patients)",
+   "url": "https://doi.org/10.1016/j.clml.2026.03.002"
+  },
+  "maqbool2026_bumel": {
+   "source": "Maqbool et coll. · Expert Rev Hematol 2026, busulfan + melphalan faible dose contre melphalan forte dose (11 études)",
+   "url": "https://doi.org/10.1080/17474086.2026.2649831"
+  },
+  "richter2025_belantamab": {
+   "source": "Richter et coll. · Am J Hematol 2025, bélantamab mafodotin + bortézomib en rechute précoce (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1002/ajh.27661"
+  },
+  "ludwig2025_allo_auto": {
+   "source": "Ludwig et coll. · Cancer 2025, allogreffe contre deuxième autogreffe après rechute (revue)",
+   "url": "https://doi.org/10.1002/cncr.35896"
+  },
+  "chen2025_iga_nma": {
+   "source": "Chen et coll. · Front Med 2025, traitements de la néphropathie à IgA (méta-analyse en réseau d'essais)",
+   "url": "https://doi.org/10.3389/fmed.2025.1515723"
+  },
+  "sani2023_recidive_iga": {
+   "source": "Sani et coll. · Transpl Immunol 2023, récidive de la néphropathie à IgA après greffe (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.trim.2023.101878"
+  },
+  "xiong2024_rituximab_iga_v": {
+   "source": "Xiong et coll. · Clin Exp Med 2024, rituximab dans la néphrite du purpura rhumatoïde (41 patients)",
+   "url": "https://doi.org/10.1007/s10238-024-01461-6"
+  },
+  "ren2025_exercice_sla": {
+   "source": "Ren et coll. · Front Neurol 2025, exercice dans la SLA (12 essais, 430 participants)",
+   "url": "https://doi.org/10.3389/fneur.2025.1499407"
+  },
+  "bensimon2025_mirocals": {
+   "source": "Bensimon et coll. · Lancet 2025, essai MIROCALS : interleukine-2 faible dose + riluzole (220 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)00262-4"
+  },
+  "sarasate2023_vni": {
+   "source": "Sarasate et coll. · J Neuromuscul Dis 2023, ventilation non invasive précoce dans la SLA (essai randomisé, 42 patients)",
+   "url": "https://doi.org/10.3233/JND-221658"
+  },
+  "genge2023_ravulizumab": {
+   "source": "Genge et coll. · JAMA Neurol 2023, ravulizumab dans la SLA (382 patients)",
+   "url": "https://doi.org/10.1001/jamaneurol.2023.2851"
+  },
+  "benussi2023_tdcs": {
+   "source": "Benussi et coll. · Brain Stimul 2023, stimulation cortico-spinale (tDCS) dans la SLA (essai contre simulation)",
+   "url": "https://doi.org/10.1016/j.brs.2023.11.008"
+  },
+  "zhang2025_nspc_sla": {
+   "source": "Zhang et coll. · Mol Neurobiol 2025, cellules souches neurales dans la SLA (66 patients, méta-analyse)",
+   "url": "https://doi.org/10.1007/s12035-024-04682-8"
+  },
+  "zhang2025_sarcomes_itk": {
+   "source": "Zhang et coll. · BMC Cancer 2025, anti-angiogéniques dans les sarcomes des os et des tissus mous (16 études, 1 291 patients)",
+   "url": "https://doi.org/10.1186/s12885-025-15412-1"
+  },
+  "malan2019_mohs_dfsp": {
+   "source": "Malan et coll. · Pan Afr Med J 2019, chirurgie de Mohs dans le dermatofibrosarcome",
+   "url": "https://doi.org/10.11604/pamj.2019.33.297.17692"
+  },
+  "chen2026_ucmsc_genou": {
+   "source": "Chen et coll. · Stem Cell Res Ther 2026, injections répétées de cellules souches de cordon dans l'arthrose sévère (essai en triple aveugle)",
+   "url": "https://doi.org/10.1186/s13287-026-05224-w"
+  },
+  "diao2026_exercices_genou": {
+   "source": "Diao et coll. · PeerJ 2026, types d'exercice dans l'arthrose du genou (méta-analyse en réseau)",
+   "url": "https://doi.org/10.7717/peerj.21900"
+  },
+  "ding2026_aquatique": {
+   "source": "Ding et coll. · Front Physiol 2026, exercice aquatique chez les âgés avec arthrose (9 essais, 499 participants)",
+   "url": "https://doi.org/10.3389/fphys.2026.1970396"
+  },
+  "dasilva2026_manuel_genou": {
+   "source": "da Silva et coll. · Eur J Pain 2026, thérapie manuelle ajoutée à l'exercice (29 études)",
+   "url": "https://doi.org/10.1002/ejp.70397"
+  },
+  "kimura2026_histotripsie": {
+   "source": "Kimura et coll. · HPB 2026, histotripsie des tumeurs du foie (6 études, 414 patients)",
+   "url": "https://doi.org/10.1016/j.hpb.2026.06.015"
+  },
+  "demoraes2026_vitk2": {
+   "source": "de Moraes et coll. · Nutr Cancer 2026, vitamine K2 dans le carcinome hépatocellulaire (11 études, 1 030 patients)",
+   "url": "https://doi.org/10.1080/01635581.2025.2600102"
+  },
+  "xie2026_tare_tace": {
+   "source": "Xie et coll. · Cardiovasc Intervent Radiol 2026, radioembolisation contre chimioembolisation avant greffe (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00270-026-04379-6"
+  },
+  "doppelt2026_ablation": {
+   "source": "Doppelt et coll. · Radiology 2026, sécurité de l'ablation thermique percutanée du foie (15 ans, méta-analyse)",
+   "url": "https://doi.org/10.1148/radiol.251517"
+  },
+  "he2026_probio_lactulose": {
+   "source": "He et coll. · Front Med 2026, probiotiques contre lactulose dans l'encéphalopathie minime (5 essais, 345 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1780891"
+  },
+  "yang2024_probio_cirrhose": {
+   "source": "Yang et coll. · Front Med 2024, probiotiques dans la cirrhose (30 essais)",
+   "url": "https://doi.org/10.3389/fmed.2024.1379333"
+  },
+  "wang2026_exercice_cirrhose": {
+   "source": "Wang et coll. · Front Med 2026, exercice et fonte musculaire dans la cirrhose (16 études, 942 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1871179"
+  },
+  "lee2026_silymarine": {
+   "source": "Lee et coll. · Nutrients 2026, silymarine dans les maladies chroniques du foie (47 études)",
+   "url": "https://doi.org/10.3390/nu18213685"
   }
  },
  "maladies": [
@@ -9750,6 +9874,83 @@
      ],
      "source": "chang2010_entecavir",
      "resume": "Cirrhose régressée chez 10 sur 10"
+    },
+    {
+     "id": "tdf_vs_etv_cirrhose",
+     "nom": "Ténofovir plutôt qu'entécavir (cirrhose, Asie de l'Est)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "cirrhose"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Au long cours",
+     "population": "14 études, 14 208 patients",
+     "effet": "Moins de cancers du foie et de décès qu'avec l'entécavir chez les patients d'Asie de l'Est ; équivalents ailleurs.",
+     "mecanisme": "Antiviraux puissants qui bloquent la copie du virus.",
+     "zones": [
+      "liver"
+     ],
+     "source": "cao2025_tdf_etv",
+     "resume": "Ténofovir préférable en Asie"
+    },
+    {
+     "id": "na_complications_cirrhose",
+     "nom": "Antiviraux dans la cirrhose B avancée",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "cirrhose"
+     ],
+     "dose": "Analogues",
+     "duree": "Au long cours",
+     "population": "39 études, 14 212 patients",
+     "effet": "Moitié moins de décompensations (RR 0,51), moins d'hémorragies de varices (RR 0,44), moins de cancers du foie (RR 0,48) et moins de greffes ou décès (RR 0,36).",
+     "mecanisme": "Faire taire le virus laisse le foie se réparer.",
+     "zones": [
+      "liver"
+     ],
+     "source": "kong2022_hypertension_portale",
+     "resume": "Protège le foie malade"
+    },
+    {
+     "id": "na_pegifn",
+     "nom": "Analogue + peginterféron",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Comprimé + injection hebdomadaire",
+     "duree": "48 semaines en général",
+     "population": "Méta-analyse d'essais",
+     "effet": "Disparition de l'antigène HBs bien plus fréquente qu'avec l'analogue seul (RR 14 en fin de traitement, 7,7 au suivi).",
+     "mecanisme": "L'interféron réveille l'immunité contre le virus.",
+     "zones": [
+      "liver"
+     ],
+     "source": "zhang2026_na_pegifn",
+     "resume": "Vers la guérison fonctionnelle"
+    },
+    {
+     "id": "arret_programme_na",
+     "nom": "Arrêt programmé des analogues (HBeAg négatif, sans cirrhose)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Arrêt sous surveillance",
+     "duree": "—",
+     "population": "Méta-analyse d'essais",
+     "effet": "Augmente la disparition de l'antigène HBs malgré des rechutes prévisibles ; poussées d'enzymes résolutives, aucune décompensation.",
+     "mecanisme": "La remontée du virus relance l'immunité.",
+     "prudence": "Uniquement sans cirrhose et en centre expert avec surveillance rapprochée : une poussée peut être grave.",
+     "zones": [
+      "liver"
+     ],
+     "source": "gomez2026_arret_na",
+     "resume": "Arrêter peut guérir"
     }
    ],
    "guerison": [
@@ -11018,6 +11219,83 @@
      ],
      "source": "kanwal2017_aad",
      "resume": "Cancer du foie − 72 % si virus éliminé"
+    },
+    {
+     "id": "vitk2_chc",
+     "nom": "Vitamine K2 après traitement",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Plusieurs années",
+     "population": "11 études, 1 030 patients",
+     "effet": "Moins de récidives à 1, 2 et 3 ans (OR 0,41 à 3 ans) et moins de décès (OR 0,20 à 1 an).",
+     "mecanisme": "Freine la croissance des cellules du cancer du foie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "demoraes2026_vitk2",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "histotripsie",
+     "nom": "Histotripsie (ultrasons focalisés)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "precoce",
+      "avance"
+     ],
+     "dose": "Séance sans incision",
+     "duree": "Une séance",
+     "population": "6 études, 414 patients",
+     "effet": "Succès technique 97 à 100 % avec peu de complications graves (thrombose de la veine porte jusqu'à 8 %) ; pas encore de données de survie.",
+     "mecanisme": "Les ultrasons détruisent mécaniquement la tumeur.",
+     "zones": [
+      "liver"
+     ],
+     "source": "kimura2026_histotripsie",
+     "resume": "Nouvelle technique sans chirurgie"
+    },
+    {
+     "id": "tare_vs_tace",
+     "nom": "Radioembolisation ou chimioembolisation avant greffe",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Par cathéter",
+     "duree": "Une ou plusieurs séances",
+     "population": "Méta-analyse",
+     "effet": "Même taux de réduction de la tumeur et de greffe ; la radioembolisation demande moins de séances et abîme moins le foie.",
+     "mecanisme": "Bloquer ou irradier la tumeur par ses artères.",
+     "zones": [
+      "liver"
+     ],
+     "source": "xie2026_tare_tace",
+     "resume": "Pont vers la greffe"
+    },
+    {
+     "id": "ablation_percutanee",
+     "nom": "Ablation thermique percutanée",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Radiofréquence ou micro-ondes",
+     "duree": "Une séance",
+     "population": "Méta-analyse sur 15 ans",
+     "effet": "Mortalité à 90 jours quasi nulle et 3 % de complications graves.",
+     "mecanisme": "Détruit la tumeur par la chaleur.",
+     "zones": [
+      "liver"
+     ],
+     "source": "doppelt2026_ablation",
+     "resume": "Très sûr"
     }
    ],
    "guerison": [
@@ -11067,6 +11345,35 @@
      "risques": "Faux positifs du dépistage ; café à limiter en cas de grossesse ou d'arythmie.",
      "source": "changHbv",
      "source2": "mazzaferro"
+    },
+    {
+     "id": "h_chc_ablation_vitk2",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Ablation thermique + vitamine K2 + antiviral + statine",
+     "objectif": "Guérir le petit cancer du foie et éviter qu'il revienne",
+     "raisonnement": "L'ablation détruit la tumeur sans danger ; la vitamine K2 réduit les récidives, l'antiviral et la statine protègent le foie de nouveaux cancers. Ces quatre mesures n'ont jamais été combinées.",
+     "a_tester": "Essai : récidive et survie à 3 ans.",
+     "risques": "Saignement ; interaction de la vitamine K2 avec les anticoagulants ; douleurs musculaires sous statine.",
+     "composants": [
+      {
+       "nom": "Ablation",
+       "role": "détruit",
+       "ref": "ablation_percutanee"
+      },
+      {
+       "nom": "Vitamine K2",
+       "role": "anti-récidive",
+       "ref": "vitk2_chc"
+      },
+      {
+       "nom": "Statine",
+       "role": "prévention",
+       "ref": "statine_chc_vhb"
+      }
+     ],
+     "source": "demoraes2026_vitk2",
+     "source2": "doppelt2026_ablation"
     }
    ],
    "pistes": []
@@ -12427,6 +12734,67 @@
      ],
      "source": "villa2012_enoxaparine",
      "resume": "Décompensation 38 % contre 83 %"
+    },
+    {
+     "id": "probio_cirrhose",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "compensee",
+      "decompensee"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "30 essais",
+     "effet": "Font régresser l'encéphalopathie minime (RR 1,54), améliorent l'encéphalopathie (RR 1,94) et causent moins d'effets graves ; aussi efficaces que le lactulose et mieux tolérés.",
+     "mecanisme": "Moins de bactéries productrices d'ammoniac.",
+     "zones": [
+      "colon",
+      "brain"
+     ],
+     "source": "yang2024_probio_cirrhose",
+     "source2": "he2026_probio_lactulose",
+     "resume": "Alternative au lactulose"
+    },
+    {
+     "id": "exercice_cirrhose",
+     "nom": "Exercice contre la fonte musculaire",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "compensee"
+     ],
+     "dose": "Programme adapté",
+     "duree": "Selon les essais",
+     "population": "16 études, 942 patients",
+     "effet": "Marche de 6 minutes +54 m, cuisses plus grosses et quadriceps plus forts.",
+     "mecanisme": "Reconstruit le muscle perdu.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "wang2026_exercice_cirrhose",
+     "resume": "Muscle retrouvé"
+    },
+    {
+     "id": "silymarine_foie",
+     "nom": "Silymarine (chardon-Marie)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "compensee"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "47 études",
+     "effet": "Baisse des enzymes du foie (ALAT −7, ASAT −5) et de la rigidité du foie dans 3 essais.",
+     "mecanisme": "Antioxydant et anti-fibrose.",
+     "zones": [
+      "liver"
+     ],
+     "source": "lee2026_silymarine",
+     "resume": "Effet modeste"
     }
    ],
    "guerison": [
@@ -12477,6 +12845,35 @@
      "risques": "Hypotension sous bêtabloquant ; coût et perfusions de l'albumine.",
      "source": "answer",
      "source2": "predesci"
+    },
+    {
+     "id": "h_cirrhose_probio_exercice",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Bêtabloquant + probiotiques + exercice + nutrition riche en protéines",
+     "objectif": "Éviter les complications et garder les muscles",
+     "raisonnement": "Le bêtabloquant prévient la décompensation, les probiotiques l'encéphalopathie et l'exercice la fonte musculaire, un facteur de mortalité. Cette prise en charge globale n'a pas été testée en essai.",
+     "a_tester": "Essai : décompensation et mortalité à 2 ans.",
+     "risques": "Hypotension avec le bêtabloquant ; saignement de varices à l'effort si non traitées.",
+     "composants": [
+      {
+       "nom": "Bêtabloquant",
+       "role": "pression portale",
+       "ref": "betabloquant"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "encéphalopathie",
+       "ref": "probio_cirrhose"
+      },
+      {
+       "nom": "Exercice",
+       "role": "muscles",
+       "ref": "exercice_cirrhose"
+      }
+     ],
+     "source": "yang2024_probio_cirrhose",
+     "source2": "wang2026_exercice_cirrhose"
     }
    ],
    "pistes": []
@@ -14033,9 +14430,66 @@
      "zones": [
       "adrenal_l"
      ]
+    },
+    {
+     "id": "anlotinib_sarcome",
+     "nom": "Anlotinib ou apatinib + chimiothérapie (sarcomes)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Comprimés",
+     "duree": "Jusqu'à progression",
+     "population": "16 études, 1 291 patients",
+     "effet": "Apatinib + chimiothérapie contrôle mieux la maladie que la chimiothérapie seule ; l'anlotinib donne plus de réponses que la chimiothérapie.",
+     "mecanisme": "Bloquent la formation de vaisseaux qui nourrissent la tumeur.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "zhang2025_sarcomes_itk",
+     "resume": "Utiles dans les sarcomes"
+    },
+    {
+     "id": "mohs_dfsp",
+     "nom": "Chirurgie de Mohs (dermatofibrosarcome)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Chirurgie contrôlée au microscope",
+     "duree": "Une intervention",
+     "population": "Revue",
+     "effet": "Plus de guérisons et moins de récidives que l'exérèse large, surtout à la tête et au cou.",
+     "mecanisme": "Retire la tumeur couche par couche jusqu'aux marges saines.",
+     "zones": [
+      "skin"
+     ],
+     "source": "malan2019_mohs_dfsp",
+     "resume": "Moins de récidives"
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "dfsp_mohs_gueri",
+     "type": "obtenue",
+     "titre": "Guérison du dermatofibrosarcome par chirurgie de Mohs",
+     "objectif": "Retirer complètement la tumeur",
+     "resultat": "La chirurgie de Mohs guérit plus souvent et récidive moins que l'exérèse large classique.",
+     "composants": [
+      {
+       "nom": "Chirurgie de Mohs",
+       "role": "exérèse complète",
+       "ref": "mohs_dfsp"
+      }
+     ],
+     "risques": "Cicatrice ; récidive possible, surveillance prolongée.",
+     "source": "malan2019_mohs_dfsp"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "rein_obstrue",
@@ -14513,6 +14967,11 @@
      "id": "proteinurie",
      "nom": "Protéinurie ≥ 1 g/j malgré le traitement",
      "niveau": "eleve"
+    },
+    {
+     "id": "greffe",
+     "nom": "Après greffe de rein",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -14656,6 +15115,67 @@
      ],
      "source": "applause_iptacopan",
      "resume": "Protéinurie − 38 %"
+    },
+    {
+     "id": "iga_nma_remission",
+     "nom": "Comparaison des traitements : amygdalectomie + cortisone, sibéprenlimab, télitacicept",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse en réseau (26 essais pour la rémission)",
+     "effet": "Rémission complète : amygdalectomie + bolus de cortisone (RR 8,2), sibéprenlimab anti-APRIL (RR 10,0), cortisone + bloqueur du système rénine (RR 5,0) supérieurs au placebo ; le télitacicept réduit fortement la protéinurie.",
+     "mecanisme": "Moins de production d'IgA anormales.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "chen2025_iga_nma",
+     "resume": "Classement des traitements"
+    },
+    {
+     "id": "cortisone_greffe_iga",
+     "nom": "Garder la cortisone après la greffe",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "greffe"
+     ],
+     "dose": "Selon les protocoles",
+     "duree": "Au long cours",
+     "population": "Méta-analyse",
+     "effet": "Sans cortisone, récidive 3,3 fois plus probable (non significatif statistiquement).",
+     "mecanisme": "Freine la reformation des dépôts d'IgA.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "sani2023_recidive_iga",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "rituximab_iga_vasculite",
+     "nom": "Rituximab (néphrite du purpura rhumatoïde)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "proteinurie"
+     ],
+     "dose": "Perfusions",
+     "duree": "Selon les cas",
+     "population": "41 patients",
+     "effet": "Rémission 92,7 %, complète 46,3 % (76,9 % chez l'enfant) ; 40 % arrêtent la cortisone.",
+     "mecanisme": "Élimine les lymphocytes B.",
+     "prudence": "Séries de cas sans groupe de comparaison ; ne s'applique pas directement à la néphropathie à IgA isolée.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "xiong2024_rituximab_iga_v",
+     "resume": "Rémission fréquente"
     }
    ],
    "guerison": [
@@ -14677,6 +15197,34 @@
      ],
      "risques": "Étude observationnelle (pas de tirage au sort) ; corticoïdes : infections, diabète, os fragiles ; pratique surtout japonaise.",
      "source": "komatsu2016_amygdalectomie"
+    },
+    {
+     "id": "h_iga_anti_april_sparsentan",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Anti-APRIL (sibéprenlimab) + sparsentan + Nefecon",
+     "objectif": "Rémission complète et durable",
+     "raisonnement": "L'anti-APRIL arrête la production d'IgA anormales, le Nefecon agit sur l'intestin où elles naissent et le sparsentan protège le rein de la pression et de la fibrose. Attaquer la cause et les dégâts en même temps n'a jamais été testé.",
+     "a_tester": "Essai : rémission complète et pente de la filtration à 2 ans.",
+     "risques": "Infections ; hypotension et anomalies du foie avec le sparsentan ; interdit pendant la grossesse.",
+     "composants": [
+      {
+       "nom": "Anti-APRIL",
+       "role": "cause",
+       "ref": "iga_nma_remission"
+      },
+      {
+       "nom": "Sparsentan",
+       "role": "protège le rein",
+       "ref": "sparsentan_iga"
+      },
+      {
+       "nom": "Nefecon",
+       "role": "intestin",
+       "ref": "nefecon"
+      }
+     ],
+     "source": "chen2025_iga_nma"
     }
    ],
    "pistes": []
@@ -15495,6 +16043,87 @@
      ],
      "source": "cartitude1_5ans",
      "resume": "1 patient sur 3 en rémission ≥ 5 ans"
+    },
+    {
+     "id": "immunoglobulines_myelome",
+     "nom": "Immunoglobulines en prévention des infections",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "nouveau",
+      "rechute"
+     ],
+     "dose": "Perfusions régulières",
+     "duree": "Pendant le traitement",
+     "population": "7 études, 2 345 patients",
+     "effet": "Infections graves réduites (34,4 % contre 56,3 %).",
+     "mecanisme": "Remplace les anticorps que la maladie et les traitements font chuter.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "miyashita2026_immunoglobulines",
+     "resume": "Moins d'infections graves"
+    },
+    {
+     "id": "bumel",
+     "nom": "Busulfan + melphalan avant autogreffe",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Conditionnement",
+     "duree": "Une fois",
+     "population": "11 études",
+     "effet": "Moins de progression (HR 0,83) mais pas de gain de survie, plus de mucites, d'infections et de toxicité du foie.",
+     "mecanisme": "Chimiothérapie intensive renforcée.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "maqbool2026_bumel",
+     "resume": "Contrôle mieux, plus toxique"
+    },
+    {
+     "id": "belantamab_bvd",
+     "nom": "Bélantamab mafodotin + bortézomib + dexaméthasone",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Perfusions",
+     "duree": "Jusqu'à progression",
+     "population": "Méta-analyse en réseau (DREAMM-7)",
+     "effet": "Meilleure survie sans progression et meilleure survie globale que tous les autres schémas en rechute précoce.",
+     "mecanisme": "Anticorps anti-BCMA porteur d'un poison.",
+     "prudence": "Toxicité de la cornée fréquente : examen ophtalmologique avant chaque dose.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "richter2025_belantamab",
+     "resume": "Le plus efficace en rechute"
+    },
+    {
+     "id": "auto_vs_allo_rechute",
+     "nom": "Deuxième autogreffe plutôt qu'allogreffe en rechute",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Autogreffe",
+     "duree": "Une fois",
+     "population": "Revue (données individuelles CIBMTR)",
+     "effet": "Survie globale et sans progression meilleures avec une deuxième autogreffe qu'avec une allogreffe.",
+     "mecanisme": "Moins de toxicité qu'une greffe de donneur.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "ludwig2025_allo_auto",
+     "resume": "Autogreffe préférable"
     }
    ],
    "guerison": [
@@ -15513,6 +16142,30 @@
      ],
      "risques": "Syndrome de relargage des cytokines, toxicité neurologique ; profil inchangé à long terme selon les auteurs.",
      "source": "cartitude1_5ans"
+    },
+    {
+     "id": "h_myelome_bvd_ig",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Bélantamab-bortézomib + immunoglobulines préventives",
+     "objectif": "Contrôle long de la rechute sans infection grave",
+     "raisonnement": "Le schéma au bélantamab donne la meilleure survie en rechute et les immunoglobulines réduisent les infections graves, première cause de décès. Les associer n'a pas été évalué.",
+     "a_tester": "Essai : infections graves et survie sans progression à 2 ans.",
+     "risques": "Toxicité oculaire ; réactions à la perfusion d'immunoglobulines ; coût.",
+     "composants": [
+      {
+       "nom": "BVd",
+       "role": "contrôle le myélome",
+       "ref": "belantamab_bvd"
+      },
+      {
+       "nom": "Immunoglobulines",
+       "role": "prévient les infections",
+       "ref": "immunoglobulines_myelome"
+      }
+     ],
+     "source": "richter2025_belantamab",
+     "source2": "miyashita2026_immunoglobulines"
     }
    ],
    "pistes": []
@@ -19912,9 +20565,160 @@
      ],
      "source": "centaur2020",
      "resume": "Déclin un peu ralenti (phase 2)"
+    },
+    {
+     "id": "exercice_sla",
+     "nom": "Exercice adapté",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Programme modéré",
+     "duree": "Selon les essais",
+     "population": "12 essais, 430 participants",
+     "effet": "Améliore la fonction globale, la marche et la force d'expiration ; pas d'effet sur la fatigue ni la capacité respiratoire.",
+     "mecanisme": "Entretient les muscles encore innervés.",
+     "zones": [
+      "brain"
+     ],
+     "source": "ren2025_exercice_sla",
+     "resume": "Préserve la fonction"
+    },
+    {
+     "id": "il2_faible_dose",
+     "nom": "Interleukine-2 faible dose + riluzole",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Injections",
+     "duree": "Selon l'essai",
+     "population": "220 patients",
+     "effet": "Baisse non significative de 19 % du risque de décès (HR 0,81).",
+     "mecanisme": "Stimule les lymphocytes régulateurs anti-inflammatoires.",
+     "zones": [
+      "brain"
+     ],
+     "source": "bensimon2025_mirocals",
+     "resume": "Pas prouvé"
+    },
+    {
+     "id": "vni_precoce",
+     "nom": "Ventilation non invasive précoce",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Masque la nuit",
+     "duree": "Dès les premiers signes respiratoires",
+     "population": "42 patients",
+     "effet": "Survie médiane 25,2 contre 19,4 mois (non significatif) ; déclin des muscles respiratoires ralenti et moins d'événements indésirables.",
+     "mecanisme": "Repose les muscles respiratoires.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "sarasate2023_vni",
+     "resume": "Favorable"
+    },
+    {
+     "id": "ravulizumab_sla",
+     "nom": "Ravulizumab (anti-complément)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Perfusions",
+     "duree": "50 semaines",
+     "population": "382 patients",
+     "effet": "Aucun bénéfice sur la fonction ; essai arrêté pour inefficacité.",
+     "mecanisme": "Bloque le complément C5.",
+     "zones": [
+      "brain"
+     ],
+     "source": "genge2023_ravulizumab",
+     "resume": "Inefficace"
+    },
+    {
+     "id": "tdcs_sla",
+     "nom": "Stimulation électrique cortico-spinale (tDCS)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Cures de 2 semaines",
+     "duree": "Répétées",
+     "population": "Essai contre simulation",
+     "effet": "Force globale, qualité de vie et fardeau de l'aidant améliorés ; neurofilaments sanguins en baisse ; plus de cures associées à une survie plus longue.",
+     "mecanisme": "Rétablit la connectivité dans le cortex moteur.",
+     "zones": [
+      "brain"
+     ],
+     "source": "benussi2023_tdcs",
+     "resume": "Prometteuse"
+    },
+    {
+     "id": "cellules_neurales_sla",
+     "nom": "Cellules souches neurales",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Greffe dans la moelle",
+     "duree": "Une fois",
+     "population": "66 patients et 203 animaux",
+     "effet": "Effet favorable sur la fonction physique et ralentissement de la dégénérescence.",
+     "mecanisme": "Soutien des motoneurones restants.",
+     "prudence": "Très peu de patients, procédure invasive (chirurgie de la moelle) : uniquement dans des essais.",
+     "zones": [
+      "brain"
+     ],
+     "source": "zhang2025_nspc_sla",
+     "resume": "Piste expérimentale"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_sla_tdcs_exercice_calories",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "tDCS + exercice adapté + régime hypercalorique + VNI précoce",
+     "objectif": "Ralentir la maladie et allonger la survie",
+     "raisonnement": "La tDCS améliore la force et fait baisser les neurofilaments, l'exercice préserve la fonction, le régime hypercalorique aide les formes rapides et la VNI précoce protège la respiration. Ces mesures sans grand risque n'ont jamais été combinées.",
+     "a_tester": "Essai : pente de l'échelle ALSFRS-R et survie à 18 mois.",
+     "risques": "Fatigue si l'exercice est trop intense ; troubles digestifs.",
+     "composants": [
+      {
+       "nom": "tDCS",
+       "role": "cortex",
+       "ref": "tdcs_sla"
+      },
+      {
+       "nom": "Exercice",
+       "role": "muscles",
+       "ref": "exercice_sla"
+      },
+      {
+       "nom": "Hypercalorique",
+       "role": "énergie",
+       "ref": "hypercalorique_sla"
+      },
+      {
+       "nom": "VNI précoce",
+       "role": "respiration",
+       "ref": "vni_precoce"
+      }
+     ],
+     "source": "benussi2023_tdcs",
+     "source2": "ren2025_exercice_sla"
+    }
+   ],
    "pistes": []
   },
   {
@@ -23655,9 +24459,119 @@
      ],
      "source": "bruyere2008_glucosamine",
      "resume": "Prothèses du genou − 57 %"
+    },
+    {
+     "id": "ucmsc_genou",
+     "nom": "Injections répétées de cellules souches de cordon ombilical",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "genou"
+     ],
+     "dose": "Plusieurs injections dans le genou",
+     "duree": "12 mois de suivi",
+     "population": "Essai en triple aveugle (arthrose sévère)",
+     "effet": "Douleur −3,8 points sur 10 à 12 mois contre −2,4 avec l'acide hyaluronique, sans rebond ; WOMAC −23 points.",
+     "mecanisme": "Effet anti-inflammatoire et réparateur sur le cartilage.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "chen2026_ucmsc_genou",
+     "resume": "Soulagement durable"
+    },
+    {
+     "id": "exercice_corps_esprit",
+     "nom": "Exercices corps-esprit (tai-chi, yoga)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "genou"
+     ],
+     "dose": "Séances régulières",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse en réseau",
+     "effet": "Les plus efficaces contre la douleur (taille d'effet −1,13) et la raideur ; l'exercice mixte améliore le plus la fonction.",
+     "mecanisme": "Renforcement doux, équilibre et régulation de la douleur.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "diao2026_exercices_genou",
+     "resume": "Le meilleur contre la douleur"
+    },
+    {
+     "id": "aquatique_arthrose",
+     "nom": "Exercice dans l'eau (personne âgée)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "genou"
+     ],
+     "dose": "Séances en piscine",
+     "duree": "Selon les essais",
+     "population": "9 essais, 499 participants",
+     "effet": "Moins de douleur, meilleure fonction et meilleur équilibre ; pas d'effet net sur la marche.",
+     "mecanisme": "L'eau porte le poids du corps.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "ding2026_aquatique",
+     "resume": "Doux pour les genoux"
+    },
+    {
+     "id": "manuel_plus_exercice",
+     "nom": "Thérapie manuelle ajoutée à l'exercice",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "genou"
+     ],
+     "dose": "Mobilisations par un kinésithérapeute",
+     "duree": "Selon les essais",
+     "population": "29 études",
+     "effet": "Douleur plus réduite qu'avec l'exercice seul (−1,3 point à court terme, −1,0 à moyen terme).",
+     "mecanisme": "Mobilise l'articulation et diminue la douleur.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "dasilva2026_manuel_genou",
+     "resume": "Bonus modeste"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_arthrose_msc_taichi",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Cellules souches de cordon + tai-chi + perte de poids",
+     "objectif": "Arthrose du genou soulagée durablement sans prothèse",
+     "raisonnement": "Les cellules souches soulagent durablement, le tai-chi est le meilleur exercice contre la douleur et la perte de poids réduit la charge. L'association, qui traite l'articulation, le mouvement et la charge, n'a jamais été testée.",
+     "a_tester": "Essai : douleur, WOMAC et IRM du cartilage à 2 ans ; recours à la prothèse.",
+     "risques": "Gonflement après injection ; coût et qualité variable des produits cellulaires.",
+     "composants": [
+      {
+       "nom": "Cellules souches",
+       "role": "articulation",
+       "ref": "ucmsc_genou"
+      },
+      {
+       "nom": "Tai-chi",
+       "role": "douleur",
+       "ref": "exercice_corps_esprit"
+      },
+      {
+       "nom": "Régime + exercice",
+       "role": "charge",
+       "ref": "regime_exercice_arthrose"
+      }
+     ],
+     "source": "chen2026_ucmsc_genou",
+     "source2": "diao2026_exercices_genou"
+    }
+   ],
    "pistes": []
   },
   {
