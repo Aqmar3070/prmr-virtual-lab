@@ -662,3 +662,9 @@ test('Approfondissement total, lot 37 : repositionnements venus d’autres disci
  }
  assert.ok(!registre.maladies.some(mm=>mm.substances.some(s=>s.source2==='')));
 });
+
+test('Lot 38 : presbytie, rein obstrué, cancer de l’œsophage (surveillance active SANO)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('presbytie').substances.some(s=>s.id==='implant_accommodatif')&&m('rein_obstrue').substances.some(s=>s.id==='cas_fecalome_greffe'));
+ assert.ok(m('cancer_oesophage').guerison.some(g=>g.id==='sano_sans_chirurgie')&&ids(m('cancer_oesophage'),'prevention').includes('endoscopie_depistage'));
+});

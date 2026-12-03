@@ -2832,6 +2832,78 @@
   "leow2021_epic": {
    "source": "Leow et coll. · Pilot Feasibility Stud 2021, essai exploratoire EPiC du dichloroacétate dans la douleur de l'endométriose (30 femmes)",
    "url": "https://doi.org/10.1186/s40814-021-00797-0"
+  },
+  "chen2026_pilocarpine": {
+   "source": "Chen et coll. · Sci Rep 2026, pilocarpine dans la presbytie (méta-analyse de 5 essais randomisés)",
+   "url": "https://doi.org/10.1038/s41598-026-61814-x"
+  },
+  "ong2014_cochrane_ioL": {
+   "source": "Ong et coll. · Cochrane 2014, implant accommodatif contre implant monofocal dans la chirurgie de la cataracte",
+   "url": "https://doi.org/10.1002/14651858.CD009667.pub2"
+  },
+  "szumny2026_akb": {
+   "source": "Szumny et coll. · Nutrients 2026, extrait standardisé de baies (aronia, camérisier, myrtille) dans la presbytie, essai croisé contre placebo",
+   "url": "https://doi.org/10.3390/nu18061016"
+  },
+  "szumny2024_akb": {
+   "source": "Szumny et coll. · Nutrients 2024, extrait d'aronia, de camérisier et de myrtille et vision de près dans la presbytie",
+   "url": "https://doi.org/10.3390/nu16070926"
+  },
+  "pluma2022_kamra": {
+   "source": "Pluma-Jaramago et coll. · Eye 2022, inlay cornéen à petite ouverture (KAMRA) chez le presbyte sans autre défaut (18 séries, 2 724 yeux)",
+   "url": "https://doi.org/10.1038/s41433-022-02032-3"
+  },
+  "tariq2025_fecalome": {
+   "source": "Tariq et coll. · Case Rep Transplant 2025, bouchon de selles comprimant l'uretère d'un rein greffé",
+   "url": "https://doi.org/10.1155/crit/5726025"
+  },
+  "lee2026_embolisation": {
+   "source": "Lee et coll. · SAGE Open Med Case Rep 2026, embolisation des artères utérines pour un fibrome comprimant l'uretère d'un rein greffé",
+   "url": "https://doi.org/10.1177/2050313X261424330"
+  },
+  "kwong2016_stenose": {
+   "source": "Kwong et coll. · Transpl Int 2016, rétrécissement de l'uretère après greffe rénale : chirurgie ouverte contre endoscopie (revue systématique)",
+   "url": "https://doi.org/10.1111/tri.12759"
+  },
+  "du2022_pyeloplastie": {
+   "source": "Du et coll. · J Laparoendosc Adv Surg Tech A 2022, pyéloplastie mini-invasive d'emblée ou après échec (méta-analyse)",
+   "url": "https://doi.org/10.1089/lap.2021.0771"
+  },
+  "sano2025": {
+   "source": "van der Wilk et coll. · Lancet Oncol 2025, essai SANO, surveillance active contre chirurgie après réponse complète à la chimioradiothérapie (309 patients)",
+   "url": "https://doi.org/10.1016/S1470-2045(25)00027-0"
+  },
+  "matterhorn2026": {
+   "source": "Janjigian et coll. · Lancet 2026, MATTERHORN, durvalumab + FLOT autour de la chirurgie (948 patients, estomac et jonction œso-gastrique)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01254-7"
+  },
+  "rationale306_3ans": {
+   "source": "Yoon et coll. · Nat Commun 2026, RATIONALE-306 à 3 ans, tislélizumab + chimiothérapie (carcinome épidermoïde avancé)",
+   "url": "https://doi.org/10.1038/s41467-026-77327-0"
+  },
+  "xia2025_endoscopie": {
+   "source": "Xia et coll. · Gastroenterology 2025, dépistage par endoscopie et mortalité des cancers digestifs hauts (234 635 participants, Chine)",
+   "url": "https://doi.org/10.1053/j.gastro.2024.11.025"
+  },
+  "neodratec2026": {
+   "source": "Yang et coll. · Int J Radiat Oncol Biol Phys 2026, Neo-DRATEC, 50,4 Gy contre 41,4 Gy avant chirurgie (147 patients)",
+   "url": "https://doi.org/10.1016/j.ijrobp.2026.02.205"
+  },
+  "chen2026_s1_age": {
+   "source": "Chen et coll. · Radiother Oncol 2026, chimioradiothérapie avec S-1 chez les patients âgés non opérables (phase 3)",
+   "url": "https://doi.org/10.1016/j.radonc.2025.111334"
+  },
+  "wang2026_exercice_oeso": {
+   "source": "Wang et coll. · Medicine 2026, exercice pendant la chimiothérapie avant chirurgie de l'œsophage (méta-analyse, 466 patients)",
+   "url": "https://doi.org/10.1097/MD.0000000000048441"
+  },
+  "wang2025_cmi": {
+   "source": "Wang et coll. · Front Med 2025, injections de médecine chinoise avec la chimioradiothérapie (méta-analyse en réseau, 54 essais, 4 201 patients)",
+   "url": "https://doi.org/10.3389/fmed.2025.1643598"
+  },
+  "zhou2023_immunonutrition": {
+   "source": "Zhou et coll. · Nutr Hosp 2023, immunonutrition autour de l'œsophagectomie (méta-analyse, 1 052 patients)",
+   "url": "https://doi.org/10.20960/nh.04371"
   }
  },
  "maladies": [
@@ -12093,9 +12165,121 @@
      ],
      "source": "weitz2016_upjo",
      "resume": "Opérer d'emblée n'est pas prouvé meilleur"
+    },
+    {
+     "id": "cas_fecalome_greffe",
+     "nom": "Évacuation d'un bouchon de selles comprimant l'uretère",
+     "type": "geste",
+     "force": "cas",
+     "dose": "Désimpaction des selles",
+     "duree": "Cas unique",
+     "population": "1 homme greffé du rein avec insuffisance rénale aiguë",
+     "effet": "Disparition de la dilatation du rein et retour de la fonction rénale à son niveau de départ.",
+     "mecanisme": "Un fécalome comprimait l'uretère du rein greffé.",
+     "prudence": "Un seul cas : montre ce qui est possible, ne prouve pas que cela marche chez tous.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "colon"
+     ],
+     "source": "tariq2025_fecalome",
+     "resume": "Rein revenu à la normale"
+    },
+    {
+     "id": "cas_embolisation_fibrome",
+     "nom": "Embolisation d'un fibrome qui comprime l'uretère",
+     "type": "geste",
+     "force": "cas",
+     "dose": "Embolisation des artères de l'utérus",
+     "duree": "Suivi 6 mois",
+     "population": "1 femme greffée du rein",
+     "effet": "Utérus réduit de 34 %, dilatation du rein disparue à 6 mois, fonction rénale stable, hémoglobine de 7,1 à 11,4 g/dL.",
+     "mecanisme": "Le fibrome rétréci ne comprime plus l'uretère.",
+     "prudence": "Un seul cas : montre ce qui est possible, ne prouve pas que cela marche chez tous.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "uterus"
+     ],
+     "source": "lee2026_embolisation",
+     "resume": "Obstruction levée sans chirurgie"
+    },
+    {
+     "id": "stenose_uretere_greffe",
+     "nom": "Rétrécissement de l'uretère après greffe : chirurgie ouverte ou endoscopie",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "fonction_conservee",
+      "fonction_basse"
+     ],
+     "dose": "Réparation chirurgicale ou dilatation/endoprothèse",
+     "duree": "Selon les séries",
+     "population": "Revue systématique des séries publiées",
+     "effet": "La chirurgie ouverte réussit plus souvent et entraîne moins de complications que l'endoscopie, en premier comme en second traitement (14 complications après endoscopie, dont un décès et une perte de greffon, contre 1 après chirurgie ouverte).",
+     "mecanisme": "Réparer l'uretère au lieu de le dilater.",
+     "prudence": "Séries rétrospectives.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "bladder"
+     ],
+     "source": "kwong2016_stenose",
+     "resume": "Chirurgie ouverte plus sûre"
+    },
+    {
+     "id": "pyeloplastie_premiere",
+     "nom": "Pyéloplastie d'emblée (jonction pyélo-urétérale)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "fonction_conservee",
+      "fonction_basse"
+     ],
+     "dose": "Pyéloplastie mini-invasive (cœlioscopie ou robot)",
+     "duree": "Selon les études",
+     "population": "Méta-analyse d'études comparatives",
+     "effet": "Opérer d'emblée réussit plus souvent qu'opérer après un premier échec (RR 1,07) avec moins de fuites urinaires (RR 0,32) et de blessures vasculaires (RR 0,10). Les auteurs conseillent la pyéloplastie plutôt que l'endopyélotomie dès le départ.",
+     "mecanisme": "Réparation définitive du rétrécissement et des vaisseaux croisés.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "du2022_pyeloplastie",
+     "resume": "Mieux vaut bien opérer la première fois"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "obstruction_levee_cause",
+     "type": "hypothese",
+     "titre": "Lever l'obstacle tôt et traiter sa cause",
+     "appui": "moyen",
+     "raisonnement": "Les deux cas publiés montrent qu'un rein comprimé retrouve sa fonction quand la cause (fécalome, fibrome) est supprimée ; la méta-analyse montre que la réparation définitive d'emblée réussit mieux que des gestes répétés.",
+     "objectif": "Récupérer la fonction du rein bloqué",
+     "risques": "Gestes invasifs ; risques propres à chaque intervention.",
+     "a_tester": "Série de patients : délai entre diagnostic et levée de l'obstacle, et récupération du DFG à 6 mois.",
+     "composants": [
+      {
+       "nom": "Levée rapide de l'obstacle",
+       "role": "protège les néphrons",
+       "ref": "levee_obstruction"
+      },
+      {
+       "nom": "Traitement de la cause",
+       "role": "évite la récidive",
+       "ref": "cas_embolisation_fibrome"
+      },
+      {
+       "nom": "Réparation définitive d'emblée",
+       "role": "plus de succès qu'après un échec",
+       "ref": "pyeloplastie_premiere"
+      }
+     ],
+     "source": "du2022_pyeloplastie",
+     "source2": "lee2026_embolisation"
+    }
+   ],
    "pistes": []
   },
   {
@@ -13448,6 +13632,16 @@
      "id": "operable",
      "nom": "Opérable",
      "niveau": "eleve"
+    },
+    {
+     "id": "avance",
+     "nom": "Avancé ou non opérable",
+     "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Dépistage et prévention",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -13513,9 +13707,219 @@
      ],
      "source": "esopec",
      "resume": "En vie à 3 ans : 57 % contre 51 %"
+    },
+    {
+     "id": "surveillance_active_sano",
+     "nom": "Surveillance active au lieu de l'œsophagectomie (réponse complète)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Examens répétés ; chirurgie seulement si récidive",
+     "duree": "Suivi médian 38 mois",
+     "population": "309 patients en réponse clinique complète",
+     "effet": "Survie à 2 ans 74 % contre 71 % avec chirurgie immédiate : non inférieure.",
+     "mecanisme": "Évite une chirurgie lourde quand la tumeur a disparu.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "sano2025",
+     "resume": "Même survie sans enlever l'œsophage"
+    },
+    {
+     "id": "durvalumab_flot",
+     "nom": "Durvalumab + FLOT autour de la chirurgie (jonction œso-gastrique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Avec FLOT avant et après chirurgie",
+     "duree": "Analyse finale",
+     "population": "948 patients, adénocarcinome de l'estomac ou de la jonction œso-gastrique",
+     "effet": "Décès − 22 % (HR 0,78) par rapport à FLOT seul.",
+     "mecanisme": "Immunothérapie anti-PD-L1 ajoutée à la chimiothérapie.",
+     "prudence": "Décès possiblement liés au traitement 1 % contre < 1 %.",
+     "rr": 0.78,
+     "bas": 0.63,
+     "haut": 0.96,
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "matterhorn2026",
+     "resume": "Nouveau standard, décès − 22 %"
+    },
+    {
+     "id": "tislelizumab_oeso",
+     "nom": "Tislélizumab + chimiothérapie (carcinome épidermoïde avancé)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Avec chimiothérapie en première ligne",
+     "duree": "≥ 3 ans",
+     "population": "Patients non opérables ou métastatiques",
+     "effet": "Survie médiane 17,2 mois contre 10,6 (HR 0,70) ; 15,0 % sans progression à 3 ans contre 2,9 %.",
+     "mecanisme": "Anticorps anti-PD-1.",
+     "rr": 0.7,
+     "bas": 0.59,
+     "haut": 0.8,
+     "zones": [
+      "esophagus"
+     ],
+     "source": "rationale306_3ans",
+     "resume": "Survie allongée de 6,6 mois"
+    },
+    {
+     "id": "s1_age_oeso",
+     "nom": "Radiothérapie + S-1 oral chez la personne âgée non opérable",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "S-1 oral avec la radiothérapie",
+     "duree": "Suivi médian 75 mois",
+     "population": "Patients âgés, carcinome épidermoïde stade II à IV non opérable",
+     "effet": "Vivants à 5 ans 34,1 % contre 23,6 % avec la radiothérapie seule (HR 0,74).",
+     "mecanisme": "La chimiothérapie orale renforce la radiothérapie.",
+     "rr": 0.74,
+     "bas": 0.57,
+     "haut": 0.95,
+     "zones": [
+      "esophagus"
+     ],
+     "source": "chen2026_s1_age",
+     "resume": "Vivants à 5 ans : 34 % contre 24 %"
+    },
+    {
+     "id": "dose_504_neodratec",
+     "nom": "Radiothérapie plus forte (50,4 Gy) avant chirurgie",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "operable"
+     ],
+     "dose": "50,4 Gy contre 41,4 Gy",
+     "duree": "2 ans",
+     "population": "147 patients, carcinome épidermoïde",
+     "effet": "Réponse complète 50,0 % contre 32,7 % (non significatif) ; pas de gain de survie ; plus de toxicité selon les auteurs.",
+     "mecanisme": "Plus de rayons sur la tumeur.",
+     "prudence": "Résultat négatif sur la survie.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "neodratec2026",
+     "resume": "Pas mieux, plus toxique"
+    },
+    {
+     "id": "endoscopie_depistage",
+     "nom": "Dépistage par endoscopie dans les zones à risque",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Invitation à une endoscopie",
+     "duree": "7,5 ans",
+     "population": "234 635 personnes en Chine",
+     "effet": "Décès par cancer digestif haut (œsophage, estomac) 0,77 % contre 0,99 % dans les zones à risque (RR 0,78).",
+     "mecanisme": "Trouver et traiter les lésions tôt.",
+     "rr": 0.78,
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "xia2025_endoscopie",
+     "resume": "Décès − 22 % dans les zones à risque"
+    },
+    {
+     "id": "exercice_neoadj_oeso",
+     "nom": "Exercice physique pendant la chimiothérapie avant chirurgie",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Programmes d'exercice supervisés",
+     "duree": "Pendant la chimiothérapie",
+     "population": "10 études, 466 patients",
+     "effet": "Plus de tumeurs qui répondent au traitement (différence de risque 0,28), sans différence sur la diminution du stade T.",
+     "mecanisme": "Meilleure oxygénation de la tumeur et meilleure condition physique.",
+     "prudence": "Études petites et hétérogènes.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "wang2026_exercice_oeso",
+     "resume": "Meilleure réponse tumorale"
+    },
+    {
+     "id": "injections_chinoises_oeso",
+     "nom": "Injections de médecine chinoise (astragale, Kanglaite) avec chimioradiothérapie",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "operable"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "54 essais, 4 201 patients (Chine)",
+     "effet": "Les auteurs concluent à une meilleure efficacité que la chimioradiothérapie seule ; l'injection d'astragale arrive en tête pour le taux de réponse.",
+     "mecanisme": "Polysaccharides d'astragale, huile de coix (Kanglaite) : effets immunitaires supposés.",
+     "prudence": "Essais chinois de qualité souvent faible ; non disponibles hors de Chine.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "wang2025_cmi",
+     "resume": "Signal favorable, preuves faibles"
+    },
+    {
+     "id": "immunonutrition_oeso",
+     "nom": "Immunonutrition autour de l'œsophagectomie",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "operable"
+     ],
+     "dose": "Nutrition entérale enrichie (arginine, oméga-3, nucléotides)",
+     "duree": "Autour de l'opération",
+     "population": "1 052 patients",
+     "effet": "Pas moins d'infections, de fuites de la suture ni de décès que la nutrition entérale standard.",
+     "mecanisme": "Supposée renforcer l'immunité.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "zhou2023_immunonutrition",
+     "resume": "Aucun bénéfice"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "sano_sans_chirurgie",
+     "type": "obtenue",
+     "titre": "Garder son œsophage : surveillance active après réponse complète",
+     "objectif": "Guérir sans œsophagectomie",
+     "resultat": "Chez les patients sans tumeur visible après chimioradiothérapie, la surveillance (chirurgie seulement si la tumeur réapparaît) donne une survie à 2 ans de 74 %, non inférieure aux 71 % de la chirurgie immédiate (309 patients).",
+     "composants": [
+      {
+       "nom": "Chimioradiothérapie CROSS",
+       "role": "fait disparaître la tumeur chez une partie des patients",
+       "ref": "cross_rct"
+      },
+      {
+       "nom": "Surveillance par endoscopie, biopsies, échographie et TEP",
+       "role": "opère seulement en cas de récidive",
+       "ref": "surveillance_active_sano"
+      }
+     ],
+     "risques": "Récidive possible nécessitant une chirurgie de rattrapage ; surveillance rapprochée obligatoire.",
+     "source": "sano2025"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18674,6 +19078,91 @@
      ],
      "source": "zamora2023_trifocal",
      "resume": "Vision intermédiaire un peu meilleure"
+    },
+    {
+     "id": "pilocarpine_ma",
+     "nom": "Pilocarpine en collyre (méta-analyse)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Non repris du résumé consulté",
+     "duree": "Selon les essais",
+     "population": "5 essais randomisés",
+     "effet": "Plus de patients gagnent au moins 3 lignes de vision de près en faible lumière (preuve de qualité moyenne).",
+     "mecanisme": "Contracte la pupille et le muscle ciliaire : effet « trou d'épingle » qui augmente la profondeur de champ.",
+     "prudence": "Plus de vision floue, de troubles visuels, de douleur oculaire, de maux de tête et de nausées ; une revue de 2026 discute un risque de décollement de rétine.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "chen2026_pilocarpine",
+     "resume": "Vision de près améliorée, effets indésirables plus fréquents"
+    },
+    {
+     "id": "implant_accommodatif",
+     "nom": "Implant accommodatif lors de la chirurgie de la cataracte",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Implant dans l'œil à la place du cristallin",
+     "duree": "6 à 18 mois",
+     "population": "4 essais, 229 participants (256 yeux)",
+     "effet": "Meilleure vision de près corrigée pour le loin à 6 mois (différence moyenne −3,10 unités Jaeger), encore mieux à 12-18 mois ; qualité moyenne.",
+     "mecanisme": "L'implant bouge avec le muscle ciliaire pour imiter l'accommodation.",
+     "prudence": "Essais à risque de biais élevé.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "ong2014_cochrane_ioL",
+     "resume": "Petit gain en vision de près"
+    },
+    {
+     "id": "extrait_baies_presbytie",
+     "nom": "Extrait de baies (aronia, camérisier, myrtille)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "400 mg deux fois par jour",
+     "duree": "6 semaines (essai croisé)",
+     "population": "23 adultes de plus de 50 ans",
+     "effet": "Meilleure sensibilité aux contrastes de près et meilleur champ visuel que sous placebo ; marqueurs du cristallin modifiés. Une étude précédente sans placebo rapportait une meilleure vision de près chez 92,3 % des patients.",
+     "mecanisme": "Polyphénols (anthocyanes) et iridoïdes antioxydants.",
+     "prudence": "Très petits effectifs ; les auteurs jugent les résultats préliminaires.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "szumny2026_akb",
+     "source2": "szumny2024_akb",
+     "resume": "Signal modeste, préliminaire"
+    },
+    {
+     "id": "inlay_kamra",
+     "nom": "Inlay cornéen à petite ouverture (KAMRA)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Petit anneau placé dans la cornée d'un œil",
+     "duree": "Suivi moyen 19 mois",
+     "population": "18 séries de cas, 2 724 yeux",
+     "effet": "78,5 % des yeux lisent 20/32 ou mieux de près sans lunettes ; 90,5 % gardent 20/25 ou mieux de loin.",
+     "mecanisme": "Effet « trou d'épingle » sur l'œil opéré.",
+     "prudence": "Peu de retraits, mais certaines complications sont restées définitives ; séries de cas sans comparaison.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "pluma2022_kamra",
+     "resume": "Vision de près retrouvée chez 78 %"
     }
    ],
    "guerison": [],
