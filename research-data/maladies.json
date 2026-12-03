@@ -2700,6 +2700,62 @@
   "cartitude1_5ans": {
    "source": "Jagannath et coll. · J Clin Oncol 2025, CARTITUDE-1, rémission et survie à 5 ans et plus après cilta-cel",
    "url": "https://doi.org/10.1200/jco-25-00760"
+  },
+  "zamora2023_trifocal": {
+   "source": "Zamora-de La Cruz et coll. · Cochrane 2023, implants trifocaux contre bifocaux après chirurgie de la cataracte (7 essais, 331 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD012648.pub3"
+  },
+  "weitz2016_upjo": {
+   "source": "Weitz et coll. · Cochrane 2016, chirurgie contre surveillance dans l'obstruction de la jonction pyélo-urétérale du nourrisson (2 essais, 107 enfants)",
+   "url": "https://doi.org/10.1002/14651858.CD010716.pub2"
+  },
+  "foley2020_ongles": {
+   "source": "Foley et coll. · Cochrane 2020, traitements locaux et par appareil des mycoses des ongles de pied (56 essais, 12 501 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD012093.pub2"
+  },
+  "kreijkes2017_ongles": {
+   "source": "Kreijkamp-Kaspers et coll. · Cochrane 2017, antifongiques par voie orale dans la mycose des ongles de pied (48 essais, 10 200 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD010031.pub2"
+  },
+  "cochrane2026_amox_lombalgie": {
+   "source": "Liu et coll. · Cochrane 2026, antibiotiques dans la lombalgie, la sciatique ou les deux (3 essais, 402 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD014221.pub2"
+  },
+  "ferraro2025_antidep": {
+   "source": "Ferraro et coll. · Cochrane 2025, antidépresseurs dans la lombalgie et la douleur de jambe d'origine vertébrale (26 essais)",
+   "url": "https://doi.org/10.1002/14651858.CD001703.pub4"
+  },
+  "cochrane2026_manipulation": {
+   "source": "Cochrane 2026, manipulations vertébrales dans la lombalgie chronique de l'adulte",
+   "url": "https://doi.org/10.1002/14651858.CD008112.pub3"
+  },
+  "hd_antidepresseurs2026": {
+   "source": "Neurodegener Dis Manag 2026, antidépresseurs dans la maladie de Huntington débutante (revue systématique et méta-analyse)",
+   "url": "https://doi.org/10.1080/17582024.2025.2510145"
+  },
+  "laidlaw1998_cataracte": {
+   "source": "Laidlaw et coll. · Lancet 1998, chirurgie du deuxième œil dans la cataracte (208 patients)",
+   "url": "https://doi.org/10.1016/s0140-6736(97)12536-3"
+  },
+  "foss2006_chutes": {
+   "source": "Foss et coll. · Age Ageing 2006, chirurgie du deuxième œil et chutes chez la femme âgée (239 femmes de plus de 70 ans)",
+   "url": "https://doi.org/10.1093/ageing/afj005"
+  },
+  "hodge2007_attente": {
+   "source": "Hodge et coll. · CMAJ 2007, conséquences de l'attente avant la chirurgie de la cataracte (revue systématique)",
+   "url": "https://doi.org/10.1503/cmaj.060962"
+  },
+  "raina2017_mesalamine": {
+   "source": "Khan et coll. · Cochrane 2017, mésalazine pour prévenir les récidives de diverticulite (7 essais, 1 805 patients)",
+   "url": "https://doi.org/10.1002/14651858.CD009839.pub2"
+  },
+  "cochrane2025_tcv": {
+   "source": "Cochrane 2025, vaccins conjugués contre la typhoïde pour prévenir la fièvre typhoïde",
+   "url": "https://doi.org/10.1002/14651858.CD015746.pub2"
+  },
+  "batool2024_vaccins_typhoide": {
+   "source": "Lancet Glob Health 2024, efficacité des vaccins typhoïdiques en pays d'endémie (revue systématique et méta-analyse)",
+   "url": "https://doi.org/10.1016/S2214-109X(23)00606-X"
   }
  },
  "maladies": [
@@ -11917,9 +11973,32 @@
       "fonction_conservee",
       "fonction_basse"
      ]
+    },
+    {
+     "id": "surveillance_nourrisson",
+     "nom": "Surveillance plutôt qu'opération d'emblée (nourrisson)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "fonction_conservee"
+     ],
+     "dose": "Suivi régulier de la fonction rénale séparée, chirurgie seulement si elle se dégrade",
+     "duree": "6 mois à 1 an",
+     "population": "107 nourrissons de moins de 6 mois, obstruction d'un seul côté (Royaume-Uni et États-Unis)",
+     "effet": "La fonction rénale séparée n'est pas différente entre opérés et surveillés à 6 mois et 1 an. Environ 1 enfant sur 5 surveillés a finalement été opéré, et la plupart ont retrouvé leur niveau de départ. Le drainage est meilleur après chirurgie.",
+     "mecanisme": "Beaucoup d'obstructions du nourrisson se lèvent seules en grandissant.",
+     "prudence": "Preuves très limitées, 2 essais à risque de biais élevé, suivi trop court pour juger du long terme.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "bladder"
+     ],
+     "source": "weitz2016_upjo",
+     "resume": "Opérer d'emblée n'est pas prouvé meilleur"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "polykystose",
@@ -14726,6 +14805,26 @@
      "zones": [
       "colon"
      ]
+    },
+    {
+     "id": "mesalazine_diverticulite",
+     "nom": "Mésalazine (5-ASA) pour prévenir les récidives",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "Variable selon les essais",
+     "population": "1 805 patients (7 essais)",
+     "effet": "Pas d'effet : récidive chez 31,3 % sous mésalazine contre 29,8 % dans les groupes témoins.",
+     "mecanisme": "Anti-inflammatoire intestinal local, utilisé dans les maladies inflammatoires du côlon.",
+     "prudence": "Résultat négatif. Effets digestifs (douleur, nausée, diarrhée) aussi fréquents dans les deux groupes. Preuves de très faible qualité.",
+     "zones": [
+      "colon"
+     ],
+     "source": "raina2017_mesalamine",
+     "resume": "Ne prévient pas les récidives"
     }
    ],
    "guerison": [
@@ -15162,9 +15261,30 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "antidepresseurs_hd",
+     "nom": "Antidépresseurs dans la maladie débutante",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "Variable",
+     "population": "Patients avec maladie de Huntington légère (revue systématique et méta-analyse)",
+     "effet": "Amélioration modeste de l'humeur, sans effet sur les capacités fonctionnelles, la pensée ni les mouvements.",
+     "mecanisme": "Action sur la sérotonine et la noradrénaline.",
+     "prudence": "Les auteurs demandent des études plus grandes et plus longues.",
+     "zones": [
+      "brain"
+     ],
+     "source": "hd_antidepresseurs2026",
+     "resume": "Humeur un peu améliorée seulement"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "neuropathie_diabetique",
@@ -17581,6 +17701,45 @@
       "small_intestine",
       "colon"
      ]
+    },
+    {
+     "id": "tcv_duree_protection",
+     "nom": "Vaccin conjugué typhoïdique : durée de la protection",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Une dose",
+     "duree": "Jusqu'à 4 ans de suivi",
+     "population": "Revue Cochrane des essais disponibles",
+     "effet": "Protège contre la fièvre typhoïde et la protection peut durer jusqu'à quatre ans. Par rapport aux anciens vaccins non conjugués : peu ou pas de différence sur la typhoïde, et légèrement moins d'effets indésirables graves.",
+     "mecanisme": "La conjugaison à une protéine porteuse donne une mémoire immunitaire durable, y compris chez le jeune enfant.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "cochrane2025_tcv",
+     "resume": "Protection jusqu'à 4 ans"
+    },
+    {
+     "id": "vaccins_typhoide_comparaison",
+     "nom": "Comparaison des quatre vaccins recommandés",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Selon le vaccin",
+     "duree": "2 ans après la vaccination",
+     "population": "Essais en pays d'endémie (revue systématique et méta-analyse)",
+     "effet": "Les quatre vaccins recommandés sont efficaces et sûrs ; le vaccin conjugué et le Vi-rEPA ont la meilleure efficacité à 2 ans. Seul le vaccin conjugué est préqualifié par l'OMS.",
+     "mecanisme": "Réponse immunitaire dirigée contre l'antigène Vi de la bactérie.",
+     "prudence": "Données de suivi rares pour le Vi-rEPA.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "batool2024_vaccins_typhoide",
+     "resume": "Le vaccin conjugué en tête"
     }
    ],
    "guerison": [
@@ -17600,7 +17759,8 @@
      "risques": "Choisir l'antibiotique selon les résistances locales.",
      "source": "effa2008_azithro"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "dengue",
@@ -18191,9 +18351,31 @@
       "eye_l",
       "eye_r"
      ]
+    },
+    {
+     "id": "implant_trifocal",
+     "nom": "Implant intraoculaire trifocal (lors de l'opération de la cataracte)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Implant posé à la place du cristallin",
+     "duree": "1 an",
+     "population": "331 participants de 30 ans et plus opérés de cataracte (7 essais, Europe et Turquie)",
+     "effet": "Vision intermédiaire sans lunettes un peu meilleure qu'avec un implant bifocal ; aucune différence pour la vision de loin, de près, ni pour la vision corrigée.",
+     "mecanisme": "Trois foyers optiques au lieu de deux : loin, intermédiaire et près.",
+     "prudence": "Niveau de preuve faible ; deux essais financés par des fabricants de lentilles. Possible seulement si la cataracte doit être opérée.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "zamora2023_trifocal",
+     "resume": "Vision intermédiaire un peu meilleure"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "cataracte",
@@ -18262,6 +18444,68 @@
      ],
      "source": "mathew2012_cataracte",
      "resume": "Aucun effet préventif"
+    },
+    {
+     "id": "chirurgie_cataracte",
+     "nom": "Chirurgie de la cataracte, sans attendre",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Opération dans les 4 à 6 semaines plutôt qu'après 7 à 12 mois d'attente",
+     "duree": "Évaluation à 6 mois",
+     "population": "208 patients en attente d'une opération du deuxième œil",
+     "effet": "Grands bénéfices sur les symptômes visuels et la qualité de vie ; difficultés visuelles réduites de 11 % à 30 % selon l'activité ; vision du relief bien meilleure. Les tests classiques d'acuité ne montrent qu'une petite différence.",
+     "mecanisme": "Remplacement du cristallin devenu opaque.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "laidlaw1998_cataracte",
+     "resume": "Lecture : difficultés − 30 %"
+    },
+    {
+     "id": "cataracte_chutes",
+     "nom": "Opérer le deuxième œil pour réduire les chutes",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Opération en 4 semaines plutôt qu'après 12 mois d'attente",
+     "duree": "12 mois",
+     "population": "239 femmes de plus de 70 ans",
+     "effet": "Vision, confiance en soi et autonomie améliorées. Taux de chutes réduit de 32 %, mais sans que ce soit statistiquement démontré (rapport de taux 0,68).",
+     "mecanisme": "Meilleure vision du relief, moins d'erreurs d'appréciation des distances.",
+     "prudence": "L'effet sur les chutes reste incertain selon les auteurs.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "foss2006_chutes",
+     "resume": "Chutes − 32 %, non démontré"
+    },
+    {
+     "id": "attente_cataracte",
+     "nom": "Attendre plus de 6 mois avant l'opération",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Délai d'attente supérieur à 6 mois",
+     "duree": "Revue systématique",
+     "population": "Patients en liste d'attente",
+     "effet": "Pendant l'attente : perte de vue, qualité de vie réduite et chutes plus fréquentes.",
+     "mecanisme": "La cataracte continue de s'opacifier.",
+     "prudence": "Ce résultat décrit un risque, pas un traitement : il justifie d'opérer sans trop attendre.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "hodge2007_attente",
+     "resume": "Attendre coûte de la vue et des chutes"
     }
    ],
    "guerison": [
@@ -18274,6 +18518,22 @@
      "composants": [],
      "risques": "Choix de l'implant à discuter selon les yeux et les besoins.",
      "source": "kang2026_monovision"
+    },
+    {
+     "id": "operation_cataracte",
+     "type": "obtenue",
+     "titre": "Opération de la cataracte",
+     "objectif": "Retrouver la vue",
+     "resultat": "Traitement curatif de référence : le cristallin opacifié est remplacé par un implant. Dans un essai sur le deuxième œil (208 patients), les difficultés visuelles signalées par les patients baissent de 11 % (activités) à 30 % (lecture), et la vision du relief s'améliore nettement par rapport à une attente de 7 à 12 mois.",
+     "composants": [
+      {
+       "nom": "Phacoémulsification et implant intraoculaire",
+       "role": "retire le cristallin opaque et le remplace",
+       "ref": "chirurgie_cataracte"
+      }
+     ],
+     "risques": "Infection intraoculaire rare, inflammation, décollement de rétine. L'attente de plus de 6 mois expose à une perte de vue et à plus de chutes.",
+     "source": "laidlaw1998_cataracte"
     }
    ],
    "pistes": []
@@ -18524,9 +18784,56 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "terbinafine_orale_ongle",
+     "nom": "Terbinafine par voie orale",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "4 mois à 2 ans selon les essais",
+     "population": "10 200 participants (48 essais)",
+     "effet": "Guérison clinique 6 fois plus fréquente qu'avec un placebo (RR 6,00) et guérison du champignon 4,5 fois plus fréquente (RR 4,53). Meilleure que les azolés, à risque d'effets indésirables égal.",
+     "mecanisme": "Bloque la fabrication de la paroi du champignon.",
+     "prudence": "Troubles digestifs, infections, maux de tête : pas plus fréquents que sous placebo dans ces essais (RR 1,13).",
+     "rr": 6,
+     "bas": 3.96,
+     "haut": 9.08,
+     "zones": [
+      "skin"
+     ],
+     "source": "kreijkes2017_ongles",
+     "resume": "Guérison 6 fois plus fréquente"
+    },
+    {
+     "id": "vernis_ciclopirox",
+     "nom": "Vernis au ciclopirox 8 %",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Vernis 8 %, application selon le produit",
+     "duree": "36 à 48 semaines",
+     "population": "460 participants (2 essais)",
+     "effet": "Guérison complète 9 fois plus fréquente qu'avec le vernis sans produit actif (RR 9,29) et guérison du champignon 3 fois plus fréquente (RR 3,15), mais les taux de guérison complète des traitements locaux restent faibles.",
+     "mecanisme": "Antifongique appliqué sur l'ongle.",
+     "prudence": "Réactions à l'application, éruptions, changement de couleur ou de forme de l'ongle ; niveau de preuve faible.",
+     "rr": 9.29,
+     "bas": 1.72,
+     "haut": 50.14,
+     "zones": [
+      "skin"
+     ],
+     "source": "foley2020_ongles",
+     "resume": "Efficace mais guérison complète rare"
     }
    ],
-   "guerison": []
+   "guerison": [],
+   "pistes": []
   },
   {
    "id": "eczema",
@@ -20106,6 +20413,66 @@
       "hip_l",
       "hip_r"
      ]
+    },
+    {
+     "id": "amoxicilline_modic",
+     "nom": "Amoxicilline (lombalgie avec Modic 1 et hernie discale)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Amoxicilline 750 mg, ou amoxicilline-acide clavulanique 500/125 mg, 3 fois par jour, pendant 100 jours",
+     "duree": "12 à 14 semaines, suivi 12 mois",
+     "population": "255 patients avec lombalgie chronique, anomalies Modic de type 1 à l'IRM et hernie discale",
+     "effet": "Douleur 50,6 sur 100 contre 59 sous placebo (différence −8,4 points) et incapacité 45,2 contre 55,7 (différence −10,5 points).",
+     "mecanisme": "Hypothèse d'une infection discale de bas grade à l'origine de l'œdème du plateau vertébral (Modic 1).",
+     "prudence": "Niveau de preuve faible à très faible. Effets indésirables chez 76 sur 100 contre 49 sur 100 sous placebo. Ne concerne que les patients avec Modic 1 et hernie à l'IRM.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "cochrane2026_amox_lombalgie",
+     "resume": "Petit bénéfice, beaucoup d'effets indésirables"
+    },
+    {
+     "id": "antidepresseurs_lombalgie",
+     "nom": "Antidépresseurs (IRSNa et tricycliques)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Dose non reprise du résumé consulté",
+     "duree": "4 à 14 semaines",
+     "population": "2 535 patients (lombalgie non spécifique) et 329 (douleur de jambe), 26 essais",
+     "effet": "IRSNa : douleur réduite de 5,25 points sur 100 et incapacité quasiment inchangée. Tricycliques : pas d'effet sur la douleur, petit effet sur l'incapacité.",
+     "mecanisme": "Action sur les voies de la douleur, indépendamment de l'effet sur l'humeur.",
+     "prudence": "Les IRSNa augmentent les effets indésirables (RR 1,17). Effets très faibles au regard des risques.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "ferraro2025_antidep",
+     "resume": "Effet très faible, effets indésirables"
+    },
+    {
+     "id": "manipulation_vertebrale",
+     "nom": "Manipulations vertébrales (ostéopathie, chiropraxie)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Technique, nombre et fréquence des séances variables selon les essais",
+     "duree": "Variable",
+     "population": "Adultes avec lombalgie chronique (revue Cochrane)",
+     "effet": "Comparées à une manipulation factice : petite amélioration de la douleur et amélioration moyenne de la fonction. Comparées à l'absence de traitement : amélioration moyenne de la douleur et large amélioration de la fonction. Comparées aux autres traitements conservateurs : peu ou pas de différence sur la douleur.",
+     "mecanisme": "Mobilisation des articulations vertébrales.",
+     "prudence": "Niveau de preuve faible à très faible ; les auteurs estiment que refaire les mêmes essais ne renforcera pas la preuve.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "cochrane2026_manipulation",
+     "resume": "Mieux que rien, pas mieux que les autres"
     }
    ],
    "guerison": [
