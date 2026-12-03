@@ -668,3 +668,9 @@ test('Lot 38 : presbytie, rein obstrué, cancer de l’œsophage (surveillance a
  assert.ok(m('presbytie').substances.some(s=>s.id==='implant_accommodatif')&&m('rein_obstrue').substances.some(s=>s.id==='cas_fecalome_greffe'));
  assert.ok(m('cancer_oesophage').guerison.some(g=>g.id==='sano_sans_chirurgie')&&ids(m('cancer_oesophage'),'prevention').includes('endoscopie_depistage'));
 });
+
+test('Lot 39 : cancers ORL, Huntington, hernie discale, dengue',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('cancer_orl').substances.some(s=>s.id==='nimorazole_orl')&&m('huntington').substances.some(s=>s.id==='valbenazine_hd'));
+ assert.ok(m('hernie_discale').guerison.some(g=>g.id==='condoliase_10ans')&&ids(m('dengue'),'prevention').includes('butantan_dv'));
+});
