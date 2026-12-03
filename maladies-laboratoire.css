@@ -284,7 +284,7 @@ body[data-vue] {
   & .xa-controls input[type=checkbox] { accent-color: #39e2d6; width: 15px; height: 15px; }
 }
 body[data-vue="maladies"] {
-  & .mx-onglets { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  & .mx-onglets { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); }
   & .mx-onglets button { display: grid; justify-items: center; gap: 4px; padding: 7px 2px; border-radius: 8px; background: #103e50c9; }
   & .mx-onglets svg { width: 20px; height: 20px; }
   & .mx-onglets button[aria-pressed=true] { color: #fff; border-color: #55f9ea; background: linear-gradient(#087b81,#07515c); box-shadow: inset 0 0 8px #35f5de99; }
@@ -322,3 +322,16 @@ body[data-vue] {
 
 /* Maladies, onglets de droite : même sélection dorée que la liste de gauche (:not(#_) pour passer devant la règle commune qui contient #sex-choice). */
 body[data-vue="maladies"] .xp-right.mx-droite .mx-onglets button[aria-pressed=true]:not(#_) { color: #fff; background: #32748785; border-color: #ffd267; border-radius: 8px; box-shadow: var(--ambre); }
+
+/* Bibliothèque : toutes les études collectées automatiquement */
+body[data-vue="maladies"] .mx-biblio-tete { display: grid; gap: 6px; margin-bottom: 8px; }
+body[data-vue="maladies"] .mx-biblio-tete input[type=search], body[data-vue="maladies"] .mx-biblio-tete select { width: 100%; box-sizing: border-box; padding: 5px 8px; border-radius: 6px; border: 1px solid #2f7c8c; background: #0b2c3a; color: #dffbff; font: inherit; font-size: .8rem; }
+body[data-vue="maladies"] .mx-biblio-res { font-size: .75rem; color: #9fe9f1; display: flex; gap: 6px; align-items: center; }
+body[data-vue="maladies"] .mx-biblio summary span { font-size: .78rem; }
+body[data-vue="maladies"] .mx-biblio-conclusion { margin: 4px 0 6px; padding: 6px 8px; border-left: 2px solid #46d8e9; background: #0b2c3a99; font-size: .78rem; font-style: italic; }
+body[data-vue="maladies"] .mx-biblio-plus { width: 100%; margin-top: 6px; padding: 6px; border-radius: 6px; border: 1px solid #2f7c8c; background: #103e50c9; color: #dffbff; cursor: pointer; }
+body[data-vue="maladies"] .mx-biblio[data-type="m"] summary b, body[data-vue="maladies"] .mx-biblio[data-type="r"] summary b { color: #6fffd8; }
+body[data-vue="maladies"] .mx-biblio-res { justify-content: flex-start; }
+body[data-vue="maladies"] .mx-biblio-res input[type=checkbox] { width: auto; flex: none; margin: 0; }
+body[data-vue="maladies"] .mx-deja-liste { margin: 4px 0; padding-left: 16px; font-size: .74rem; max-height: 320px; overflow: auto; }
+body[data-vue="maladies"] .mx-deja-liste li { margin: 2px 0; }
