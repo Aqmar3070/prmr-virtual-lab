@@ -698,3 +698,10 @@ test('Lot 43 : DMLA, infection urinaire, mycose des ongles, acné',()=>{
  assert.ok(m('dmla').substances.some(s=>s.id==='avacincaptad')&&m('infection_urinaire').substances.some(s=>s.id==='mannose_vs_antibio'));
  assert.ok(m('mycose_ongles').guerison.some(g=>g.id==='ongle_gueri_laser_pdt')&&m('acne').guerison.some(g=>g.id==='acne_80pct'));
 });
+
+test('Lot 44 : otite, goutte, rein drépanocytaire, cancer de l’estomac',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(ids(m('otite'),'sereuse').includes('autoinflation')&&m('goutte').guerison.some(g=>g.id==='remission_goutte_cible'));
+ assert.equal(m('rein_drepanocytaire').substances.find(s=>s.id==='hydroxyuree_albuminurie_ma').rr,0.42);
+ assert.ok(ids(m('cancer_estomac'),'avance').includes('paclitaxel_intraperitoneal'));
+});
