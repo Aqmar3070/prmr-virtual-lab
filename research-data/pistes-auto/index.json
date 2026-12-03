@@ -1,0 +1,512 @@
+{
+ "acne": {
+  "jamais": 48,
+  "peu": 28,
+  "examines": 125
+ },
+ "alopecie": {
+  "jamais": 7,
+  "peu": 5,
+  "examines": 38
+ },
+ "alzheimer": {
+  "jamais": 29,
+  "peu": 31,
+  "examines": 112
+ },
+ "anemie_fer": {
+  "jamais": 22,
+  "peu": 10,
+  "examines": 37
+ },
+ "angine": {
+  "jamais": 125,
+  "peu": 55,
+  "examines": 286
+ },
+ "arthrose": {
+  "jamais": 69,
+  "peu": 39,
+  "examines": 144
+ },
+ "asthme": {
+  "jamais": 43,
+  "peu": 45,
+  "examines": 177
+ },
+ "bpco": {
+  "jamais": 61,
+  "peu": 39,
+  "examines": 198
+ },
+ "cancer_col": {
+  "jamais": 41,
+  "peu": 30,
+  "examines": 96
+ },
+ "cancer_colorectal": {
+  "jamais": 15,
+  "peu": 9,
+  "examines": 42
+ },
+ "cancer_estomac": {
+  "jamais": 19,
+  "peu": 22,
+  "examines": 82
+ },
+ "cancer_foie": {
+  "jamais": 29,
+  "peu": 19,
+  "examines": 70
+ },
+ "cancer_oesophage": {
+  "jamais": 48,
+  "peu": 21,
+  "examines": 92
+ },
+ "cancer_orl": {
+  "jamais": 18,
+  "peu": 17,
+  "examines": 74
+ },
+ "cancer_ovaire": {
+  "jamais": 23,
+  "peu": 23,
+  "examines": 95
+ },
+ "cancer_pancreas": {
+  "jamais": 11,
+  "peu": 17,
+  "examines": 65
+ },
+ "cancer_poumon": {
+  "jamais": 5,
+  "peu": 16,
+  "examines": 85
+ },
+ "cancer_prostate": {
+  "jamais": 33,
+  "peu": 26,
+  "examines": 89
+ },
+ "cancer_sein": {
+  "jamais": 7,
+  "peu": 13,
+  "examines": 42
+ },
+ "cancers_rares": {
+  "jamais": 28,
+  "peu": 41,
+  "examines": 122
+ },
+ "cataracte": {
+  "jamais": 44,
+  "peu": 20,
+  "examines": 82
+ },
+ "cbp": {
+  "jamais": 19,
+  "peu": 14,
+  "examines": 39
+ },
+ "cirrhose": {
+  "jamais": 20,
+  "peu": 25,
+  "examines": 86
+ },
+ "coeliaque": {
+  "jamais": 10,
+  "peu": 5,
+  "examines": 18
+ },
+ "conjonctivite": {
+  "jamais": 90,
+  "peu": 54,
+  "examines": 286
+ },
+ "constipation": {
+  "jamais": 57,
+  "peu": 60,
+  "examines": 271
+ },
+ "crohn": {
+  "jamais": 30,
+  "peu": 13,
+  "examines": 56
+ },
+ "dengue": {
+  "jamais": 2,
+  "peu": 1,
+  "examines": 3
+ },
+ "depression": {
+  "jamais": 34,
+  "peu": 52,
+  "examines": 213
+ },
+ "diarrhee_aigue": {
+  "jamais": 15,
+  "peu": 17,
+  "examines": 111
+ },
+ "diverticulite": {
+  "jamais": 34,
+  "peu": 8,
+  "examines": 46
+ },
+ "dmla": {
+  "jamais": 27,
+  "peu": 15,
+  "examines": 52
+ },
+ "drepanocytose": {
+  "jamais": 167,
+  "peu": 48,
+  "examines": 350
+ },
+ "dt1": {
+  "jamais": 21,
+  "peu": 12,
+  "examines": 58
+ },
+ "dt2": {
+  "jamais": 6,
+  "peu": 7,
+  "examines": 28
+ },
+ "duchenne": {
+  "jamais": 36,
+  "peu": 9,
+  "examines": 52
+ },
+ "eczema": {
+  "jamais": 53,
+  "peu": 45,
+  "examines": 148
+ },
+ "endometriose": {
+  "jamais": 36,
+  "peu": 16,
+  "examines": 81
+ },
+ "epilepsie": {
+  "jamais": 12,
+  "peu": 25,
+  "examines": 80
+ },
+ "fibromes": {
+  "jamais": 14,
+  "peu": 14,
+  "examines": 55
+ },
+ "fibrose_pulmonaire": {
+  "jamais": 68,
+  "peu": 29,
+  "examines": 117
+ },
+ "gale": {
+  "jamais": 40,
+  "peu": 11,
+  "examines": 61
+ },
+ "glaucome": {
+  "jamais": 33,
+  "peu": 29,
+  "examines": 157
+ },
+ "glioblastome": {
+  "jamais": 51,
+  "peu": 32,
+  "examines": 119
+ },
+ "goutte": {
+  "jamais": 46,
+  "peu": 18,
+  "examines": 83
+ },
+ "grippe": {
+  "jamais": 28,
+  "peu": 15,
+  "examines": 55
+ },
+ "hemophilie": {
+  "jamais": 6,
+  "peu": 7,
+  "examines": 52
+ },
+ "hemorroides": {
+  "jamais": 172,
+  "peu": 25,
+  "examines": 226
+ },
+ "hepatite_b": {
+  "jamais": 48,
+  "peu": 16,
+  "examines": 79
+ },
+ "hepatite_c": {
+  "jamais": 32,
+  "peu": 21,
+  "examines": 81
+ },
+ "hepatite_d": {
+  "jamais": 16,
+  "peu": 7,
+  "examines": 37
+ },
+ "hernie_discale": {
+  "jamais": 28,
+  "peu": 4,
+  "examines": 38
+ },
+ "herpes_labial": {
+  "jamais": 48,
+  "peu": 15,
+  "examines": 69
+ },
+ "hsf": {
+  "jamais": 48,
+  "peu": 11,
+  "examines": 78
+ },
+ "hta": {
+  "jamais": 9,
+  "peu": 25,
+  "examines": 142
+ },
+ "htap": {
+  "jamais": 134,
+  "peu": 52,
+  "examines": 213
+ },
+ "huntington": {
+  "jamais": 75,
+  "peu": 42,
+  "examines": 180
+ },
+ "infection_urinaire": {
+  "jamais": 81,
+  "peu": 35,
+  "examines": 150
+ },
+ "insomnie": {
+  "jamais": 50,
+  "peu": 61,
+  "examines": 223
+ },
+ "insuffisance_cardiaque": {
+  "jamais": 23,
+  "peu": 33,
+  "examines": 172
+ },
+ "intestin_irritable": {
+  "jamais": 145,
+  "peu": 57,
+  "examines": 252
+ },
+ "leucemies": {
+  "jamais": 6,
+  "peu": 13,
+  "examines": 68
+ },
+ "lombalgie": {
+  "jamais": 199,
+  "peu": 65,
+  "examines": 325
+ },
+ "lupus": {
+  "jamais": 26,
+  "peu": 13,
+  "examines": 62
+ },
+ "lymphome": {
+  "jamais": 2,
+  "peu": 11,
+  "examines": 39
+ },
+ "mash": {
+  "jamais": 39,
+  "peu": 28,
+  "examines": 116
+ },
+ "melanome": {
+  "jamais": 11,
+  "peu": 13,
+  "examines": 37
+ },
+ "migraine": {
+  "jamais": 84,
+  "peu": 72,
+  "examines": 264
+ },
+ "mrc": {
+  "jamais": 24,
+  "peu": 19,
+  "examines": 95
+ },
+ "mucoviscidose": {
+  "jamais": 0,
+  "peu": 0,
+  "examines": 3
+ },
+ "mycose_ongles": {
+  "jamais": 48,
+  "peu": 7,
+  "examines": 55
+ },
+ "myelome": {
+  "jamais": 28,
+  "peu": 14,
+  "examines": 61
+ },
+ "myopie": {
+  "jamais": 35,
+  "peu": 10,
+  "examines": 65
+ },
+ "nephrite_lupique": {
+  "jamais": 125,
+  "peu": 42,
+  "examines": 200
+ },
+ "nephropathie_iga": {
+  "jamais": 55,
+  "peu": 32,
+  "examines": 117
+ },
+ "neuropathie_diabetique": {
+  "jamais": 81,
+  "peu": 45,
+  "examines": 172
+ },
+ "osteoporose": {
+  "jamais": 11,
+  "peu": 13,
+  "examines": 81
+ },
+ "otite": {
+  "jamais": 41,
+  "peu": 14,
+  "examines": 73
+ },
+ "paludisme": {
+  "jamais": 108,
+  "peu": 45,
+  "examines": 171
+ },
+ "parkinson": {
+  "jamais": 42,
+  "peu": 50,
+  "examines": 190
+ },
+ "pied_athlete": {
+  "jamais": 51,
+  "peu": 11,
+  "examines": 65
+ },
+ "polyarthrite": {
+  "jamais": 29,
+  "peu": 38,
+  "examines": 114
+ },
+ "polykystose": {
+  "jamais": 15,
+  "peu": 8,
+  "examines": 38
+ },
+ "presbytie": {
+  "jamais": 201,
+  "peu": 14,
+  "examines": 248
+ },
+ "psoriasis": {
+  "jamais": 19,
+  "peu": 19,
+  "examines": 71
+ },
+ "rch": {
+  "jamais": 52,
+  "peu": 37,
+  "examines": 116
+ },
+ "reflux": {
+  "jamais": 72,
+  "peu": 33,
+  "examines": 135
+ },
+ "rein_drepanocytaire": {
+  "jamais": 224,
+  "peu": 23,
+  "examines": 350
+ },
+ "rein_obstrue": {
+  "jamais": 18,
+  "peu": 9,
+  "examines": 119
+ },
+ "rhinite_allergique": {
+  "jamais": 120,
+  "peu": 53,
+  "examines": 306
+ },
+ "rhume": {
+  "jamais": 135,
+  "peu": 67,
+  "examines": 342
+ },
+ "sep": {
+  "jamais": 22,
+  "peu": 16,
+  "examines": 59
+ },
+ "sla": {
+  "jamais": 25,
+  "peu": 13,
+  "examines": 51
+ },
+ "sopk": {
+  "jamais": 16,
+  "peu": 13,
+  "examines": 56
+ },
+ "thalassemie": {
+  "jamais": 42,
+  "peu": 10,
+  "examines": 100
+ },
+ "tuberculose_mr": {
+  "jamais": 48,
+  "peu": 9,
+  "examines": 63
+ },
+ "typhoide": {
+  "jamais": 28,
+  "peu": 2,
+  "examines": 92
+ },
+ "ulcere": {
+  "jamais": 59,
+  "peu": 30,
+  "examines": 153
+ },
+ "varices": {
+  "jamais": 193,
+  "peu": 46,
+  "examines": 274
+ },
+ "verrues": {
+  "jamais": 29,
+  "peu": 7,
+  "examines": 48
+ },
+ "vih": {
+  "jamais": 0,
+  "peu": 1,
+  "examines": 2
+ },
+ "vitiligo": {
+  "jamais": 19,
+  "peu": 10,
+  "examines": 36
+ }
+}
