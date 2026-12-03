@@ -126,7 +126,7 @@
   "ot": "MONDO_0005510"
  },
  "polykystose": {
-  "pm": "\"polycystic kidney, autosomal dominant\"[mh] OR ADPKD[tiab]",
+  "pm": "\"polycystic kidney, autosomal dominant\"[mh] OR ADPKD[tiab] OR \"polycystic kidney\"[tiab] OR \"polycystic kidney diseases\"[mh:noexp]",
   "ct": "Polycystic Kidney, Autosomal Dominant",
   "ot": "MONDO_0004691"
  },

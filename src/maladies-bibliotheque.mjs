@@ -106,11 +106,12 @@ export async function rendrePistesAuto(zone,maladie){
  const d=await chargerPistesAuto(maladie.id);
  if(!d||!d.pistes.length)return;
  const jamais=d.pistes.filter(p=>p.publications===0),peu=d.pistes.filter(p=>p.publications>0);
+ const nouveaux=jamais.filter(p=>!p.classe_essayee),memeClasse=jamais.filter(p=>p.classe_essayee);
  bloc.append(el("h3","mx-niveau","Pistes générées automatiquement · médicaments déjà autorisés"));
  bloc.append(el("p","mx-etiq","Moteur PRMR du "+d.date.split("-").reverse().join("/")+" : "+d.medicaments_examines+" médicaments autorisés agissent sur les "+"cibles biologiques les plus associées à « "+d.maladie_ot.nom+" » (Open Targets, ChEMBL). "+jamais.length+" n’ont jamais été étudiés dans cette maladie, "+peu.length+" l’ont été au plus 5 fois (PubMed). "+d.limites));
- for(const [titre,liste] of [["Jamais étudiés dans cette maladie",jamais],["À peine explorés (1 à 5 publications)",peu]]){
+ for(const [titre,liste] of [["Jamais étudiés · mécanisme jamais essayé dans cette maladie",nouveaux],["Jamais étudiés · même mécanisme qu’un médicament déjà essayé",memeClasse],["À peine explorés (1 à 5 publications)",peu]]){
   if(!liste.length)continue;
-  const g=el("details","mx-statut");g.open=liste===jamais;g.append(el("summary","",titre+" · "+liste.length));bloc.append(g);
+  const g=el("details","mx-statut");g.open=liste===nouveaux;g.append(el("summary","",titre+" · "+liste.length));bloc.append(g);
   let n=40;const corps=el("div");g.append(corps);
   const dessiner=()=>{corps.replaceChildren();for(const p of liste.slice(0,n))corps.append(cartePisteAuto(p,d));
    if(liste.length>n){const b=el("button","mx-biblio-plus","Afficher 100 de plus ("+(liste.length-n)+" restantes)");b.type="button";b.onclick=()=>{n+=100;dessiner();};corps.append(b);}};
@@ -124,8 +125,10 @@ function cartePisteAuto(p,d){
  x.append(el("p","mx-formulation",nom+" agit sur "+p.cibles.map(c=>c.symbole).join(", ")+", cible"+(p.cibles.length>1?"s":"")+" associée"+(p.cibles.length>1?"s":"")+" à la maladie : il pourrait éventuellement y avoir un effet, dans un sens à déterminer."));
  for(const c of p.cibles){
   x.append(el("p","mx-etiq","Cible "+c.symbole+" ("+c.nom+") · score d’association Open Targets "+String(c.score).replace(".",",")+" · preuves : "+(c.preuves.join(", ")||"non détaillées")));
-  x.append(el("p","mx-etiq","Mécanisme ChEMBL (texte original) : "+c.mecanisme+" · "+(ACTION[c.action]||c.action?.toLowerCase()||"")));
+  x.append(el("p","mx-etiq","Mécanisme ChEMBL (texte original) : "+c.mecanisme+" · "+(ACTION[c.action]||c.action?.toLowerCase()||"")+(c.sens_connu?" · "+c.sens_connu:"")));
  }
+ if(p.encadre_noir)x.append(el("p","mx-avis","Avertissement encadré (boîte noire) de la FDA : "+p.encadre_noir.join(", ")+"."));
+ if(p.classe_essayee)x.append(el("p","mx-etiq","Même mécanisme que "+p.classe_essayee.map(n=>n.charAt(0)+n.slice(1).toLowerCase()).join(", ")+", déjà essayé"+(p.classe_essayee.length>1?"s":"")+" dans cette maladie."));
  x.append(el("p","mx-etiq",(p.publications?p.publications+" publication(s)":"Aucune publication")+" trouvée(s) dans PubMed associant le médicament et la maladie · piste non relue, pas une preuve d’efficacité ni de sécurité"));
  const l=el("p","mx-sources");
  const a=(t,u)=>{const e=el("a","",t);e.href=u;e.target="_blank";e.rel="noopener";return e;};
