@@ -2904,6 +2904,126 @@
   "zhou2023_immunonutrition": {
    "source": "Zhou et coll. · Nutr Hosp 2023, immunonutrition autour de l'œsophagectomie (méta-analyse, 1 052 patients)",
    "url": "https://doi.org/10.20960/nh.04371"
+  },
+  "gregoire2026_nimorazole": {
+   "source": "Grégoire et coll. · Radiother Oncol 2026, nimorazole avec chimioradiothérapie accélérée, ORL sans HPV (194 patients)",
+   "url": "https://doi.org/10.1016/j.radonc.2025.111227"
+  },
+  "nivopostop2026": {
+   "source": "Bourhis et coll. · Lancet 2026, NIVOPOST-OP, nivolumab ajouté au cisplatine et à la radiothérapie après chirurgie (666 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)01850-1"
+  },
+  "frank2026_protons": {
+   "source": "Frank et coll. · Lancet 2026, protonthérapie contre radiothérapie par photons, cancer de l'oropharynx (440 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)01962-2"
+  },
+  "you2026_camrelizumab": {
+   "source": "You et coll. · BMJ 2026, camrélizumab avec la chimioradiothérapie, cancer du nasopharynx à haut risque (390 patients)",
+   "url": "https://doi.org/10.1136/bmj-2025-085863"
+  },
+  "elanrt2026": {
+   "source": "Ortholan et coll. · Lancet Healthy Longev 2026, ELAN-RT, radiothérapie raccourcie chez la personne âgée fragile (202 patients)",
+   "url": "https://doi.org/10.1016/j.lanhl.2025.100812"
+  },
+  "lin2026_acupuncture": {
+   "source": "Lin et coll. · Front Oncol 2026, acupuncture et troubles de la déglutition après radiothérapie du nasopharynx (12 essais, 863 patients)",
+   "url": "https://doi.org/10.3389/fonc.2026.1919320"
+  },
+  "berkovitz2026_curcuma": {
+   "source": "Berkovitz et coll. · J Integr Complement Med 2026, curcuma et mucite buccale de la radiothérapie ORL (9 essais, 503 patients)",
+   "url": "https://doi.org/10.1177/27683605261426992"
+  },
+  "tsao2026_zinc": {
+   "source": "Tsao et coll. · Curr Oncol 2026, zinc pour prévenir la mucite buccale due aux rayons (méta-analyse)",
+   "url": "https://doi.org/10.3390/curroncol33060371"
+  },
+  "neurohd2025": {
+   "source": "Youssov et coll. · Parkinsonism Relat Disord 2025, Neuro-HD, tétrabénazine, tiapride et olanzapine pendant un an",
+   "url": "https://doi.org/10.1016/j.parkreldis.2025.108017"
+  },
+  "legatohd2024": {
+   "source": "Reilmann et coll. · Lancet Neurol 2024, LEGATO-HD, laquinimod (352 adultes)",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00454-4"
+  },
+  "kinecthd2023": {
+   "source": "Furr Stimming et coll. · Lancet Neurol 2023, KINECT-HD, valbénazine contre la chorée (128 patients)",
+   "url": "https://doi.org/10.1016/S1474-4422(23)00127-8"
+  },
+  "fernandes2025_pulpe": {
+   "source": "Fernandes et coll. · Stem Cell Res Ther 2025, cellules souches de pulpe dentaire par voie veineuse (phase 2, contre placebo)",
+   "url": "https://doi.org/10.1186/s13287-025-04557-2"
+  },
+  "kaczynska2022_dbs": {
+   "source": "Kaczyńska et coll. · Neurol Neurochir Pol 2022, stimulation cérébrale profonde dans la maladie de Huntington (revue)",
+   "url": "https://doi.org/10.5603/PJNNS.a2022.0050"
+  },
+  "alwardat2022_exercice": {
+   "source": "Al-Wardat et coll. · Int J Environ Res Public Health 2022, exercice à domicile dans la maladie de Huntington (méta-analyse)",
+   "url": "https://doi.org/10.3390/ijerph192214915"
+  },
+  "brusseau2026_exercice": {
+   "source": "Brusseau et coll. · J Huntingtons Dis 2026, exercice d'intensité modérée en rééducation, stade intermédiaire (essai randomisé)",
+   "url": "https://doi.org/10.1177/18796397261422975"
+  },
+  "oikonomou2022_cannabis": {
+   "source": "Oikonomou et coll. · J Neural Transm 2022, médicaments à base de cannabis dans les mouvements anormaux (revue des essais)",
+   "url": "https://doi.org/10.1007/s00702-022-02529-x"
+  },
+  "matsuyama2026_condoliase": {
+   "source": "Matsuyama et coll. · J Orthop Sci 2026, condoliase : devenir 10 ans après l'injection (essai de phase 3)",
+   "url": "https://doi.org/10.1016/j.jos.2025.05.006"
+  },
+  "qu2026_acupuncture": {
+   "source": "Qu et coll. · Front Med 2026, acupuncture dans la sciatique chronique par hernie discale (11 essais, 868 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1689124"
+  },
+  "linhares2026_exercice": {
+   "source": "Linhares et coll. · Musculoskeletal Care 2026, exercice physique et douleur de la hernie discale lombaire (13 essais)",
+   "url": "https://doi.org/10.1002/msc.70231"
+  },
+  "guan2025_plantes": {
+   "source": "Guan et coll. · Syst Rev 2025, formules de plantes chinoises dans la hernie discale lombaire (27 essais, 3 133 patients)",
+   "url": "https://doi.org/10.1186/s13643-025-02963-4"
+  },
+  "li2025_manipulation": {
+   "source": "Li et coll. · Front Neurol 2025, manipulation en traction oblique, seule ou associée (26 études, 2 766 patients)",
+   "url": "https://doi.org/10.3389/fneur.2025.1700862"
+  },
+  "wang2026_ozone": {
+   "source": "Wang et coll. · J Neurosurg Spine 2026, discectomie endoscopique avec injection d'ozone (essai randomisé)",
+   "url": "https://doi.org/10.3171/2025.9.SPINE25581"
+  },
+  "mathieson2017_pregabaline": {
+   "source": "Mathieson et coll. · N Engl J Med 2017, prégabaline dans la sciatique aiguë et chronique (209 patients)",
+   "url": "https://doi.org/10.1056/NEJMoa1614292"
+  },
+  "kulkarni2026_mab": {
+   "source": "Kulkarni et coll. · JAMA Netw Open 2026, anticorps monoclonal contre la dengue chez l'adulte malade (250 patients)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.29979"
+  },
+  "chang2026_wolbachia": {
+   "source": "Chang et coll. · EBioMedicine 2026, moustiques Wolbachia incompatibles et stériles, essai randomisé par quartiers",
+   "url": "https://doi.org/10.1016/j.ebiom.2026.106476"
+  },
+  "rawlings2026_repulsifs": {
+   "source": "Rawlings et coll. · Parasit Vectors 2026, répulsifs spatiaux pyréthrinoïdes volatils (méta-analyse, 49 études)",
+   "url": "https://doi.org/10.1186/s13071-026-07393-2"
+  },
+  "gomes2021_repulsifs": {
+   "source": "Gomes Fernandes et coll. · Travel Med Infect Dis 2021, répulsifs cutanés contre Aedes (revue de 16 études)",
+   "url": "https://doi.org/10.1016/j.tmaid.2021.102179"
+  },
+  "low2026_vecteurs": {
+   "source": "Low et coll. · Trop Med Int Health 2026, méthodes de lutte contre les moustiques de la dengue (méta-analyse en réseau, 61 essais)",
+   "url": "https://doi.org/10.1111/tmi.70213"
+  },
+  "kallas2026_butantan": {
+   "source": "Kallás et coll. · Nat Med 2026, vaccin Butantan-DV en une dose, efficacité sur 5 ans (16 235 participants, Brésil)",
+   "url": "https://doi.org/10.1038/s41591-026-04255-3"
+  },
+  "tricou2024_tak003": {
+   "source": "Tricou et coll. · Lancet Glob Health 2024, vaccin TAK-003 (Qdenga), résultats à 4,5 ans (20 099 enfants et adolescents)",
+   "url": "https://doi.org/10.1016/S2214-109X(23)00522-3"
   }
  },
  "maladies": [
@@ -14021,9 +14141,206 @@
      ],
      "source": "keynote689",
      "resume": "Sans événement à 3 ans : 58 % contre 46 %"
+    },
+    {
+     "id": "nimorazole_orl",
+     "nom": "Nimorazole avec chimioradiothérapie accélérée (sans HPV)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "Comprimés pendant la radiothérapie",
+     "duree": "3 ans",
+     "population": "194 patients, cancer épidermoïde ORL sans HPV (essai arrêté tôt)",
+     "effet": "Récidive locale à 3 ans 20,7 % contre 33,8 % sous placebo ; survie globale identique (62,4 % contre 61,5 %).",
+     "mecanisme": "Sensibilise aux rayons les cellules tumorales qui manquent d'oxygène.",
+     "prudence": "Essai fermé avant la fin (194 patients sur 640 prévus).",
+     "zones": [
+      "pharynx",
+      "larynx"
+     ],
+     "source": "gregoire2026_nimorazole",
+     "resume": "Moins de récidives locales"
+    },
+    {
+     "id": "nivolumab_postop_orl",
+     "nom": "Nivolumab + cisplatine + radiothérapie après chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "Ajouté à la radiochimiothérapie postopératoire",
+     "duree": "Suivi médian 30,3 mois",
+     "population": "666 patients opérés à haut risque de récidive",
+     "effet": "Récidive ou décès − 24 % (HR 0,76), quel que soit PD-L1.",
+     "mecanisme": "Anticorps anti-PD-1.",
+     "prudence": "Plus d'effets graves (grade 4) liés au traitement.",
+     "rr": 0.76,
+     "bas": 0.6,
+     "haut": 0.98,
+     "zones": [
+      "pharynx",
+      "larynx",
+      "tongue"
+     ],
+     "source": "nivopostop2026",
+     "resume": "Rechutes − 24 %"
+    },
+    {
+     "id": "protons_oropharynx",
+     "nom": "Protonthérapie (oropharynx)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "Radiothérapie par protons à intensité modulée",
+     "duree": "Suivi médian 3,2 ans",
+     "population": "440 patients aux États-Unis",
+     "effet": "Aussi efficace que les photons : sans progression à 5 ans 81,3 % contre 76,2 % (HR 0,88, non-infériorité). Un essai britannique (TORPEdO) ne trouve pas de différence de qualité de vie tardive.",
+     "mecanisme": "Les protons épargnent mieux les tissus sains autour de la tumeur.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "frank2026_protons",
+     "resume": "Aussi efficace que les photons"
+    },
+    {
+     "id": "camrelizumab_nasopharynx",
+     "nom": "Camrélizumab avec la chimioradiothérapie (nasopharynx à haut risque)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "Pendant et après la chimioradiothérapie",
+     "duree": "Suivi médian 39,9 mois",
+     "population": "390 patients",
+     "effet": "Plus de patients sans progression à 36 mois (83,4 % avec camrélizumab) que sous traitement standard.",
+     "mecanisme": "Anticorps anti-PD-1.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "you2026_camrelizumab",
+     "resume": "Plus de patients sans rechute"
+    },
+    {
+     "id": "rt_raccourcie_age",
+     "nom": "Radiothérapie raccourcie fractionnée chez la personne âgée fragile",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "localement_avance",
+      "avance"
+     ],
+     "dose": "Schéma hypofractionné en deux temps",
+     "duree": "Suivi médian 56,6 mois",
+     "population": "202 patients, âge médian 82 ans",
+     "effet": "Pas meilleure que la radiothérapie standard : vivants avec réponse complète à 6 mois 35 % contre 33 %.",
+     "mecanisme": "Moins de séances pour des patients fragiles.",
+     "zones": [
+      "pharynx",
+      "larynx"
+     ],
+     "source": "elanrt2026",
+     "resume": "Pas mieux que le standard"
+    },
+    {
+     "id": "acupuncture_deglutition",
+     "nom": "Acupuncture pour la déglutition après radiothérapie",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "localement_avance",
+      "avance"
+     ],
+     "dose": "Séances d'acupuncture",
+     "duree": "Selon les essais",
+     "population": "12 essais, 863 patients (nasopharynx)",
+     "effet": "Déglutition améliorée (test de l'eau −0,78 ; efficacité clinique RR 1,17 ; radiographie de déglutition DMS 0,76), qualité de vie et nutrition améliorées.",
+     "mecanisme": "Stimulation des nerfs et muscles de la déglutition.",
+     "prudence": "Sécurité mal rapportée.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "lin2026_acupuncture",
+     "resume": "Avaler redevient plus facile"
+    },
+    {
+     "id": "curcuma_mucite",
+     "nom": "Curcuma (bain de bouche, gel ou oral) contre la mucite",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "localement_avance",
+      "avance"
+     ],
+     "dose": "Bains de bouche, gels ou gélules selon les essais",
+     "duree": "Pendant la radiothérapie",
+     "population": "9 essais, 503 patients",
+     "effet": "Tous les essais trouvent moins de mucite, moins de douleur et de troubles de déglutition, moins de perte de poids et moins de sondes d'alimentation.",
+     "mecanisme": "Anti-inflammatoire et antioxydant sur la muqueuse.",
+     "prudence": "Effets indésirables mal rapportés.",
+     "zones": [
+      "tongue",
+      "pharynx"
+     ],
+     "source": "berkovitz2026_curcuma",
+     "resume": "Bouche mieux protégée"
+    },
+    {
+     "id": "zinc_mucite",
+     "nom": "Zinc contre la mucite (bain de bouche plutôt que comprimés)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "localement_avance"
+     ],
+     "dose": "Bain de bouche ou voie orale",
+     "duree": "Pendant la radiothérapie",
+     "population": "Méta-analyse d'essais peu nombreux",
+     "effet": "Tendance protectrice avec le bain de bouche au zinc ; pas d'effet clair par voie générale. Résultats exploratoires selon les auteurs.",
+     "mecanisme": "Le zinc aide la réparation de la muqueuse.",
+     "zones": [
+      "tongue"
+     ],
+     "source": "tsao2026_zinc",
+     "resume": "Tendance favorable en bain de bouche"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_orl_radiosensibiliser",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Sans HPV : radiochimiothérapie + nimorazole + immunothérapie, bouche protégée par curcuma",
+     "objectif": "Contrôle local et à distance sans dénutrition",
+     "raisonnement": "Le nimorazole réduit les récidives locales des tumeurs privées d'oxygène ; le nivolumab après chirurgie réduit les rechutes ; le curcuma limite la mucite qui interrompt souvent les rayons. Ces trois effets agissent à des niveaux différents.",
+     "a_tester": "Essai de phase 2 chez des patients sans HPV : récidive locale à 2 ans, arrêts de radiothérapie, toxicité.",
+     "risques": "Toxicité cumulée ; interactions non étudiées entre nimorazole et immunothérapie.",
+     "composants": [
+      {
+       "nom": "Nimorazole",
+       "role": "radiosensibilise les zones sans oxygène",
+       "ref": "nimorazole_orl"
+      },
+      {
+       "nom": "Nivolumab",
+       "role": "attaque les cellules restantes",
+       "ref": "nivolumab_postop_orl"
+      },
+      {
+       "nom": "Curcuma en bain de bouche",
+       "role": "protège la muqueuse",
+       "ref": "curcuma_mucite"
+      }
+     ],
+     "source": "gregoire2026_nimorazole",
+     "source2": "nivopostop2026"
+    }
+   ],
    "pistes": []
   },
   {
@@ -15832,9 +16149,177 @@
      ],
      "source": "hd_antidepresseurs2026",
      "resume": "Humeur un peu améliorée seulement"
+    },
+    {
+     "id": "valbenazine_hd",
+     "nom": "Valbénazine contre la chorée",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Une prise par jour, dose ajustée",
+     "duree": "12 semaines environ",
+     "population": "125 patients",
+     "effet": "Score de chorée −4,6 points contre −1,4 sous placebo.",
+     "mecanisme": "Bloque VMAT2, qui charge la dopamine dans les neurones.",
+     "zones": [
+      "brain"
+     ],
+     "source": "kinecthd2023",
+     "resume": "Chorée nettement réduite"
+    },
+    {
+     "id": "olanzapine_tetrabenazine_tiapride",
+     "nom": "Tétrabénazine, tiapride ou olanzapine (comparaison sur un an)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Doses usuelles",
+     "duree": "52 semaines",
+     "population": "Essai randomisé multicentrique français",
+     "effet": "Chorée améliorée par la tétrabénazine et l'olanzapine ; irritabilité améliorée par l'olanzapine et le tiapride ; comportement global amélioré seulement par l'olanzapine ; autonomie qui baisse de la même façon dans les trois groupes.",
+     "mecanisme": "Moins de dopamine (tétrabénazine) ou blocage de ses récepteurs (tiapride, olanzapine).",
+     "prudence": "Tétrabénazine : troubles de l'humeur et somnolence ; olanzapine : prise de poids, rigidité, cholestérol un peu plus élevé.",
+     "zones": [
+      "brain"
+     ],
+     "source": "neurohd2025",
+     "resume": "Olanzapine : le meilleur équilibre"
+    },
+    {
+     "id": "laquinimod_hd",
+     "nom": "Laquinimod",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "0,5 à 1,5 mg par jour",
+     "duree": "52 semaines",
+     "population": "352 adultes",
+     "effet": "Aucun effet sur le score moteur (différence 0,78 point, non significative).",
+     "mecanisme": "Immunomodulateur censé protéger les neurones.",
+     "prudence": "Résultat négatif.",
+     "zones": [
+      "brain"
+     ],
+     "source": "legatohd2024",
+     "resume": "Échec"
+    },
+    {
+     "id": "cellules_pulpe_dentaire",
+     "nom": "Cellules souches de pulpe dentaire en perfusion",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "1 ou 2 millions de cellules/kg",
+     "duree": "Essai de phase 2",
+     "population": "Patients atteints, contre placebo",
+     "effet": "Score moteur amélioré avec les deux doses (p = 0,005) ; capacité fonctionnelle améliorée à 2 millions/kg ; tendance non significative à moins d'atrophie cérébrale.",
+     "mecanisme": "Les cellules libèrent des facteurs qui protègent les neurones.",
+     "prudence": "Phase 2 ; à confirmer.",
+     "zones": [
+      "brain"
+     ],
+     "source": "fernandes2025_pulpe",
+     "resume": "Moteur amélioré (phase 2)"
+    },
+    {
+     "id": "dbs_hd",
+     "nom": "Stimulation cérébrale profonde",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Électrodes dans le pallidum",
+     "duree": "Selon les séries",
+     "population": "Séries de cas publiées",
+     "effet": "Chorée réduite de 40 à plus de 60 % ; pas d'amélioration de l'autonomie.",
+     "mecanisme": "Module les circuits moteurs.",
+     "prudence": "Réservée aux chorées sévères ; effets sur le comportement et la parole non évalués.",
+     "zones": [
+      "brain"
+     ],
+     "source": "kaczynska2022_dbs",
+     "resume": "Chorée − 40 à 60 %"
+    },
+    {
+     "id": "exercice_hd",
+     "nom": "Exercice physique (domicile ou rééducation)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Programmes d'intensité modérée",
+     "duree": "Plusieurs semaines",
+     "population": "Méta-analyse et essai randomisé",
+     "effet": "Fonction motrice et qualité de vie améliorées ; en rééducation, meilleures marche de 6 minutes, lecture (Stroop) et fonctions exécutives.",
+     "mecanisme": "Neuroplasticité et condition physique.",
+     "zones": [
+      "brain"
+     ],
+     "source": "alwardat2022_exercice",
+     "source2": "brusseau2026_exercice",
+     "resume": "Moteur et moral améliorés"
+    },
+    {
+     "id": "cannabis_hd",
+     "nom": "Médicaments à base de cannabis (nabilone, cannabidiol)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Courte",
+     "population": "3 essais randomisés dans Huntington",
+     "effet": "Un seul des trois essais (nabilone) trouve un soulagement des symptômes.",
+     "mecanisme": "Récepteurs cannabinoïdes des ganglions de la base.",
+     "zones": [
+      "brain"
+     ],
+     "source": "oikonomou2022_cannabis",
+     "resume": "Peu convaincant"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_hd_symptomes_neuroprotection",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Contrôler la chorée et protéger les neurones : valbénazine + exercice + cellules de pulpe dentaire",
+     "objectif": "Freiner la perte d'autonomie, pas seulement les mouvements",
+     "raisonnement": "Les traitements de la chorée n'arrêtent pas la perte d'autonomie. L'exercice et les cellules de pulpe dentaire agissent sur la fonction et peut-être sur la neuroprotection ; les associer à un contrôle de la chorée bien toléré permettrait de mesurer un effet sur la capacité fonctionnelle.",
+     "a_tester": "Essai de 2 ans : capacité fonctionnelle totale (TFC) et volume cérébral à l'IRM.",
+     "risques": "Thérapie cellulaire encore expérimentale ; dépression et somnolence sous inhibiteurs de VMAT2.",
+     "composants": [
+      {
+       "nom": "Valbénazine",
+       "role": "contrôle de la chorée",
+       "ref": "valbenazine_hd"
+      },
+      {
+       "nom": "Exercice modéré",
+       "role": "fonction et moral",
+       "ref": "exercice_hd"
+      },
+      {
+       "nom": "Cellules de pulpe dentaire",
+       "role": "neuroprotection supposée",
+       "ref": "cellules_pulpe_dentaire"
+      }
+     ],
+     "source": "fernandes2025_pulpe",
+     "source2": "alwardat2022_exercice"
+    }
+   ],
    "pistes": []
   },
   {
@@ -18202,9 +18687,171 @@
      "zones": [
       "pelvis"
      ]
+    },
+    {
+     "id": "condoliase_hernie",
+     "nom": "Condoliase (injection dans le disque)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "persistante"
+     ],
+     "dose": "Une injection unique",
+     "duree": "Suivi 10 ans",
+     "population": "37 des 82 patients de l'essai de phase 3 revus",
+     "effet": "86,5 % ont un handicap nul ou minime 10 ans après ; douleur de jambe chez 16,2 %.",
+     "mecanisme": "Enzyme qui dégrade les glycosaminoglycanes du noyau, ce qui réduit la pression sur la racine nerveuse.",
+     "prudence": "Suivi incomplet (45 %) ; autorisée au Japon.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "matsuyama2026_condoliase",
+     "resume": "Bon résultat durable à 10 ans"
+    },
+    {
+     "id": "acupuncture_sciatique",
+     "nom": "Acupuncture (sciatique chronique)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "persistante"
+     ],
+     "dose": "Séances selon les essais",
+     "duree": "Selon les essais",
+     "population": "11 essais, 868 patients (surtout Chine)",
+     "effet": "Douleur de jambe nettement réduite (DMS −1,08), y compris contre une fausse acupuncture (−1,05) ; handicap réduit (DMS −0,57).",
+     "mecanisme": "Modulation de la douleur par stimulation nerveuse.",
+     "zones": [
+      "pelvis",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "qu2026_acupuncture",
+     "resume": "Douleur de jambe nettement réduite"
+    },
+    {
+     "id": "exercice_hernie",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "recente",
+      "persistante"
+     ],
+     "dose": "Programmes variés",
+     "duree": "Selon les essais",
+     "population": "13 essais randomisés",
+     "effet": "Douleur réduite (DMS −0,68).",
+     "mecanisme": "Renforcement, mobilité, modulation de la douleur.",
+     "prudence": "Essais très hétérogènes.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "linhares2026_exercice",
+     "resume": "Douleur réduite"
+    },
+    {
+     "id": "plantes_chinoises_hernie",
+     "nom": "Formules de plantes chinoises",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recente",
+      "persistante"
+     ],
+     "dose": "Décoctions selon les essais",
+     "duree": "Selon les essais",
+     "population": "27 essais, 3 133 patients",
+     "effet": "Plus souvent efficaces que les médicaments occidentaux (RR 1,12), douleur et fonction améliorées, moins d'effets indésirables (RR 0,05).",
+     "mecanisme": "Anti-inflammatoire supposé.",
+     "prudence": "Essais chinois de qualité variable.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "guan2025_plantes",
+     "resume": "Mieux que les médicaments classiques"
+    },
+    {
+     "id": "manipulation_oblique",
+     "nom": "Manipulation en traction oblique (avec massage, acupuncture ou plantes)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "recente",
+      "persistante"
+     ],
+     "dose": "Séances de manipulation",
+     "duree": "Selon les études",
+     "population": "26 études, 2 766 patients",
+     "effet": "Plus de patients améliorés ou guéris selon les critères des études ; score JOA amélioré ; associée au massage ou à l'acupuncture, la douleur baisse.",
+     "mecanisme": "Mobilisation vertébrale.",
+     "prudence": "Études de qualité variable ; à faire par un praticien formé.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "li2025_manipulation",
+     "resume": "Taux de guérison plus élevé"
+    },
+    {
+     "id": "ozone_discectomie",
+     "nom": "Discectomie endoscopique + injection d'ozone autour de la racine",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "persistante"
+     ],
+     "dose": "Ozone injecté pendant l'opération",
+     "duree": "4 semaines et plus",
+     "population": "Essai randomisé à 3 groupes",
+     "effet": "Douleur et handicap plus bas à 1 et 4 semaines qu'avec l'opération seule ; même résultat final.",
+     "mecanisme": "L'ozone augmente les défenses antioxydantes (Nrf2, GPX4).",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "wang2026_ozone",
+     "resume": "Récupération plus rapide"
+    },
+    {
+     "id": "pregabaline_sciatique",
+     "nom": "Prégabaline",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recente",
+      "persistante"
+     ],
+     "dose": "Dose ajustée",
+     "duree": "8 et 52 semaines",
+     "population": "209 patients",
+     "effet": "Aucun effet sur la douleur de jambe (3,7 contre 3,1 à 8 semaines ; 3,4 contre 3,0 à 52 semaines).",
+     "mecanisme": "Antiépileptique utilisé contre la douleur nerveuse.",
+     "prudence": "Résultat négatif : effets indésirables plus fréquents.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "mathieson2017_pregabaline",
+     "resume": "Inefficace"
     }
    ],
-   "guerison": []
+   "guerison": [
+    {
+     "id": "condoliase_10ans",
+     "type": "obtenue",
+     "titre": "Une seule injection de condoliase, contrôlée 10 ans plus tard",
+     "objectif": "Guérison durable sans chirurgie",
+     "resultat": "Sur 37 patients revus 10 ans après une injection unique dans le disque, 86,5 % ont un handicap nul ou minime (ODI 0 à 20 %), 16,2 % ont encore mal à la jambe et 1 seul a un signe de Lasègue positif.",
+     "composants": [
+      {
+       "nom": "Condoliase injectée dans le disque",
+       "role": "dissout une partie du noyau du disque",
+       "ref": "condoliase_hernie"
+      }
+     ],
+     "risques": "Seuls 45 % des patients traités ont été revus à 10 ans.",
+     "source": "matsuyama2026_condoliase"
+    }
+   ],
+   "pistes": []
   },
   {
    "id": "paludisme",
@@ -18552,9 +19199,176 @@
      ],
      "source": "awed_wolbachia",
      "resume": "Dengue − 77 %, hospitalisations − 86 %"
+    },
+    {
+     "id": "anticorps_monoclonal_dengue",
+     "nom": "Anticorps monoclonal anti-dengue (malade)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "classique"
+     ],
+     "dose": "Perfusion unique (à partir de 3 mg/kg)",
+     "duree": "Premiers jours",
+     "population": "250 adultes malades",
+     "effet": "Baisse du virus dans le sang plus forte à 24 heures qu'avec le placebo (−1,93 log à 3 mg/kg) ; aucun effet grave lié au traitement.",
+     "mecanisme": "Neutralise le virus circulant.",
+     "prudence": "Phase précoce : effet clinique sur les formes graves non démontré.",
+     "zones": [
+      "spleen",
+      "liver"
+     ],
+     "source": "kulkarni2026_mab",
+     "resume": "Virus réduit en 24 heures"
+    },
+    {
+     "id": "butantan_dv",
+     "nom": "Vaccin Butantan-DV (une seule dose)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Une injection",
+     "duree": "5 ans de suivi",
+     "population": "16 235 personnes de 2 à 59 ans au Brésil",
+     "effet": "Efficacité globale sur 5 ans 65,0 % contre la dengue confirmée ; efficace contre DENV-1 et DENV-2 qu'on ait déjà eu la dengue ou non ; pas de problème de sécurité.",
+     "mecanisme": "Vaccin vivant atténué contre les 4 sérotypes.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "kallas2026_butantan",
+     "resume": "Une dose, 65 % de protection sur 5 ans"
+    },
+    {
+     "id": "tak003_45ans",
+     "nom": "Vaccin TAK-003 (Qdenga), 2 doses",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "2 injections",
+     "duree": "4,5 ans",
+     "population": "20 099 enfants et adolescents",
+     "effet": "Efficacité 84,1 % contre les hospitalisations ; chez ceux qui n'avaient jamais eu la dengue : 53,5 % contre la dengue et 79,3 % contre l'hospitalisation, mais pas de protection démontrée contre DENV-3.",
+     "mecanisme": "Vaccin vivant atténué tétravalent.",
+     "prudence": "Aucun décès attribué au vaccin.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "tricou2024_tak003",
+     "resume": "Hospitalisations − 84 %"
+    },
+    {
+     "id": "wolbachia_sterile",
+     "nom": "Lâchers de moustiques mâles Wolbachia stérilisés",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Lâchers dans les quartiers",
+     "duree": "Plusieurs saisons",
+     "population": "Essai randomisé par quartiers",
+     "effet": "Incidence 11,31 contre 36,57 cas pour 100 000 habitants ; baisse de 27,6 à 83,8 % selon les périodes, avec un effet moins net certaines années.",
+     "mecanisme": "Les femelles fécondées par ces mâles pondent des œufs qui n'éclosent pas : la population de moustiques s'effondre.",
+     "zones": [
+      "skin"
+     ],
+     "source": "chang2026_wolbachia",
+     "resume": "Dengue divisée par 3"
+    },
+    {
+     "id": "repulsif_spatial",
+     "nom": "Diffuseurs de répulsif spatial (transfluthrine)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Diffuseurs passifs dans la maison",
+     "duree": "Selon les essais",
+     "population": "6 essais sur les infections humaines",
+     "effet": "Infections par arbovirus (dengue, Zika) réduites de 34 % (un seul essai) ; paludisme réduit de 50 %.",
+     "mecanisme": "Le produit volatil empêche les moustiques de piquer.",
+     "zones": [
+      "skin"
+     ],
+     "source": "rawlings2026_repulsifs",
+     "resume": "Infections − 34 %"
+    },
+    {
+     "id": "deet_repulsif",
+     "nom": "Répulsifs cutanés (DEET, IR3535, plantes)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Application sur la peau",
+     "duree": "Selon les essais",
+     "population": "16 études",
+     "effet": "Le DEET protège plus longtemps que la citronnelle et l'eucalyptus ; l'IR3535 fait aussi bien que le DEET ; aucun effet indésirable rapporté.",
+     "mecanisme": "Empêche le moustique de repérer la peau.",
+     "zones": [
+      "skin"
+     ],
+     "source": "gomes2021_repulsifs",
+     "resume": "Le DEET protège le plus longtemps"
+    },
+    {
+     "id": "lutte_vectorielle_combinee",
+     "nom": "Lutte contre les moustiques : méthodes combinées",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Selon les programmes",
+     "duree": "Selon les essais",
+     "population": "48 essais par grappes et 13 essais randomisés",
+     "effet": "Aucune méthode ne bat clairement les autres ; une méthode seule semble moins efficace que plusieurs combinées.",
+     "mecanisme": "Réduire les gîtes, les larves et les moustiques adultes.",
+     "prudence": "Essais à risque de biais élevé pour la plupart.",
+     "zones": [
+      "skin"
+     ],
+     "source": "low2026_vecteurs",
+     "resume": "Mieux vaut combiner"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_dengue_protection_totale",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Protéger un quartier : vaccin + moustiques Wolbachia + répulsifs",
+     "objectif": "Faire disparaître la dengue d'un quartier",
+     "raisonnement": "Chaque mesure seule réduit la dengue de 34 à 84 % ; la méta-analyse suggère qu'une méthode seule fait moins bien que plusieurs combinées. Le vaccin protège la personne, Wolbachia réduit les moustiques, les répulsifs limitent les piqûres restantes.",
+     "a_tester": "Essai par quartiers : vaccin seul contre vaccin + Wolbachia + répulsifs spatiaux, incidence sur 3 ans.",
+     "risques": "Coût et logistique ; vaccins vivants contre-indiqués chez certaines personnes (grossesse, immunodépression).",
+     "composants": [
+      {
+       "nom": "Vaccin Butantan-DV ou TAK-003",
+       "role": "protection individuelle",
+       "ref": "butantan_dv"
+      },
+      {
+       "nom": "Mâles Wolbachia stériles",
+       "role": "moins de moustiques",
+       "ref": "wolbachia_sterile"
+      },
+      {
+       "nom": "Répulsif spatial",
+       "role": "moins de piqûres à la maison",
+       "ref": "repulsif_spatial"
+      }
+     ],
+     "source": "low2026_vecteurs",
+     "source2": "chang2026_wolbachia"
+    }
+   ],
    "pistes": []
   },
   {
