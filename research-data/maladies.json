@@ -4984,6 +4984,30 @@
   "li2022_nlrp3_depression": {
    "source": "Li et coll. · Cell Rep 2022, le NLRP3 de la microglie active des astrocytes toxiques chez la souris déprimée",
    "url": "https://doi.org/10.1016/j.celrep.2022.111532"
+  },
+  "arab2026_ovaire_cerveau": {
+   "source": "Arab et coll. · Gynecol Oncol Rep 2026, cancer de l'ovaire avec métastases cérébrales : longue survie sans maladie (radiothérapie, platine, bévacizumab + olaparib)",
+   "url": "https://doi.org/10.1016/j.gore.2026.102124"
+  },
+  "tsujimoto2026_nivo_estomac": {
+   "source": "Tsujimoto et coll. · Clin J Gastroenterol 2026, réponse complète de 6 ans d'un cancer précoce de l'estomac au nivolumab",
+   "url": "https://doi.org/10.1007/s12328-025-02275-z"
+  },
+  "shi2026_estomac_her2": {
+   "source": "Shi et coll. · Gastroenterology Res 2026, réponse histologique complète d'un cancer de l'estomac HER2+ stade IV (SOX + cadonilimab + disitamab védotine)",
+   "url": "https://doi.org/10.14740/gr2193"
+  },
+  "silalahi2024_fop_migraine": {
+   "source": "Silalahi et coll. · Ther Adv Neurol Disord 2024, fermeture du foramen ovale perméable dans la migraine (méta-analyse)",
+   "url": "https://doi.org/10.1177/17562864241271033"
+  },
+  "wang2024_tmf_sii": {
+   "source": "Wang et coll. · BMC Gastroenterol 2024, transplantation fécale dans l'intestin irritable (10 essais, 573 patients)",
+   "url": "https://doi.org/10.1186/s12876-024-03311-x"
+  },
+  "jiang2026_upa_vitiligo": {
+   "source": "Jiang et coll. · Clin Cosmet Investig Dermatol 2026, upadacitinib + photothérapie chez deux enfants atteints de vitiligo évolutif",
+   "url": "https://doi.org/10.2147/CCID.S636036"
   }
  },
  "maladies": [
@@ -19695,6 +19719,28 @@
      ],
      "source": "padova2025",
      "resume": "Chimiothérapie un peu mieux tolérée"
+    },
+    {
+     "id": "olaparib_cerveau_cas",
+     "nom": "Radiothérapie stéréotaxique + platine + bévacizumab et olaparib (métastases cérébrales)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Traitement multimodal puis entretien",
+     "duree": "Au long cours",
+     "population": "Cas rapporté (mutation germinale)",
+     "effet": "Rémission complète, toujours sans maladie 45 mois après le début de l'olaparib.",
+     "mecanisme": "L'olaparib exploite le défaut de réparation de l'ADN de la tumeur.",
+     "prudence": "Un seul cas, avec mutation favorable ; la plupart des métastases cérébrales ont un pronostic bien plus sombre.",
+     "zones": [
+      "ovary_l",
+      "ovary_r",
+      "brain"
+     ],
+     "source": "arab2026_ovaire_cerveau",
+     "resume": "Près de 4 ans sans maladie"
     }
    ],
    "guerison": [
@@ -19721,6 +19767,22 @@
      ],
      "source": "horse2025",
      "source2": "athena2026"
+    },
+    {
+     "id": "ovaire_olaparib_45mois",
+     "type": "obtenue",
+     "titre": "Rémission complète de 45 mois malgré des métastases cérébrales",
+     "objectif": "Disparition du cancer",
+     "resultat": "Aucune maladie visible 45 mois après le début de l'entretien par olaparib.",
+     "composants": [
+      {
+       "nom": "Traitement multimodal + olaparib",
+       "role": "entretien",
+       "ref": "olaparib_cerveau_cas"
+      }
+     ],
+     "risques": "Baisse des globules, rare leucémie secondaire sous olaparib.",
+     "source": "arab2026_ovaire_cerveau"
     }
    ],
    "pistes": []
@@ -19970,6 +20032,47 @@
      ],
      "source": "liu2026_endoscopie_estomac",
      "resume": "Décès − 15 %"
+    },
+    {
+     "id": "nivolumab_precoce_cas",
+     "nom": "Nivolumab seul (cancer précoce non opérable)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "6 cures",
+     "duree": "Courte",
+     "population": "Cas rapporté (PD-L1 négatif)",
+     "effet": "Réponse complète maintenue 6 ans après seulement 6 cures.",
+     "mecanisme": "Lève le frein du système immunitaire.",
+     "prudence": "Un seul cas, chez un malade ne pouvant être opéré : la chirurgie ou l'endoscopie restent la référence.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "tsujimoto2026_nivo_estomac",
+     "resume": "6 ans sans récidive"
+    },
+    {
+     "id": "conversion_her2_cas",
+     "nom": "SOX + cadonilimab + disitamab védotine puis chirurgie (HER2+, stade IV)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Chimiothérapie + immunothérapie + anticorps conjugué",
+     "duree": "Avant chirurgie",
+     "population": "Cas rapporté (métastases du foie)",
+     "effet": "Plus aucune cellule cancéreuse dans l'estomac et les ganglions opérés ; métastases du foie très régressées.",
+     "mecanisme": "Triple attaque : chimiothérapie, immunité, anticorps ciblant HER2.",
+     "prudence": "Un seul cas ; médicaments surtout disponibles en Chine ; toxicité de l'association.",
+     "zones": [
+      "stomach",
+      "liver"
+     ],
+     "source": "shi2026_estomac_her2",
+     "resume": "Réponse complète"
     }
    ],
    "guerison": [
@@ -20001,6 +20104,22 @@
      ],
      "source": "liu2026_endoscopie_estomac",
      "source2": "capital2026"
+    },
+    {
+     "id": "estomac_nivo_6ans",
+     "type": "obtenue",
+     "titre": "6 ans sans récidive après 6 cures de nivolumab",
+     "objectif": "Disparition du cancer sans chirurgie",
+     "resultat": "Réponse complète maintenue 6 ans.",
+     "composants": [
+      {
+       "nom": "Nivolumab",
+       "role": "immunothérapie",
+       "ref": "nivolumab_precoce_cas"
+      }
+     ],
+     "risques": "Effets immunitaires.",
+     "source": "tsujimoto2026_nivo_estomac"
     }
    ],
    "pistes": []
@@ -22898,6 +23017,26 @@
      ],
      "source": "alshaikh2023_vitiligo",
      "resume": "Rare mais possible"
+    },
+    {
+     "id": "upa_photo_enfant",
+     "nom": "Upadacitinib + photothérapie (enfant, vitiligo évolutif)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "limite"
+     ],
+     "dose": "Comprimé + séances de lumière",
+     "duree": "18 à 20 semaines",
+     "population": "2 enfants de 7 ans",
+     "effet": "Maladie stabilisée rapidement et repigmentation (VASI de 2,7 à environ 1,0 en 8 semaines), sans effet indésirable notable.",
+     "mecanisme": "Le JAK stoppe l'attaque immunitaire, la lumière stimule les mélanocytes.",
+     "prudence": "Deux cas ; les anti-JAK par la bouche ont des risques (infections, thromboses) et ne sont pas autorisés chez l'enfant pour le vitiligo.",
+     "zones": [
+      "skin"
+     ],
+     "source": "jiang2026_upa_vitiligo",
+     "resume": "Repigmentation rapide"
     }
    ],
    "guerison": [
@@ -23188,6 +23327,25 @@
      ],
      "source": "ganzevoort2026_hypnose",
      "resume": "Soulage plus vite"
+    },
+    {
+     "id": "tmf_sii_ma",
+     "nom": "Transplantation fécale (méta-analyse)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Une ou plusieurs fois",
+     "population": "10 essais, 573 patients",
+     "effet": "Pas d'amélioration globale significative à 12 ni à 52 semaines ; résultats très variables selon les essais.",
+     "mecanisme": "Remplacer le microbiote.",
+     "zones": [
+      "colon"
+     ],
+     "source": "wang2024_tmf_sii",
+     "resume": "Pas prouvée"
     }
    ],
    "guerison": [],
@@ -33090,6 +33248,26 @@
      "source": "ogrezeanu2026_aerobie",
      "source2": "xie2026_non_medic_migraine",
      "resume": "Bouger réduit la douleur"
+    },
+    {
+     "id": "fermeture_fop",
+     "nom": "Fermeture du foramen ovale perméable",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "Prothèse posée par cathéter",
+     "duree": "Une fois",
+     "population": "5 essais et 6 études",
+     "effet": "Moins de crises et de jours de migraine par mois, mais pas plus de disparitions complètes de la migraine dans les essais.",
+     "mecanisme": "Supprime le passage de petits caillots ou de substances vers le cerveau.",
+     "zones": [
+      "heart",
+      "brain"
+     ],
+     "source": "silalahi2024_fop_migraine",
+     "resume": "Réduit sans guérir"
     }
    ],
    "guerison": [
