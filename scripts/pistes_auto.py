@@ -179,6 +179,7 @@ def pistes(mid, req):
             c["requete"] = q
             c["cibles"].sort(key=lambda x: -x["score"])
             sortie.append(c)
+    sortie = [c for c in sortie if acceptable(c)]
     sortie.sort(key=lambda c: (c["publications"] > 0, "classe_essayee" in c,
                                not any(x["sens_connu"].startswith("même sens que la génétique") for x in c["cibles"]), -c["cibles"][0]["score"]))
     donnees = {"maladie": mid, "date": datetime.date.today().isoformat(), "maladie_ot": {"id": d["id"], "nom": d["name"]},
@@ -198,10 +199,28 @@ def pistes(mid, req):
     return len(candidats), sum(1 for c in sortie if c["publications"] == 0), sum(1 for c in sortie if c["publications"] > 0)
 
 
+ACTIONS_EXCLUES = {"EXOGENOUS GENE", "HYDROLYTIC ENZYME", "VACCINE ANTIGEN", "RELEASING AGENT", "CROSS-LINKING AGENT"}
+
+
+def acceptable(p):
+    """Écarte les thérapies géniques, enzymes de dégradation, vaccins et libérateurs : hors de propos comme repositionnement."""
+    return not any((c.get("action") or "").upper().replace("_", " ") in ACTIONS_EXCLUES for c in p["cibles"])
+
+
+def nettoyer(f):
+    d = json.load(gzip.open(f, "rt", encoding="utf-8"))
+    avant = len(d["pistes"])
+    d["pistes"] = [p for p in d["pistes"] if acceptable(p)]
+    if len(d["pistes"]) != avant:
+        with gzip.open(f, "wt", encoding="utf-8", compresslevel=9) as g:
+            json.dump(d, g, ensure_ascii=False, separators=(",", ":"))
+    return d
+
+
 def indexer():
     idx = {}
     for f in sorted(SORTIE.glob("*.json.gz")):
-        d = json.load(gzip.open(f, "rt", encoding="utf-8"))
+        d = nettoyer(f)
         idx[d["maladie"]] = {"jamais": sum(1 for p in d["pistes"] if p["publications"] == 0),
                              "peu": sum(1 for p in d["pistes"] if p["publications"] > 0), "examines": d["medicaments_examines"]}
     (SORTIE / "index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1) + "\n")
