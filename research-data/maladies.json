@@ -1446,7 +1446,7 @@
    "url": "https://doi.org/10.1016/j.diabres.2023.110764"
   },
   "horne2019_dca": {
-   "source": "Horne et al., PNAS 2019 — dichloroacétate détourné pour traiter l'endométriose (cellules de patientes, souris)",
+   "source": "Horne et coll. · PNAS 2019, dichloroacétate repositionné dans l'endométriose (cellules humaines et souris)",
    "url": "https://doi.org/10.1073/pnas.1916144116"
   },
   "wu2023_clemastine_diabete": {
@@ -2808,6 +2808,30 @@
   "cbp_reseau2017": {
    "source": "Cochrane 2017, médicaments de la cholangite biliaire primitive (méta-analyse en réseau)",
    "url": "https://doi.org/10.1002/14651858.CD011648.pub2"
+  },
+  "krishnamoorthy2017_dmf": {
+   "source": "Krishnamoorthy et coll. · JCI Insight 2017, fumarate de diméthyle, hémoglobine fœtale et anémie dans la drépanocytose (souris et primates)",
+   "url": "https://doi.org/10.1172/jci.insight.96409"
+  },
+  "atwood2024_2dg": {
+   "source": "Atwood et coll. · Cell Signal 2024, 2-désoxyglucose précoce et croissance des kystes chez la souris Pkd1RC/RC",
+   "url": "https://doi.org/10.1016/j.cellsig.2024.111351"
+  },
+  "riwanto2016_2dg": {
+   "source": "Riwanto et coll. · PLoS One 2016, blocage de la glycolyse aérobie dans la polykystose du rat Han:SPRD",
+   "url": "https://doi.org/10.1371/journal.pone.0146654"
+  },
+  "rangarajan2018_metformine": {
+   "source": "Rangarajan et coll. · Nat Med 2018, la metformine fait régresser une fibrose pulmonaire déjà installée chez la souris (voie AMPK)",
+   "url": "https://doi.org/10.1038/s41591-018-0087-6"
+  },
+  "sato2016_metformine_nox4": {
+   "source": "Sato et coll. · Respir Res 2016, la metformine freine la fibrose pulmonaire en abaissant NOX4",
+   "url": "https://doi.org/10.1186/s12931-016-0420-x"
+  },
+  "leow2021_epic": {
+   "source": "Leow et coll. · Pilot Feasibility Stud 2021, essai exploratoire EPiC du dichloroacétate dans la douleur de l'endométriose (30 femmes)",
+   "url": "https://doi.org/10.1186/s40814-021-00797-0"
   }
  },
  "maladies": [
@@ -6513,6 +6537,28 @@
      ],
      "source": "molokie2017_decitabine",
      "resume": "Hémoglobine fœtale + 4 à 9 points"
+    },
+    {
+     "id": "dmf_drepanocytose",
+     "nom": "Fumarate de diméthyle (médicament de la sclérose en plaques)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "adulte"
+     ],
+     "dose": "Administration prolongée ; doses animales non transposables à l'humain",
+     "duree": "Administration chronique chez l'animal",
+     "population": "Souris drépanocytaires, progéniteurs humains en culture, primates non anémiques",
+     "effet": "Augmente l'hémoglobine fœtale, réduit la falciformation provoquée par le manque d'oxygène, améliore les paramètres sanguins, abaisse l'hémoglobine libre dans le plasma et les marqueurs d'inflammation chez la souris. Chez le primate, l'hémoglobine fœtale augmente dans les globules rouges.",
+     "mecanisme": "Active le facteur NRF2, qui rallume le gène de la globine gamma et met en route les gènes qui neutralisent l'hème libre.",
+     "prudence": "Résultats animaux et cellulaires, jamais confirmés par un essai chez des patients drépanocytaires. Le fumarate de diméthyle est autorisé dans la sclérose en plaques, avec un risque de baisse des lymphocytes.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "spleen"
+     ],
+     "source": "krishnamoorthy2017_dmf",
+     "resume": "Hémoglobine fœtale augmentée (animal)"
     }
    ],
    "guerison": [
@@ -12247,6 +12293,28 @@
      ],
      "source": "cornec2018_propkd",
      "resume": "Utile surtout si risque élevé"
+    },
+    {
+     "id": "deoxyglucose_pkd",
+     "nom": "2-désoxyglucose (blocage de la glycolyse)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "debut"
+     ],
+     "dose": "500 mg/kg/jour chez le rat ; doses animales non transposables à l'humain",
+     "duree": "5 semaines (rat) ; traitement précoce ou tardif (souris)",
+     "population": "Rats Han:SPRD et souris Pkd1RC/RC",
+     "effet": "Chez le rat : reins 27 % plus légers, index kystique réduit de 48 %, meilleure clairance de la créatinine et moins d'albumine dans les urines. Chez la souris, le traitement précoce réduit le nombre et la taille des kystes, mais sans améliorer la fonction rénale ; le traitement tardif ne fait plus rien.",
+     "mecanisme": "Les cellules qui bordent les kystes consomment du sucre comme des cellules cancéreuses (effet Warburg) ; le 2-désoxyglucose imite le glucose et bloque cette voie, ce qui freine leur prolifération.",
+     "prudence": "Jamais testé chez l'humain dans cette maladie. Le moment du traitement est déterminant : donné tard, il n'a plus d'effet.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "riwanto2016_2dg",
+     "source2": "atwood2024_2dg",
+     "resume": "Kystes − 48 % chez le rat"
     }
    ],
    "guerison": [
@@ -15825,6 +15893,28 @@
      ],
      "source": "pirfenidone_meta2021",
      "resume": "Décès divisés par deux"
+    },
+    {
+     "id": "metformine_fibrose",
+     "nom": "Metformine (antidiabétique)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Doses animales non transposables à l'humain",
+     "duree": "Administration après installation de la fibrose",
+     "population": "Souris (modèle à la bléomycine), fibroblastes de patients atteints de fibrose idiopathique",
+     "effet": "Fait régresser une fibrose déjà installée chez la souris, par la voie AMPK. Sur les cellules de patients : activité fibrosante plus faible, fabrication de mitochondries relancée et retour de la capacité à mourir normalement. Dans un second travail, la metformine freine la transformation des fibroblastes en myofibroblastes en abaissant NOX4.",
+     "mecanisme": "Active l'AMPK, le capteur d'énergie de la cellule, qui est anormalement bas dans les zones fibreuses ; les myofibroblastes perdent alors leur résistance à la mort cellulaire.",
+     "prudence": "Résultats animaux et cellulaires. Dans la fibrose pulmonaire humaine, le bénéfice n'est pas établi.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "rangarajan2018_metformine",
+     "source2": "sato2016_metformine_nox4",
+     "resume": "Fibrose installée régressée (souris)"
     }
    ],
    "guerison": [],
@@ -16770,6 +16860,30 @@
      ],
      "source": "elaris_em",
      "resume": "Jours de douleur forte nettement réduits"
+    },
+    {
+     "id": "dca_endometriose",
+     "nom": "Dichloroacétate (traitement de maladies métaboliques rares)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Environ 6,25 mg/kg deux fois par jour, augmenté à 12,5 mg/kg si besoin (essai exploratoire)",
+     "duree": "12 semaines (essai exploratoire sur 30 femmes, sans groupe témoin)",
+     "population": "Cellules du péritoine de femmes atteintes, souris, puis 30 femmes dans un essai de faisabilité",
+     "effet": "Chez la souris : lactate du liquide péritonéal abaissé et lésions d'endométriose plus petites. Sur les cellules humaines : métabolisme normalisé, production de lactate réduite et arrêt de la prolifération des cellules de l'endomètre en coculture.",
+     "mecanisme": "Les cellules du péritoine des femmes atteintes consomment le sucre de façon anormale et produisent trop de lactate ; le dichloroacétate réactive la pyruvate déshydrogénase et rétablit la respiration des mitochondries.",
+     "prudence": "Preuve chez l'animal et la cellule. L'essai humain publié était exploratoire, sans groupe de comparaison : il ne démontre pas l'efficacité. Traitement non hormonal, ce qui le distingue des traitements actuels.",
+     "zones": [
+      "uterus",
+      "ovary_l",
+      "ovary_r",
+      "pelvis"
+     ],
+     "source": "horne2019_dca",
+     "source2": "leow2021_epic",
+     "resume": "Lésions réduites (souris)"
     }
    ],
    "guerison": [],
