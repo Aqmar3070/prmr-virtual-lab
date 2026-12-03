@@ -2692,6 +2692,14 @@
   "cornec2018_propkd": {
    "source": "Cornec-Le Gall et coll. · Nephrol Dial Transplant 2018, score PROPKD appliqué à l'essai TEMPO 3:4 (749 patients)",
    "url": "https://doi.org/10.1093/ndt/gfx188"
+  },
+  "mist2019": {
+   "source": "Burt et coll. · JAMA 2019, essai MIST, autogreffe de cellules souches contre traitements de fond (110 patients)",
+   "url": "https://doi.org/10.1001/jama.2018.18743"
+  },
+  "cartitude1_5ans": {
+   "source": "Jagannath et coll. · J Clin Oncol 2025, CARTITUDE-1, rémission et survie à 5 ans et plus après cilta-cel",
+   "url": "https://doi.org/10.1200/jco-25-00760"
   }
  },
  "maladies": [
@@ -12110,7 +12118,27 @@
      "resume": "Utile surtout si risque élevé"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "greffe_rein_pkd",
+     "type": "obtenue",
+     "titre": "Greffe de rein",
+     "objectif": "Restaurer une fonction rénale complète",
+     "resultat": "Seule restauration complète de la fonction rénale aujourd'hui, toutes causes confondues : chez 228 552 patients dialysés, la mortalité à long terme des greffés est de 48 à 82 % plus basse que celle des patients restés en attente.",
+     "composants": [
+      {
+       "nom": "Rein de donneur (les kystes ne réapparaissent pas dans le rein greffé, qui ne porte pas la mutation)",
+       "role": "remplace les reins détruits"
+      },
+      {
+       "nom": "Immunosuppresseurs",
+       "role": "empêchent le rejet"
+      }
+     ],
+     "risques": "Rejet, infections. Données de l'étude non propres à la polykystose.",
+     "source": "greffeRein"
+    }
+   ],
    "pistes": []
   },
   {
@@ -12751,9 +12779,48 @@
      ],
      "source": "perseus",
      "resume": "Sans progression à 4 ans : 84 % contre 68 %"
+    },
+    {
+     "id": "ciltacel",
+     "nom": "Cilta-cel (cellules CAR-T anti-BCMA)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Une seule perfusion",
+     "duree": "Suivi médian 61,3 mois",
+     "population": "97 patients en rechute après de nombreux traitements",
+     "effet": "Survie médiane 60,7 mois ; 33 % vivants sans progression à 5 ans et plus sans entretien.",
+     "mecanisme": "Thérapie cellulaire dirigée contre BCMA, présent sur les plasmocytes du myélome.",
+     "prudence": "Essai sans groupe de comparaison.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "pelvis"
+     ],
+     "source": "cartitude1_5ans",
+     "resume": "1 patient sur 3 en rémission ≥ 5 ans"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "ciltacel_5ans",
+     "type": "obtenue",
+     "titre": "Cellules CAR-T anti-BCMA (cilta-cel) en une seule perfusion",
+     "objectif": "Rémission prolongée sans traitement",
+     "resultat": "Un tiers des patients (32 sur 97), lourdement prétraités, sont vivants et sans progression 5 ans ou plus après une seule perfusion, sans traitement d'entretien ; les 12 suivis en détail n'ont plus de maladie détectable (MRD négative et imagerie négative). Les auteurs parlent d'un traitement potentiellement curatif.",
+     "composants": [
+      {
+       "nom": "Lymphocytes T du patient modifiés (CAR anti-BCMA)",
+       "role": "reconnaissent et détruisent les cellules du myélome",
+       "ref": "ciltacel"
+      }
+     ],
+     "risques": "Syndrome de relargage des cytokines, toxicité neurologique ; profil inchangé à long terme selon les auteurs.",
+     "source": "cartitude1_5ans"
+    }
+   ],
    "pistes": []
   },
   {
@@ -14133,9 +14200,53 @@
      ],
      "source": "li2026_vitd_sep",
      "resume": "Moins de poussées à forte dose seulement"
+    },
+    {
+     "id": "autogreffe_mist",
+     "nom": "Autogreffe de cellules souches non myéloablative",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "poussees"
+     ],
+     "dose": "Cyclophosphamide 200 mg/kg + globuline antithymocyte 6 mg/kg, puis greffe",
+     "duree": "Suivi médian 2 ans (jusqu'à 5 ans)",
+     "population": "110 patients, SEP à poussées, au moins 2 poussées dans l'année sous traitement, EDSS 2 à 6",
+     "effet": "Progression du handicap : 3 patients contre 34 (HR 0,07) ; EDSS amélioré de 1,7 point par rapport aux traitements de fond.",
+     "mecanisme": "Remplace un système immunitaire qui attaque la myéline par un système immunitaire neuf.",
+     "prudence": "Aucun décès dans l'essai ; procédure lourde, réservée à des centres spécialisés.",
+     "rr": 0.07,
+     "bas": 0.02,
+     "haut": 0.24,
+     "zones": [
+      "brain"
+     ],
+     "source": "mist2019",
+     "resume": "Progression − 93 %"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "autogreffe_sep",
+     "type": "obtenue",
+     "titre": "Autogreffe de cellules souches (« reset » immunitaire)",
+     "objectif": "Arrêter la progression du handicap",
+     "resultat": "Chez 110 patients avec poussées malgré les traitements, progression du handicap chez 3 patients greffés contre 34 sous traitement de fond (HR 0,07) ; le handicap a diminué la première année (EDSS de 3,38 à 2,36) chez les greffés.",
+     "composants": [
+      {
+       "nom": "Cyclophosphamide + globuline antithymocyte",
+       "role": "efface le système immunitaire déréglé"
+      },
+      {
+       "nom": "Réinjection des cellules souches du patient",
+       "role": "reconstruit une immunité neuve",
+       "ref": "autogreffe_mist"
+      }
+     ],
+     "risques": "Infections et toxicité du traitement de conditionnement ; essai préliminaire, suivi médian 2 ans.",
+     "source": "mist2019"
+    }
+   ],
    "pistes": []
   },
   {
@@ -15353,7 +15464,24 @@
      "resume": "Baisse virale sur 28 jours"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "hidit1",
+     "id": "hdv_elimination_durable",
+     "titre": "Élimination durable du virus delta après peginterféron",
+     "objectif": "Virus indétectable après l'arrêt du traitement",
+     "resultat": "28 % des patients traités ont toujours un virus indétectable 24 semaines après l'arrêt du peginterféron (0 % avec l'adéfovir seul).",
+     "composants": [
+      {
+       "nom": "Peginterféron alfa-2a 48 semaines",
+       "role": "stimule l'immunité contre le virus",
+       "ref": "peginterferon_hdv"
+      }
+     ],
+     "risques": "Fièvre, fatigue, dépression, baisse des globules ; contre-indiqué dans la cirrhose décompensée."
+    }
+   ],
    "pistes": []
   },
   {
@@ -18482,7 +18610,24 @@
      "resume": "Pas de prévention, plus d'infections"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "simpson2016_dupilumab",
+     "id": "eczema_peau_nette",
+     "titre": "Peau nette ou presque sous dupilumab",
+     "objectif": "Disparition des lésions",
+     "resultat": "Peau nette ou presque chez 36 à 38 % des adultes contre 8 à 10 % sous placebo (essais SOLO 1 et 2, 1 379 adultes).",
+     "composants": [
+      {
+       "nom": "Dupilumab",
+       "role": "bloque l'inflammation de type 2 (IL-4 et IL-13)",
+       "ref": "dupilumab"
+      }
+     ],
+     "risques": "Conjonctivites et réactions au point d'injection ; rémission tant que le traitement est poursuivi."
+    }
+   ],
    "pistes": []
   },
   {
@@ -18848,7 +18993,24 @@
      "resume": "Symptômes − 47 %, saignements − 50 %"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "brown2016_hubble",
+     "id": "ligature_elastique_resultat",
+     "titre": "Ligature élastique des hémorroïdes",
+     "objectif": "Disparition des symptômes",
+     "resultat": "Chez 372 patients (grade 2 ou 3), récidive à 1 an : 49 % après ligature élastique, 30 % après ligature artérielle ; la ligature élastique fait moins mal et coûte moins, quitte à la répéter.",
+     "composants": [
+      {
+       "nom": "Ligature élastique",
+       "role": "fait tomber le paquet hémorroïdaire",
+       "ref": "ligature_hemorroides"
+      }
+     ],
+     "risques": "Douleur, saignement ; récidive fréquente, geste répétable."
+    }
+   ],
    "pistes": []
   },
   {
@@ -18934,7 +19096,24 @@
      "resume": "Pas mieux que le fer oral"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "govindappagari2019_fer_iv",
+     "id": "anemie_corrigee_fer_iv",
+     "titre": "Anémie corrigée par le fer intraveineux",
+     "objectif": "Hémoglobine normale",
+     "resultat": "Chez la femme enceinte anémiée, l'hémoglobine cible est atteinte plus souvent avec le fer intraveineux qu'avec le fer oral (OR 2,66), avec +0,84 g/dL de plus à 4 semaines.",
+     "composants": [
+      {
+       "nom": "Fer intraveineux",
+       "role": "reconstitue les réserves de fer",
+       "ref": "fer_iv"
+      }
+     ],
+     "risques": "Moins d'effets indésirables que le fer oral dans cette méta-analyse ; un autre essai (REVAMP) n'a pas montré d'avantage."
+    }
+   ],
    "pistes": []
   },
   {
@@ -19849,7 +20028,24 @@
      "resume": "Aussi efficace que la TCC, moins coûteuse"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "reif2023_esketamine",
+     "id": "remission_esketamine",
+     "titre": "Rémission d'une dépression résistante",
+     "objectif": "Disparition des symptômes",
+     "resultat": "Rémission à 8 semaines chez 27 % des patients après au moins deux échecs de traitement (18 % avec la quétiapine) ; plus de patients restent en rémission jusqu'à 32 semaines.",
+     "composants": [
+      {
+       "nom": "Eskétamine en spray nasal + antidépresseur",
+       "role": "action rapide sur le glutamate",
+       "ref": "esketamine"
+      }
+     ],
+     "risques": "Vertiges, dissociation, hausse de tension : administré sous surveillance médicale."
+    }
+   ],
    "pistes": []
   },
   {
@@ -20102,7 +20298,28 @@
      "resume": "Guérison plus rapide, moins de récidives"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "type": "obtenue",
+     "source": "evra_long_terme",
+     "id": "ulcere_veineux_gueri",
+     "titre": "Ulcère de jambe guéri plus vite par traitement précoce des varices",
+     "objectif": "Cicatrisation de l'ulcère et moins de récidives",
+     "resultat": "Chez 450 patients avec un ulcère de moins de 6 mois, le traitement endoveineux précoce fait cicatriser plus vite (HR 1,36) et réduit les récidives (0,11 contre 0,16 par personne et par an).",
+     "composants": [
+      {
+       "nom": "Ablation endoveineuse précoce",
+       "role": "supprime le reflux veineux",
+       "ref": "ablation_endoveineuse_precoce"
+      },
+      {
+       "nom": "Bandage compressif",
+       "role": "traitement de base de l'ulcère"
+      }
+     ],
+     "risques": "Gestes peu invasifs ; complications rares non détaillées ici."
+    }
+   ],
    "pistes": []
   },
   {

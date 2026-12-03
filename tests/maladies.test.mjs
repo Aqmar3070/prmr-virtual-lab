@@ -627,3 +627,14 @@ test('Approfondissement total, lot 30 : polykystose (venglustat négatif, tolvap
  assert.equal(m.substances.find(x=>x.id==='venglustat_pkd').force,'faible');
  assert.ok(m.substances.some(x=>x.id==='tolvaptan_selon_risque'));
 });
+
+test('Approfondissement total, lot 31 : guérisons obtenues (SEP, myélome, polykystose)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('sep').guerison.some(g=>g.id==='autogreffe_sep')&&m('myelome').guerison.some(g=>g.id==='ciltacel_5ans')&&m('polykystose').guerison.some(g=>g.id==='greffe_rein_pkd'));
+});
+
+test('Approfondissement total, lot 32 : guérisons et rémissions reprises des essais vérifiés',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [id,g] of [['hepatite_d','hdv_elimination_durable'],['eczema','eczema_peau_nette'],['depression','remission_esketamine'],['varices','ulcere_veineux_gueri'],['anemie_fer','anemie_corrigee_fer_iv'],['hemorroides','ligature_elastique_resultat']])
+  assert.ok(m(id).guerison.some(x=>x.id===g&&x.type==='obtenue'),id);
+});
