@@ -821,3 +821,10 @@ test('Lot 62 : pistes NLRP3 jamais testées dans 9 maladies (acné, épilepsie, 
   const h=pourPistes(m(d),[],'').pistes.find(x=>x.id===p);assert.ok(h,p);assert.match(h.recherche,/Aucune étude/);
  }
 });
+
+test('Lot 63 : guérisons rapportées (ovaire, estomac) et études ajoutées (migraine, intestin irritable, vitiligo)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('cancer_ovaire').guerison.some(g=>g.id==='ovaire_olaparib_45mois'));
+ assert.ok(m('cancer_estomac').guerison.some(g=>g.id==='estomac_nivo_6ans'));
+ assert.ok(m('migraine').substances.some(s=>s.id==='fermeture_fop'));
+});
