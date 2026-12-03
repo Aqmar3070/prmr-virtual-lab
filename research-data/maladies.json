@@ -17405,6 +17405,30 @@
      ],
      "risques": "Cicatrice ; récidive possible, surveillance prolongée.",
      "source": "malan2019_mohs_dfsp"
+    },
+    {
+     "id": "h_rares_anlotinib_melatonine",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Anlotinib + chimiothérapie + mélatonine (sarcomes avancés)",
+     "objectif": "Mieux contrôler les sarcomes avancés et en améliorer la tolérance",
+     "raisonnement": "L'anlotinib ajouté à la chimiothérapie contrôle mieux les sarcomes ; la mélatonine a réduit la mortalité à 1 an dans plusieurs cancers et diminue la fatigue. Leur association n'a jamais été testée.",
+     "a_tester": "Essai de phase 2 : survie sans progression et qualité de vie.",
+     "risques": "Hypertension et saignements (anlotinib) ; somnolence (mélatonine).",
+     "composants": [
+      {
+       "nom": "Anlotinib + chimiothérapie",
+       "role": "antiangiogenèse",
+       "ref": "anlotinib_sarcome"
+      },
+      {
+       "nom": "Mélatonine",
+       "role": "soutien",
+       "ref": "melatonine_cancer"
+      }
+     ],
+     "source": "zhang2025_sarcomes_itk",
+     "source2": "mills_mel"
     }
    ],
    "pistes": []
@@ -20428,6 +20452,35 @@
      ],
      "risques": "Récidive possible nécessitant une chirurgie de rattrapage ; surveillance rapprochée obligatoire.",
      "source": "sano2025"
+    },
+    {
+     "id": "h_oeso_flot_durva_exercice",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "FLOT + durvalumab + exercice et immunonutrition autour de la chirurgie",
+     "objectif": "Plus de guérisons et moins de complications",
+     "raisonnement": "Le durvalumab ajouté au FLOT réduit les décès ; l'exercice pendant la chimiothérapie préopératoire améliore la forme ; l'immunonutrition soutient la cicatrisation. Ce parcours complet n'a pas été évalué.",
+     "a_tester": "Essai : survie à 3 ans et complications après œsophagectomie.",
+     "risques": "Toxicité du FLOT ; effets immunitaires ; surcharge digestive.",
+     "composants": [
+      {
+       "nom": "Durvalumab + FLOT",
+       "role": "tumeur",
+       "ref": "durvalumab_flot"
+      },
+      {
+       "nom": "Exercice",
+       "role": "forme",
+       "ref": "exercice_neoadj_oeso"
+      },
+      {
+       "nom": "Immunonutrition",
+       "role": "cicatrisation",
+       "ref": "immunonutrition_oeso"
+      }
+     ],
+     "source": "matterhorn2026",
+     "source2": "wang2026_exercice_oeso"
     }
    ],
    "pistes": []
@@ -23348,7 +23401,37 @@
      "resume": "Pas prouvée"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_sii_menthe_psyllium_hypnose",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Menthe poivrée + psyllium + hypnothérapie (ou mélatonine)",
+     "objectif": "Soulagement durable sans médicament lourd",
+     "raisonnement": "La menthe calme les spasmes, le psyllium régularise les selles, l'hypnothérapie agit sur l'axe intestin-cerveau et la mélatonine sur la sensibilité viscérale. Quatre voies différentes, jamais associées.",
+     "a_tester": "Essai : réponse sur l'IBS-SSS à 12 semaines et à 6 mois.",
+     "risques": "Brûlures avec la menthe ; ballonnements au début avec le psyllium.",
+     "composants": [
+      {
+       "nom": "Menthe poivrée",
+       "role": "spasmes",
+       "ref": "menthe_poivree"
+      },
+      {
+       "nom": "Psyllium",
+       "role": "selles",
+       "ref": "psyllium_sii"
+      },
+      {
+       "nom": "Mélatonine",
+       "role": "sensibilité",
+       "ref": "melatonine_sii"
+      }
+     ],
+     "source": "alammar",
+     "source2": "bijkerk"
+    }
+   ],
    "pistes": []
   },
   {
@@ -23815,6 +23898,30 @@
      ],
      "risques": "Fuite de la suture chez 15 % des opérés ; effets graves dans les deux groupes (34 % contre 40 %).",
      "source": "direct_diverticulite"
+    },
+    {
+     "id": "h_diverticulite_fibres_bardane",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Alimentation riche en fibres + thé de bardane après une crise",
+     "objectif": "Éviter les récidives sans chirurgie",
+     "raisonnement": "Les fibres et l'alimentation végétarienne réduisent le risque, le thé de bardane a réduit les récidives dans un essai. Leur association comme prévention après une crise n'a pas été testée.",
+     "a_tester": "Essai : récidives à 2 ans.",
+     "risques": "Ballonnements ; allergie aux astéracées (bardane).",
+     "composants": [
+      {
+       "nom": "Fibres",
+       "role": "prévention",
+       "ref": "fibres_vegetarien"
+      },
+      {
+       "nom": "Thé de bardane",
+       "role": "anti-récidive",
+       "ref": "the_bardane"
+      }
+     ],
+     "source": "crowe_div",
+     "source2": "mizuki2019_bardane"
     }
    ],
    "pistes": []
@@ -25461,6 +25568,35 @@
      "risques": "Traitement à vie ; la normalisation n'est pas une guérison histologique prouvée.",
      "source": "he2026_udca_reduction",
      "source2": "zhao2026_2eligne"
+    },
+    {
+     "id": "h_cbp_seladelpar_fibrate_vitd",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "AUDC + séladelpar + bézafibrate + vitamine D",
+     "objectif": "Normaliser le bilan du foie et éviter la cirrhose",
+     "raisonnement": "Le séladelpar (PPAR-δ) et le bézafibrate (PPAR pan) agissent sur des récepteurs différents ; la vitamine D améliore le bilan et la rigidité du foie. Cette triple association avec l'AUDC n'a jamais été testée chez les mauvais répondeurs.",
+     "a_tester": "Essai : normalisation des phosphatases alcalines à 1 an.",
+     "risques": "Douleurs musculaires, créatinine augmentée (fibrates) ; démangeaisons.",
+     "composants": [
+      {
+       "nom": "Séladelpar",
+       "role": "PPAR-δ",
+       "ref": "seladelpar"
+      },
+      {
+       "nom": "Bézafibrate",
+       "role": "PPAR",
+       "ref": "bezafibrate"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "immunité",
+       "ref": "vitd_udca"
+      }
+     ],
+     "source": "enhance_seladelpar",
+     "source2": "bezurso"
     }
    ],
    "pistes": []
@@ -31485,6 +31621,40 @@
      ],
      "risques": "Surveiller le sodium (hyponatrémie recherchée dans 6 essais).",
      "source": "hahn2002_sro"
+    },
+    {
+     "id": "h_diarrhee_sro_zinc_probio",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Solution de réhydratation + zinc + probiotiques + N-acétylcystéine (rotavirus)",
+     "objectif": "Raccourcir la diarrhée de l'enfant et éviter l'hospitalisation",
+     "raisonnement": "La réhydratation évite la déshydratation, le zinc raccourcit la diarrhée, les probiotiques la réduisent et la N-acétylcystéine a raccourci la diarrhée à rotavirus. Les quatre n'ont jamais été associés dans un même protocole.",
+     "a_tester": "Essai chez l'enfant : durée de la diarrhée et hospitalisations.",
+     "risques": "Vomissements avec le zinc ; probiotiques à éviter chez l'enfant très immunodéprimé.",
+     "composants": [
+      {
+       "nom": "Réhydratation",
+       "role": "eau et sel",
+       "ref": "sro_basse_osmolarite"
+      },
+      {
+       "nom": "Zinc",
+       "role": "muqueuse",
+       "ref": "zinc_diarrhee"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "flore",
+       "ref": "probiotiques_diarrhee"
+      },
+      {
+       "nom": "N-acétylcystéine",
+       "role": "virus",
+       "ref": "nac_rotavirus"
+      }
+     ],
+     "source": "hahn2002_sro",
+     "source2": "lazzerini2016_zinc"
     }
    ],
    "pistes": []
@@ -31844,7 +32014,32 @@
      "resume": "Vision de près retrouvée chez 78 %"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_presbytie_pilo_baies",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Pilocarpine en collyre + extrait de baies",
+     "objectif": "Lire de près sans lunettes plus longtemps",
+     "raisonnement": "La pilocarpine augmente la profondeur de champ en resserrant la pupille ; l'extrait de baies a amélioré la souplesse d'accommodation. Associer les deux n'a pas été testé.",
+     "a_tester": "Essai : acuité de près et confort à 3 mois.",
+     "risques": "Maux de tête, vision trouble la nuit (pilocarpine) ; décollement de rétine rare.",
+     "composants": [
+      {
+       "nom": "Pilocarpine",
+       "role": "pupille",
+       "ref": "pilocarpine_presbytie"
+      },
+      {
+       "nom": "Extrait de baies",
+       "role": "accommodation",
+       "ref": "extrait_baies_presbytie"
+      }
+     ],
+     "source": "waring2022_gemini",
+     "source2": "szumny2026_akb"
+    }
+   ],
    "pistes": []
   },
   {
@@ -32282,7 +32477,37 @@
      "resume": "Immunité stimulée"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_rhume_zinc_miel_pelargonium",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Pastilles de zinc dès le début + miel + Pelargonium",
+     "objectif": "Rhume plus court et moins pénible",
+     "raisonnement": "Le zinc raccourcit le rhume s'il est pris tôt, le miel soulage la toux et la gorge, le Pelargonium soulage les symptômes. Associer les trois n'a pas été étudié.",
+     "a_tester": "Essai : durée du rhume.",
+     "risques": "Goût métallique (zinc) ; miel interdit avant 1 an ; atteinte du foie rare (Pelargonium).",
+     "composants": [
+      {
+       "nom": "Zinc",
+       "role": "durée",
+       "ref": "zinc_rhume"
+      },
+      {
+       "nom": "Miel",
+       "role": "toux",
+       "ref": "miel_rhume"
+      },
+      {
+       "nom": "Pelargonium",
+       "role": "symptômes",
+       "ref": "pelargonium_rhume"
+      }
+     ],
+     "source": "nault2024_zinc_rhume",
+     "source2": "abuelgasim2021_miel"
+    }
+   ],
    "pistes": []
   },
   {
@@ -32658,6 +32883,35 @@
      ],
      "risques": "Petit essai ; disponible en cabinet spécialisé.",
      "source": "garcia2025_pdt"
+    },
+    {
+     "id": "h_ongle_terbinafine_laser_uree",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Terbinafine orale + laser + urée 40 %",
+     "objectif": "Guérir l'ongle plus souvent et plus vite",
+     "raisonnement": "La terbinafine est la plus efficace, le laser améliore la guérison, l'urée 40 % amincit l'ongle et double la guérison avec un antifongique. Les trois ensemble n'ont pas été comparés.",
+     "a_tester": "Essai : guérison complète à 12 mois.",
+     "risques": "Atteinte du foie rare (terbinafine) ; brûlure (laser).",
+     "composants": [
+      {
+       "nom": "Terbinafine orale",
+       "role": "antifongique",
+       "ref": "terbinafine_orale_ongle"
+      },
+      {
+       "nom": "Laser",
+       "role": "chaleur",
+       "ref": "laser_ma_ongle"
+      },
+      {
+       "nom": "Urée 40 %",
+       "role": "pénétration",
+       "ref": "uree_40"
+      }
+     ],
+     "source": "kreijkes2017_ongles",
+     "source2": "ma2019_laser"
     }
    ],
    "pistes": []
@@ -33578,6 +33832,40 @@
      ],
      "risques": "Traitement à poursuivre selon les symptômes ; effets indésirables comparables aux IPP.",
      "source": "han2026_vonoprazan"
+    },
+    {
+     "id": "h_reflux_arret_ipp_alginate",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Arrêt progressif des IPP avec alginate + oreiller incliné + probiotiques",
+     "objectif": "Se passer des IPP au long cours",
+     "raisonnement": "Arrêter les IPP réussit chez 3 malades sur 4 ; l'alginate et l'oreiller incliné calment le reflux et les probiotiques réduisent les brûlures. Cette stratégie de sevrage complète n'a pas été évaluée.",
+     "a_tester": "Essai : proportion sans IPP à 6 mois.",
+     "risques": "Rebond d'acidité les premières semaines.",
+     "composants": [
+      {
+       "nom": "Arrêt des IPP",
+       "role": "sevrage",
+       "ref": "arret_ipp"
+      },
+      {
+       "nom": "Alginate",
+       "role": "barrière",
+       "ref": "alginate_reflux"
+      },
+      {
+       "nom": "Oreiller incliné",
+       "role": "nuit",
+       "ref": "oreiller_incline"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "flore",
+       "ref": "probiotiques_rgo"
+      }
+     ],
+     "source": "hojo2026_arret_ipp",
+     "source2": "leiman2017_alginate"
     }
    ],
    "pistes": []
@@ -33732,6 +34020,35 @@
       }
      ],
      "risques": "Douleur, saignement ; récidive fréquente, geste répétable."
+    },
+    {
+     "id": "h_hemo_mpff_fibres_mousse",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Diosmine-hespéridine + fibres + sclérothérapie à la mousse",
+     "objectif": "Guérir sans chirurgie",
+     "raisonnement": "La sclérothérapie à la mousse guérit souvent, les flavonoïdes réduisent les saignements et les fibres évitent les récidives. Ce parcours associé n'a pas été comparé à la ligature.",
+     "a_tester": "Essai : guérison et récidive à 1 an.",
+     "risques": "Douleur au point d'injection ; troubles digestifs.",
+     "composants": [
+      {
+       "nom": "Mousse de polidocanol",
+       "role": "sclérose",
+       "ref": "polidocanol_mousse"
+      },
+      {
+       "nom": "Diosmine-hespéridine",
+       "role": "veines",
+       "ref": "mpff"
+      },
+      {
+       "nom": "Fibres",
+       "role": "prévention",
+       "ref": "fibres_hemorroides"
+      }
+     ],
+     "source": "chen2026_sclerose",
+     "source2": "sheikh2020_mpff"
     }
    ],
    "pistes": []
@@ -34184,6 +34501,40 @@
      ],
      "risques": "Mêmes effets que les inhalateurs habituels.",
      "source": "perform2026"
+    },
+    {
+     "id": "h_asthme_trilogie_azithro_vitd",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Trithérapie inhalée + azithromycine + vitamine D + respiration",
+     "objectif": "Rémission de l'asthme non contrôlé sans biothérapie",
+     "raisonnement": "La trithérapie double la rémission, l'azithromycine réduit les crises de 41 %, la vitamine D les réduit de 30 % et les exercices respiratoires améliorent la qualité de vie. L'association avant de passer aux biothérapies n'a pas été testée.",
+     "a_tester": "Essai : rémission clinique à 1 an.",
+     "risques": "Troubles du rythme et résistance bactérienne (azithromycine).",
+     "composants": [
+      {
+       "nom": "Trithérapie",
+       "role": "bronches",
+       "ref": "trilogie_asthme"
+      },
+      {
+       "nom": "Azithromycine",
+       "role": "crises",
+       "ref": "azithromycine_asthme"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "crises",
+       "ref": "vitd_asthme"
+      },
+      {
+       "nom": "Respiration",
+       "role": "qualité de vie",
+       "ref": "respiration_asthme"
+      }
+     ],
+     "source": "perform2026",
+     "source2": "amazes"
     }
    ],
    "pistes": []
@@ -34595,6 +34946,30 @@
      ],
      "risques": "Allergie à la pénicilline à signaler ; terminer la durée prescrite.",
      "source": "spinks2021_angine"
+    },
+    {
+     "id": "h_angine_peni5_miel",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Pénicilline 5 jours + miel (angine à streptocoque)",
+     "objectif": "Guérir aussi bien avec moins d'antibiotique et moins de douleur",
+     "raisonnement": "La pénicilline 5 jours guérit autant que 10 jours ; le miel soulage la gorge. L'association réduirait l'exposition aux antibiotiques tout en soulageant.",
+     "a_tester": "Essai : guérison et douleur à J3.",
+     "risques": "Allergie à la pénicilline ; miel interdit avant 1 an.",
+     "composants": [
+      {
+       "nom": "Pénicilline 5 jours",
+       "role": "bactérie",
+       "ref": "penicilline_5_jours"
+      },
+      {
+       "nom": "Miel",
+       "role": "douleur",
+       "ref": "miel_angine"
+      }
+     ],
+     "source": "skoog2019_penicilline",
+     "source2": "abuelgasim2021_miel"
     }
    ],
    "pistes": []
@@ -34798,7 +35173,32 @@
      "resume": "Résultat isolé, à confirmer"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_otite_k12_xylitol",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Probiotiques K12 + xylitol pour l'enfant aux otites récidivantes",
+     "objectif": "Moins d'otites et d'antibiotiques",
+     "raisonnement": "Les pastilles K12 colonisent la gorge et réduisent les otites, le xylitol empêche les bactéries de coller. Les deux agissent différemment et n'ont pas été associés.",
+     "a_tester": "Essai : nombre d'otites sur 6 mois.",
+     "risques": "Diarrhée à forte dose de xylitol ; étouffement avec les pastilles chez le petit enfant.",
+     "composants": [
+      {
+       "nom": "Probiotiques K12",
+       "role": "flore",
+       "ref": "probiotiques_prevention_otite"
+      },
+      {
+       "nom": "Xylitol",
+       "role": "adhérence",
+       "ref": "xylitol_otite"
+      }
+     ],
+     "source": "ye2026_probio_otite",
+     "source2": "azarpazhooh2016_xylitol"
+    }
+   ],
    "pistes": []
   },
   {
@@ -36558,6 +36958,35 @@
      ],
      "risques": "Crises possibles au début du traitement.",
      "source": "gotest2026"
+    },
+    {
+     "id": "h_goutte_cible_regime_metformine",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Allopurinol jusqu'à la cible + suivi infirmier + régime + metformine",
+     "objectif": "Faire disparaître les cristaux et les crises",
+     "raisonnement": "Le traitement jusqu'à la cible avec suivi infirmier donne la rémission, le régime baisse l'acide urique et la metformine réduit l'inflammation. L'ensemble pourrait dissoudre plus vite les cristaux.",
+     "a_tester": "Essai : disparition des cristaux à l'échographie et crises à 2 ans.",
+     "risques": "Allergie cutanée grave à l'allopurinol (HLA-B*58:01) ; troubles digestifs.",
+     "composants": [
+      {
+       "nom": "Allopurinol + suivi",
+       "role": "cible",
+       "ref": "goutte_suivi_cible"
+      },
+      {
+       "nom": "Régime",
+       "role": "acide urique",
+       "ref": "regime_purines"
+      },
+      {
+       "nom": "Metformine",
+       "role": "inflammation",
+       "ref": "metformine_goutte"
+      }
+     ],
+     "source": "doherty2018_goutte",
+     "source2": "zhao2026_regime_goutte"
     }
    ],
    "pistes": []
