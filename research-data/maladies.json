@@ -4752,6 +4752,66 @@
   "jiang2026_telemedecine_dt2": {
    "source": "Jiang et coll. · JMIR Mhealth Uhealth 2026, télémédecine dans le diabète de type 2 (58 essais, 13 942 participants)",
    "url": "https://doi.org/10.2196/70429"
+  },
+  "marchetti2018_olt1177": {
+   "source": "Marchetti et coll. · PNAS 2018, OLT1177 (dapansutrile), sûr chez l'humain, inhibe l'inflammasome NLRP3",
+   "url": "https://doi.org/10.1073/pnas.1716095115"
+  },
+  "fu2017_nlrp3_podocyte": {
+   "source": "Fu et coll. · Arthritis Rheumatol 2017, activation de NLRP3 dans les podocytes et protéinurie de la néphrite lupique",
+   "url": "https://doi.org/10.1002/art.40155"
+  },
+  "johann2015_nlrp3_sla": {
+   "source": "Johann et coll. · Glia 2015, inflammasome NLRP3 dans les astrocytes (souris SOD1 et SLA sporadique humaine)",
+   "url": "https://doi.org/10.1002/glia.22891"
+  },
+  "wang2024_ccart_lupus": {
+   "source": "Wang et coll. · Ann Rheum Dis 2024, cellules CAR-T composées BCMA-CD19 dans le lupus (essai de phase 1)",
+   "url": "https://doi.org/10.1136/ard-2024-225785"
+  },
+  "hong2026_ccart_6ans": {
+   "source": "Hong et coll. · J Hematol Oncol 2026, CAR-T BCMA-CD19 dans le lupus : suivi prolongé",
+   "url": "https://doi.org/10.1186/s13045-026-01779-6"
+  },
+  "hu2025_bcma_nephrite": {
+   "source": "Hu et coll. · Ann Rheum Dis 2025, CAR-T anti-BCMA dans la néphrite lupique réfractaire (7 patients)",
+   "url": "https://doi.org/10.1016/j.ard.2025.06.2128"
+  },
+  "matteoni2024_cpz_tmz": {
+   "source": "Matteoni et coll. · J Transl Med 2024, la chlorpromazine surmonte la résistance au témozolomide (Cx43, réparation de l'ADN)",
+   "url": "https://doi.org/10.1186/s12967-024-05501-3"
+  },
+  "bai2011_mebendazole_gbm": {
+   "source": "Bai et coll. · Neuro Oncol 2011, le mébendazole prolonge la survie dans 2 modèles de glioblastome",
+   "url": "https://doi.org/10.1093/neuonc/nor077"
+  },
+  "turker2025_msi_pancreas": {
+   "source": "Türker et coll. · Clin Lab 2025, réponse complète durable au pembrolizumab dans un cancer du pancréas MSI-H",
+   "url": "https://doi.org/10.7754/Clin.Lab.2025.250144"
+  },
+  "martinez2024_pdac_rc": {
+   "source": "Martínez-Galán et coll. · World J Gastrointest Oncol 2024, cancer du pancréas métastatique en rémission complète après immunothérapie",
+   "url": "https://doi.org/10.4251/wjgo.v16.i5.2233"
+  },
+  "chen2022_mcc950_hd": {
+   "source": "Chen et coll. · J Neuroinflammation 2022, inhibiteur sélectif de NLRP3 (MCC950) chez la souris Huntington R6/2",
+   "url": "https://doi.org/10.1186/s12974-022-02419-9"
+  },
+  "cai2019_terazosine_pgk1": {
+   "source": "Cai et coll. · J Clin Invest 2019, la térazosine active PGK1 et la glycolyse (Parkinson, modèles et bases cliniques)",
+   "url": "https://doi.org/10.1172/JCI129987"
+  },
+  "gouarne2013_glycolyse_hd": {
+   "source": "Gouarné et coll. · PLoS One 2013, déficit précoce de glycolyse des neurones du striatum dans la maladie de Huntington",
+   "url": "https://doi.org/10.1371/journal.pone.0081528"
+  },
+  "tarallo2012_dicer1": {
+   "source": "Tarallo et coll. · Cell 2012, la perte de DICER1 et l'ARN Alu provoquent la DMLA via NLRP3 et MyD88",
+   "url": "https://doi.org/10.1016/j.cell.2012.03.036"
+  },
+  "tsuji2020_nlrp3_pso": {
+   "source": "Tsuji et coll. · Cell Death Discov 2020, NLRP3 et IL-1β des kératinocytes dans le psoriasis",
+   "url": "https://doi.org/10.1038/s41420-020-0245-8"
   }
  },
  "maladies": [
@@ -10553,6 +10613,39 @@
       }
      ],
      "source": "xu2026_exercice_alz"
+    },
+    {
+     "id": "h_alz_plantes_finger",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Programme FINGER + safran + sauge + vaccin contre le zona",
+     "objectif": "Retarder la démence au stade de troubles légers",
+     "raisonnement": "FINGER améliore la cognition par le mode de vie ; le safran (aussi efficace que le donépézil) et la sauge agissent sur les neurotransmetteurs ; le vaccin contre le zona réduit les nouvelles démences. Ces approches peu coûteuses n'ont jamais été combinées.",
+     "a_tester": "Essai : passage à la démence et score cognitif à 2 ans.",
+     "risques": "Peu de risques ; le safran à forte dose peut être toxique (rester aux doses des essais).",
+     "composants": [
+      {
+       "nom": "FINGER",
+       "role": "mode de vie",
+       "ref": "finger_multidomaine"
+      },
+      {
+       "nom": "Safran",
+       "role": "cognition",
+       "ref": "safran_alz"
+      },
+      {
+       "nom": "Sauge",
+       "role": "cognition",
+       "ref": "sauge_alz"
+      },
+      {
+       "nom": "Vaccin zona",
+       "role": "prévention",
+       "ref": "vaccin_zona_demence"
+      }
+     ],
+     "source": "xu2026_exercice_alz"
     }
    ],
    "pistes": [
@@ -10972,6 +11065,34 @@
       }
      ],
      "source": "wang2026_dose_exercice_parkinson"
+    },
+    {
+     "id": "h_pk_mucuna_terazosine",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Mucuna + térazosine + tai-chi (Afrique, faible coût)",
+     "objectif": "Contrôler les symptômes et protéger les neurones à moindre coût",
+     "raisonnement": "Le mucuna apporte la lévodopa à bas prix, la térazosine augmente l'énergie des neurones à dopamine et le tai-chi améliore l'équilibre. Associer ces trois options accessibles n'a pas été testé.",
+     "a_tester": "Essai en Afrique : score moteur et chutes à 1 an.",
+     "risques": "Nausées, mouvements anormaux (mucuna) ; baisse de tension (térazosine).",
+     "composants": [
+      {
+       "nom": "Mucuna",
+       "role": "dopamine",
+       "ref": "mucuna"
+      },
+      {
+       "nom": "Térazosine",
+       "role": "énergie",
+       "ref": "terazosine_parkinson"
+      },
+      {
+       "nom": "Tai-chi",
+       "role": "équilibre",
+       "ref": "tai_chi_parkinson"
+      }
+     ],
+     "source": "cai2019_terazosine_pgk1"
     }
    ],
    "pistes": []
@@ -15394,9 +15515,62 @@
      "risques": "Foie (mébendazole à forte dose), yeux et cœur (chloroquine).",
      "source": "sotelo",
      "source2": "gallia"
+    },
+    {
+     "id": "h_gbm_stupp_ttf_meb_ceto",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Stupp + TTFields + mébendazole + régime cétogène",
+     "objectif": "Allonger la survie du glioblastome nouvellement diagnostiqué",
+     "raisonnement": "Le protocole de Stupp et le casque TTFields ont chacun prolongé la survie ; le mébendazole bloque la division cellulaire par une autre voie (tubuline) et le régime cétogène prive la tumeur de glucose. Quatre mécanismes différents, jamais associés ensemble.",
+     "a_tester": "Essai de phase 2 : survie sans progression à 12 mois et tolérance.",
+     "risques": "Baisse des globules blancs (mébendazole forte dose + témozolomide), atteinte du foie ; perte de poids avec le régime.",
+     "composants": [
+      {
+       "nom": "Stupp",
+       "role": "base",
+       "ref": "stupp_tmz"
+      },
+      {
+       "nom": "TTFields",
+       "role": "champs électriques",
+       "ref": "ttfields"
+      },
+      {
+       "nom": "Mébendazole",
+       "role": "tubuline",
+       "ref": "mebendazole_gbm"
+      },
+      {
+       "nom": "Régime cétogène",
+       "role": "métabolisme",
+       "ref": "ceto_gbm_meta"
+      }
+     ],
+     "source": "bai2011_mebendazole_gbm"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_cpz_mebendazole_tmz",
+     "nom": "Chlorpromazine + mébendazole + témozolomide",
+     "type": "medicament",
+     "situation": "Glioblastome sans méthylation de MGMT, souvent résistant au témozolomide.",
+     "lesion": "Les cellules du glioblastome réparent les dégâts du témozolomide et se divisent vite grâce à leurs microtubules.",
+     "fait_molecule": "La chlorpromazine (antipsychotique ancien) bloque la connexine 43 et les voies de réparation de l'ADN, et rend les cellules de glioblastome à nouveau sensibles au témozolomide (Matteoni 2024).",
+     "fait_maladie": "Le mébendazole, qui bloque la tubuline et passe dans le cerveau, a prolongé la survie dans deux modèles de glioblastome (Bai 2011).",
+     "lien": "En empêchant la réparation (chlorpromazine) et la division (mébendazole), l'association pourrait rendre le témozolomide efficace là où il échoue.",
+     "formulation": "Chez un malade avec un glioblastome non méthylé, l'association chlorpromazine + mébendazole + témozolomide pourrait éventuellement mieux contrôler la tumeur.",
+     "recherche": "Aucune étude trouvée sur PubMed associant chlorpromazine, mébendazole et témozolomide (recherche du 03/12/2026).",
+     "a_verifier": "D'abord sur cellules souches de glioblastome et souris greffées ; vérifier les interactions (sédation, foie, globules blancs).",
+     "prudence": "Jamais testé ensemble. Chlorpromazine : somnolence, hypotension, troubles du rythme ; mébendazole à forte dose : foie et globules blancs.",
+     "zones": [
+      "brain"
+     ],
+     "source": "matteoni2024_cpz_tmz",
+     "source2": "bai2011_mebendazole_gbm"
+    }
+   ]
   },
   {
    "id": "cancer_pancreas",
@@ -15424,6 +15598,11 @@
     {
      "id": "opere",
      "nom": "Opéré (tumeur retirée)",
+     "niveau": "eleve"
+    },
+    {
+     "id": "msi",
+     "nom": "Tumeur MSI-H ou instable (rare)",
      "niveau": "eleve"
     }
    ],
@@ -15641,6 +15820,27 @@
      ],
      "source": "liu2026_omega3_pancreas",
      "resume": "Effet modeste"
+    },
+    {
+     "id": "pembro_msi_pancreas",
+     "nom": "Pembrolizumab (tumeur MSI-H)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "msi"
+     ],
+     "dose": "Perfusion toutes les 3 semaines",
+     "duree": "Jusqu'à 2 ans",
+     "population": "Cas rapportés",
+     "effet": "Réponse complète durable (13 mois et plus) ; un cas métastatique pancréas + poumon en rémission complète prolongée sans chirurgie.",
+     "mecanisme": "Les tumeurs instables portent beaucoup de mutations visibles par l'immunité.",
+     "prudence": "Concerne seulement 1 à 2 % des cancers du pancréas (MSI-H) : faire analyser la tumeur ; effets immunitaires possibles.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "turker2025_msi_pancreas",
+     "source2": "martinez2024_pdac_rc",
+     "resume": "Rémission complète possible"
     }
    ],
    "guerison": [
@@ -15672,6 +15872,50 @@
      ],
      "source": "unno2026_prep02",
      "source2": "uemura2026_elementaire"
+    },
+    {
+     "id": "pancreas_msi_rc",
+     "type": "obtenue",
+     "titre": "Rémission complète par pembrolizumab dans les tumeurs MSI-H",
+     "objectif": "Disparition du cancer métastatique",
+     "resultat": "Réponses complètes durables rapportées, y compris sans chirurgie, chez des malades MSI-H.",
+     "composants": [
+      {
+       "nom": "Pembrolizumab",
+       "role": "immunothérapie",
+       "ref": "pembro_msi_pancreas"
+      }
+     ],
+     "risques": "Colite, thyroïdite, hépatite immunitaires.",
+     "source": "turker2025_msi_pancreas"
+    },
+    {
+     "id": "h_pancreas_vitc_gui_nutrition",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Chimiothérapie + vitamine C intraveineuse + gui + alimentation élémentaire",
+     "objectif": "Vivre plus longtemps avec un cancer avancé",
+     "raisonnement": "La vitamine C intraveineuse a doublé la survie dans un essai, l'extrait de gui l'a allongée en soins palliatifs, et l'alimentation élémentaire a amélioré la réponse à la chimiothérapie. Les trois soutiens n'ont jamais été combinés.",
+     "a_tester": "Essai : survie et poids à 1 an.",
+     "risques": "Calculs rénaux et hémolyse (déficit G6PD) avec la vitamine C ; réactions au point d'injection du gui.",
+     "composants": [
+      {
+       "nom": "Vitamine C IV",
+       "role": "stress oxydant de la tumeur",
+       "ref": "vitc_iv_pancreas"
+      },
+      {
+       "nom": "Gui",
+       "role": "immunité, qualité de vie",
+       "ref": "gui_pancreas"
+      },
+      {
+       "nom": "Alimentation élémentaire",
+       "role": "nutrition",
+       "ref": "alimentation_elementaire"
+      }
+     ],
+     "source": "uemura2026_elementaire"
     }
    ],
    "pistes": [
@@ -20274,6 +20518,50 @@
      ],
      "source": "zeng2025_msc",
      "resume": "Piste en cours"
+    },
+    {
+     "id": "ccart_bcma_cd19",
+     "nom": "Cellules CAR-T composées BCMA-CD19",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "refractaire"
+     ],
+     "dose": "Une perfusion de cellules modifiées",
+     "duree": "Une fois",
+     "population": "13 patients (phase 1), suivi jusqu'à 6 ans",
+     "effet": "Rémission sans aucun médicament ; 11 sur 12 en rémission complète sérologique, dépôts du rein disparus à la biopsie, grossesses normales ensuite.",
+     "mecanisme": "Élimine les lymphocytes B et les plasmocytes qui fabriquent les auto-anticorps.",
+     "prudence": "Essai de phase 1 sans groupe témoin, dans quelques centres : risque de syndrome de libération de cytokines, d'infections et de manque d'anticorps.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "spleen"
+     ],
+     "source": "wang2024_ccart_lupus",
+     "source2": "hong2026_ccart_6ans",
+     "resume": "Rémission sans médicament jusqu'à 6 ans"
+    },
+    {
+     "id": "cart_bcma_nephrite",
+     "nom": "CAR-T anti-BCMA (néphrite lupique réfractaire)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "refractaire"
+     ],
+     "dose": "Une perfusion",
+     "duree": "Une fois",
+     "population": "7 patients",
+     "effet": "Activité du lupus de 18 à 0 en médiane ; 5 sur 7 en rémission complète ; aucune neurotoxicité.",
+     "mecanisme": "Élimine les plasmocytes producteurs d'auto-anticorps.",
+     "prudence": "Très petit nombre de patients et suivi court (9 mois) ; manque d'anticorps fréquent après le traitement.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "hu2025_bcma_nephrite",
+     "resume": "Rémission du rein"
     }
    ],
    "guerison": [
@@ -20325,9 +20613,74 @@
      ],
      "source": "lu2026_vitd_lupus",
      "source2": "he2026_exercice_lupus"
+    },
+    {
+     "id": "lupus_ccart_6ans",
+     "type": "obtenue",
+     "titre": "Rémission sans médicament jusqu'à 6 ans après CAR-T BCMA-CD19",
+     "objectif": "Lupus éteint sans traitement",
+     "resultat": "11 patients sur 12 en rémission complète sans médicament, rein guéri à la biopsie chez 9, grossesses normales.",
+     "composants": [
+      {
+       "nom": "CAR-T BCMA-CD19",
+       "role": "réinitialise l'immunité",
+       "ref": "ccart_bcma_cd19"
+      }
+     ],
+     "risques": "Infections, manque d'anticorps ; accès limité à quelques centres.",
+     "source": "hong2026_ccart_6ans"
+    },
+    {
+     "id": "h_lupus_ifn_metabo",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Anifrolumab + metformine + vitamine D (lupus actif)",
+     "objectif": "Lupus calme avec moins de cortisone",
+     "raisonnement": "L'anifrolumab bloque la voie de l'interféron de type I, la metformine corrige le métabolisme des lymphocytes T et réduit les poussées, la vitamine D régule l'immunité. Trois voies différentes qui n'ont jamais été associées.",
+     "a_tester": "Essai : réponse BICLA et dose de cortisone à 1 an.",
+     "risques": "Zona et infections respiratoires (anifrolumab) ; troubles digestifs (metformine).",
+     "composants": [
+      {
+       "nom": "Anifrolumab",
+       "role": "interféron",
+       "ref": "anifrolumab"
+      },
+      {
+       "nom": "Metformine",
+       "role": "métabolisme immunitaire",
+       "ref": "metformine_lupus"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "régulation",
+       "ref": "vitd_lupus"
+      }
+     ],
+     "source": "lu2026_vitd_lupus"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_nephrite",
+     "nom": "Dapansutrile (inhibiteur de NLRP3) contre la néphrite lupique",
+     "type": "medicament",
+     "situation": "Néphrite lupique avec protéinurie persistante malgré le traitement habituel.",
+     "lesion": "Dans les podocytes (cellules filtrantes du rein), l'inflammasome NLRP3 s'active et abîme la barrière de filtration, ce qui fait fuir les protéines dans l'urine.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Chez la souris lupique, l'activation de NLRP3 dans les podocytes contribue à la protéinurie, et le blocage de NLRP3 la réduit (Fu 2017).",
+     "lien": "Si le dapansutrile bloque NLRP3 dans les podocytes comme dans les cellules immunitaires, il pourrait protéger la barrière de filtration du rein lupique.",
+     "formulation": "Chez un malade dont la néphrite lupique laisse fuir des protéines malgré le traitement, le dapansutrile pourrait éventuellement réduire la protéinurie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et lupus (recherche du 03/12/2026).",
+     "a_verifier": "D'abord chez la souris lupique (MRL/lpr) : protéinurie, lésions des podocytes ; puis petit essai ajouté au mycophénolate.",
+     "prudence": "Jamais testé dans le lupus. Médicament encore expérimental ; l'effet sur les infections chez des malades immunodéprimés n'est pas connu.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "fu2017_nlrp3_podocyte"
+    }
+   ]
   },
   {
    "id": "polyarthrite",
@@ -21302,6 +21655,29 @@
      ],
      "risques": "Infections et toxicité du traitement de conditionnement ; essai préliminaire, suivi médian 2 ans.",
      "source": "mist2019"
+    },
+    {
+     "id": "h_sep_autogreffe_clemastine",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Autogreffe de cellules souches puis clémastine pour réparer la myéline",
+     "objectif": "Arrêter la maladie puis récupérer",
+     "raisonnement": "L'autogreffe éteint l'activité inflammatoire ; la clémastine a amélioré la conduction du nerf optique en favorisant la réparation de la myéline. Réparer après avoir éteint la maladie n'a jamais été testé.",
+     "a_tester": "Essai : récupération du handicap et conduction nerveuse 2 ans après l'autogreffe.",
+     "risques": "Risques de l'autogreffe (infections) ; somnolence avec la clémastine.",
+     "composants": [
+      {
+       "nom": "Autogreffe",
+       "role": "éteindre",
+       "ref": "ahsct_vs_alemtuzumab"
+      },
+      {
+       "nom": "Clémastine",
+       "role": "réparer la myéline",
+       "ref": "clemastine_sep"
+      }
+     ],
+     "source": "kebir2026_ahsct_alemtuzumab"
     }
    ],
    "pistes": []
@@ -21536,9 +21912,57 @@
      "risques": "Rémission sous traitement continu ; candidoses buccales fréquentes sous bimékizumab (non détaillé dans le résumé).",
      "source": "beradiant3ans",
      "source2": "iconic2026"
+    },
+    {
+     "id": "h_pso_il17_poids_vitd",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Bimékizumab + perte de poids + vitamine D",
+     "objectif": "Peau nette durable avec moins d'injections",
+     "raisonnement": "Le bimékizumab blanchit la peau, la perte de poids améliore la réponse aux biothérapies (l'association ixékizumab-tirzépatide le montre) et la vitamine D réduit les maladies auto-immunes. L'association pourrait permettre d'espacer les injections.",
+     "a_tester": "Essai : PASI 100 maintenu à 2 ans avec injections espacées.",
+     "risques": "Mycoses de la bouche (bimékizumab) ; excès de vitamine D.",
+     "composants": [
+      {
+       "nom": "Bimékizumab",
+       "role": "IL-17",
+       "ref": "bimekizumab_pso"
+      },
+      {
+       "nom": "Perte de poids",
+       "role": "inflammation",
+       "ref": "perte_poids_pso"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "immunité",
+       "ref": "vitd_autoimmun_pso"
+      }
+     ],
+     "source": "tsuji2020_nlrp3_pso"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_pso",
+     "nom": "Dapansutrile (inhibiteur de NLRP3) dans le psoriasis",
+     "type": "medicament",
+     "situation": "Psoriasis modéré, en alternative par comprimé aux injections.",
+     "lesion": "Les kératinocytes (cellules de la peau) activent l'inflammasome NLRP3 et libèrent de l'IL-1β qui entretient la plaque.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Dans les kératinocytes, NLRP3 commande la sécrétion d'IL-1β ; bloquer cette voie (par la metformine) a empêché le psoriasis chez la souris (Tsuji 2020).",
+     "lien": "En bloquant directement NLRP3, le dapansutrile pourrait couper cette source d'IL-1β dans la peau.",
+     "formulation": "Chez un malade atteint de psoriasis modéré, le dapansutrile pourrait éventuellement réduire l'inflammation des plaques.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et psoriasis (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris (imiquimod) puis petit essai mesurant le PASI à 12 semaines.",
+     "prudence": "Jamais testé dans le psoriasis ; médicament encore expérimental.",
+     "zones": [
+      "skin"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "tsuji2020_nlrp3_pso"
+    }
+   ]
   },
   {
    "id": "vitiligo",
@@ -22925,9 +23349,57 @@
      ],
      "source": "benussi2023_tdcs",
      "source2": "ren2025_exercice_sla"
+    },
+    {
+     "id": "h_sla_triple_neuroprotection",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Méthylcobalamine très forte dose + phénylbutyrate-taurursodiol + édaravone",
+     "objectif": "Ralentir davantage la perte fonctionnelle",
+     "raisonnement": "La méthylcobalamine (méthylation, protection des nerfs), le phénylbutyrate-taurursodiol (stress du réticulum et mitochondries) et l'édaravone (radicaux libres) ont chacun ralenti un peu le déclin par des voies différentes. Les associer tôt n'a pas été testé.",
+     "a_tester": "Essai : pente de l'ALSFRS-R sur 12 mois contre traitement habituel.",
+     "risques": "Troubles digestifs (phénylbutyrate) ; perfusions répétées (édaravone) ; coût.",
+     "composants": [
+      {
+       "nom": "Méthylcobalamine",
+       "role": "protection des nerfs",
+       "ref": "methylcobalamine_sla"
+      },
+      {
+       "nom": "Phénylbutyrate-taurursodiol",
+       "role": "stress cellulaire",
+       "ref": "phenylbutyrate_taurursodiol"
+      },
+      {
+       "nom": "Édaravone",
+       "role": "antioxydant",
+       "ref": "edaravone"
+      }
+     ],
+     "source": "johann2015_nlrp3_sla"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_sla",
+     "nom": "Dapansutrile (inhibiteur de NLRP3) contre l'inflammation de la SLA",
+     "type": "medicament",
+     "situation": "SLA débutante, pour freiner l'inflammation qui accélère la mort des motoneurones.",
+     "lesion": "Les astrocytes autour des motoneurones activent l'inflammasome NLRP3, qui libère de l'IL-1β et entretient l'inflammation.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "L'inflammasome NLRP3 est présent et activé dans les astrocytes de souris SOD1 et dans la moelle de patients atteints de SLA sporadique (Johann 2015).",
+     "lien": "Si le dapansutrile atteint la moelle et y bloque NLRP3, il pourrait réduire l'inflammation qui entoure les motoneurones.",
+     "formulation": "Chez un malade au début de la SLA, le dapansutrile pourrait éventuellement ralentir l'inflammation de la moelle et du cerveau.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et sclérose latérale amyotrophique (recherche du 03/12/2026).",
+     "a_verifier": "D'abord chez la souris SOD1 ou TDP-43 : survie, IL-1β dans la moelle, passage dans le cerveau ; puis dosage des neurofilaments chez l'humain.",
+     "prudence": "Jamais testé dans la SLA ; le passage dans le système nerveux n'est pas démontré.",
+     "zones": [
+      "brain"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "johann2015_nlrp3_sla"
+    }
+   ]
   },
   {
    "id": "epilepsie",
@@ -23379,7 +23851,46 @@
      "source2": "alwardat2022_exercice"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_hd",
+     "nom": "Dapansutrile (inhibiteur de NLRP3) pour protéger les neurones",
+     "type": "medicament",
+     "situation": "Maladie de Huntington installée, pour ralentir la perte des neurones.",
+     "lesion": "L'inflammasome NLRP3 des cellules immunitaires du cerveau libère de l'IL-1β et des radicaux libres qui tuent les neurones du striatum.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Chez la souris Huntington R6/2, un autre inhibiteur de NLRP3 (MCC950) a augmenté la survie des neurones, amélioré la motricité et allongé la vie (Chen 2022).",
+     "lien": "Le dapansutrile agit sur la même cible que le MCC950 mais est déjà utilisable chez l'humain ; il pourrait reproduire cet effet protecteur.",
+     "formulation": "Chez un malade atteint de la maladie de Huntington, le dapansutrile pourrait éventuellement ralentir la perte des neurones.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et maladie de Huntington (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris R6/2 : survie, motricité, passage dans le cerveau ; puis neurofilaments sanguins chez l'humain.",
+     "prudence": "Jamais testé dans la maladie de Huntington ; passage dans le cerveau non démontré.",
+     "zones": [
+      "brain"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "chen2022_mcc950_hd"
+    },
+    {
+     "id": "p_terazosine_hd",
+     "nom": "Térazosine pour relancer l'énergie des neurones",
+     "type": "medicament",
+     "situation": "Maladie de Huntington au début, quand les neurones du striatum manquent d'énergie.",
+     "lesion": "Les neurones du striatum malades fabriquent moins d'énergie par la glycolyse, très tôt, avant les autres atteintes.",
+     "fait_molecule": "La térazosine (médicament de la prostate) active l'enzyme PGK1 et augmente la glycolyse et l'ATP ; elle protège les neurones dans des modèles de Parkinson (Cai 2019).",
+     "fait_maladie": "Dans un modèle de Huntington, les neurones du striatum ont un déficit précoce et spécifique de glycolyse (Gouarné 2013).",
+     "lien": "Si la térazosine relance la glycolyse dans le striatum comme dans les neurones à dopamine, elle pourrait corriger ce manque d'énergie.",
+     "formulation": "Chez un malade au début de la maladie de Huntington, la térazosine pourrait éventuellement soutenir l'énergie des neurones du striatum.",
+     "recherche": "Aucune étude trouvée sur PubMed associant térazosine et maladie de Huntington (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris Huntington : ATP du striatum, motricité ; puis petit essai mesurant l'énergie du cerveau (spectroscopie IRM).",
+     "prudence": "Jamais testée dans cette maladie ; baisse de tension et vertiges en se levant.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cai2019_terazosine_pgk1",
+     "source2": "gouarne2013_glycolyse_hd"
+    }
+   ]
   },
   {
    "id": "neuropathie_diabetique",
@@ -27641,8 +28152,58 @@
      "resume": "Signal favorable"
     }
    ],
-   "guerison": [],
-   "pistes": []
+   "guerison": [
+    {
+     "id": "h_dmla_atrophie_double",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Avacincaptad ou pegcétacoplan + formule AREDS + lutéine/zéaxanthine",
+     "objectif": "Freiner l'atrophie géographique",
+     "raisonnement": "Les anti-complément ralentissent l'atrophie, la formule AREDS réduit le passage aux formes avancées et les caroténoïdes protègent la macula. Leur association dans l'atrophie n'a pas été évaluée.",
+     "a_tester": "Essai : croissance de l'atrophie sur 2 ans.",
+     "risques": "Inflammation de l'œil et passage à la forme humide avec les anti-complément.",
+     "composants": [
+      {
+       "nom": "Avacincaptad",
+       "role": "complément",
+       "ref": "avacincaptad"
+      },
+      {
+       "nom": "AREDS",
+       "role": "antioxydants",
+       "ref": "areds"
+      },
+      {
+       "nom": "Lutéine/zéaxanthine",
+       "role": "macula",
+       "ref": "zinc_lutéine"
+      }
+     ],
+     "source": "tarallo2012_dicer1"
+    }
+   ],
+   "pistes": [
+    {
+     "id": "p_dapansutrile_dmla",
+     "nom": "Dapansutrile par la bouche contre l'atrophie géographique",
+     "type": "medicament",
+     "situation": "DMLA atrophique (atrophie géographique), où il n'existe que des injections dans l'œil.",
+     "lesion": "Les cellules de l'épithélium pigmentaire de la rétine meurent quand l'ARN Alu s'accumule et active l'inflammasome NLRP3.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Dans la DMLA atrophique, la perte de DICER1 et l'ARN Alu tuent l'épithélium pigmentaire par NLRP3 ; bloquer cette voie le protège chez la souris (Tarallo 2012).",
+     "lien": "Un comprimé qui bloque NLRP3 pourrait protéger l'épithélium pigmentaire sans injections répétées dans l'œil.",
+     "formulation": "Chez un malade atteint d'atrophie géographique, le dapansutrile pourrait éventuellement ralentir l'extension de l'atrophie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et DMLA (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris (injection d'ARN Alu) : survie de l'épithélium pigmentaire ; vérifier la quantité qui atteint la rétine.",
+     "prudence": "Jamais testé dans la DMLA ; ne remplace pas les injections contre la forme humide.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "tarallo2012_dicer1"
+    }
+   ]
   },
   {
    "id": "tuberculose_mr",
