@@ -772,3 +772,9 @@ test('Lot 55 : fibrose, VIH, glioblastome, polykystose, DT1, insuffisance cardia
  for(const [d,s] of [['fibrose_pulmonaire','cyclophosphamide_exacerbation'],['vih','bnab_longue_duree'],['glioblastome','radio_ultra_hypo'],['polykystose','nephrectomie_simultanee'],['dt1','liraglutide_dt1'],['insuffisance_cardiaque','digoxine_faible'],['mash','hiit_foie'],['parkinson','corps_esprit_parkinson']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 56 : prostate, HTA, drépanocytose, Alzheimer, côlon, poumon, sein, DT2',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['cancer_prostate','darolutamide_docetaxel'],['hta','aerobie_muscu_ta'],['drepanocytose','greffe_moelle_drepano'],['alzheimer','exercice_alz'],['cancer_colorectal','probio_chirurgie_ccr'],['cancer_poumon','alectinib_alk'],['cancer_sein','exercice_sein_meta'],['dt2','insuline_intensive_met_pio']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});
