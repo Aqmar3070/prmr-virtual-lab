@@ -843,3 +843,11 @@ test('Lot 67 : 60 études de laboratoire (repositionnement) classées « précli
  assert.ok(pre.length>=60);
  for(const s of pre){assert.equal(s.force,'preclinique');assert.ok(s.prudence.length>40);}
 });
+
+test('Lot 68 : pistes baricitinib (cœliaque réfractaire), dapansutrile (myélodysplasie) ; fénofibrate défavorable dans la tuberculose',async()=>{
+ const {pourPistes}=await import('../src/maladies.mjs');
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(pourPistes(m('coeliaque'),[],'').pistes.some(p=>p.id==='p_baricitinib_coeliaque_refractaire'));
+ assert.ok(pourPistes(m('leucemies'),[],'').pistes.some(p=>p.id==='p_dapansutrile_smd'));
+ assert.ok(m('tuberculose_mr').substances.some(s=>s.id==='fenofibrate_tb'));
+});

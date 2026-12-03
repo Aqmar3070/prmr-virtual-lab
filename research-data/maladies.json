@@ -5348,6 +5348,22 @@
   "pm24137243": {
    "source": "Étude de laboratoire (2013) · « Berberine protects against esophageal mucosal damage in reflux esophagitis by suppressing proinflammatory cytokines »",
    "url": "https://doi.org/10.3892/etm.2013.1202"
+  },
+  "taylor2017_baricitinib": {
+   "source": "Taylor et coll. · N Engl J Med 2017, baricitinib (inhibiteur de JAK1/JAK2) dans la polyarthrite",
+   "url": "https://doi.org/10.1056/NEJMoa1608345"
+  },
+  "yokoyama2013_tofacitinib_coeliaque": {
+   "source": "Yokoyama et coll. · J Clin Immunol 2013, un inhibiteur de JAK fait régresser une maladie cœliaque expérimentale (souris IL-15)",
+   "url": "https://doi.org/10.1007/s10875-012-9849-y"
+  },
+  "liu2020_fenofibrate_tb": {
+   "source": "Liu et coll. · J Clin Med 2020, le fénofibrate favorise le bacille dans les macrophages et s'associe à plus de décès chez les tuberculeux",
+   "url": "https://doi.org/10.3390/jcm9020337"
+  },
+  "basiorka2016_nlrp3_smd": {
+   "source": "Basiorka et coll. · Blood 2016, l'inflammasome NLRP3 est un moteur des syndromes myélodysplasiques",
+   "url": "https://doi.org/10.1182/blood-2016-07-730556"
   }
  },
  "maladies": [
@@ -20352,7 +20368,28 @@
      "source2": "ibrahim2026_venetoclax"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_smd",
+     "nom": "Dapansutrile avant la leucémie (syndromes myélodysplasiques)",
+     "type": "medicament",
+     "situation": "Syndrome myélodysplasique de faible risque, qui peut évoluer vers une leucémie aiguë myéloïde.",
+     "lesion": "Dans la moelle, l'inflammasome NLRP3 fait mourir les cellules sanguines par pyroptose et favorise les cellules malades.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "L'inflammasome NLRP3 est un moteur des syndromes myélodysplasiques : le bloquer rétablit la production de cellules sanguines au laboratoire (Basiorka 2016).",
+     "lien": "Bloquer NLRP3 pourrait corriger l'anémie et freiner l'évolution vers la leucémie.",
+     "formulation": "Chez un malade atteint de syndrome myélodysplasique de faible risque, le dapansutrile pourrait éventuellement améliorer les globules et retarder la leucémie.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et leucémie ou syndrome myélodysplasique (recherche du 03/12/2026).",
+     "a_verifier": "Cellules de moelle de malades, puis essai pilote sur les besoins de transfusion.",
+     "prudence": "Jamais testé ; ne concerne pas la leucémie aiguë déjà installée.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "basiorka2016_nlrp3_smd"
+    }
+   ]
   },
   {
    "id": "cancer_ovaire",
@@ -25436,7 +25473,27 @@
      "source2": "newnham2021_budesonide"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_baricitinib_coeliaque_refractaire",
+     "nom": "Baricitinib dans la maladie cœliaque réfractaire",
+     "type": "medicament",
+     "situation": "Maladie cœliaque qui ne guérit pas malgré un régime sans gluten strict (forme réfractaire).",
+     "lesion": "L'IL-15 produite par l'intestin active les lymphocytes de la muqueuse par les enzymes JAK, ce qui détruit les villosités.",
+     "fait_molecule": "Le baricitinib bloque JAK1 et JAK2 et est autorisé dans la polyarthrite, où il fait mieux que l'adalimumab (Taylor 2017).",
+     "fait_maladie": "Chez la souris qui reproduit la maladie cœliaque par excès d'IL-15, un inhibiteur de JAK fait régresser durablement les lésions (Yokoyama 2013).",
+     "lien": "Un inhibiteur de JAK déjà autorisé pourrait couper le signal de l'IL-15 dans l'intestin.",
+     "formulation": "Chez un malade dont la maladie cœliaque résiste au régime sans gluten, le baricitinib pourrait éventuellement faire régresser les lésions de l'intestin.",
+     "recherche": "Aucune étude trouvée sur PubMed associant baricitinib et maladie cœliaque (recherche du 03/12/2026).",
+     "a_verifier": "Biopsies de malades réfractaires traitées au laboratoire, puis petit essai avec biopsie à 12 semaines.",
+     "prudence": "Jamais testé dans la maladie cœliaque ; infections, thromboses et risques des anti-JAK ; le régime sans gluten reste indispensable.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "taylor2017_baricitinib",
+     "source2": "yokoyama2013_tofacitinib_coeliaque"
+    }
+   ]
   },
   {
    "id": "sla",
@@ -31530,6 +31587,27 @@
      ],
      "source": "wagnew2023_denutrition",
      "resume": "Bien nourrir change le pronostic"
+    },
+    {
+     "id": "fenofibrate_tb",
+     "nom": "Fénofibrate (médicament du cholestérol) chez le tuberculeux",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Traitement au long cours",
+     "duree": "11 ans de suivi",
+     "population": "Cohorte de patients tuberculeux + macrophages humains",
+     "effet": "Plus de décès chez les tuberculeux traités longtemps par fénofibrate ; plus de bacilles dans les macrophages au laboratoire.",
+     "mecanisme": "Favorise la dormance du bacille dans les macrophages.",
+     "prudence": "Association observationnelle ; à éviter si possible pendant une tuberculose, à discuter avec le médecin.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "liu2020_fenofibrate_tb",
+     "resume": "À éviter"
     }
    ],
    "guerison": [
