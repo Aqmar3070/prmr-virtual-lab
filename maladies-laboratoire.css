@@ -335,3 +335,4 @@ body[data-vue="maladies"] .mx-biblio-res { justify-content: flex-start; }
 body[data-vue="maladies"] .mx-biblio-res input[type=checkbox] { width: auto; flex: none; margin: 0; }
 body[data-vue="maladies"] .mx-deja-liste { margin: 4px 0; padding-left: 16px; font-size: .74rem; max-height: 320px; overflow: auto; }
 body[data-vue="maladies"] .mx-deja-liste li { margin: 2px 0; }
+body[data-vue="maladies"] .mx-onglets button span { white-space: nowrap; }
