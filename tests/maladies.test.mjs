@@ -837,3 +837,9 @@ test('Lot 66 : études humaines repérées par les matrices de repositionnement 
  const m=id=>registre.maladies.find(x=>x.id===id);
  for(const [d,s] of [['bpco','nr_bpco'],['rch','niclosamide_lavement'],['hsf','pirfenidone_hsf'],['melanome','montelukast_uveal'],['cirrhose','bempedoique_cirrhose'],['cancer_orl','sartans_nasopharynx']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
 });
+
+test('Lot 67 : 60 études de laboratoire (repositionnement) classées « préclinique » avec précaution',()=>{
+ const pre=registre.maladies.flatMap(m=>m.substances.filter(s=>/^pm\d+$/.test(s.source)));
+ assert.ok(pre.length>=60);
+ for(const s of pre){assert.equal(s.force,'preclinique');assert.ok(s.prudence.length>40);}
+});
