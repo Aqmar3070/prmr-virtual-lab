@@ -724,3 +724,9 @@ test('Lot 47 : HSF, néphrite lupique, Crohn, diverticulite',()=>{
  assert.ok(ids(m('hsf'),'resistante').includes('coq10_srns')&&ids(m('nephrite_lupique'),'entretien').includes('dapagliflozine_ln'));
  assert.ok(m('crohn').guerison.some(g=>g.id==='remission_sans_medicament_enfant')&&m('diverticulite').substances.some(s=>s.id==='resection_sigmoide'));
 });
+
+test('Lot 48 : épilepsie, eczéma, hémorroïdes, hépatite D',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('epilepsie').substances.some(s=>s.id==='cenobamate')&&m('eczema').substances.some(s=>s.id==='rocatinlimab'));
+ assert.ok(m('hemorroides').substances.some(s=>s.id==='polidocanol_mousse')&&m('hepatite_d').guerison.some(g=>g.id==='h_hdv_double'));
+});
