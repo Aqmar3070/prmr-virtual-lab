@@ -3372,6 +3372,106 @@
   "zhuang2026_acupuncture_os": {
    "source": "Zhuang et coll. · Front Endocrinol 2026, acupuncture et moxibustion avec les traitements de l'ostéoporose (112 essais, 9 908 femmes)",
    "url": "https://doi.org/10.3389/fendo.2026.1784394"
+  },
+  "gather2_2ans": {
+   "source": "Khanani et coll. · Ophthalmology 2026, GATHER2 à 2 ans, avacincaptad pégol dans l'atrophie géographique",
+   "url": "https://doi.org/10.1016/j.ophtha.2025.12.011"
+  },
+  "pulsar_asie2026": {
+   "source": "Chang et coll. · Asia Pac J Ophthalmol 2026, PULSAR, aflibercept 8 mg contre 2 mg chez les patients asiatiques (234 patients)",
+   "url": "https://doi.org/10.1016/j.apjo.2026.100278"
+  },
+  "boyer2026_gildeuretinol": {
+   "source": "Boyer et coll. · Ophthalmol Retina 2026, gildeurétinol (vitamine A deutérée) dans l'atrophie géographique (198 patients)",
+   "url": "https://doi.org/10.1016/j.oret.2026.05.018"
+  },
+  "evans2023_cochrane_areds": {
+   "source": "Evans et coll. · Cochrane 2023, vitamines et minéraux antioxydants pour ralentir la DMLA (26 études, 11 952 personnes)",
+   "url": "https://doi.org/10.1002/14651858.CD000254.pub5"
+  },
+  "li2022_nutriments": {
+   "source": "Li et coll. · Semin Ophthalmol 2022, nutriments dans la DMLA (13 études, 85 321 personnes, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1080/08820538.2021.2022165"
+  },
+  "liu2025_mtc_dmla": {
+   "source": "Liu et coll. · Medicine 2025, médecine chinoise dans la DMLA (52 essais randomisés)",
+   "url": "https://doi.org/10.1097/MD.0000000000044426"
+  },
+  "iossa2026_mannose": {
+   "source": "Iossa et coll. · Int Urol Nephrol 2026, eau, D-mannose ou antibiotique pour prévenir les cystites récidivantes (essai à 3 groupes)",
+   "url": "https://doi.org/10.1007/s11255-025-04747-0"
+  },
+  "eaglej2026": {
+   "source": "Yamamoto et coll. · J Infect Chemother 2026, EAGLE-J, gépotidacine dans la cystite simple (essai de phase 3, Japon)",
+   "url": "https://doi.org/10.1016/j.jiac.2025.102829"
+  },
+  "mafakher2026_vite": {
+   "source": "Mafakher et coll. · Clin Nutr ESPEN 2026, vitamine E dans les infections urinaires basses de la femme (essai triple aveugle)",
+   "url": "https://doi.org/10.1016/j.clnesp.2025.102876"
+  },
+  "ambite2026_anakinra": {
+   "source": "Ambite et coll. · Nat Microbiol 2026, anakinra (blocage de l'immunité innée) contre nitrofurantoïne dans les cystites récidivantes (phase 2)",
+   "url": "https://doi.org/10.1038/s41564-026-02262-1"
+  },
+  "yauri2026_probio": {
+   "source": "Yauri-Idelfonso et coll. · J Glob Antimicrob Resist 2026, probiotiques contre les cystites récidivantes (4 essais, 616 femmes)",
+   "url": "https://doi.org/10.1016/j.jgar.2026.06.006"
+  },
+  "gkiourtzis2023_cortico": {
+   "source": "Gkiourtzis et coll. · Pediatr Nephrol 2023, corticoïdes pour éviter les cicatrices rénales après pyélonéphrite de l'enfant (5 essais, 918 enfants)",
+   "url": "https://doi.org/10.1007/s00467-023-05922-0"
+  },
+  "agrawal2026_sms": {
+   "source": "Agrawal et coll. · Urogynecology 2026, plateforme de SMS pour les infections urinaires récidivantes (102 femmes)",
+   "url": "https://doi.org/10.1097/SPV.0000000000001770"
+  },
+  "dash2026_laser": {
+   "source": "Dash et coll. · J Cutan Med Surg 2026, itraconazole en cures, laser Nd:YAG ou les deux (essai randomisé)",
+   "url": "https://doi.org/10.1177/12034754251392072"
+  },
+  "watjer2024_onycho": {
+   "source": "Watjer et coll. · BMJ Open 2024, Onycho Trial, miconazole ou amorolfine locaux en médecine générale (contre placebo)",
+   "url": "https://doi.org/10.1136/bmjopen-2023-081914"
+  },
+  "gupta2020_reseau": {
+   "source": "Gupta et coll. · Br J Dermatol 2020, traitements uniques de l'onychomycose de l'orteil (26 essais, 8 136 patients, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1111/bjd.18155"
+  },
+  "ma2019_laser": {
+   "source": "Ma et coll. · Medicine 2019, laser dans l'onychomycose (35 études, 4 278 ongles)",
+   "url": "https://doi.org/10.1097/MD.0000000000017948"
+  },
+  "kurniasari2025_uree": {
+   "source": "Kurniasari et coll. · Mycoses 2025, urée 40 % en plus des antifongiques (12 études, 424 participants)",
+   "url": "https://doi.org/10.1111/myc.70097"
+  },
+  "garcia2025_pdt": {
+   "source": "García-Oreja et coll. · Mycoses 2025, laser diode + thérapie photodynamique contre vernis ciclopirox (essai randomisé)",
+   "url": "https://doi.org/10.1111/myc.70121"
+  },
+  "chen2026_denifanstat": {
+   "source": "Chen et coll. · J Eur Acad Dermatol Venereol 2026, dénifanstat dans l'acné modérée à sévère (phase 2, 179 patients)",
+   "url": "https://doi.org/10.1111/jdv.70119"
+  },
+  "sungkha2026_huile_poisson": {
+   "source": "Sungkhasunya et coll. · J Am Acad Dermatol 2026, huile de poisson avec l'isotrétinoïne à faible dose (essai de non-infériorité)",
+   "url": "https://doi.org/10.1016/j.jaad.2026.03.001"
+  },
+  "disphanurat2026_fmrf": {
+   "source": "Disphanurat et coll. · Lasers Surg Med 2026, isotrétinoïne faible dose + radiofréquence à micro-aiguilles (essai randomisé)",
+   "url": "https://doi.org/10.1002/lsm.70120"
+  },
+  "julanon2026_probio": {
+   "source": "Julanon et coll. · J Cutan Med Surg 2026, probiotiques dans l'acné (13 études, 1 453 participants)",
+   "url": "https://doi.org/10.1177/12034754261445880"
+  },
+  "ye2026_theier": {
+   "source": "Ye et coll. · Phytother Res 2026, huile d'arbre à thé dans l'acné (méta-analyse)",
+   "url": "https://doi.org/10.1002/ptr.70344"
+  },
+  "abedin2026_lacto": {
+   "source": "Abedin et coll. · J Cosmet Dermatol 2026, lactobacilles dans l'acné (5 essais, 332 participants)",
+   "url": "https://doi.org/10.1111/jocd.70792"
   }
  },
  "maladies": [
@@ -20334,6 +20434,129 @@
      ],
      "source": "oaks_derby",
      "resume": "Atrophie ralentie de 16 à 22 %"
+    },
+    {
+     "id": "avacincaptad",
+     "nom": "Avacincaptad pégol (atrophie géographique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "atrophique"
+     ],
+     "dose": "Injection dans l'œil chaque mois ou tous les 2 mois",
+     "duree": "2 ans",
+     "population": "Environ 360 patients",
+     "effet": "Croissance de l'atrophie 4,46 mm² en 2 ans contre 5,18 mm² sans traitement (−14 %) ; injections tous les 2 mois aussi efficaces.",
+     "mecanisme": "Bloque le complément C5, qui détruit la rétine.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "gather2_2ans",
+     "resume": "Atrophie ralentie de 14 %"
+    },
+    {
+     "id": "aflibercept_8mg",
+     "nom": "Aflibercept 8 mg (forme humide)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "humide"
+     ],
+     "dose": "Injection toutes les 12 ou 16 semaines",
+     "duree": "48 semaines",
+     "population": "234 patients asiatiques",
+     "effet": "+9,9 et +9,2 lettres avec 8 mg toutes les 12 ou 16 semaines, contre +7,6 avec 2 mg toutes les 8 semaines.",
+     "mecanisme": "Anti-VEGF à forte dose : bloque les vaisseaux anormaux plus longtemps.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "pulsar_asie2026",
+     "resume": "Moins d'injections, même vision"
+    },
+    {
+     "id": "gildeuretinol",
+     "nom": "Gildeurétinol (vitamine A deutérée)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "atrophique"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "24 mois",
+     "population": "198 patients",
+     "effet": "Croissance de l'atrophie 1,62 contre 1,87 mm²/an (−13,4 %), non significatif.",
+     "mecanisme": "Vitamine A modifiée qui forme moins de déchets toxiques dans la rétine.",
+     "prudence": "Résultat principal non significatif.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "boyer2026_gildeuretinol",
+     "resume": "Tendance, non significative"
+    },
+    {
+     "id": "areds_cochrane",
+     "nom": "Vitamines et minéraux antioxydants (Cochrane 2023)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "intermediaire"
+     ],
+     "dose": "Formules de type AREDS",
+     "duree": "Plusieurs années",
+     "population": "26 études, 11 952 personnes",
+     "effet": "Preuve de certitude modérée que les compléments de type AREDS retardent probablement le passage à la forme tardive.",
+     "mecanisme": "Antioxydants et zinc protègent la macula.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "evans2023_cochrane_areds",
+     "resume": "Ralentit probablement la DMLA"
+    },
+    {
+     "id": "zinc_lutéine",
+     "nom": "Zinc et lutéine/zéaxanthine",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "intermediaire"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "13 études, 85 321 personnes",
+     "effet": "Zinc et caroténoïdes (lutéine, zéaxanthine) classés premiers pour limiter la progression ; moins de passages à la forme tardive qu'avec les multivitamines.",
+     "mecanisme": "Pigments maculaires qui filtrent la lumière bleue et antioxydants.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "li2022_nutriments",
+     "resume": "Zinc et lutéine en tête"
+    },
+    {
+     "id": "mtc_dmla",
+     "nom": "Médecine traditionnelle chinoise",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "humide",
+      "intermediaire"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "52 essais randomisés",
+     "effet": "Plus d'efficacité clinique (RR 1,24), moins de récidives (RR 0,35), macula moins épaisse.",
+     "mecanisme": "Plantes anti-inflammatoires et circulatoires.",
+     "prudence": "Essais chinois de qualité variable.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "liu2025_mtc_dmla",
+     "resume": "Signal favorable"
     }
    ],
    "guerison": [],
@@ -21443,9 +21666,182 @@
      ],
      "source": "hooton2018_eau",
      "resume": "Cystites presque divisées par 2"
+    },
+    {
+     "id": "mannose_vs_antibio",
+     "nom": "D-mannose, eau ou antibiotique en prévention (comparaison directe)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "recidives"
+     ],
+     "dose": "D-mannose quotidien, boire plus ou antibiotique à faible dose",
+     "duree": "Selon l'essai",
+     "population": "Femmes non ménopausées avec cystites récidivantes",
+     "effet": "Épisodes par an : 0,2 sous antibiotique, 0,32 sous D-mannose, 1,08 en buvant plus.",
+     "mecanisme": "Le mannose empêche les bactéries de s'accrocher à la vessie.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "iossa2026_mannose",
+     "resume": "Le D-mannose presque aussi bien que l'antibiotique"
+    },
+    {
+     "id": "gepotidacine",
+     "nom": "Gépotidacine (nouvel antibiotique oral)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "cystite"
+     ],
+     "dose": "Comprimés",
+     "duree": "Quelques jours",
+     "population": "Femmes japonaises",
+     "effet": "Succès thérapeutique 83,1 %.",
+     "mecanisme": "Nouvelle famille (triazaacénaphtylène) qui bloque deux enzymes de l'ADN bactérien.",
+     "prudence": "Diarrhée chez 60 % et nausées chez 12 %.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "eaglej2026",
+     "resume": "Utile contre les bactéries résistantes"
+    },
+    {
+     "id": "vitamine_e_cystite",
+     "nom": "Vitamine E",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "cystite",
+      "recidives"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "Selon l'essai",
+     "population": "Femmes avec infection urinaire basse",
+     "effet": "Envies fréquentes et brûlures améliorées dès 3 jours ; récidives moins fréquentes à 3 et 6 mois.",
+     "mecanisme": "Antioxydant qui renforce l'immunité de la muqueuse.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "mafakher2026_vite",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "anakinra_cystite",
+     "nom": "Anakinra (sans antibiotique)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "recidives"
+     ],
+     "dose": "Injections courtes",
+     "duree": "Phase 2",
+     "population": "Femmes avec cystites récidivantes",
+     "effet": "Aussi efficace que la nitrofurantoïne ; meilleure qualité de vie, sans effets indésirables.",
+     "mecanisme": "Calme l'inflammation excessive de la vessie (IL-1) qui entretient les symptômes.",
+     "prudence": "Phase 2.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "ambite2026_anakinra",
+     "resume": "Soigner sans antibiotique"
+    },
+    {
+     "id": "lactobacillus_vaginal",
+     "nom": "Lactobacillus crispatus vaginal (probiotique)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidives"
+     ],
+     "dose": "Ovules",
+     "duree": "Selon les essais",
+     "population": "4 essais, 616 femmes",
+     "effet": "Récidives 15 % contre 27 % sous placebo (RR 0,50, non significatif) ; délai avant la récidive allongé.",
+     "mecanisme": "Restaure la flore vaginale qui bloque les bactéries.",
+     "zones": [
+      "bladder",
+      "uterus"
+     ],
+     "source": "yauri2026_probio",
+     "resume": "Moins de récidives (tendance)"
+    },
+    {
+     "id": "cortico_cicatrices",
+     "nom": "Corticoïdes en plus des antibiotiques (pyélonéphrite de l'enfant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "pyelo"
+     ],
+     "dose": "Courte cure",
+     "duree": "Quelques jours",
+     "population": "5 essais, 918 enfants",
+     "effet": "Moins de cicatrices sur le rein, sans plus d'infections du sang ni de récidives.",
+     "mecanisme": "Calme l'inflammation qui abîme le rein.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "gkiourtzis2023_cortico",
+     "resume": "Reins mieux protégés"
+    },
+    {
+     "id": "sms_suivi",
+     "nom": "Suivi par SMS automatisés",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "recidives"
+     ],
+     "dose": "Plateforme de messages",
+     "duree": "Selon l'essai",
+     "population": "102 femmes",
+     "effet": "Moins d'épisodes (0,47 contre 0,82) et moins d'antibiotiques inutiles (11,8 % contre 29,4 %).",
+     "mecanisme": "Conseils et tri des symptômes au bon moment.",
+     "zones": [
+      "bladder"
+     ],
+     "source": "agrawal2026_sms",
+     "resume": "Moins d'antibiotiques inutiles"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_iu_sans_antibio",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Prévenir sans antibiotique : D-mannose + Lactobacillus vaginal + boire + canneberge",
+     "objectif": "Plus de cystite récidivante sans antibiothérapie au long cours",
+     "raisonnement": "Le D-mannose bloque l'accroche des bactéries, Lactobacillus restaure la flore qui protège l'entrée de l'urètre, l'eau évacue les bactéries. Trois mécanismes différents, chacun efficace seul en partie.",
+     "a_tester": "Essai d'un an : association contre antibiotique à faible dose, nombre d'épisodes et résistances bactériennes.",
+     "risques": "Retard de traitement si une vraie pyélonéphrite survient : fièvre ou douleur lombaire = consulter.",
+     "composants": [
+      {
+       "nom": "D-mannose",
+       "role": "anti-adhésion",
+       "ref": "mannose_vs_antibio"
+      },
+      {
+       "nom": "Lactobacillus crispatus",
+       "role": "flore",
+       "ref": "lactobacillus_vaginal"
+      },
+      {
+       "nom": "Boire plus",
+       "role": "rinçage",
+       "ref": "eau_cystites"
+      },
+      {
+       "nom": "Canneberge",
+       "role": "anti-adhésion",
+       "ref": "canneberge"
+      }
+     ],
+     "source": "iossa2026_mannose",
+     "source2": "yauri2026_probio"
+    }
+   ],
    "pistes": []
   },
   {
@@ -22429,9 +22825,142 @@
      ],
      "source": "foley2020_ongles",
      "resume": "Efficace mais guérison complète rare"
+    },
+    {
+     "id": "laser_pdt_ongle",
+     "nom": "Laser diode + thérapie photodynamique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Séances en cabinet",
+     "duree": "Quelques mois",
+     "population": "Essai randomisé",
+     "effet": "Guérison 94,1 % contre 53,3 % avec le ciclopirox, plus rapide (3,6 mois).",
+     "mecanisme": "La lumière active un colorant qui libère de l'oxygène toxique pour le champignon.",
+     "zones": [
+      "skin"
+     ],
+     "source": "garcia2025_pdt",
+     "resume": "9 ongles sur 10 guéris"
+    },
+    {
+     "id": "laser_ndyag_itraconazole",
+     "nom": "Laser Nd:YAG, itraconazole en cures, ou les deux",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Séances de laser ou cures d'itraconazole",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé à 3 groupes",
+     "effet": "Guérison clinique 74 % avec chaque traitement seul et 80 % ensemble ; aucune rechute pendant le suivi.",
+     "mecanisme": "La chaleur du laser détruit le champignon.",
+     "zones": [
+      "skin"
+     ],
+     "source": "dash2026_laser",
+     "resume": "Le laser fait aussi bien que le comprimé"
+    },
+    {
+     "id": "laser_ma_ongle",
+     "nom": "Laser (méta-analyse)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Nd:YAG 1064 nm ou CO2",
+     "duree": "Selon les études",
+     "population": "35 études, 4 278 ongles",
+     "effet": "Guérison du champignon 63 % en moyenne ; 74 % avec le laser CO2.",
+     "mecanisme": "Chaleur ou micro-perforations qui laissent pénétrer les produits.",
+     "zones": [
+      "skin"
+     ],
+     "source": "ma2019_laser",
+     "resume": "Près de 2 ongles sur 3 guéris"
+    },
+    {
+     "id": "uree_40",
+     "nom": "Urée 40 % en plus de l'antifongique",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Crème ou occlusion",
+     "duree": "Selon les études",
+     "population": "12 études, 424 participants",
+     "effet": "Guérison clinique doublée (OR 2,05) par rapport à l'antifongique seul.",
+     "mecanisme": "Ramollit l'ongle pour que l'antifongique pénètre.",
+     "zones": [
+      "skin"
+     ],
+     "source": "kurniasari2025_uree",
+     "resume": "Guérison doublée"
+    },
+    {
+     "id": "comprimes_vs_locaux",
+     "nom": "Comprimés continus contre traitements locaux",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Terbinafine 250 mg ou itraconazole 200 mg en continu",
+     "duree": "Selon les essais",
+     "population": "26 essais, 8 136 patients",
+     "effet": "La terbinafine ou l'itraconazole en continu guérissent le champignon nettement plus souvent que les traitements locaux.",
+     "mecanisme": "Atteignent l'ongle par le sang.",
+     "zones": [
+      "skin",
+      "liver"
+     ],
+     "source": "gupta2020_reseau",
+     "resume": "Les comprimés restent les plus efficaces"
+    },
+    {
+     "id": "miconazole_amorolfine",
+     "nom": "Miconazole ou amorolfine locaux (médecine générale)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "ongle_pied"
+     ],
+     "dose": "Application locale",
+     "duree": "6 mois",
+     "population": "Formes légères à modérées",
+     "effet": "Aucun patient complètement guéri à 6 mois avec le miconazole ou l'amorolfine (2 dans le groupe placebo).",
+     "mecanisme": "Antifongiques locaux.",
+     "prudence": "Résultat négatif.",
+     "zones": [
+      "skin"
+     ],
+     "source": "watjer2024_onycho",
+     "resume": "Inefficaces seuls"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "ongle_gueri_laser_pdt",
+     "type": "obtenue",
+     "titre": "Ongle guéri en moins de 4 mois sans comprimé",
+     "objectif": "Guérison complète (clinique et champignon)",
+     "resultat": "Laser diode + thérapie photodynamique : guérison clinique chez 94,1 % contre 53,3 % avec le vernis ciclopirox ; tous les patients guéris le sont aussi au microscope ; guérison en 3,6 mois en moyenne.",
+     "composants": [
+      {
+       "nom": "Laser diode + thérapie photodynamique au laser rouge",
+       "role": "détruit le champignon dans l'ongle",
+       "ref": "laser_pdt_ongle"
+      }
+     ],
+     "risques": "Petit essai ; disponible en cabinet spécialisé.",
+     "source": "garcia2025_pdt"
+    }
+   ],
    "pistes": []
   },
   {
@@ -22623,9 +23152,129 @@
      ],
      "source": "smith2007_acne",
      "resume": "Lésions presque 2 fois plus réduites"
+    },
+    {
+     "id": "fmrf_acne",
+     "nom": "Radiofréquence à micro-aiguilles + isotrétinoïne faible dose",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "Séances en cabinet",
+     "duree": "44 semaines",
+     "population": "Essai randomisé",
+     "effet": "Sévérité −79,7 % contre −60,3 % avec le médicament seul ; moins de boutons de la semaine 12 à 44.",
+     "mecanisme": "La chaleur rétracte les glandes sébacées.",
+     "zones": [
+      "skin"
+     ],
+     "source": "disphanurat2026_fmrf",
+     "resume": "Bien mieux que le médicament seul"
+    },
+    {
+     "id": "denifanstat",
+     "nom": "Dénifanstat",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "50 mg une fois par jour",
+     "duree": "12 semaines",
+     "population": "179 patients (phase 2)",
+     "effet": "Meilleur résultat que le placebo à 12 semaines à la dose de 50 mg.",
+     "mecanisme": "Bloque la synthèse des acides gras qui produisent le sébum.",
+     "prudence": "Yeux et peau secs.",
+     "zones": [
+      "skin"
+     ],
+     "source": "chen2026_denifanstat",
+     "resume": "Nouveau mécanisme prometteur"
+    },
+    {
+     "id": "huile_poisson_isotretinoine",
+     "nom": "Huile de poisson avec l'isotrétinoïne",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "Avec l'isotrétinoïne faible dose",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé",
+     "effet": "Même efficacité sur les boutons ; peau moins sèche et triglycérides moins élevés.",
+     "mecanisme": "Les oméga-3 compensent les effets secondaires du médicament.",
+     "zones": [
+      "skin"
+     ],
+     "source": "sungkha2026_huile_poisson",
+     "resume": "Moins d'effets secondaires"
+    },
+    {
+     "id": "theier_ma",
+     "nom": "Huile d'arbre à thé (méta-analyse 2026)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "Gel ou crème",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse",
+     "effet": "Baisse modeste de la sévérité ; bien tolérée à court terme.",
+     "mecanisme": "Antibactérienne et anti-inflammatoire.",
+     "zones": [
+      "skin"
+     ],
+     "source": "ye2026_theier",
+     "resume": "Effet modeste"
+    },
+    {
+     "id": "probiotiques_acne",
+     "nom": "Probiotiques (oraux ou locaux)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "moderee_severe"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "13 études, 1 453 participants",
+     "effet": "Pas de baisse significative du nombre de boutons ; les probiotiques oraux améliorent seulement le score global de sévérité. Les lactobacilles seuls (5 essais) n'ont pas d'effet.",
+     "mecanisme": "Axe intestin-peau.",
+     "prudence": "Résultat globalement négatif.",
+     "zones": [
+      "skin"
+     ],
+     "source": "julanon2026_probio",
+     "source2": "abedin2026_lacto",
+     "resume": "Peu ou pas d'effet"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "acne_80pct",
+     "type": "obtenue",
+     "titre": "Acné réduite de 80 % et maintenue 44 semaines",
+     "objectif": "Peau presque nette",
+     "resultat": "Isotrétinoïne à faible dose + radiofréquence à micro-aiguilles : score de sévérité −79,7 % à 44 semaines contre −60,3 % avec l'isotrétinoïne seule.",
+     "composants": [
+      {
+       "nom": "Isotrétinoïne à faible dose",
+       "role": "réduit le sébum",
+       "ref": "isotretinoine"
+      },
+      {
+       "nom": "Radiofréquence fractionnée à micro-aiguilles",
+       "role": "réduit les glandes sébacées et améliore la peau",
+       "ref": "fmrf_acne"
+      }
+     ],
+     "risques": "Isotrétinoïne interdite pendant la grossesse ; hémoglobine un peu plus basse dans le groupe associé.",
+     "source": "disphanurat2026_fmrf"
+    }
+   ],
    "pistes": []
   },
   {
