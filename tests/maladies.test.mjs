@@ -877,3 +877,9 @@ test('Lot 72 : insuffisance cardiaque approfondie (13 traitements testés, récu
  for(const s of ['betabloquant_ic','iec_ic','hydralazine_isosorbide','titration_rapide','tafamidis']) assert.ok(m.substances.some(x=>x.id===s),s);
  assert.ok(m.guerison.some(g=>g.id==='h_ic_afrique'));
 });
+
+test('Lot 73 : poumons (tréprostinil inhalé, mépolizumab, valves, ventilation à domicile)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('fibrose_pulmonaire').substances.some(x=>x.id==='treprostinil_fpi'));
+ for(const s of ['mepolizumab_bpco','valves_bronchiques','vni_domicile']) assert.ok(m('bpco').substances.some(x=>x.id===s),s);
+});

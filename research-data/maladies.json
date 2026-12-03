@@ -5676,6 +5676,30 @@
   "ic_aheft_sglt2": {
    "source": "Étude observationnelle (2025) · Int J Clin Pharmacol Ther · empagliflozine + hydralazine-isosorbide chez des patients noirs",
    "url": "https://doi.org/10.5414/CP204854"
+  },
+  "pm_teton": {
+   "source": "Nathan et coll. (2026) · N Engl J Med · tréprostinil inhalé dans la fibrose pulmonaire",
+   "url": "https://doi.org/10.1056/NEJMoa2512911"
+  },
+  "pm_matinee": {
+   "source": "Sciurba et coll. (2025) · N Engl J Med · essai MATINEE (mépolizumab, BPCO)",
+   "url": "https://doi.org/10.1056/NEJMoa2413181"
+  },
+  "pm_liberate": {
+   "source": "Criner et coll. (2018) · Am J Respir Crit Care Med · essai LIBERATE (valves bronchiques)",
+   "url": "https://doi.org/10.1164/rccm.201803-0590OC"
+  },
+  "pm_react": {
+   "source": "Martinez et coll. (2015) · Lancet · essai REACT (roflumilast)",
+   "url": "https://doi.org/10.1016/S0140-6736(14)62410-7"
+  },
+  "pm_hothmv": {
+   "source": "Murphy et coll. (2017) · JAMA · essai HOT-HMV (ventilation à domicile)",
+   "url": "https://doi.org/10.1001/jama.2017.4451"
+  },
+  "pm_abra": {
+   "source": "Ramakrishnan et coll. (2025) · Lancet Respir Med · essai ABRA (benralizumab en crise)",
+   "url": "https://doi.org/10.1016/S2213-2600(24)00299-6"
   }
  },
  "maladies": [
@@ -29314,6 +29338,27 @@
      ],
      "source": "pm33318630",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "treprostinil_fpi",
+     "nom": "Tréprostinil inhalé",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Inhalations 4 fois par jour",
+     "duree": "52 semaines",
+     "population": "Essai randomisé de 593 patients (75 % sous antifibrosant)",
+     "effet": "Perte de capacité vitale −49,9 mL contre −136,4 mL sous placebo (différence 95,6 mL).",
+     "mecanisme": "Dilate les vaisseaux du poumon et freine les cellules de la fibrose.",
+     "prudence": "Toux, maux de tête ; pas d'effet démontré sur les exacerbations.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_teton",
+     "resume": "Déclin respiratoire divisé par 2,7"
     }
    ],
    "guerison": [
@@ -29726,6 +29771,113 @@
      ],
      "source": "pm42586375",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "mepolizumab_bpco",
+     "nom": "Mépolizumab (BPCO avec éosinophiles élevés)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "severe",
+      "moderee"
+     ],
+     "dose": "Injection mensuelle",
+     "duree": "52 semaines",
+     "population": "Essai MATINEE (804 patients)",
+     "effet": "Exacerbations 0,80 contre 1,01 par an (−21 %) ; première exacerbation retardée (419 contre 321 jours).",
+     "mecanisme": "Bloque l'IL-5 et les éosinophiles.",
+     "prudence": "Seulement si éosinophiles élevés ; coûteux.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_matinee",
+     "resume": "Exacerbations −21 %"
+    },
+    {
+     "id": "valves_bronchiques",
+     "nom": "Valves dans les bronches (emphysème)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Endoscopie",
+     "duree": "Une intervention",
+     "population": "Essai LIBERATE (190 patients)",
+     "effet": "VEMS amélioré d'au moins 15 % chez 47,7 % contre 16,8 % ; marche +39 m ; essoufflement moindre.",
+     "mecanisme": "Ferme la zone la plus détruite, le reste du poumon respire mieux.",
+     "prudence": "Pneumothorax possible ; seulement pour certains emphysèmes sans ventilation collatérale.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_liberate",
+     "resume": "Souffle amélioré"
+    },
+    {
+     "id": "roflumilast_bpco",
+     "nom": "Roflumilast",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "52 semaines",
+     "population": "Essai REACT (1 945 patients)",
+     "effet": "Exacerbations −13 à −14 % selon l'analyse.",
+     "mecanisme": "Inhibe la PDE4 et l'inflammation.",
+     "prudence": "Diarrhée, perte de poids, troubles du sommeil.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_react",
+     "resume": "Exacerbations −14 %"
+    },
+    {
+     "id": "vni_domicile",
+     "nom": "Ventilation non invasive + oxygène à domicile après hospitalisation",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "severe"
+     ],
+     "dose": "Masque la nuit",
+     "duree": "12 mois",
+     "population": "Essai HOT-HMV (116 patients)",
+     "effet": "Réhospitalisation ou décès à 12 mois 63,4 % contre 80,4 % (HR 0,49).",
+     "mecanisme": "Évacue le gaz carbonique en excès.",
+     "prudence": "Pour patients avec gaz carbonique élevé ; appareillage à apprendre.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_hothmv",
+     "resume": "Réhospitalisations −51 %"
+    },
+    {
+     "id": "benralizumab_crise_bpco",
+     "nom": "Benralizumab pendant une exacerbation à éosinophiles",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "severe",
+      "moderee"
+     ],
+     "dose": "Une injection",
+     "duree": "Une fois",
+     "population": "Essai ABRA (158 patients, asthme et BPCO)",
+     "effet": "Échecs de traitement à 90 jours moins fréquents qu'avec la cortisone seule (45 % contre 74 %).",
+     "mecanisme": "Supprime les éosinophiles.",
+     "prudence": "Seulement si éosinophiles élevés pendant la crise.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_abra",
+     "resume": "Moins d'échecs"
     }
    ],
    "guerison": [
@@ -38320,6 +38472,27 @@
      ],
      "source": "pm41780080",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "benralizumab_crise_asthme",
+     "nom": "Benralizumab pendant une crise à éosinophiles",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "Une injection",
+     "duree": "Une fois",
+     "population": "Essai ABRA (158 patients, asthme et BPCO)",
+     "effet": "Échecs de traitement à 90 jours moins fréquents qu'avec la cortisone seule (45 % contre 74 %).",
+     "mecanisme": "Supprime les éosinophiles.",
+     "prudence": "Seulement si éosinophiles élevés pendant la crise.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pm_abra",
+     "resume": "Moins d'échecs"
     }
    ],
    "guerison": [
