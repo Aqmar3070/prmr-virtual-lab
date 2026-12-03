@@ -832,3 +832,8 @@ test('Lot 63 : guérisons rapportées (ovaire, estomac) et études ajoutées (mi
 test('Lot 64 : chaque maladie a au moins une proposition propre (combinaison ou piste)',()=>{
  for(const m of registre.maladies) assert.ok((m.pistes||[]).length||(m.guerison||[]).some(g=>g.type==='hypothese'),m.id);
 });
+
+test('Lot 66 : études humaines repérées par les matrices de repositionnement (22 fiches)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['bpco','nr_bpco'],['rch','niclosamide_lavement'],['hsf','pirfenidone_hsf'],['melanome','montelukast_uveal'],['cirrhose','bempedoique_cirrhose'],['cancer_orl','sartans_nasopharynx']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
+});
