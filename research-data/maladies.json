@@ -4840,6 +4840,58 @@
   "al2022_nlrp3_htap": {
    "source": "Al-Qazazi et coll. · Am J Respir Crit Care Med 2022, l'activation de NLRP3 des macrophages favorise l'insuffisance du ventricule droit dans l'HTAP",
    "url": "https://doi.org/10.1164/rccm.202110-2274OC"
+  },
+  "werthmann2017_gui_melanome": {
+   "source": "Werthmann et coll. · Medicine (Baltimore) 2017, rémission complète d'un mélanome métastatique sous gui à forte dose provoquant la fièvre",
+   "url": "https://doi.org/10.1097/MD.0000000000008731"
+  },
+  "schlabe2018_regression": {
+   "source": "Schlabe et coll. · Int J Oral Maxillofac Surg 2018, régression spontanée complète d'une métastase de mélanome de la mâchoire",
+   "url": "https://doi.org/10.1016/j.ijom.2018.06.007"
+  },
+  "reynel2018_gui_col": {
+   "source": "Reynel et coll. · Medicine (Baltimore) 2018, extrait de gui injecté dans un carcinome in situ du col",
+   "url": "https://doi.org/10.1097/MD.0000000000013420"
+  },
+  "zhang2026_tislelizumab_col": {
+   "source": "Zhang et coll. · Front Pharmacol 2026, réponse complète de plus de 5 ans au tislélizumab dans un cancer du col avancé",
+   "url": "https://doi.org/10.3389/fphar.2026.1947402"
+  },
+  "okamoto2022_curietherapie": {
+   "source": "Okamoto et coll. · J Contemp Brachytherapy 2022, cancer de la prostate à très haut risque guéri par curiethérapie + radiothérapie externe (suivi long)",
+   "url": "https://doi.org/10.5114/jcb.2022.119637"
+  },
+  "chen2026_malt_hp_neg": {
+   "source": "Chen et coll. · Medicine (Baltimore) 2026, rémission complète d'un lymphome MALT gastrique H. pylori négatif après éradication",
+   "url": "https://doi.org/10.1097/MD.0000000000050407"
+  },
+  "khoury2022_pembro_vzv": {
+   "source": "Khoury et coll. · Ther Adv Med Oncol 2022, réponse exceptionnelle au pembrolizumab pendant un zona",
+   "url": "https://doi.org/10.1177/17588359221122729"
+  },
+  "ma2026_bev_iode125": {
+   "source": "Ma et coll. · Medicine (Baltimore) 2026, rémission complète prolongée d'un adénocarcinome du poumon par bévacizumab + grains d'iode 125",
+   "url": "https://doi.org/10.1097/MD.0000000000047018"
+  },
+  "benido2023_sitagliptine": {
+   "source": "Benido Silva et coll. · Cureus 2023, rémission complète de 6 ans d'un diabète de type 1 de l'adulte sous sitagliptine",
+   "url": "https://doi.org/10.7759/cureus.34376"
+  },
+  "sarnacki2025_cbd_emas": {
+   "source": "Sarnacki et coll. · Epileptic Disord 2025, disparition rapide des crises sous cannabidiol (épilepsie myoclono-atonique)",
+   "url": "https://doi.org/10.1002/epd2.20321"
+  },
+  "lewin2023_hairan": {
+   "source": "Lewin et coll. · JCEM Case Rep 2023, syndrome HAIR-AN (forme sévère de SOPK) résolu après sleeve gastrectomie",
+   "url": "https://doi.org/10.1210/jcemcr/luac030"
+  },
+  "guler2021_pso_greffe": {
+   "source": "Güler et coll. · Turk J Pediatr 2021, rémission du psoriasis de l'enfant après greffe de moelle",
+   "url": "https://doi.org/10.24953/turkjped.2021.06.017"
+  },
+  "alshaikh2023_vitiligo": {
+   "source": "Alshaikh et coll. · Medicina (Kaunas) 2023, repigmentation spontanée d'un vitiligo",
+   "url": "https://doi.org/10.3390/medicina59030427"
   }
  },
  "maladies": [
@@ -8962,6 +9014,26 @@
      ],
      "source": "zielinski2022_treg_rituximab",
      "resume": "Combinaison prometteuse"
+    },
+    {
+     "id": "sitagliptine_lune_de_miel",
+     "nom": "Sitagliptine + alimentation pauvre en glucides après insuline intensive",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Insuline intensive 3 mois puis sitagliptine 100 mg par jour",
+     "duree": "6 ans",
+     "population": "Cas rapporté (adulte de 33 ans, anticorps anti-GAD positifs)",
+     "effet": "Rémission complète sans insuline pendant 6 ans, la plus longue décrite.",
+     "mecanisme": "Préserve les cellules bêta restantes et prolonge la « lune de miel ».",
+     "prudence": "Un seul cas ; la plupart des diabétiques de type 1 ne peuvent pas arrêter l'insuline : ne jamais l'arrêter sans avis médical (risque d'acidocétose mortelle).",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "benido2023_sitagliptine",
+     "resume": "6 ans sans insuline"
     }
    ],
    "lacune": "Aucune substance naturelle avec un essai randomisé démontrant un effet sur le diabète de type 1 n'a été retrouvée dans les sources consultées à ce jour.",
@@ -9098,6 +9170,22 @@
       }
      ],
      "source": "dejgaard2024_newlira"
+    },
+    {
+     "id": "dt1_sitagliptine_6ans",
+     "type": "obtenue",
+     "titre": "6 ans sans insuline sous sitagliptine (diabète de type 1 de l'adulte)",
+     "objectif": "Rémission prolongée",
+     "resultat": "Insuline arrêtée après 3 mois, rémission complète maintenue 6 ans.",
+     "composants": [
+      {
+       "nom": "Sitagliptine",
+       "role": "protège les cellules bêta",
+       "ref": "sitagliptine_lune_de_miel"
+      }
+     ],
+     "risques": "Acidocétose si la rémission prend fin sans surveillance.",
+     "source": "benido2023_sitagliptine"
     }
    ],
    "pistes": [
@@ -12933,6 +13021,26 @@
      ],
      "source": "tombal2026_arasens",
      "resume": "Triple traitement efficace"
+    },
+    {
+     "id": "curietherapie_haute_dose",
+     "nom": "Curiethérapie à bas débit + radiothérapie externe à dose élevée",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "localise"
+     ],
+     "dose": "Dose biologique d'au moins 220 Gy",
+     "duree": "Une fois",
+     "population": "Cas de cancer à très haut risque, suivi long",
+     "effet": "Guérison de cancers localement avancés à très haut risque, y compris avec atteinte des vésicules séminales.",
+     "mecanisme": "Grains radioactifs placés dans la prostate + rayons externes.",
+     "prudence": "Peu de cas ; troubles urinaires et rectaux possibles ; centres expérimentés.",
+     "zones": [
+      "prostate"
+     ],
+     "source": "okamoto2022_curietherapie",
+     "resume": "Guérison locale"
     }
    ],
    "guerison": [
@@ -13043,6 +13151,22 @@
      ],
      "source": "tombal2026_arasens",
      "source2": "li2026_exercice_adt"
+    },
+    {
+     "id": "prostate_curie_gueri",
+     "type": "obtenue",
+     "titre": "Cancer de la prostate à très haut risque guéri par curiethérapie + radiothérapie",
+     "objectif": "Guérison sans chirurgie",
+     "resultat": "Pas de récidive au long cours chez des patients à très haut risque.",
+     "composants": [
+      {
+       "nom": "Curiethérapie + radiothérapie",
+       "role": "détruit la tumeur",
+       "ref": "curietherapie_haute_dose"
+      }
+     ],
+     "risques": "Rétrécissement de l'urètre, saignement rectal.",
+     "source": "okamoto2022_curietherapie"
     }
    ],
    "pistes": []
@@ -13582,6 +13706,46 @@
      ],
      "source": "shi2026_acupuncture_col",
      "resume": "Soulage"
+    },
+    {
+     "id": "gui_cis_col",
+     "nom": "Extrait de gui injecté dans un carcinome in situ du col",
+     "type": "naturel",
+     "force": "cas",
+     "stades": [
+      "precancer"
+     ],
+     "dose": "Injections dans la lésion et sous la peau",
+     "duree": "Plusieurs mois",
+     "population": "Cas rapporté (47 ans)",
+     "effet": "Premier cas rapporté de rémission complète d'un carcinome in situ du col sous gui, sans hystérectomie.",
+     "mecanisme": "Effet toxique et immunostimulant du gui.",
+     "prudence": "Un seul cas ; la patiente a refusé l'hystérectomie : le traitement chirurgical reste la référence.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "reynel2018_gui_col",
+     "resume": "Lésion disparue"
+    },
+    {
+     "id": "tislelizumab_col",
+     "nom": "Tislélizumab (anti-PD-1), cancer du col avancé",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Perfusions avec chimiothérapie",
+     "duree": "Plusieurs années",
+     "population": "Cas rapporté",
+     "effet": "Rémission complète de plus de 5 ans, même dans une tumeur pMMR ; reprise possible après un infarctus lié au traitement.",
+     "mecanisme": "Lève le frein du système immunitaire.",
+     "prudence": "Un seul cas ; surveiller le cœur sous immunothérapie.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "zhang2026_tislelizumab_col",
+     "resume": "Plus de 5 ans de rémission"
     }
    ],
    "guerison": [
@@ -13670,6 +13834,22 @@
      ],
      "source": "dixit2026_autoprelevement",
      "source2": "liu2024_hsil_local"
+    },
+    {
+     "id": "col_tislelizumab_5ans",
+     "type": "obtenue",
+     "titre": "Rémission complète de plus de 5 ans d'un cancer du col avancé",
+     "objectif": "Disparition du cancer",
+     "resultat": "Rémission complète maintenue plus de 5 ans sous immunothérapie associée.",
+     "composants": [
+      {
+       "nom": "Tislélizumab",
+       "role": "immunothérapie",
+       "ref": "tislelizumab_col"
+      }
+     ],
+     "risques": "Effets immunitaires dont atteinte cardiaque.",
+     "source": "zhang2026_tislelizumab_col"
     }
    ],
    "pistes": []
@@ -16242,6 +16422,46 @@
      ],
      "source": "li2023_medicaments_ici",
      "resume": "Moins préoccupant dans le mélanome"
+    },
+    {
+     "id": "gui_fievre_melanome",
+     "nom": "Extrait de gui (Viscum album) à forte dose provoquant la fièvre",
+     "type": "naturel",
+     "force": "cas",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Sous la peau puis à très forte dose en perfusion et dans les lésions",
+     "duree": "Plusieurs années",
+     "population": "Cas rapporté (66 ans, ganglions atteints)",
+     "effet": "Toutes les métastases ont disparu après 2 ans ; sans tumeur 5 ans après l'intensification ; seulement fièvre et symptômes grippaux.",
+     "mecanisme": "Forte stimulation immunitaire et effet toxique direct sur les cellules tumorales.",
+     "prudence": "Un seul cas : la patiente a refusé l'immunothérapie, qui reste le traitement de référence ; ne jamais retarder un traitement prouvé.",
+     "zones": [
+      "skin"
+     ],
+     "source": "werthmann2017_gui_melanome",
+     "resume": "Rémission complète durable"
+    },
+    {
+     "id": "regression_spontanee_melanome",
+     "nom": "Régression spontanée d'une métastase",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Surveillance",
+     "duree": "Plus de 2 ans",
+     "population": "Cas rapporté",
+     "effet": "Métastase de la mâchoire disparue spontanément, patient sans symptôme plus de 2 ans après.",
+     "mecanisme": "Réaction immunitaire spontanée contre ce cancer très immunogène.",
+     "prudence": "Phénomène exceptionnel et imprévisible : ne justifie jamais d'attendre sans traitement.",
+     "zones": [
+      "skin"
+     ],
+     "source": "schlabe2018_regression",
+     "resume": "Disparition spontanée"
     }
    ],
    "guerison": [
@@ -16310,6 +16530,45 @@
      ],
      "source": "vandenhoek2026_chopin",
      "source2": "wang2025_tebentafusp"
+    },
+    {
+     "id": "melanome_gui_5ans",
+     "type": "obtenue",
+     "titre": "Rémission complète d'un mélanome métastatique sous gui à forte dose",
+     "objectif": "Disparition des métastases",
+     "resultat": "Plus aucune métastase après 2 ans, sans tumeur 5 ans après.",
+     "composants": [
+      {
+       "nom": "Gui à forte dose",
+       "role": "stimule l'immunité",
+       "ref": "gui_fievre_melanome"
+      }
+     ],
+     "risques": "Fièvre, réactions allergiques ; perte de chance si l'immunothérapie est refusée.",
+     "source": "werthmann2017_gui_melanome"
+    },
+    {
+     "id": "h_melanome_pembro_gui",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Pembrolizumab + gui provoquant la fièvre",
+     "objectif": "Plus de réponses complètes dans le mélanome métastatique",
+     "raisonnement": "Le pembrolizumab lève le frein immunitaire ; le gui à forte dose a obtenu une rémission complète seul en stimulant l'immunité. Associer les deux pourrait augmenter les réponses complètes ; jamais testé.",
+     "a_tester": "Essai de phase 2 : taux de réponse complète.",
+     "risques": "Addition des effets immunitaires ; fièvre.",
+     "composants": [
+      {
+       "nom": "Pembrolizumab",
+       "role": "lève le frein",
+       "ref": "pembrolizumab_10ans"
+      },
+      {
+       "nom": "Gui",
+       "role": "stimule",
+       "ref": "gui_fievre_melanome"
+      }
+     ],
+     "source": "werthmann2017_gui_melanome"
     }
    ],
    "pistes": []
@@ -16719,6 +16978,28 @@
      ],
      "source": "wang2026_granules_poumon",
      "resume": "Tendance non prouvée"
+    },
+    {
+     "id": "bev_iode125",
+     "nom": "Bévacizumab + grains d'iode 125 (après échec de la chimiothérapie)",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Implantation de grains radioactifs + perfusions",
+     "duree": "Plusieurs années",
+     "population": "Cas rapporté (métastases cérébrales et pulmonaires)",
+     "effet": "Rémission complète prolongée d'un adénocarcinome sans mutation ciblable, après échec de la chimiothérapie.",
+     "mecanisme": "Irradiation locale continue + blocage des vaisseaux de la tumeur.",
+     "prudence": "Un seul cas ; technique disponible surtout en Chine.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "brain"
+     ],
+     "source": "ma2026_bev_iode125",
+     "resume": "Rémission complète"
     }
    ],
    "guerison": [
@@ -16741,6 +17022,22 @@
      ],
      "risques": "Pneumonie liée au rayonnement ou à l'immunothérapie, effets immunitaires.",
      "source": "pacific5"
+    },
+    {
+     "id": "poumon_bev_iode_rc",
+     "type": "obtenue",
+     "titre": "Rémission complète prolongée par bévacizumab + iode 125",
+     "objectif": "Disparition des métastases",
+     "resultat": "Rémission complète maintenue plusieurs années.",
+     "composants": [
+      {
+       "nom": "Bévacizumab + iode 125",
+       "role": "local + vaisseaux",
+       "ref": "bev_iode125"
+      }
+     ],
+     "risques": "Saignement, hypertension, radionécrose.",
+     "source": "ma2026_bev_iode125"
     }
    ],
    "pistes": [
@@ -20105,6 +20402,28 @@
      ],
      "source": "tsao2026_zinc",
      "resume": "Tendance favorable en bain de bouche"
+    },
+    {
+     "id": "pembro_zona_orl",
+     "nom": "Pembrolizumab avec zona survenu pendant le traitement",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Quelques perfusions",
+     "duree": "Courte",
+     "population": "Cas rapporté",
+     "effet": "Réponse complète durable après peu de perfusions, attribuée à la stimulation immunitaire par le virus du zona.",
+     "mecanisme": "Le virus pourrait agir comme une immunothérapie virale.",
+     "prudence": "Un seul cas ; le rôle du zona est une hypothèse non démontrée, et l'immunothérapie expose à des effets immunitaires graves.",
+     "zones": [
+      "pharynx",
+      "larynx",
+      "tongue"
+     ],
+     "source": "khoury2022_pembro_vzv",
+     "resume": "Réponse complète"
     }
    ],
    "guerison": [
@@ -20136,6 +20455,22 @@
      ],
      "source": "gregoire2026_nimorazole",
      "source2": "nivopostop2026"
+    },
+    {
+     "id": "orl_pembro_rc",
+     "type": "obtenue",
+     "titre": "Réponse complète durable sous pembrolizumab",
+     "objectif": "Disparition du cancer",
+     "resultat": "Réponse complète prolongée après quelques perfusions.",
+     "composants": [
+      {
+       "nom": "Pembrolizumab",
+       "role": "immunothérapie",
+       "ref": "pembro_zona_orl"
+      }
+     ],
+     "risques": "Effets immunitaires.",
+     "source": "khoury2022_pembro_vzv"
     }
    ],
    "pistes": []
@@ -20322,6 +20657,26 @@
      ],
      "source": "swain2026_hodgkin_age",
      "resume": "Mieux toléré chez les âgés"
+    },
+    {
+     "id": "eradication_malt_hp_neg",
+     "nom": "Traitement contre H. pylori même sans H. pylori (lymphome MALT)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "malt"
+     ],
+     "dose": "Traitement d'éradication standard",
+     "duree": "2 semaines",
+     "population": "Cas rapporté",
+     "effet": "Rémission complète d'un lymphome MALT de l'estomac pourtant sans H. pylori détecté.",
+     "mecanisme": "Bactérie non détectée ou effet des antibiotiques sur d'autres germes.",
+     "prudence": "Un seul cas ; surveiller par endoscopie et passer à la radiothérapie si pas de réponse.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "chen2026_malt_hp_neg",
+     "resume": "Rémission sans chimiothérapie"
     }
    ],
    "guerison": [
@@ -20361,6 +20716,22 @@
       }
      ],
      "source": "rivera2024_nkt_pd1"
+    },
+    {
+     "id": "malt_hp_neg_gueri",
+     "type": "obtenue",
+     "titre": "Lymphome MALT H. pylori négatif en rémission complète après antibiotiques",
+     "objectif": "Guérir sans chimiothérapie ni radiothérapie",
+     "resultat": "Rémission complète après un simple traitement d'éradication.",
+     "composants": [
+      {
+       "nom": "Éradication",
+       "role": "antibiotiques",
+       "ref": "eradication_malt_hp_neg"
+      }
+     ],
+     "risques": "Troubles digestifs ; rechute possible.",
+     "source": "chen2026_malt_hp_neg"
     }
    ],
    "pistes": []
@@ -22083,6 +22454,26 @@
      ],
      "source": "sang2023_datura",
      "resume": "Guérisons rapportées, plante dangereuse"
+    },
+    {
+     "id": "greffe_moelle_pso",
+     "nom": "Greffe de moelle (faite pour une autre maladie)",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Allogreffe",
+     "duree": "Une fois",
+     "population": "Cas rapporté (enfant greffé pour aplasie)",
+     "effet": "Lésions de psoriasis entièrement disparues, sans signe 150 jours après.",
+     "mecanisme": "Remplace le système immunitaire.",
+     "prudence": "Jamais proposée pour le psoriasis seul : risques de la greffe beaucoup trop élevés.",
+     "zones": [
+      "skin"
+     ],
+     "source": "guler2021_pso_greffe",
+     "resume": "Disparition complète"
     }
    ],
    "guerison": [
@@ -22310,6 +22701,26 @@
      ],
      "source": "alsmadi2023_vitd_vitiligo",
      "resume": "Association utile"
+    },
+    {
+     "id": "repigmentation_spontanee",
+     "nom": "Repigmentation spontanée",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "stable"
+     ],
+     "dose": "—",
+     "duree": "3 ans après le début",
+     "population": "Cas rapporté",
+     "effet": "Pigment revenu dans les taches 3 ans après le début du vitiligo.",
+     "mecanisme": "Hypothèses : stress oxydatif et métabolisme corrigés ; le patient prenait des remèdes à base de curcuma.",
+     "prudence": "Phénomène rare et inexpliqué ; le rôle du curcuma n'est pas démontré.",
+     "zones": [
+      "skin"
+     ],
+     "source": "alshaikh2023_vitiligo",
+     "resume": "Rare mais possible"
     }
    ],
    "guerison": [
@@ -23758,6 +24169,26 @@
      ],
      "source": "sarangi2026_metformine",
      "resume": "Inefficace"
+    },
+    {
+     "id": "cbd_monotherapie_cas",
+     "nom": "Cannabidiol seul (épilepsie myoclono-atonique résistante)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Cannabidiol pharmaceutique",
+     "duree": "Au long cours",
+     "population": "2 enfants",
+     "effet": "Plus aucune crise en 7 à 30 jours.",
+     "mecanisme": "Réduit l'excitabilité des neurones.",
+     "prudence": "Deux cas ; cette épilepsie peut aussi s'améliorer spontanément vers 3 ans ; surveiller le foie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "sarnacki2025_cbd_emas",
+     "resume": "Crises disparues"
     }
    ],
    "guerison": [
@@ -23790,6 +24221,22 @@
      ],
      "risques": "Effets graves chez 33 %, dont faiblesse d'un côté du corps chez 26 % (attendue selon la zone opérée).",
      "source": "dwivedi2017_epilepsie"
+    },
+    {
+     "id": "epilepsie_cbd_sans_crise",
+     "type": "obtenue",
+     "titre": "Disparition des crises sous cannabidiol (épilepsie myoclono-atonique)",
+     "objectif": "Plus de crises",
+     "resultat": "Deux enfants résistants aux médicaments sans crise en 7 à 30 jours.",
+     "composants": [
+      {
+       "nom": "Cannabidiol",
+       "role": "anticonvulsivant",
+       "ref": "cbd_monotherapie_cas"
+      }
+     ],
+     "risques": "Somnolence, atteinte du foie avec le valproate.",
+     "source": "sarnacki2025_cbd_emas"
     }
    ],
    "pistes": []
@@ -27300,6 +27747,28 @@
      ],
      "source": "yang2026_acupuncture_sopk",
      "resume": "La mieux classée des acupunctures"
+    },
+    {
+     "id": "sleeve_hairan",
+     "nom": "Sleeve gastrectomie (SOPK sévère avec obésité, syndrome HAIR-AN)",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "metabolique"
+     ],
+     "dose": "Chirurgie bariatrique",
+     "duree": "Une fois",
+     "population": "Cas rapporté (32 ans, échec de 5 traitements)",
+     "effet": "Un an après : 32 % du poids perdu, règles normales, pilosité très améliorée, taches cutanées presque disparues.",
+     "mecanisme": "La baisse de l'insuline fait chuter les androgènes produits par l'ovaire.",
+     "prudence": "Un seul cas ; chirurgie réservée à l'obésité sévère, avec suivi nutritionnel à vie.",
+     "zones": [
+      "ovary_l",
+      "ovary_r",
+      "pancreas"
+     ],
+     "source": "lewin2023_hairan",
+     "resume": "SOPK sévère résolu"
     }
    ],
    "guerison": [
@@ -27327,6 +27796,22 @@
      ],
      "risques": "Troubles digestifs sous metformine ; à poursuivre pour garder l'effet.",
      "source": "irfan2026_multimodal"
+    },
+    {
+     "id": "sopk_sleeve_resolu",
+     "type": "obtenue",
+     "titre": "Forme sévère de SOPK résolue après chirurgie de l'obésité",
+     "objectif": "Règles normales, androgènes abaissés",
+     "resultat": "Règles revenues et hyperandrogénie très améliorée un an après la sleeve.",
+     "composants": [
+      {
+       "nom": "Sleeve gastrectomie",
+       "role": "baisse l'insuline",
+       "ref": "sleeve_hairan"
+      }
+     ],
+     "risques": "Complications chirurgicales, carences.",
+     "source": "lewin2023_hairan"
     }
    ],
    "pistes": []
