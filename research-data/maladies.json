@@ -3024,6 +3024,130 @@
   "tricou2024_tak003": {
    "source": "Tricou et coll. · Lancet Glob Health 2024, vaccin TAK-003 (Qdenga), résultats à 4,5 ans (20 099 enfants et adolescents)",
    "url": "https://doi.org/10.1016/S2214-109X(23)00522-3"
+  },
+  "hahn2002_sro": {
+   "source": "Hahn et coll. · Cochrane 2002, solution de réhydratation orale à osmolarité réduite chez l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD002847"
+  },
+  "minaz2024_probiotiques": {
+   "source": "Minaz et coll. · J Glob Health 2024, probiotiques dans la diarrhée aiguë ou persistante de l'enfant (98 études, 17 236 enfants)",
+   "url": "https://doi.org/10.7189/jogh.14.04236"
+  },
+  "michel2025_clausii": {
+   "source": "Michel et coll. · Adv Ther 2025, Bacillus clausii (Enterogermina) dans la gastro-entérite de l'enfant (méta-analyse)",
+   "url": "https://doi.org/10.1007/s12325-025-03221-8"
+  },
+  "hossain2026_etvax": {
+   "source": "Hossain et coll. · Lancet Infect Dis 2026, vaccin ETVAX contre E. coli entérotoxinogène chez l'enfant gambien (4 936 enfants)",
+   "url": "https://doi.org/10.1016/S1473-3099(25)00774-1"
+  },
+  "takia2025_bicarbonate": {
+   "source": "Takia et coll. · Indian J Pediatr 2025, bicarbonate en perfusion en plus de la réhydratation OMS (déshydratation sévère avec acidose)",
+   "url": "https://doi.org/10.1007/s12098-023-04925-x"
+  },
+  "heydari2025_nac": {
+   "source": "Heydari et coll. · BMC Pediatr 2025, N-acétylcystéine dans la gastro-entérite à rotavirus (essai préliminaire)",
+   "url": "https://doi.org/10.1186/s12887-025-05534-7"
+  },
+  "lou2026_boulardii": {
+   "source": "Lou et coll. · J Vis Exp 2026, Saccharomyces boulardii dans les entérites infectieuses (essai pédiatrique et cohorte adulte)",
+   "url": "https://doi.org/10.3791/70695"
+  },
+  "ciornolutchii2026_probio": {
+   "source": "Ciornolutchii et coll. · J Gastrointestin Liver Dis 2026, probiotiques et reflux (revue de 19 études)",
+   "url": "https://doi.org/10.15403/jgld-7118"
+  },
+  "chen2026_plantes_rgo": {
+   "source": "Chen et coll. · Front Pharmacol 2026, plantes chinoises dans le reflux (20 essais, 2 246 patients, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fphar.2026.1920738"
+  },
+  "nayyer2025_tegoprazan": {
+   "source": "Nayyer et coll. · Eur J Gastroenterol Hepatol 2025, tégoprazan contre IPP dans l'œsophagite érosive (méta-analyse)",
+   "url": "https://doi.org/10.1097/MEG.0000000000003030"
+  },
+  "chavan2026_arma": {
+   "source": "Chavan et coll. · Endoscopy 2026, ablation muqueuse antireflux contre geste simulé (58 patients résistants aux IPP)",
+   "url": "https://doi.org/10.1055/a-2740-9297"
+  },
+  "ghadiani2026_acupuncture": {
+   "source": "Ghadiani et coll. · Dis Esophagus 2026, acupuncture + IPP dose standard contre IPP forte dose (reflux résistant)",
+   "url": "https://doi.org/10.1093/dote/doag001"
+  },
+  "hirun2026_oreiller": {
+   "source": "Hirunrattanaporn et coll. · Neurogastroenterol Motil 2026, oreiller incliné contre IPP du soir (reflux nocturne, 24 patients)",
+   "url": "https://doi.org/10.1111/nmo.70256"
+  },
+  "hojo2026_arret_ipp": {
+   "source": "Hojo et coll. · J Gastroenterol 2026, arrêt immédiat ou progressif des IPP chez les utilisateurs au long cours (63 patients)",
+   "url": "https://doi.org/10.1007/s00535-026-02419-z"
+  },
+  "han2026_vonoprazan": {
+   "source": "Han et coll. · Curr Top Med Chem 2026, kévéprazan, vonoprazan et lansoprazole (méta-analyse en réseau, 2 864 patients)",
+   "url": "https://doi.org/10.2174/0115680266415138251125112043"
+  },
+  "fan2026_plantes_ra": {
+   "source": "Fan et coll. · BMC Complement Med Ther 2026, substances végétales dans la rhinite allergique (27 essais, 1 681 participants, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1186/s12906-026-05571-4"
+  },
+  "wang2026_probio_ra": {
+   "source": "Wang et coll. · BMC Immunol 2026, probiotiques dans la rhinite allergique (29 essais, 2 078 participants)",
+   "url": "https://doi.org/10.1186/s12865-026-00873-1"
+  },
+  "ma2026_acupuncture_ra": {
+   "source": "Ma et coll. · Front Med 2026, acupuncture dans la rhinite allergique (38 essais, 3 349 participants)",
+   "url": "https://doi.org/10.3389/fmed.2026.1835311"
+  },
+  "hoang2026_phlai": {
+   "source": "Hoang et coll. · Asian Pac J Allergy Immunol 2026, gélules de Phlai (Zingiber cassumunar), phase 3 contre placebo (262 patients)",
+   "url": "https://doi.org/10.12932/AP-090223-1541"
+  },
+  "rhapsody2026": {
+   "source": "Didier et coll. · Allergy 2026, RHAPSODY, gouttes sublinguales aux 5 graminées (445 adultes)",
+   "url": "https://doi.org/10.1111/all.70191"
+  },
+  "putera2026_scit": {
+   "source": "Putera et coll. · Respir Med 2026, désensibilisation sous-cutanée aux acariens chez l'enfant indonésien",
+   "url": "https://doi.org/10.1016/j.rmed.2026.108753"
+  },
+  "zheng2026_neurectomie": {
+   "source": "Zheng et coll. · Int Forum Allergy Rhinol 2026, neurectomie nasale postérieure contre radiofréquence, 2 ans (rhinite réfractaire)",
+   "url": "https://doi.org/10.1002/alr.70126"
+  },
+  "lo2026_exercice_ra": {
+   "source": "Lo et coll. · BMC Sports Sci Med Rehabil 2026, exercice physique et rhinite allergique de l'adulte (7 essais)",
+   "url": "https://doi.org/10.1186/s13102-026-01925-0"
+  },
+  "athena2026": {
+   "source": "Kristeleit et coll. · Ann Oncol 2026, ATHENA-MONO à 5 ans, rucaparib en entretien après le premier traitement (538 patientes)",
+   "url": "https://doi.org/10.1016/j.annonc.2025.10.007"
+  },
+  "rosella2026": {
+   "source": "Lorusso et coll. · Lancet 2026, ROSELLA, relacorilant + nab-paclitaxel dans le cancer résistant au platine (381 patientes)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)00462-9"
+  },
+  "keynoteb96": {
+   "source": "Colombo et coll. · Lancet 2026, KEYNOTE-B96, pembrolizumab + paclitaxel hebdomadaire, résistant au platine (643 patientes)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)00602-1"
+  },
+  "ukctocs2025": {
+   "source": "Menon et coll. · Health Technol Assess 2025, UKCTOCS, dépistage du cancer de l'ovaire dans la population générale (202 638 femmes)",
+   "url": "https://doi.org/10.3310/BHBR5832"
+  },
+  "horse2025": {
+   "source": "Fagotti et coll. · J Clin Oncol 2025, HORSE (MITO-18), chimiothérapie chauffée intrapéritonéale à la rechute (167 patientes)",
+   "url": "https://doi.org/10.1200/JCO.24.00686"
+  },
+  "yim2026_selenium": {
+   "source": "Yim et coll. · BMC Med 2026, sélénium intraveineux à forte dose contre la neuropathie de la chimiothérapie (68 patientes)",
+   "url": "https://doi.org/10.1186/s12916-026-04637-x"
+  },
+  "padova2025": {
+   "source": "Brouwer et coll. · Int J Gynecol Cancer 2025, PADOVA, exercice et alimentation pendant la chimiothérapie",
+   "url": "https://doi.org/10.1136/ijgc-2024-005634"
+  },
+  "cochrane2026_neoadj": {
+   "source": "Elderfield et coll. · Cochrane 2026, chimiothérapie avant ou après la chirurgie dans le cancer avancé de l'ovaire (5 essais, 2 380 patientes)",
+   "url": "https://doi.org/10.1002/14651858.CD005343.pub8"
   }
  },
  "maladies": [
@@ -13498,6 +13622,11 @@
      "id": "prevention_brca",
      "nom": "Prévention (mutation BRCA1 ou BRCA2)",
      "niveau": "faible"
+    },
+    {
+     "id": "resistant",
+     "nom": "Rechute résistante au platine",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -13586,9 +13715,202 @@
      ],
      "source": "domchek2010_brca",
      "resume": "Décès toutes causes 3 % contre 10 %"
+    },
+    {
+     "id": "rucaparib_entretien",
+     "nom": "Rucaparib en entretien après le premier traitement",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Comprimés en continu",
+     "duree": "Suivi d'environ 59 mois",
+     "population": "538 patientes, cancer avancé nouvellement traité",
+     "effet": "Survie sans progression 31,4 mois contre 12,0 si déficit de réparation de l'ADN (HR 0,52) ; 20,2 contre 9,2 mois pour toutes (HR 0,53).",
+     "mecanisme": "Inhibiteur de PARP : bloque la réparation de l'ADN des cellules tumorales.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "rr": 0.53,
+     "bas": 0.42,
+     "haut": 0.69,
+     "source": "athena2026",
+     "resume": "Progression retardée de 11 à 19 mois"
+    },
+    {
+     "id": "relacorilant_nab",
+     "nom": "Relacorilant + nab-paclitaxel",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "resistant"
+     ],
+     "dose": "Avec nab-paclitaxel",
+     "duree": "Suivi médian 24,8 mois",
+     "population": "381 patientes résistantes au platine, toutes déjà traitées par bévacizumab",
+     "effet": "Survie globale améliorée de façon significative par rapport au nab-paclitaxel seul.",
+     "mecanisme": "Bloque le récepteur du cortisol, qui protège la tumeur contre la chimiothérapie.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "rosella2026",
+     "resume": "Survie allongée"
+    },
+    {
+     "id": "pembro_paclitaxel_resistant",
+     "nom": "Pembrolizumab + paclitaxel hebdomadaire",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "resistant"
+     ],
+     "dose": "Paclitaxel chaque semaine + pembrolizumab",
+     "duree": "Analyse intermédiaire",
+     "population": "643 patientes résistantes au platine",
+     "effet": "Survie sans progression 8,3 contre 7,2 mois si PD-L1 positif (HR 0,72) ; aussi améliorée sur l'ensemble des patientes.",
+     "mecanisme": "Immunothérapie anti-PD-1.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "rr": 0.72,
+     "bas": 0.58,
+     "haut": 0.89,
+     "source": "keynoteb96",
+     "resume": "Progression retardée"
+    },
+    {
+     "id": "hipec_rechute",
+     "nom": "Chimiothérapie chauffée dans le ventre à la rechute (HIPEC)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Pendant la chirurgie de la rechute",
+     "duree": "Suivi médian 83 mois",
+     "population": "167 patientes en rechute sensible au platine",
+     "effet": "Survie sans progression 25 contre 23 mois ; survie spécifique à 5 ans 75,9 % contre 61,6 % avec la chirurgie seule.",
+     "mecanisme": "La chaleur et la chimiothérapie au contact du péritoine détruisent les cellules restantes.",
+     "zones": [
+      "ovary_l",
+      "ovary_r",
+      "pelvis"
+     ],
+     "source": "horse2025",
+     "resume": "Meilleure survie spécifique à 5 ans"
+    },
+    {
+     "id": "chimio_avant_apres",
+     "nom": "Chimiothérapie avant ou après la chirurgie",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Chimiothérapie première puis chirurgie, ou l'inverse",
+     "duree": "Selon les essais",
+     "population": "5 essais, 2 380 patientes",
+     "effet": "Même survie (HR 1,00) et même survie sans progression (HR 1,03) : on peut commencer par l'un ou l'autre.",
+     "mecanisme": "Réduire la tumeur avant d'opérer facilite la chirurgie.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "cochrane2026_neoadj",
+     "resume": "Survie identique"
+    },
+    {
+     "id": "depistage_ovaire_population",
+     "nom": "Dépistage dans la population générale (CA-125, échographie)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "prevention_brca"
+     ],
+     "dose": "Dépistage annuel",
+     "duree": "Suivi long",
+     "population": "202 638 femmes à risque moyen",
+     "effet": "Moins de cancers de stade III-IV découverts, mais aucune baisse des décès : les auteurs déconseillent ce dépistage.",
+     "mecanisme": "Trouver le cancer plus tôt.",
+     "prudence": "Résultat négatif ; ne s'applique pas aux femmes porteuses de BRCA.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "ukctocs2025",
+     "resume": "Ne sauve pas de vies"
+    },
+    {
+     "id": "selenium_neuropathie",
+     "nom": "Sélénium intraveineux contre la neuropathie de la chimiothérapie",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Forte dose en perfusion",
+     "duree": "Pendant la chimiothérapie",
+     "population": "68 patientes",
+     "effet": "Neuropathie de grade 2 ou troubles moteurs 3,3 % contre 23,3 % avant le 3e cycle ; pas de différence pour les formes légères à 3 mois.",
+     "mecanisme": "Antioxydant protecteur des nerfs.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "yim2026_selenium",
+     "resume": "Neuropathie modérée évitée"
+    },
+    {
+     "id": "padova_exercice",
+     "nom": "Exercice + conseils alimentaires pendant la chimiothérapie",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Programme supervisé",
+     "duree": "Pendant la chimiothérapie",
+     "population": "Essai PADOVA",
+     "effet": "Plus de patientes reçoivent au moins 85 % de la dose prévue (74,4 % contre 61,5 %, non significatif) ; pas d'effet sur la progression.",
+     "mecanisme": "Meilleure condition physique pour supporter la chimiothérapie.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "padova2025",
+     "resume": "Chimiothérapie un peu mieux tolérée"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_ovaire_entretien",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Chirurgie complète + HIPEC + entretien par inhibiteur de PARP",
+     "objectif": "Rémission prolongée après la première rechute",
+     "raisonnement": "La HIPEC améliore la survie spécifique après la chirurgie de la rechute ; les inhibiteurs de PARP en entretien retardent fortement la progression. Les deux agissent l'un sur les cellules restantes dans le ventre, l'autre sur la réparation de l'ADN.",
+     "a_tester": "Essai : chirurgie + HIPEC + rucaparib contre chirurgie + rucaparib, survie sans progression à 3 ans.",
+     "risques": "Toxicité de la HIPEC (reins, sang) ; anémie sous inhibiteur de PARP.",
+     "composants": [
+      {
+       "nom": "HIPEC",
+       "role": "nettoie le péritoine",
+       "ref": "hipec_rechute"
+      },
+      {
+       "nom": "Rucaparib",
+       "role": "entretien",
+       "ref": "rucaparib_entretien"
+      }
+     ],
+     "source": "horse2025",
+     "source2": "athena2026"
+    }
+   ],
    "pistes": []
   },
   {
@@ -19702,9 +20024,172 @@
      ],
      "source": "madhi2010_rotavirus",
      "resume": "Diarrhées sévères à rotavirus − 61 %"
+    },
+    {
+     "id": "sro_basse_osmolarite",
+     "nom": "Solution de réhydratation orale à osmolarité réduite",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Par petites gorgées selon les pertes",
+     "duree": "Jusqu'à réhydratation",
+     "population": "Enfants déshydratés (méta-analyse Cochrane)",
+     "effet": "Moins de perfusions imprévues (OR 0,59), moins de selles et de vomissements que l'ancienne solution OMS.",
+     "mecanisme": "Le glucose entraîne le sodium et l'eau à travers l'intestin.",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ],
+     "rr": 0.59,
+     "bas": 0.45,
+     "haut": 0.79,
+     "source": "hahn2002_sro",
+     "resume": "Perfusions − 41 %"
+    },
+    {
+     "id": "probiotiques_enfant_ma",
+     "nom": "Probiotiques chez l'enfant (méta-analyse de 98 études)",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "aigue",
+      "persistante"
+     ],
+     "dose": "Selon les souches",
+     "duree": "Quelques jours",
+     "population": "17 236 enfants de 0 à 10 ans",
+     "effet": "Plus de guérisons cliniques (RR 1,12) et diarrhée plus courte de 13 heures en moyenne.",
+     "mecanisme": "Rééquilibrent la flore et renforcent la barrière intestinale.",
+     "zones": [
+      "colon"
+     ],
+     "source": "minaz2024_probiotiques",
+     "resume": "Diarrhée raccourcie de 13 h"
+    },
+    {
+     "id": "bacillus_clausii",
+     "nom": "Bacillus clausii (Enterogermina)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Selon la préparation",
+     "duree": "Quelques jours",
+     "population": "Enfants (méta-analyse)",
+     "effet": "Moins de selles (g de Hedges 0,34) et séjour à l'hôpital plus court (0,27), aussi bien toléré que le témoin.",
+     "mecanisme": "Spores de bactérie bénéfique qui résistent à l'acidité de l'estomac.",
+     "zones": [
+      "colon"
+     ],
+     "source": "michel2025_clausii",
+     "resume": "Moins de selles, hospitalisation plus courte"
+    },
+    {
+     "id": "boulardii_enterite",
+     "nom": "Saccharomyces boulardii",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Selon l'étude",
+     "duree": "Quelques jours",
+     "population": "Essai pédiatrique et cohorte adulte",
+     "effet": "Durée de la diarrhée, hospitalisation et récidives améliorées dans chaque groupe d'âge.",
+     "mecanisme": "Levure probiotique qui neutralise certaines toxines.",
+     "zones": [
+      "colon"
+     ],
+     "source": "lou2026_boulardii",
+     "resume": "Utile chez l'enfant et l'adulte"
+    },
+    {
+     "id": "etvax_vaccin",
+     "nom": "Vaccin ETVAX contre E. coli entérotoxinogène",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Vaccin oral",
+     "duree": "Suivi d'une saison",
+     "population": "4 936 enfants gambiens",
+     "effet": "Efficacité 26,6 % non significative ; bonne production d'anticorps ; aucun effet grave lié au vaccin.",
+     "mecanisme": "Anticorps contre les facteurs d'attache et la toxine de la bactérie.",
+     "prudence": "Résultat non concluant.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "hossain2026_etvax",
+     "resume": "Protection non démontrée"
+    },
+    {
+     "id": "bicarbonate_deshydratation",
+     "nom": "Bicarbonate en perfusion (déshydratation sévère avec acidose)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Dose calculée en plus de la réhydratation OMS",
+     "duree": "Premières heures",
+     "population": "50 enfants en déshydratation sévère avec acidose",
+     "effet": "Acidose corrigée plus vite (8 h contre 12 h), moins de médicaments pour la tension en cas de choc, aucune complication grave contre 5 sur 25.",
+     "mecanisme": "Corrige l'acidité du sang plus vite que les liquides seuls.",
+     "prudence": "Petit essai ouvert ; à l'hôpital seulement.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "takia2025_bicarbonate",
+     "resume": "Acidose corrigée plus vite"
+    },
+    {
+     "id": "nac_rotavirus",
+     "nom": "N-acétylcystéine (rotavirus)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Non repris du résumé consulté",
+     "duree": "Pendant la diarrhée",
+     "population": "Enfants avec gastro-entérite à rotavirus",
+     "effet": "Diarrhée de 2 jours contre 3 et moins de selles, différences non significatives.",
+     "mecanisme": "Antioxydant ; réduit la production du virus en laboratoire.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "heydari2025_nac",
+     "resume": "Tendance non significative"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "sro_guerison",
+     "type": "obtenue",
+     "titre": "Réhydratation orale à osmolarité réduite",
+     "objectif": "Guérir la déshydratation sans perfusion",
+     "resultat": "Par rapport à l'ancienne solution OMS, la solution à osmolarité réduite diminue le recours imprévu à la perfusion (odds ratio 0,59), le volume des selles et les vomissements ; dans 3 essais, aucun enfant n'a eu besoin de perfusion.",
+     "composants": [
+      {
+       "nom": "Solution de réhydratation orale à osmolarité réduite",
+       "role": "remplace l'eau et le sel perdus",
+       "ref": "sro_basse_osmolarite"
+      },
+      {
+       "nom": "Zinc 10 à 14 jours",
+       "role": "raccourcit l'épisode",
+       "ref": "zinc_diarrhee"
+      }
+     ],
+     "risques": "Surveiller le sodium (hyponatrémie recherchée dans 6 essais).",
+     "source": "hahn2002_sro"
+    }
+   ],
    "pistes": []
   },
   {
@@ -20768,6 +21253,11 @@
      "id": "symptomes",
      "nom": "Reflux avec symptômes",
      "niveau": "faible"
+    },
+    {
+     "id": "resistant",
+     "nom": "Résistant aux IPP",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -20823,9 +21313,182 @@
      ],
      "source": "lotus",
      "resume": "Rémission 85 % à 5 ans sans médicament"
+    },
+    {
+     "id": "vonoprazan_rgo",
+     "nom": "Vonoprazan (bloqueur acide potassium-compétitif)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "20 à 40 mg par jour",
+     "duree": "2 à 8 semaines",
+     "population": "6 essais, 2 864 patients",
+     "effet": "Cicatrise plus vite que le lansoprazole 30 mg ; 40 mg plus efficace que 5 mg.",
+     "mecanisme": "Bloque la pompe à acide sans avoir besoin d'être activé.",
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "han2026_vonoprazan",
+     "resume": "Cicatrisation plus rapide"
+    },
+    {
+     "id": "tegoprazan_rgo",
+     "nom": "Tégoprazan",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Essais randomisés contre IPP",
+     "effet": "Efficacité comparable aux IPP pour cicatriser l'œsophagite ; plus d'effets indésirables liés au médicament (RR 1,23).",
+     "mecanisme": "Bloqueur acide potassium-compétitif.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "nayyer2025_tegoprazan",
+     "resume": "Équivalent aux IPP"
+    },
+    {
+     "id": "probiotiques_rgo",
+     "nom": "Probiotiques (B. lactis, L. gasseri)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "19 études",
+     "effet": "Moins de brûlures et de régurgitations avec B. lactis et L. gasseri ; certains essais montrent moins d'acide dans l'œsophage. Moins clair pour L. acidophilus et L. reuteri.",
+     "mecanisme": "Renforcent la barrière de la muqueuse et calment l'inflammation.",
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "ciornolutchii2026_probio",
+     "resume": "Brûlures réduites"
+    },
+    {
+     "id": "plantes_chinoises_rgo",
+     "nom": "Formules de plantes chinoises",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Selon les formules",
+     "duree": "Selon les essais",
+     "population": "20 essais, 2 246 patients",
+     "effet": "Plus efficaces que les IPP selon les essais (OR 4,13), symptômes mieux soulagés, moins de rechutes, sécurité équivalente.",
+     "mecanisme": "Plantes digestives (selon les formules).",
+     "prudence": "Essais surtout chinois, qualité variable.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "chen2026_plantes_rgo",
+     "resume": "Mieux que les IPP selon ces essais"
+    },
+    {
+     "id": "arma_ablation",
+     "nom": "Ablation muqueuse antireflux (endoscopie)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "resistant"
+     ],
+     "dose": "Un geste par endoscopie",
+     "duree": "6 mois",
+     "population": "58 patients résistants aux IPP",
+     "effet": "Qualité de vie améliorée d'au moins 50 % chez 71,4 % contre 3,6 % après geste simulé ; moins d'acide et de reflux.",
+     "mecanisme": "La cicatrice resserre la jonction entre œsophage et estomac.",
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "chavan2026_arma",
+     "resume": "7 patients sur 10 nettement mieux"
+    },
+    {
+     "id": "acupuncture_rgo",
+     "nom": "Acupuncture + IPP dose standard (reflux résistant)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "resistant"
+     ],
+     "dose": "Séances d'acupuncture",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé",
+     "effet": "Symptômes améliorés autant qu'avec une forte dose d'IPP, qualité de vie meilleure ; la forte dose agit mieux sur les régurgitations et le sommeil.",
+     "mecanisme": "Modulation de la motricité et de la sensibilité.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "ghadiani2026_acupuncture",
+     "resume": "Permet de ne pas augmenter les IPP"
+    },
+    {
+     "id": "oreiller_incline",
+     "nom": "Oreiller incliné (reflux nocturne)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Coussin en pente la nuit",
+     "duree": "4 semaines",
+     "population": "24 patients",
+     "effet": "Aussi efficace qu'un IPP de plus le soir sur les symptômes nocturnes, avec un meilleur sommeil.",
+     "mecanisme": "La gravité garde l'acide dans l'estomac.",
+     "zones": [
+      "esophagus"
+     ],
+     "source": "hirun2026_oreiller",
+     "resume": "Aussi bien qu'un IPP de plus"
+    },
+    {
+     "id": "arret_ipp",
+     "nom": "Arrêter les IPP au long cours",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Arrêt immédiat ou dose réduite progressivement",
+     "duree": "24 à 48 semaines",
+     "population": "63 utilisateurs au long cours",
+     "effet": "Arrêt réussi chez 74,2 % (immédiat) et 75,0 % (progressif) : pas de différence. Les plus âgés et ceux qui régurgitaient peu réussissent mieux.",
+     "mecanisme": "Beaucoup de patients n'ont plus besoin d'IPP.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "hojo2026_arret_ipp",
+     "resume": "3 sur 4 arrêtent sans problème"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "vonoprazan_cicatrisation",
+     "type": "obtenue",
+     "titre": "Œsophagite cicatrisée en 2 semaines",
+     "objectif": "Muqueuse de l'œsophage guérie",
+     "resultat": "Le vonoprazan 20 mg cicatrise l'œsophagite plus souvent que le lansoprazole 30 mg dès 2 semaines (6 essais, 2 864 patients) ; les formes sévères (C/D) cicatrisent moins bien.",
+     "composants": [
+      {
+       "nom": "Vonoprazan",
+       "role": "bloque l'acide plus fort et plus vite",
+       "ref": "vonoprazan_rgo"
+      }
+     ],
+     "risques": "Traitement à poursuivre selon les symptômes ; effets indésirables comparables aux IPP.",
+     "source": "han2026_vonoprazan"
+    }
+   ],
    "pistes": []
   },
   {
@@ -21184,6 +21847,16 @@
      "id": "saisonniere",
      "nom": "Rhinite saisonnière ou permanente",
      "niveau": "faible"
+    },
+    {
+     "id": "perannuelle",
+     "nom": "Toute l'année (acariens)",
+     "niveau": "modere"
+    },
+    {
+     "id": "refractaire",
+     "nom": "Réfractaire aux traitements",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -21237,9 +21910,218 @@
      ],
      "source": "gap_slit",
      "resume": "Rhinite − 22 à − 30 %, effet durable"
+    },
+    {
+     "id": "neurectomie_nasale",
+     "nom": "Neurectomie nasale postérieure ou radiofréquence",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "refractaire"
+     ],
+     "dose": "Geste par endoscopie",
+     "duree": "2 ans",
+     "population": "Rhinite allergique réfractaire",
+     "effet": "86,5 % et 84,9 % de répondeurs à 2 ans ; neurectomie supérieure sur l'écoulement et le nez bouché.",
+     "mecanisme": "Interrompt les nerfs parasympathiques du nez.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "zheng2026_neurectomie",
+     "resume": "85 % de répondeurs à 2 ans"
+    },
+    {
+     "id": "graminees_gouttes",
+     "nom": "Désensibilisation en gouttes sous la langue (5 graminées)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "saisonniere"
+     ],
+     "dose": "Gouttes quotidiennes",
+     "duree": "Une saison pollinique",
+     "population": "445 adultes",
+     "effet": "Score combiné symptômes-médicaments amélioré de 26,5 % par rapport au placebo.",
+     "mecanisme": "Habitue le système immunitaire au pollen.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "rhapsody2026",
+     "resume": "Symptômes − 26,5 %"
+    },
+    {
+     "id": "scit_acariens_enfant",
+     "nom": "Désensibilisation sous-cutanée aux acariens (enfant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "perannuelle"
+     ],
+     "dose": "Injections d'extrait d'acariens",
+     "duree": "Selon l'essai",
+     "population": "Enfants avec rhinite, avec ou sans asthme",
+     "effet": "Symptômes et médicaments réduits, douleur visuelle analogique et IgE totales en baisse.",
+     "mecanisme": "Tolérance immunitaire aux acariens.",
+     "zones": [
+      "pharynx",
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "putera2026_scit",
+     "resume": "Symptômes réduits chez l'enfant"
+    },
+    {
+     "id": "plantes_ra",
+     "nom": "Extraits de plantes (tomate, réglisse, spiruline, ginseng rouge fermenté)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "saisonniere",
+      "perannuelle"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "27 essais, 1 681 participants",
+     "effet": "Classement : extrait de tomate en tête pour les symptômes du nez, réglisse pour le questionnaire SNOT-22, spiruline pour la douleur et la qualité de vie, ginseng rouge fermenté pour les IgE.",
+     "mecanisme": "Effets anti-allergiques des polyphénols et caroténoïdes.",
+     "prudence": "Méta-analyse en réseau d'essais souvent petits.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "fan2026_plantes_ra",
+     "resume": "Tomate, réglisse, spiruline en tête"
+    },
+    {
+     "id": "phlai",
+     "nom": "Phlai (Zingiber cassumunar) en gélules",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "saisonniere",
+      "perannuelle"
+     ],
+     "dose": "100 mg par jour (200 mg n'a pas fait mieux)",
+     "duree": "4 semaines",
+     "population": "262 patients",
+     "effet": "Symptômes réduits à 100 mg (différence −0,62), moins d'écoulement et de démangeaisons du nez et des yeux ; nez bouché et éternuements non améliorés.",
+     "mecanisme": "Plante thaïlandaise anti-inflammatoire et antihistaminique.",
+     "zones": [
+      "pharynx",
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "hoang2026_phlai",
+     "resume": "Démangeaisons et écoulement réduits"
+    },
+    {
+     "id": "probiotiques_ra",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "saisonniere",
+      "perannuelle"
+     ],
+     "dose": "Selon les souches",
+     "duree": "Selon les essais",
+     "population": "29 essais, 2 078 participants",
+     "effet": "IgE totales en baisse, qualité de vie et symptômes du nez améliorés ; pas d'effet sur les yeux ni les éosinophiles.",
+     "mecanisme": "Rééquilibre l'immunité via l'intestin.",
+     "zones": [
+      "small_intestine",
+      "pharynx"
+     ],
+     "source": "wang2026_probio_ra",
+     "resume": "Qualité de vie améliorée"
+    },
+    {
+     "id": "acupuncture_ra",
+     "nom": "Acupuncture (seule ou avec les médicaments)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "saisonniere",
+      "perannuelle"
+     ],
+     "dose": "Séances selon les essais",
+     "duree": "Selon les essais",
+     "population": "38 essais, 3 349 participants",
+     "effet": "Symptômes du nez plus bas qu'avec les médicaments seuls (DMS −0,65), encore plus en association (−1,18) ; qualité de vie améliorée.",
+     "mecanisme": "Modulation nerveuse et immunitaire.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "ma2026_acupuncture_ra",
+     "resume": "S'ajoute bien aux médicaments"
+    },
+    {
+     "id": "exercice_ra",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "saisonniere",
+      "perannuelle"
+     ],
+     "dose": "Programmes réguliers",
+     "duree": "Selon les essais",
+     "population": "7 essais, 395 adultes",
+     "effet": "Symptômes, fonction nasale et marqueurs d'inflammation améliorés ; débit nasal inspiratoire nettement meilleur (DMS 0,99).",
+     "mecanisme": "L'effort décongestionne et calme l'inflammation.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "lo2026_exercice_ra",
+     "resume": "Nez plus dégagé"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "neurectomie_2ans",
+     "type": "obtenue",
+     "titre": "Rhinite réfractaire maîtrisée pendant 2 ans après un geste nasal",
+     "objectif": "Symptômes contrôlés sans traitement quotidien",
+     "resultat": "À 24 mois, 86,5 % des patients opérés par neurectomie nasale postérieure et 84,9 % après radiofréquence ont une amélioration cliniquement importante ; la neurectomie contrôle mieux et plus longtemps l'écoulement, le nez bouché et les démangeaisons.",
+     "composants": [
+      {
+       "nom": "Neurectomie nasale postérieure ou radiofréquence",
+       "role": "coupe ou calme les nerfs qui déclenchent l'écoulement",
+       "ref": "neurectomie_nasale"
+      }
+     ],
+     "risques": "Gestes chirurgicaux ; risques propres non détaillés dans le résumé.",
+     "source": "zheng2026_neurectomie"
+    },
+    {
+     "id": "h_ra_tolerance",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Désensibilisation + probiotiques + plante (Phlai ou spiruline)",
+     "objectif": "Tolérance durable à l'allergène",
+     "raisonnement": "La désensibilisation crée la tolérance, mais lentement ; les probiotiques abaissent les IgE et une plante comme le Phlai calme les symptômes pendant la phase d'installation. Mécanismes complémentaires (tolérance, terrain immunitaire, symptômes).",
+     "a_tester": "Essai sur 3 saisons : désensibilisation seule contre désensibilisation + probiotiques + Phlai ; symptômes et médicaments 1 an après l'arrêt.",
+     "risques": "Réactions allergiques à la désensibilisation ; interactions non étudiées.",
+     "composants": [
+      {
+       "nom": "Désensibilisation sublinguale",
+       "role": "tolérance",
+       "ref": "graminees_gouttes"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "baisse des IgE",
+       "ref": "probiotiques_ra"
+      },
+      {
+       "nom": "Phlai",
+       "role": "symptômes",
+       "ref": "phlai"
+      }
+     ],
+     "source": "rhapsody2026",
+     "source2": "wang2026_probio_ra"
+    }
+   ],
    "pistes": []
   },
   {
