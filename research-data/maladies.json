@@ -2636,6 +2636,50 @@
   "canini2017_lonafarnib": {
    "source": "Canini et coll. · Hepatol Commun 2017, lonafarnib dans l'hépatite delta chronique (12 patients, 28 jours)",
    "url": "https://doi.org/10.1002/hep4.1043"
+  },
+  "pacific5": {
+   "source": "Spigel et coll. · J Clin Oncol 2022, essai PACIFIC à 5 ans, durvalumab après chimioradiothérapie (stade III)",
+   "url": "https://doi.org/10.1200/jco.21.01308"
+  },
+  "keynote671": {
+   "source": "Spicer et coll. · Lancet 2024, KEYNOTE-671, pembrolizumab avant et après chirurgie (797 patients)",
+   "url": "https://doi.org/10.1016/s0140-6736(24)01756-2"
+  },
+  "laura2024": {
+   "source": "Lu et coll. · N Engl J Med 2024, essai LAURA, osimertinib après chimioradiothérapie (stade III, mutation EGFR)",
+   "url": "https://doi.org/10.1056/nejmoa2402614"
+  },
+  "harmoni6": {
+   "source": "Lu et coll. · Lancet 2026, HARMONi-6, ivonescimab + chimiothérapie contre tislélizumab + chimiothérapie (532 patients)",
+   "url": "https://doi.org/10.1016/s0140-6736(26)00966-9"
+  },
+  "tasuki52": {
+   "source": "Lee et coll. · Lung Cancer 2025, TASUKI-52 à 3 ans, nivolumab + chimiothérapie + bévacizumab",
+   "url": "https://doi.org/10.1016/j.lungcan.2025.108109"
+  },
+  "impower010_5": {
+   "source": "Felip et coll. · J Clin Oncol 2025, IMpower010 à 5 ans, atézolizumab après chirurgie et chimiothérapie",
+   "url": "https://doi.org/10.1200/jco-24-01681"
+  },
+  "skyscraper06": {
+   "source": "Socinski et coll. · JAMA Oncol 2026, SKYSCRAPER-06, tiragolumab + atézolizumab + chimiothérapie (essai arrêté)",
+   "url": "https://doi.org/10.1001/jamaoncol.2026.0818"
+  },
+  "nextac2": {
+   "source": "Mitsunaga et coll. · J Cachexia Sarcopenia Muscle 2025, NEXTAC-TWO, nutrition et exercice chez les 70 ans et plus (131 patients)",
+   "url": "https://doi.org/10.1002/jcsm.13871"
+  },
+  "parsons2010": {
+   "source": "Parsons et coll. · BMJ 2010, arrêt du tabac après le diagnostic d'un cancer du poumon débutant (méta-analyse)",
+   "url": "https://doi.org/10.1136/bmj.b5569"
+  },
+  "hangauer2017_gpx4": {
+   "source": "Hangauer et coll. · Nature 2017, les cellules cancéreuses « persistantes » dépendent de GPX4 (ferroptose)",
+   "url": "https://doi.org/10.1038/nature24297"
+  },
+  "eling2015_artesunate": {
+   "source": "Eling et coll. · Oncoscience 2015, l'artésunate déclenche la ferroptose des cellules cancéreuses",
+   "url": "https://doi.org/10.18632/oncoscience.160"
   }
  },
  "maladies": [
@@ -11287,6 +11331,11 @@
      "id": "opere",
      "nom": "Opéré (stade IB à IIIA)",
      "niveau": "modere"
+    },
+    {
+     "id": "stade3",
+     "nom": "Stade III non opérable",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -11394,10 +11443,255 @@
      ],
      "source": "adaura_maj",
      "resume": "Sans récidive à 4 ans : 73 % contre 38 %"
+    },
+    {
+     "id": "durvalumab_pacific",
+     "nom": "Durvalumab après chimioradiothérapie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stade3"
+     ],
+     "dose": "10 mg/kg toutes les 2 semaines pendant 12 mois",
+     "duree": "Suivi environ 5 ans",
+     "population": "713 patients, stade III non opérable",
+     "effet": "Décès − 28 % (HR 0,72) ; vivants à 5 ans 42,9 % contre 33,4 %.",
+     "mecanisme": "Anticorps anti-PD-L1 : lève le frein de l'immunité.",
+     "rr": 0.72,
+     "bas": 0.59,
+     "haut": 0.89,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "pacific5",
+     "resume": "Vivants à 5 ans : 43 % contre 33 %"
+    },
+    {
+     "id": "osimertinib_laura",
+     "nom": "Osimertinib après chimioradiothérapie (mutation EGFR)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stade3"
+     ],
+     "dose": "Jusqu'à progression",
+     "duree": "Suivi médian non repris du résumé consulté",
+     "population": "216 patients, stade III non opérable avec mutation EGFR",
+     "effet": "Survie sans progression médiane 39,1 mois contre 5,6 (HR 0,16). Survie globale encore immature.",
+     "mecanisme": "Bloque le récepteur EGFR muté qui fait proliférer la tumeur.",
+     "prudence": "Pneumonie radique chez 48 % (surtout légère).",
+     "rr": 0.16,
+     "bas": 0.1,
+     "haut": 0.24,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "laura2024",
+     "resume": "Progression retardée de près de 3 ans"
+    },
+    {
+     "id": "pembro_perioperatoire",
+     "nom": "Pembrolizumab avant et après chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "opere"
+     ],
+     "dose": "200 mg toutes les 3 semaines : 4 cures avec chimiothérapie avant, 13 cures après",
+     "duree": "Suivi médian 36,6 mois",
+     "population": "797 patients, stade II à IIIB opérable",
+     "effet": "Vivants à 3 ans 71 % contre 64 % (HR 0,72) ; survie sans événement 47,2 mois contre 18,3.",
+     "mecanisme": "L'immunité est activée pendant que la tumeur est encore en place, puis entretenue.",
+     "rr": 0.72,
+     "bas": 0.56,
+     "haut": 0.93,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "keynote671",
+     "resume": "Décès − 28 % autour de la chirurgie"
+    },
+    {
+     "id": "atezolizumab_adjuvant",
+     "nom": "Atézolizumab après chirurgie et chimiothérapie",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "1 200 mg toutes les 3 semaines, 16 cures",
+     "duree": "≥ 5 ans",
+     "population": "1 005 patients, stade IB à IIIA opéré",
+     "effet": "Pas de gain de survie sur l'ensemble (HR 0,97). Bénéfice net seulement si PD-L1 ≥ 50 % : décès − 53 % (HR 0,47).",
+     "mecanisme": "Anticorps anti-PD-L1.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "impower010_5",
+     "resume": "Utile seulement si PD-L1 ≥ 50 %"
+    },
+    {
+     "id": "ivonescimab_chimio",
+     "nom": "Ivonescimab + chimiothérapie (carcinome épidermoïde)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Avec paclitaxel et carboplatine 4 cures, puis ivonescimab seul",
+     "duree": "Suivi médian 21,4 mois",
+     "population": "532 patients chinois, carcinome épidermoïde avancé non traité",
+     "effet": "Décès − 34 % par rapport au tislélizumab + chimiothérapie (HR 0,66) ; survie médiane 27,9 mois contre 23,7.",
+     "mecanisme": "Anticorps double : bloque PD-1 (immunité) et VEGF (vaisseaux de la tumeur).",
+     "prudence": "Saignements graves 3 % contre 1 %.",
+     "rr": 0.66,
+     "bas": 0.5,
+     "haut": 0.87,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "harmoni6",
+     "resume": "Mieux que l'immunothérapie standard"
+    },
+    {
+     "id": "nivolumab_bevacizumab",
+     "nom": "Nivolumab + carboplatine, paclitaxel et bévacizumab",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Toutes les 3 semaines, 6 cures au plus",
+     "duree": "≥ 36 mois",
+     "population": "550 patients, cancer non épidermoïde avancé sans mutation ciblable",
+     "effet": "Survie médiane 31,6 mois contre 24,7 (HR 0,71) ; vivants à 3 ans 44,2 % contre 32,3 %.",
+     "mecanisme": "Immunothérapie + anti-vaisseaux + chimiothérapie.",
+     "rr": 0.71,
+     "bas": 0.57,
+     "haut": 0.88,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "tasuki52",
+     "resume": "Vivants à 3 ans : 44 % contre 32 %"
+    },
+    {
+     "id": "tiragolumab_echec",
+     "nom": "Tiragolumab + atézolizumab + chimiothérapie",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "600 mg toutes les 3 semaines",
+     "duree": "Suivi médian 11,8 mois",
+     "population": "542 patients, cancer non épidermoïde avancé",
+     "effet": "Moins bon que pembrolizumab + chimiothérapie : décès + 33 % (HR 1,33). Essai arrêté.",
+     "mecanisme": "Bloque TIGIT, un autre frein de l'immunité.",
+     "prudence": "Résultat négatif : effets mortels 10,1 % contre 5,9 %.",
+     "rr": 1.33,
+     "bas": 1.02,
+     "haut": 1.73,
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "skyscraper06",
+     "resume": "Échec, plus de décès"
+    },
+    {
+     "id": "arret_tabac_poumon",
+     "nom": "Arrêt du tabac après le diagnostic",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "opere",
+      "stade3"
+     ],
+     "dose": "Arrêt complet",
+     "duree": "Études d'observation",
+     "population": "10 études, surtout cancers débutants",
+     "effet": "Continuer à fumer multiplie par 2,94 le risque de décès et par 1,86 celui de récidive. Survie à 5 ans estimée 70 % chez ceux qui arrêtent contre 33 % (modèle).",
+     "mecanisme": "Le tabac entretient la progression du cancer et les seconds cancers.",
+     "prudence": "Études d'observation, pas d'essai randomisé.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "parsons2010",
+     "resume": "Fumer après le diagnostic : décès × 3"
+    },
+    {
+     "id": "nutrition_exercice_poumon",
+     "nom": "Programme nutrition + exercice à domicile (70 ans et plus)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Exercice à domicile, compléments d'acides aminés ramifiés, conseils diététiques",
+     "duree": "12 semaines",
+     "population": "131 patients de 70 ans et plus (poumon ou pancréas)",
+     "effet": "Pas de différence de survie sans dépendance (HR 0,97) ni des autres critères.",
+     "mecanisme": "Préserver le muscle pendant la chimiothérapie.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "nextac2",
+     "resume": "Aucun effet mesuré"
     }
    ],
-   "guerison": [],
-   "pistes": []
+   "guerison": [
+    {
+     "id": "pacific_5ans",
+     "type": "obtenue",
+     "titre": "Stade III non opérable : chimioradiothérapie puis durvalumab",
+     "objectif": "Contrôle durable sans progression",
+     "resultat": "À 5 ans, 33,1 % des patients sous durvalumab sont vivants et sans progression (19,0 % sous placebo) ; 42,9 % sont vivants (33,4 %).",
+     "composants": [
+      {
+       "nom": "Chimioradiothérapie",
+       "role": "détruit la tumeur localement"
+      },
+      {
+       "nom": "Durvalumab 12 mois",
+       "role": "réveille l'immunité contre les cellules restantes",
+       "ref": "durvalumab_pacific"
+      }
+     ],
+     "risques": "Pneumonie liée au rayonnement ou à l'immunothérapie, effets immunitaires.",
+     "source": "pacific5"
+    }
+   ],
+   "pistes": [
+    {
+     "id": "p_artesunate_osimertinib",
+     "nom": "Artésunate + osimertinib contre les cellules qui survivent au traitement ciblé",
+     "type": "medicament",
+     "situation": "Cancer du poumon avec mutation EGFR traité par osimertinib, pour éviter la rechute.",
+     "lesion": "Sous traitement ciblé, une petite réserve de cellules « persistantes » survit et donne plus tard la tumeur résistante.",
+     "fait_molecule": "L'artésunate (antipaludique) déclenche une mort cellulaire par le fer, la ferroptose, dans des cellules cancéreuses (Eling 2015).",
+     "fait_maladie": "Les cellules persistantes, dans de nombreux cancers et sous divers traitements, deviennent dépendantes de GPX4 ; bloquer GPX4 les tue par ferroptose et empêche la rechute chez la souris (Hangauer 2017).",
+     "lien": "Si l'artésunate pousse ces cellules persistantes, fragiles face à la ferroptose, vers la mort, il pourrait vider la réserve d'où vient la résistance.",
+     "formulation": "Chez un patient sous osimertinib, l'ajout d'artésunate pourrait éventuellement retarder l'apparition de la résistance.",
+     "recherche": "Aucune étude associant artésunate et osimertinib trouvée sur PubMed (recherche du 03/12/2026 : 0 résultat).",
+     "a_verifier": "D'abord sur cellules EGFR mutées rendues persistantes par l'osimertinib, puis chez la souris : mesurer la mort par ferroptose et le délai de rechute.",
+     "prudence": "Jamais testé. Interactions possibles ; l'artésunate est autorisé contre le paludisme en cures courtes, pas en usage prolongé.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "eling2015_artesunate",
+     "source2": "hangauer2017_gpx4"
+    }
+   ]
   },
   {
    "id": "cancers_rares",
