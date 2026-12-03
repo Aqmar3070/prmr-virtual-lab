@@ -3780,6 +3780,62 @@
   "park2019_antibio_1j": {
    "source": "Park et coll. · Turk J Gastroenterol 2019, antibiotique 1 jour contre 4 jours dans la diverticulite droite simple (176 patients)",
    "url": "https://doi.org/10.5152/tjg.2019.17775"
+  },
+  "shan2026_thermocoag": {
+   "source": "Shan et coll. · J Adv Res 2026, thermocoagulation guidée par SEEG contre lobectomie temporale (38 patients)",
+   "url": "https://doi.org/10.1016/j.jare.2025.06.042"
+  },
+  "sarangi2026_metformine": {
+   "source": "Sarangi et coll. · Naunyn Schmiedebergs Arch Pharmacol 2026, metformine ajoutée aux antiépileptiques (essai randomisé)",
+   "url": "https://doi.org/10.1007/s00210-025-04561-6"
+  },
+  "kawai2026_cenobamate": {
+   "source": "Kawai et coll. · Epilepsia 2026, cénobamate dans les crises focales non contrôlées (519 patients asiatiques)",
+   "url": "https://doi.org/10.1111/epi.70012"
+  },
+  "pratico2026_cbd": {
+   "source": "Praticò et coll. · Epilepsy Res 2026, cannabidiol dans les épilepsies pharmacorésistantes de l'enfant (63 études, 3 439 patients)",
+   "url": "https://doi.org/10.1016/j.eplepsyres.2026.107935"
+  },
+  "vaccarezza2026_keto": {
+   "source": "Vaccarezza et coll. · PLoS One 2026, régimes cétogènes dans l'épilepsie pharmacorésistante (revue systématique)",
+   "url": "https://doi.org/10.1371/journal.pone.0333334"
+  },
+  "rocket2026": {
+   "source": "Guttman-Yassky et coll. · Lancet 2026, ROCKET-IGNITE et ROCKET-HORIZON, rocatinlimab dans l'eczéma (1 495 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)01865-3"
+  },
+  "rezolve2026": {
+   "source": "Silverberg et coll. · Lancet 2026, REZOLVE-AD, rezpégaldesleukine (lymphocytes T régulateurs) dans l'eczéma (393 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01143-8"
+  },
+  "hidayati2022_vitd": {
+   "source": "Hidayati et coll. · F1000Res 2022, vitamine D dans l'eczéma de l'enfant (méta-analyse)",
+   "url": "https://doi.org/10.12688/f1000research.106957.2"
+  },
+  "aljabri2026_omega3": {
+   "source": "Aljabri et coll. · Front Allergy 2026, oméga-3 pendant la grossesse ou après la naissance contre l'eczéma (11 essais)",
+   "url": "https://doi.org/10.3389/falgy.2026.1963461"
+  },
+  "chrysikos2026_laser": {
+   "source": "Chrysikos et coll. · Langenbecks Arch Surg 2026, hémorroïdoplastie au laser contre hémorroïdopexie à la pince (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00423-026-04346-2"
+  },
+  "chen2026_sclerose": {
+   "source": "Chen et coll. · Front Med 2026, produits sclérosants dans les hémorroïdes (66 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fmed.2026.1915729"
+  },
+  "chen2022_acupuncture_hemo": {
+   "source": "Chen et coll. · Front Surg 2022, acupuncture contre la douleur après hémorroïdectomie (4 essais, 275 patients)",
+   "url": "https://doi.org/10.3389/fsurg.2022.815618"
+  },
+  "wranke2020_10ans": {
+   "source": "Wranke et coll. · J Viral Hepat 2020, suivi à 10 ans d'un essai de peginterféron dans l'hépatite delta",
+   "url": "https://doi.org/10.1111/jvh.13366"
+  },
+  "ouranos2025_hdv": {
+   "source": "Ouranos et coll. · Liver Int 2025, traitements de l'hépatite D (6 essais, 934 patients, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1111/liv.70232"
   }
  },
  "maladies": [
@@ -18347,6 +18403,105 @@
      "zones": [
       "brain"
      ]
+    },
+    {
+     "id": "thermocoagulation_seeg",
+     "nom": "Thermocoagulation guidée par électrodes (SEEG) au lieu de la lobectomie",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "adulte_temporal"
+     ],
+     "dose": "Destruction ciblée par la chaleur",
+     "duree": "1 an",
+     "population": "38 patients",
+     "effet": "Liberté des crises comparable ; mémoire et QI mieux préservés et beaucoup moins de pertes du champ visuel (16,7 % contre 75,0 %).",
+     "mecanisme": "Détruit seulement le foyer, sans enlever le lobe.",
+     "prudence": "Essai pilote.",
+     "zones": [
+      "brain"
+     ],
+     "source": "shan2026_thermocoag",
+     "resume": "Moins d'effets sur la mémoire"
+    },
+    {
+     "id": "cenobamate",
+     "nom": "Cénobamate",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "adulte_temporal"
+     ],
+     "dose": "Augmenté jusqu'à 100 mg/j et plus",
+     "duree": "8 semaines de titration",
+     "population": "519 patients",
+     "effet": "Pendant la montée de dose, 26,7 % sans aucune crise à 100 mg/j contre 8,5 % sous placebo (semaines 7-8).",
+     "mecanisme": "Renforce le courant sodique persistant inhibiteur et les récepteurs GABA.",
+     "zones": [
+      "brain"
+     ],
+     "source": "kawai2026_cenobamate",
+     "resume": "1 sur 4 sans crise dès la titration"
+    },
+    {
+     "id": "cbd_enfant_ma",
+     "nom": "Cannabidiol purifié (méta-analyse pédiatrique)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Selon les études",
+     "duree": "Selon les études",
+     "population": "37 études, 3 439 enfants",
+     "effet": "48,4 % des enfants ont au moins 50 % de crises en moins.",
+     "mecanisme": "Module plusieurs canaux et récepteurs.",
+     "prudence": "Études surtout d'observation.",
+     "zones": [
+      "brain"
+     ],
+     "source": "pratico2026_cbd",
+     "resume": "Un enfant sur deux répond"
+    },
+    {
+     "id": "cetogene_revue",
+     "nom": "Régimes cétogènes (revue 2026)",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "enfant",
+      "adulte_temporal"
+     ],
+     "dose": "Classique, Atkins modifié ou à faible index glycémique",
+     "duree": "Selon les études",
+     "population": "Enfants et adultes pharmacorésistants",
+     "effet": "Plus de répondeurs que le traitement habituel ; adhésion un peu plus faible ; peu de données sur la qualité de vie.",
+     "mecanisme": "Les corps cétoniques stabilisent les neurones.",
+     "zones": [
+      "brain"
+     ],
+     "source": "vaccarezza2026_keto",
+     "resume": "Efficace, mais difficile à suivre"
+    },
+    {
+     "id": "metformine_epilepsie",
+     "nom": "Metformine ajoutée aux antiépileptiques",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "adulte_temporal"
+     ],
+     "dose": "Dose testée",
+     "duree": "Selon l'essai",
+     "population": "Patients avec épilepsie active",
+     "effet": "Pas moins de crises que sous placebo.",
+     "mecanisme": "Hypothèse : frein de la voie mTOR.",
+     "prudence": "Résultat négatif.",
+     "zones": [
+      "brain"
+     ],
+     "source": "sarangi2026_metformine",
+     "resume": "Inefficace"
     }
    ],
    "guerison": [
@@ -19273,6 +19428,44 @@
      ],
      "source": "canini2017_lonafarnib",
      "resume": "Baisse virale sur 28 jours"
+    },
+    {
+     "id": "bulevirtide_peg",
+     "nom": "Bulévirtide + peginterféron ensemble",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Bulévirtide 10 mg + peginterféron",
+     "duree": "Fin de traitement",
+     "population": "6 essais, 934 patients",
+     "effet": "Réponse virale 8 fois plus probable qu'avec le peginterféron seul (OR 8,39) et 6 fois plus qu'avec le bulévirtide seul (OR 6,31).",
+     "mecanisme": "Bloquer l'entrée du virus + stimuler l'immunité.",
+     "zones": [
+      "liver"
+     ],
+     "source": "ouranos2025_hdv",
+     "resume": "La combinaison la plus efficace"
+    },
+    {
+     "id": "peg_10ans",
+     "nom": "Peginterféron : bénéfice à 10 ans chez les répondeurs",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Peginterféron alfa-2a",
+     "duree": "10 ans de suivi",
+     "population": "Patients d'un essai randomisé",
+     "effet": "Survie sans complication à 10 ans : 35 % avec cirrhose contre 76 % sans ; les répondeurs après l'arrêt ont un meilleur devenir à long terme.",
+     "mecanisme": "Contrôle immunitaire durable du virus.",
+     "zones": [
+      "liver"
+     ],
+     "source": "wranke2020_10ans",
+     "resume": "Répondre protège 10 ans"
     }
    ],
    "guerison": [
@@ -19291,6 +19484,30 @@
       }
      ],
      "risques": "Fièvre, fatigue, dépression, baisse des globules ; contre-indiqué dans la cirrhose décompensée."
+    },
+    {
+     "id": "h_hdv_double",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Bulévirtide + peginterféron puis arrêt chez les répondeurs",
+     "objectif": "Élimination durable du virus delta",
+     "raisonnement": "La combinaison donne la meilleure réponse en fin de traitement et le suivi à 10 ans montre que les répondeurs après l'arrêt évitent les complications. Prolonger la combinaison jusqu'à réponse puis arrêter pourrait guérir une partie des patients.",
+     "a_tester": "Essai : durée guidée par la réponse, virus indétectable 48 semaines après l'arrêt.",
+     "risques": "Effets du peginterféron (fatigue, dépression, cytopénies) ; contre-indiqué en cirrhose décompensée.",
+     "composants": [
+      {
+       "nom": "Bulévirtide",
+       "role": "bloque l'entrée",
+       "ref": "bulevirtide"
+      },
+      {
+       "nom": "Peginterféron",
+       "role": "immunité",
+       "ref": "bulevirtide_peg"
+      }
+     ],
+     "source": "ouranos2025_hdv",
+     "source2": "wranke2020_10ans"
     }
    ],
    "pistes": []
@@ -24934,6 +25151,82 @@
      ],
      "source": "beep",
      "resume": "Pas de prévention, plus d'infections"
+    },
+    {
+     "id": "rocatinlimab",
+     "nom": "Rocatinlimab (anti-OX40)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "modere_severe"
+     ],
+     "dose": "300 mg en injection",
+     "duree": "24 semaines",
+     "population": "1 495 patients",
+     "effet": "Eczéma amélioré d'au moins 75 % chez 42 % contre 13 % sous placebo.",
+     "mecanisme": "Bloque OX40, qui entretient les lymphocytes T mémoire responsables des rechutes.",
+     "zones": [
+      "skin"
+     ],
+     "source": "rocket2026",
+     "resume": "EASI-75 chez 42 %"
+    },
+    {
+     "id": "rezpegaldesleukine",
+     "nom": "Rezpégaldesleukine (stimule les lymphocytes régulateurs)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "modere_severe"
+     ],
+     "dose": "Injection toutes les 2 ou 4 semaines",
+     "duree": "16 semaines",
+     "population": "393 patients (phase 2b)",
+     "effet": "Score EASI −61 % contre −31 % sous placebo.",
+     "mecanisme": "IL-2 modifiée qui multiplie les lymphocytes T régulateurs, les « freins » de l'immunité.",
+     "zones": [
+      "skin"
+     ],
+     "source": "rezolve2026",
+     "resume": "Rééduque l'immunité"
+    },
+    {
+     "id": "vitd_eczema_enfant",
+     "nom": "Vitamine D chez l'enfant",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "modere_severe"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse pédiatrique",
+     "effet": "Sévérité améliorée ; dose et durée optimales inconnues.",
+     "mecanisme": "Renforce la barrière cutanée et l'immunité innée.",
+     "zones": [
+      "skin"
+     ],
+     "source": "hidayati2022_vitd",
+     "resume": "Sévérité améliorée"
+    },
+    {
+     "id": "omega3_grossesse_eczema",
+     "nom": "Oméga-3 pendant la grossesse ou chez le nourrisson",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prevention_nourrisson"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Grossesse ou première année",
+     "population": "11 essais",
+     "effet": "Pas de prévention constante ; moins d'eczéma allergique dans 2 essais chez des familles à risque.",
+     "mecanisme": "Anti-inflammatoires.",
+     "zones": [
+      "skin"
+     ],
+     "source": "aljabri2026_omega3",
+     "resume": "Prévention incertaine"
     }
    ],
    "guerison": [
@@ -24952,6 +25245,35 @@
       }
      ],
      "risques": "Conjonctivites et réactions au point d'injection ; rémission tant que le traitement est poursuivi."
+    },
+    {
+     "id": "h_eczema_tolerance",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Dupilumab puis rezpégaldesleukine ou rocatinlimab pour rééduquer l'immunité",
+     "objectif": "Rémission qui tient après l'arrêt du traitement",
+     "raisonnement": "Le dupilumab blanchit la peau mais l'eczéma revient souvent à l'arrêt ; le rocatinlimab cible les lymphocytes mémoire qui causent les rechutes et la rezpégaldesleukine renforce les lymphocytes régulateurs. Enchaîner « blanchir puis rééduquer » pourrait permettre d'arrêter.",
+     "a_tester": "Essai : après rémission sous dupilumab, relais par rocatinlimab ou rezpégaldesleukine puis arrêt ; part des patients sans rechute à 1 an sans traitement.",
+     "risques": "Infections, réactions au point d'injection ; produits encore en évaluation.",
+     "composants": [
+      {
+       "nom": "Dupilumab",
+       "role": "blanchit",
+       "ref": "dupilumab"
+      },
+      {
+       "nom": "Rocatinlimab",
+       "role": "lymphocytes mémoire",
+       "ref": "rocatinlimab"
+      },
+      {
+       "nom": "Rezpégaldesleukine",
+       "role": "lymphocytes régulateurs",
+       "ref": "rezpegaldesleukine"
+      }
+     ],
+     "source": "rocket2026",
+     "source2": "rezolve2026"
     }
    ],
    "pistes": []
@@ -25615,6 +25937,63 @@
      ],
      "source": "alonso2006_fibres",
      "resume": "Symptômes − 47 %, saignements − 50 %"
+    },
+    {
+     "id": "polidocanol_mousse",
+     "nom": "Sclérothérapie à la mousse de polidocanol",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "crise"
+     ],
+     "dose": "Injection de mousse",
+     "duree": "Selon les essais",
+     "population": "66 essais",
+     "effet": "Guérison 3 fois plus fréquente qu'avec le polidocanol liquide (OR 3,1), première pour la guérison et la satisfaction, peu de complications.",
+     "mecanisme": "La mousse ferme les vaisseaux de l'hémorroïde.",
+     "zones": [
+      "colon"
+     ],
+     "source": "chen2026_sclerose",
+     "resume": "Le sclérosant le plus efficace"
+    },
+    {
+     "id": "laser_hemorroides",
+     "nom": "Hémorroïdoplastie au laser",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "crise"
+     ],
+     "dose": "Laser sous anesthésie",
+     "duree": "Selon les études",
+     "population": "Méta-analyse",
+     "effet": "Opération plus courte (25,9 contre 33,0 min), moins de rétention d'urine (3,0 % contre 7,7 %) et pas de rétrécissement (0 % contre 4,5 %) par rapport à la pince.",
+     "mecanisme": "Le laser rétracte l'hémorroïde de l'intérieur.",
+     "zones": [
+      "colon"
+     ],
+     "source": "chrysikos2026_laser",
+     "resume": "Moins de complications"
+    },
+    {
+     "id": "electroacupuncture_hemo",
+     "nom": "Électro-acupuncture après l'opération",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "crise"
+     ],
+     "dose": "Séances après la chirurgie",
+     "duree": "Premiers jours",
+     "population": "4 essais, 275 patients",
+     "effet": "Douleur plus faible qu'avec une fausse acupuncture à 6 h, 24 h et lors de la première selle.",
+     "mecanisme": "Modulation de la douleur.",
+     "zones": [
+      "colon"
+     ],
+     "source": "chen2022_acupuncture_hemo",
+     "resume": "Moins mal après l'opération"
     }
    ],
    "guerison": [
