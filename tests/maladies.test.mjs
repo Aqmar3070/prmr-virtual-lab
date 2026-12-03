@@ -711,3 +711,10 @@ test('Lot 45 : neuropathie diabétique, cœliaque, BPCO, HTAP',()=>{
  assert.ok(m('neuropathie_diabetique').guerison.some(g=>g.id==='scs_sensibilite')&&m('coeliaque').substances.some(s=>s.id==='budesonide_coeliaque'));
  assert.ok(ids(m('bpco'),'moderee').includes('aerobie_bpco')&&m('htap').substances.some(s=>s.id==='ralinepag'));
 });
+
+test('Lot 46 : Duchenne, tuberculose résistante, rhume, gale, asthme, alopécie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('duchenne').substances.some(s=>s.id==='eplerenone_dmd')&&m('tuberculose_mr').substances.some(s=>s.id==='stream2_oral'));
+ assert.ok(m('gale').substances.some(s=>s.id==='permethrine_vs_ivermectine_bmj')&&m('asthme').guerison.some(g=>g.id==='remission_trilogie'));
+ assert.ok(ids(m('alopecie'),'chimiotherapie').includes('casque_refrigerant')&&m('rhume').substances.some(s=>s.id==='bencycloquidium'));
+});

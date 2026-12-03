@@ -3632,6 +3632,90 @@
   "hua2026_exercice_htap": {
    "source": "Hua et coll. · BMC Sports Sci Med Rehabil 2026, programmes d'exercice dans l'HTAP (16 essais, 644 participants)",
    "url": "https://doi.org/10.1186/s13102-026-01864-w"
+  },
+  "raman2015_eplerenone": {
+   "source": "Raman et coll. · Lancet Neurol 2015, éplérénone contre la cardiomyopathie débutante dans la myopathie de Duchenne (42 garçons)",
+   "url": "https://doi.org/10.1016/S1474-4422(14)70318-7"
+  },
+  "wang2024_vamorolone": {
+   "source": "Wang et coll. · Front Neurol 2024, doses de vamorolone dans la myopathie de Duchenne (méta-analyse en réseau, 193 patients)",
+   "url": "https://doi.org/10.3389/fneur.2024.1456559"
+  },
+  "ren2022_antioxydants": {
+   "source": "Ren et coll. · Eur Neurol 2022, antioxydants dans la myopathie de Duchenne (9 études)",
+   "url": "https://doi.org/10.1159/000525045"
+  },
+  "hammer2022_exercice_dmd": {
+   "source": "Hammer et coll. · J Rehabil Med 2022, entraînement physique dans la myopathie de Duchenne (méta-analyse)",
+   "url": "https://doi.org/10.2340/jrm.v53.985"
+  },
+  "stream2_2024": {
+   "source": "Goodall et coll. · Lancet Respir Med 2024, STREAM stade 2, schémas courts contre tuberculose résistante à la rifampicine (588 patients)",
+   "url": "https://doi.org/10.1016/S2213-2600(24)00186-3"
+  },
+  "zhang2024_bufei": {
+   "source": "Zhang et coll. · Chin J Integr Med 2024, granules Bufei Jiedu en plus du traitement de la tuberculose multirésistante (216 patients)",
+   "url": "https://doi.org/10.1007/s11655-024-3812-7"
+  },
+  "wagnew2023_denutrition": {
+   "source": "Wagnew et coll. · Int J Infect Dis 2023, dénutrition et résultats du traitement de la tuberculose multirésistante (63 études, 31 583 patients)",
+   "url": "https://doi.org/10.1016/j.ijid.2022.11.043"
+  },
+  "he2026_bcqb": {
+   "source": "He et coll. · QJM 2026, bromure de bencycloquidium en spray nasal dans le rhume (phase 3, 480 patients)",
+   "url": "https://doi.org/10.1093/qjmed/hcaf331"
+  },
+  "chen2026_probio_enfant": {
+   "source": "Chen et coll. · J Microbiol Biotechnol 2026, probiotiques contre les infections respiratoires récidivantes de l'enfant (essai randomisé)",
+   "url": "https://doi.org/10.4014/jmb.2511.11038"
+  },
+  "nakashima2026_euglene": {
+   "source": "Nakashima et coll. · Nutr J 2026, euglène (Euglena gracilis) dans l'alimentation et symptômes de rhume (essai randomisé)",
+   "url": "https://doi.org/10.1186/s12937-026-01350-6"
+  },
+  "kim2025_peach": {
+   "source": "Kim et coll. · Front Pharmacol 2025, PEACH, plantes médicinales dans le rhume de l'enfant (66 essais, 7 176 enfants)",
+   "url": "https://doi.org/10.3389/fphar.2025.1703997"
+  },
+  "boralevi2026_gale": {
+   "source": "Boralevi et coll. · BMJ 2026, ivermectine orale contre perméthrine 5 % chez les familles atteintes de gale (507 participants)",
+   "url": "https://doi.org/10.1136/bmj-2025-086277"
+  },
+  "meyersburg2024_bb": {
+   "source": "Meyersburg et coll. · Br J Dermatol 2024, perméthrine 5 % contre benzoate de benzyle 25 % (essai en double aveugle)",
+   "url": "https://doi.org/10.1093/bjd/ljad501"
+  },
+  "perform2026": {
+   "source": "Noorduyn et coll. · Adv Ther 2026, PERFORM, trithérapie inhalée contre corticoïde + bronchodilatateur, rémission clinique (1 236 patients)",
+   "url": "https://doi.org/10.1007/s12325-026-03721-1"
+  },
+  "chen2021_vitd_asthme": {
+   "source": "Chen et coll. · Nutr Res 2021, vitamine D et exacerbations de l'asthme sous corticoïdes (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.nutres.2021.05.010"
+  },
+  "crespo2026_respiration": {
+   "source": "Crespo-Lessmann et coll. · F1000Res 2026, exercices respiratoires dans l'asthme de l'adulte (15 études, 1 786 participants)",
+   "url": "https://doi.org/10.12688/f1000research.180230.2"
+  },
+  "haizhen2026_moxibustion": {
+   "source": "Haizhen et coll. · J Tradit Chin Med 2026, moxibustion dans l'asthme (44 essais, 3 401 participants)",
+   "url": "https://doi.org/10.19852/j.cnki.jtcm.20260910.001"
+  },
+  "gupta2026_aga": {
+   "source": "Gupta et coll. · Medicina 2026, traitements hors autorisation de l'alopécie androgénétique masculine (méta-analyses en réseau)",
+   "url": "https://doi.org/10.3390/medicina62071282"
+  },
+  "alanazi2026_complements": {
+   "source": "Alanazi et coll. · J Cosmet Dermatol 2026, compléments oraux pour la pousse des cheveux (14 études, 967 participants)",
+   "url": "https://doi.org/10.1111/jocd.70817"
+  },
+  "jun2026_acupuncture_pelade": {
+   "source": "Jun et coll. · Medicine 2026, acupuncture (aiguilles en fleur de prunier) dans la pelade (11 essais, 1 144 participants)",
+   "url": "https://doi.org/10.1097/MD.0000000000048073"
+  },
+  "cohair2026": {
+   "source": "Zhang et coll. · Breast 2026, COHAIR, casque réfrigérant contre bonnet chimique contre la chute des cheveux de la chimiothérapie (152 patientes)",
+   "url": "https://doi.org/10.1016/j.breast.2026.104784"
   }
  },
  "maladies": [
@@ -20162,9 +20246,130 @@
      ],
      "source": "embark",
      "resume": "Échec du critère principal"
+    },
+    {
+     "id": "eplerenone_dmd",
+     "nom": "Éplérénone (cœur)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "jeune"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "12 mois",
+     "population": "42 garçons avec cardiomyopathie débutante",
+     "effet": "Moins de baisse de la contraction du cœur (déformation circonférentielle +1,0 contre +2,2) ; potassium normal.",
+     "mecanisme": "Bloque l'aldostérone, qui accélère la fibrose du muscle cardiaque.",
+     "zones": [
+      "heart"
+     ],
+     "source": "raman2015_eplerenone",
+     "resume": "Cœur mieux protégé"
+    },
+    {
+     "id": "vamorolone_doses",
+     "nom": "Vamorolone à 6 mg/kg plutôt que 2 mg/kg",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "jeune"
+     ],
+     "dose": "6 mg/kg/j",
+     "duree": "Selon les essais",
+     "population": "4 essais, 193 garçons",
+     "effet": "La dose de 6 mg/kg/j améliore plus le temps pour se relever que 2 mg/kg/j.",
+     "mecanisme": "Corticoïde dissocié : effet anti-inflammatoire avec moins d'effets sur la croissance et les os.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "wang2024_vamorolone",
+     "resume": "La dose forte marche mieux"
+    },
+    {
+     "id": "idebenone_dmd",
+     "nom": "Idébénone et autres antioxydants (FLAVOMEGA, CoQ10)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "jeune"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "9 études",
+     "effet": "Idébénone : fonction respiratoire améliorée (2 essais, 85 patients) ; flavonoïdes + oméga-3 : force musculaire améliorée.",
+     "mecanisme": "Protègent les mitochondries du muscle.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "ren2022_antioxydants",
+     "resume": "Respiration mieux préservée"
+    },
+    {
+     "id": "exercice_dmd",
+     "nom": "Entraînement physique adapté",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "jeune"
+     ],
+     "dose": "Exercice doux, sans effort excentrique",
+     "duree": "Selon les études",
+     "population": "Méta-analyse",
+     "effet": "Peut-être bénéfique, mais preuves encore incertaines.",
+     "mecanisme": "Entretenir le muscle sans l'abîmer.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "hammer2022_exercice_dmd",
+     "resume": "Utile probablement"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_dmd_protection",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Thérapie génique + vamorolone + givinostat + éplérénone + idébénone",
+     "objectif": "Garder la marche, le cœur et la respiration",
+     "raisonnement": "La thérapie génique apporte une micro-dystrophine ; la vamorolone et le givinostat freinent inflammation et fibrose du muscle ; l'éplérénone protège le cœur, que la thérapie génique protège mal ; l'idébénone préserve la respiration. Chaque organe a son protecteur.",
+     "a_tester": "Cohorte après thérapie génique : ajout des autres traitements, marche, fraction d'éjection et fonction respiratoire à 3 ans.",
+     "risques": "Toxicité hépatique et myocardite après thérapie génique ; interactions non étudiées.",
+     "composants": [
+      {
+       "nom": "Délandistrogène",
+       "role": "micro-dystrophine",
+       "ref": "delandistrogene_embark"
+      },
+      {
+       "nom": "Vamorolone",
+       "role": "inflammation",
+       "ref": "vamorolone_doses"
+      },
+      {
+       "nom": "Givinostat",
+       "role": "fibrose",
+       "ref": "givinostat"
+      },
+      {
+       "nom": "Éplérénone",
+       "role": "cœur",
+       "ref": "eplerenone_dmd"
+      },
+      {
+       "nom": "Idébénone",
+       "role": "respiration",
+       "ref": "idebenone_dmd"
+      }
+     ],
+     "source": "raman2015_eplerenone",
+     "source2": "ren2022_antioxydants"
+    }
+   ],
    "pistes": []
   },
   {
@@ -21579,6 +21784,67 @@
       "lung_l",
       "lung_r"
      ]
+    },
+    {
+     "id": "stream2_oral",
+     "nom": "Schéma court entièrement oral (STREAM 2)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Schéma de 9 mois avec bédaquiline, sans injection",
+     "duree": "Suivi prolongé",
+     "population": "588 patients",
+     "effet": "Échecs 19,6 % contre 29,3 % avec le schéma avec injections : supérieur.",
+     "mecanisme": "Bédaquiline + autres antituberculeux oraux.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "stream2_2024",
+     "resume": "Plus de guérisons, sans piqûres"
+    },
+    {
+     "id": "bufei_jiedu",
+     "nom": "Granules Bufei Jiedu (médecine chinoise) en plus du traitement",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Granules quotidiens",
+     "duree": "Pendant le traitement",
+     "population": "216 patients",
+     "effet": "Guérison 58,4 % contre 44,8 % sous placebo ; crachats négatifs en 5 mois au lieu de 11.",
+     "mecanisme": "Plantes immunomodulatrices.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "zhang2024_bufei",
+     "resume": "Guérison + 13,6 points"
+    },
+    {
+     "id": "nutrition_tb",
+     "nom": "Corriger la dénutrition",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "resistante"
+     ],
+     "dose": "Apports adaptés",
+     "duree": "Pendant le traitement",
+     "population": "63 études, 31 583 patients",
+     "effet": "Les patients dénutris négativent plus lentement (HR 0,7), meurent 2,8 fois plus et échouent 1,8 fois plus souvent.",
+     "mecanisme": "Le système immunitaire a besoin de protéines et d'énergie.",
+     "prudence": "Études d'observation : la dénutrition aggrave le pronostic.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "wagnew2023_denutrition",
+     "resume": "Bien nourrir change le pronostic"
     }
    ],
    "guerison": [
@@ -21600,6 +21866,35 @@
      ],
      "risques": "Atteinte du foie sévère chez 11,7 % (7,1 % avec le standard).",
      "source": "endtb"
+    },
+    {
+     "id": "h_tb_complet",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "BPaLM + soutien nutritionnel + Bufei Jiedu",
+     "objectif": "Guérison plus rapide et moins de décès",
+     "raisonnement": "Le BPaLM guérit en 6 mois ; la dénutrition multiplie les décès par 2,8 ; le Bufei Jiedu raccourcit la négativation des crachats. Agir sur le microbe, le terrain et l'immunité.",
+     "a_tester": "Essai : BPaLM seul contre BPaLM + nutrition + Bufei Jiedu, délai de négativation et guérison.",
+     "risques": "Interactions des plantes avec la bédaquiline (allongement du QT) non étudiées.",
+     "composants": [
+      {
+       "nom": "BPaLM",
+       "role": "tue le bacille",
+       "ref": "bpalm"
+      },
+      {
+       "nom": "Soutien nutritionnel",
+       "role": "immunité",
+       "ref": "nutrition_tb"
+      },
+      {
+       "nom": "Bufei Jiedu",
+       "role": "négativation plus rapide",
+       "ref": "bufei_jiedu"
+      }
+     ],
+     "source": "wagnew2023_denutrition",
+     "source2": "zhang2024_bufei"
     }
    ],
    "pistes": []
@@ -23597,6 +23892,84 @@
      ],
      "source": "martineau2017_vitd",
      "resume": "Infections − 12 % (− 70 % si carence)"
+    },
+    {
+     "id": "bencycloquidium",
+     "nom": "Bromure de bencycloquidium en spray nasal",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Spray nasal",
+     "duree": "Quelques jours",
+     "population": "480 patients",
+     "effet": "Écoulement nasal réduit dès le 2e jour (score cumulé 13,0 contre 16,0).",
+     "mecanisme": "Anticholinergique qui tarit l'écoulement du nez.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "he2026_bcqb",
+     "resume": "Nez qui coule moins"
+    },
+    {
+     "id": "plantes_rhume_enfant",
+     "nom": "Plantes médicinales chez l'enfant",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Quelques jours",
+     "population": "66 essais, 7 176 enfants",
+     "effet": "Plus efficaces que les traitements classiques (RR 1,16) ; symptômes améliorés plus vite.",
+     "mecanisme": "Plantes antivirales et anti-inflammatoires.",
+     "prudence": "Essais surtout asiatiques, qualité variable.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "kim2025_peach",
+     "resume": "Guérison plus rapide"
+    },
+    {
+     "id": "probiotiques_rrti",
+     "nom": "Probiotiques au long cours (enfant)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Souches XLTG11 et CCFM8661",
+     "duree": "Au long cours",
+     "population": "Enfants avec infections respiratoires à répétition",
+     "effet": "Moins d'infections respiratoires, flore et immunité améliorées, bien toléré.",
+     "mecanisme": "Axe intestin-poumon.",
+     "zones": [
+      "pharynx",
+      "small_intestine"
+     ],
+     "source": "chen2026_probio_enfant",
+     "resume": "Moins d'infections"
+    },
+    {
+     "id": "euglene_rhume",
+     "nom": "Euglène (algue unicellulaire)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Dans l'alimentation quotidienne",
+     "duree": "8 semaines",
+     "population": "Adultes",
+     "effet": "Marqueurs immunitaires augmentés ; symptômes de rhume réduits (analyse exploratoire).",
+     "mecanisme": "Riche en bêta-glucane (paramylon) qui stimule l'immunité.",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "nakashima2026_euglene",
+     "resume": "Immunité stimulée"
     }
    ],
    "guerison": [],
@@ -23658,6 +24031,45 @@
      ],
      "source": "romani2015_gale",
      "resume": "Gale − 94 % dans la communauté"
+    },
+    {
+     "id": "permethrine_vs_ivermectine_bmj",
+     "nom": "Perméthrine 5 % plutôt qu'ivermectine orale (familles)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "commune"
+     ],
+     "dose": "Crème sur tout le corps ou comprimés",
+     "duree": "Jour 28",
+     "population": "507 personnes dans 142 + 147 foyers (France)",
+     "effet": "Guérison de toute la famille 88,5 % avec la perméthrine contre 71,8 % avec l'ivermectine.",
+     "mecanisme": "Insecticide qui tue l'acarien sur la peau.",
+     "zones": [
+      "skin"
+     ],
+     "source": "boralevi2026_gale",
+     "resume": "Perméthrine mieux que l'ivermectine"
+    },
+    {
+     "id": "benzoate_benzyle",
+     "nom": "Benzoate de benzyle 25 %",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "commune"
+     ],
+     "dose": "Émulsion",
+     "duree": "Selon l'essai",
+     "population": "Essai en double aveugle (Allemagne)",
+     "effet": "Guérison 87 % contre 27 % avec la perméthrine dans cet essai, où les acariens semblaient résistants.",
+     "mecanisme": "Acaricide d'une autre famille.",
+     "prudence": "Brûlures chez 43 % ; la résistance à la perméthrine varie selon les régions.",
+     "zones": [
+      "skin"
+     ],
+     "source": "meyersburg2024_bb",
+     "resume": "Utile si la perméthrine échoue"
     }
    ],
    "guerison": [
@@ -23676,6 +24088,30 @@
      ],
      "risques": "Effets indésirables rares et légers.",
      "source": "rosumeck2018_gale"
+    },
+    {
+     "id": "h_gale_famille",
+     "type": "hypothese",
+     "appui": "fort",
+     "titre": "Traiter toute la maison en même temps : perméthrine (ou benzoate de benzyle) + lavage du linge + 2e application à J7",
+     "objectif": "Guérison de toute la famille sans rechute",
+     "raisonnement": "Les échecs viennent surtout des contacts non traités et des œufs qui éclosent après le premier traitement. Traiter tous les membres le même jour et refaire une application une semaine plus tard couvre ces deux causes ; changer de produit si la perméthrine échoue (résistance).",
+     "a_tester": "Étude de foyers : guérison à J28 et rechutes à 3 mois.",
+     "risques": "Irritation cutanée ; produits à adapter chez le nourrisson et la femme enceinte.",
+     "composants": [
+      {
+       "nom": "Perméthrine 5 %",
+       "role": "tue les acariens",
+       "ref": "permethrine_vs_ivermectine_bmj"
+      },
+      {
+       "nom": "Benzoate de benzyle",
+       "role": "en cas d'échec",
+       "ref": "benzoate_benzyle"
+      }
+     ],
+     "source": "boralevi2026_gale",
+     "source2": "meyersburg2024_bb"
     }
    ],
    "pistes": []
@@ -24933,9 +25369,111 @@
      ],
      "source": "remission_biologiques_asthme",
      "resume": "Rémission possible, pour une minorité"
+    },
+    {
+     "id": "trilogie_asthme",
+     "nom": "Trithérapie inhalée en un seul appareil",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "Une inhalation par jour",
+     "duree": "52 semaines",
+     "population": "1 236 patients non contrôlés",
+     "effet": "Rémission clinique 2 fois plus probable (OR 2,13).",
+     "mecanisme": "Corticoïde + deux bronchodilatateurs de longue durée.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "perform2026",
+     "resume": "Rémission doublée"
+    },
+    {
+     "id": "vitd_asthme",
+     "nom": "Vitamine D (patients sous corticoïdes)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Enfants et adultes, méta-analyse d'essais",
+     "effet": "Exacerbations réduites de 30 % (RR 0,70) sans plus d'effets indésirables ; pas d'effet sur le contrôle ni sur le souffle.",
+     "mecanisme": "Renforce la réponse aux corticoïdes et l'immunité antivirale.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "rr": 0.7,
+     "bas": 0.59,
+     "haut": 0.83,
+     "source": "chen2021_vitd_asthme",
+     "resume": "Crises − 30 %"
+    },
+    {
+     "id": "respiration_asthme",
+     "nom": "Exercices respiratoires (méthode Buteyko, Papworth…)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "leger",
+      "persistant"
+     ],
+     "dose": "Séances de rééducation respiratoire",
+     "duree": "Selon les études",
+     "population": "15 études, 1 786 participants",
+     "effet": "Qualité de vie améliorée dans plusieurs essais.",
+     "mecanisme": "Respirer plus lentement par le nez réduit l'hyperventilation.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "crespo2026_respiration",
+     "resume": "Qualité de vie améliorée"
+    },
+    {
+     "id": "moxibustion_asthme",
+     "nom": "Moxibustion thermosensible",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "persistant"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "44 essais, 3 401 participants",
+     "effet": "VEMS amélioré à long terme mieux qu'avec le traitement classique seul (DMS 0,45).",
+     "mecanisme": "Chaleur sur des points d'acupuncture.",
+     "prudence": "Essais chinois de qualité variable.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "haizhen2026_moxibustion",
+     "resume": "Souffle un peu meilleur"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "remission_trilogie",
+     "type": "obtenue",
+     "titre": "Rémission clinique de l'asthme non contrôlé",
+     "objectif": "Plus de symptômes ni de crises, fonction respiratoire optimisée",
+     "resultat": "Avec la trithérapie inhalée en un seul inhalateur, les chances d'atteindre la rémission clinique à 52 semaines sont doublées par rapport au corticoïde + bronchodilatateur habituel (OR 2,13 ; 1 236 patients).",
+     "composants": [
+      {
+       "nom": "Furoate de fluticasone / uméclidinium / vilantérol",
+       "role": "trois actions dans un inhalateur",
+       "ref": "trilogie_asthme"
+      }
+     ],
+     "risques": "Mêmes effets que les inhalateurs habituels.",
+     "source": "perform2026"
+    }
+   ],
    "pistes": []
   },
   {
@@ -25829,6 +26367,11 @@
      "id": "pelade",
      "nom": "Pelade (alopecia areata)",
      "niveau": "modere"
+    },
+    {
+     "id": "chimiotherapie",
+     "nom": "Chute liée à la chimiothérapie",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -25923,6 +26466,83 @@
      ],
      "source": "prp_alopecie2023",
      "resume": "Preuves limitées et de faible qualité"
+    },
+    {
+     "id": "minoxidil_5_classement",
+     "nom": "Minoxidil local 5 % (en tête des comparaisons)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "androgenetique"
+     ],
+     "dose": "Application deux fois par jour",
+     "duree": "Selon les essais",
+     "population": "Méta-analyses en réseau",
+     "effet": "Reste l'option la plus efficace ; cétirizine locale, finastéride local et certains extraits de plantes montrent aussi un bénéfice.",
+     "mecanisme": "Allonge la phase de pousse du cheveu.",
+     "zones": [
+      "skin"
+     ],
+     "source": "gupta2026_aga",
+     "resume": "Toujours le plus efficace"
+    },
+    {
+     "id": "complements_cheveux",
+     "nom": "Compléments oraux (Nutrafol, Viviscal, Lambdapil…)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "androgenetique"
+     ],
+     "dose": "Selon le produit",
+     "duree": "12 semaines à 12 mois",
+     "population": "14 études, 967 participants",
+     "effet": "Plus de cheveux en phase de pousse (+10,5) et moins en phase de chute (−5,9) que sous placebo.",
+     "mecanisme": "Apports en acides aminés, vitamines, extraits végétaux.",
+     "prudence": "Études souvent financées par les fabricants.",
+     "zones": [
+      "skin"
+     ],
+     "source": "alanazi2026_complements",
+     "resume": "Pousse améliorée"
+    },
+    {
+     "id": "fleur_prunier_pelade",
+     "nom": "Aiguilles en fleur de prunier + traitement classique (pelade)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "pelade"
+     ],
+     "dose": "Tapotements légers sur les plaques",
+     "duree": "Selon les essais",
+     "population": "7 essais, 756 participants",
+     "effet": "Plus de patients améliorés qu'avec le traitement seul (RR 1,09).",
+     "mecanisme": "Stimule la circulation du cuir chevelu.",
+     "zones": [
+      "skin"
+     ],
+     "source": "jun2026_acupuncture_pelade",
+     "resume": "Petit gain"
+    },
+    {
+     "id": "casque_refrigerant",
+     "nom": "Casque réfrigérant pendant la chimiothérapie",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chimiotherapie"
+     ],
+     "dose": "Pendant chaque perfusion",
+     "duree": "8 cycles",
+     "population": "152 patientes, cancer du sein",
+     "effet": "Cheveux conservés chez 74,5 % (casque) et 71,2 % (bonnet chimique) ; le bonnet chimique donne moins d'anxiété.",
+     "mecanisme": "Le froid resserre les vaisseaux du cuir chevelu, moins de chimiothérapie atteint les racines.",
+     "zones": [
+      "skin"
+     ],
+     "source": "cohair2026",
+     "resume": "3 sur 4 gardent leurs cheveux"
     }
    ],
    "guerison": [],
