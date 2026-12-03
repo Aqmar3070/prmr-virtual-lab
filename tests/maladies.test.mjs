@@ -638,3 +638,10 @@ test('Approfondissement total, lot 32 : guérisons et rémissions reprises des e
  for(const [id,g] of [['hepatite_d','hdv_elimination_durable'],['eczema','eczema_peau_nette'],['depression','remission_esketamine'],['varices','ulcere_veineux_gueri'],['anemie_fer','anemie_corrigee_fer_iv'],['hemorroides','ligature_elastique_resultat']])
   assert.ok(m(id).guerison.some(x=>x.id===g&&x.type==='obtenue'),id);
 });
+
+test('Approfondissement total, lots 33-34 : études reprises de l’onglet Études',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [id,s] of [['presbytie','implant_trifocal'],['rein_obstrue','surveillance_nourrisson'],['mycose_ongles','terbinafine_orale_ongle'],['lombalgie','amoxicilline_modic'],['huntington','antidepresseurs_hd'],['diverticulite','mesalazine_diverticulite'],['typhoide','tcv_duree_protection'],['cataracte','chirurgie_cataracte']])
+  assert.ok(m(id).substances.some(x=>x.id===s),id+' '+s);
+ assert.ok(m('cataracte').guerison.some(g=>g.id==='operation_cataracte'));
+});
