@@ -621,3 +621,9 @@ test('Approfondissement total, lot 28 : cancer du poumon',()=>{
  assert.ok(ids(p,'stade3').includes('durvalumab_pacific')&&ids(p,'opere').includes('pembro_perioperatoire')&&p.guerison.some(g=>g.id==='pacific_5ans'));
  assert.ok(p.pistes.some(x=>x.id==='p_artesunate_osimertinib'));
 });
+
+test('Approfondissement total, lot 30 : polykystose (venglustat négatif, tolvaptan enfant, score PROPKD)',()=>{
+ const m=registre.maladies.find(x=>x.id==='polykystose');
+ assert.equal(m.substances.find(x=>x.id==='venglustat_pkd').force,'faible');
+ assert.ok(m.substances.some(x=>x.id==='tolvaptan_selon_risque'));
+});

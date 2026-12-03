@@ -2680,6 +2680,18 @@
   "eling2015_artesunate": {
    "source": "Eling et coll. · Oncoscience 2015, l'artésunate déclenche la ferroptose des cellules cancéreuses",
    "url": "https://doi.org/10.18632/oncoscience.160"
+  },
+  "staged_pkd": {
+   "source": "Gansevoort et coll. · Am J Kidney Dis 2023, STAGED-PKD, venglustat dans la polykystose à progression rapide (478 patients)",
+   "url": "https://doi.org/10.1053/j.ajkd.2022.10.016"
+  },
+  "mekahli2023_tolvaptan_enfant": {
+   "source": "Mekahli et coll. · Clin J Am Soc Nephrol 2023, tolvaptan chez l'enfant et l'adolescent (91 patients)",
+   "url": "https://doi.org/10.2215/cjn.0000000000000022"
+  },
+  "cornec2018_propkd": {
+   "source": "Cornec-Le Gall et coll. · Nephrol Dial Transplant 2018, score PROPKD appliqué à l'essai TEMPO 3:4 (749 patients)",
+   "url": "https://doi.org/10.1093/ndt/gfx188"
   }
  },
  "maladies": [
@@ -12032,6 +12044,70 @@
      ],
      "source": "keto_adpkd",
      "resume": "Fonction rénale améliorée (petit essai)"
+    },
+    {
+     "id": "venglustat_pkd",
+     "nom": "Venglustat",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "avance"
+     ],
+     "dose": "8 mg ou 15 mg par jour",
+     "duree": "18 à 24 mois",
+     "population": "478 adultes à progression rapide (DFG 30 à 89,9)",
+     "effet": "Aucun effet sur la croissance des reins et déclin du DFG plus rapide qu'avec le placebo. Essai arrêté pour inefficacité.",
+     "mecanisme": "Bloque la fabrication du glucosylcéramide, un lipide qui favorise les kystes chez l'animal.",
+     "prudence": "Résultat négatif : la fonction rénale a baissé plus vite.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "staged_pkd",
+     "resume": "Échec, DFG baisse plus vite"
+    },
+    {
+     "id": "tolvaptan_enfant",
+     "nom": "Tolvaptan chez l'enfant et l'adolescent",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Adapté au poids",
+     "duree": "1 an",
+     "population": "91 enfants de 4 à 17 ans, DFG ≥ 60",
+     "effet": "Effet sur les urines confirmé ; croissance des reins 2,6 % contre 5,8 % sous placebo chez les 12-17 ans, différence non significative. Pas d'atteinte du foie observée.",
+     "mecanisme": "Bloque le récepteur V2 de la vasopressine qui fait grossir les kystes.",
+     "prudence": "Soif et urines abondantes chez 65 %.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "mekahli2023_tolvaptan_enfant",
+     "resume": "Tolère bien, effet sur les reins non prouvé"
+    },
+    {
+     "id": "tolvaptan_selon_risque",
+     "nom": "Tolvaptan selon le risque génétique (score PROPKD)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "debut",
+      "avance"
+     ],
+     "dose": "Comme dans TEMPO 3:4",
+     "duree": "3 ans",
+     "population": "749 patients génotypés de l'essai TEMPO 3:4",
+     "effet": "Déclin du DFG ralenti chez les patients à risque intermédiaire (−2,34 contre −3,33 mL/min/an) et élevé (−2,74 contre −3,94), mais aucun effet chez les patients à faible risque (−2,35 contre −2,50).",
+     "mecanisme": "Les formes peu évolutives perdent peu de DFG : le bénéfice se concentre sur les formes rapides.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "cornec2018_propkd",
+     "resume": "Utile surtout si risque élevé"
     }
    ],
    "guerison": [],
