@@ -742,3 +742,9 @@ test('Lot 50 : hépatite C, mélanome, leucémies, lymphome, polyarthrite, vitil
  for(const [d,s] of [['hepatite_c','aad_aigu_8sem'],['melanome','mrna4157_pembro'],['leucemies','hma_entretien'],['lymphome','autogreffe_ptcl'],['polyarthrite','jak_mtx'],['vitiligo','vitd_uvb'],['hemophilie','kine_hemophilie'],['paludisme','ivermectine_masse']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 51 : typhoïde, grippe, myopie, migraine, fibromes, lupus, thalassémie, endométriose',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['typhoide','tcv_efficacite'],['grippe','vaccin_greffes'],['myopie','ortho_atropine'],['migraine','melatonine_migraine'],['fibromes','myomectomie_coelio'],['lupus','vitd_lupus'],['thalassemie','crispr_bcl11a'],['endometriose','selenium_endo']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});
