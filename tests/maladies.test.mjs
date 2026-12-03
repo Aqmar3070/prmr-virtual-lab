@@ -754,3 +754,9 @@ test('Lot 52 : glaucome, insomnie, dépression, lombalgie, col, pancréas, SEP, 
  for(const [d,s] of [['glaucome','ahmed_clearpath'],['insomnie','melatonine_horaire'],['depression','musculation_depression'],['lombalgie','baduanjin'],['cancer_col','autoprelevement_hpv'],['cancer_pancreas','neoadjuvant_gs'],['sep','ahsct_vs_alemtuzumab'],['cataracte','ciclosporine_postop']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 53 : hépatite B, myélome, IgA, SLA, cancers rares, arthrose, foie, cirrhose',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['hepatite_b','na_pegifn'],['myelome','belantamab_bvd'],['nephropathie_iga','iga_nma_remission'],['sla','tdcs_sla'],['cancers_rares','mohs_dfsp'],['arthrose','ucmsc_genou'],['cancer_foie','vitk2_chc'],['cirrhose','probio_cirrhose']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});
