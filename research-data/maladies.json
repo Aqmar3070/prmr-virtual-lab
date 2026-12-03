@@ -3836,6 +3836,114 @@
   "ouranos2025_hdv": {
    "source": "Ouranos et coll. · Liver Int 2025, traitements de l'hépatite D (6 essais, 934 patients, méta-analyse en réseau)",
    "url": "https://doi.org/10.1111/liv.70232"
+  },
+  "cochrane2026_fer_enfant": {
+   "source": "Rajagopalan et coll. · Cochrane Database Syst Rev 2026, fer quotidien chez l'enfant et l'adolescent",
+   "url": "https://doi.org/10.1002/14651858.CD013227.pub2"
+  },
+  "hu2026_probiotiques_fer": {
+   "source": "Hu et coll. · Front Nutr 2026, probiotiques dans l'anémie par manque de fer de l'enfant (12 essais, 1 342 enfants)",
+   "url": "https://doi.org/10.3389/fnut.2026.1876092"
+  },
+  "caballero2026_fer_cognition": {
+   "source": "Caballero-Apaza et coll. · Front Nutr 2026, fer et développement intellectuel de l'enfant (revue de 17 revues)",
+   "url": "https://doi.org/10.3389/fnut.2026.1718507"
+  },
+  "lavignera2026_regimes_fer": {
+   "source": "La Vignera et coll. · Nutrients 2026, régime méditerranéen, cétogène et jeûne intermittent sur le fer (38 études)",
+   "url": "https://doi.org/10.3390/nu18162681"
+  },
+  "zhang2023_acupuncture_gorge": {
+   "source": "Zhang et coll. · Medicine (Baltimore) 2023, acupuncture dans les infections aiguës du pharynx (19 essais, 1 701 patients)",
+   "url": "https://doi.org/10.1097/MD.0000000000034124"
+  },
+  "putri2025_corticoide_conj": {
+   "source": "Putri et coll. · J Ocul Pharmacol Ther 2025, corticoïde dans la conjonctivite infectieuse (méta-analyse)",
+   "url": "https://doi.org/10.1089/jop.2024.0110"
+  },
+  "cochrane2022_keratoconj": {
+   "source": "Liu et coll. · Cochrane Database Syst Rev 2022, traitements locaux de la kératoconjonctivite épidémique (10 essais, 892 participants)",
+   "url": "https://doi.org/10.1002/14651858.CD013520.pub2"
+  },
+  "cochrane2026_herpes": {
+   "source": "Lin et coll. · Cochrane Database Syst Rev 2026, traitements de l'herpès labial",
+   "url": "https://doi.org/10.1002/14651858.CD015216.pub2"
+  },
+  "toulabi2022_olivier": {
+   "source": "Toulabi et coll. · Explore (NY) 2022, crème à l'extrait de feuille d'olivier contre aciclovir (essai randomisé)",
+   "url": "https://doi.org/10.1016/j.explore.2021.01.003"
+  },
+  "jautova2019_propolis": {
+   "source": "Jautová et coll. · Wien Med Wochenschr 2019, crème à la propolis GH 2002 contre aciclovir (essai en double aveugle)",
+   "url": "https://doi.org/10.1007/s10354-018-0667-6"
+  },
+  "semprini2019_kanuka": {
+   "source": "Semprini et coll. · BMJ Open 2019, miel de kanuka contre aciclovir (essai randomisé)",
+   "url": "https://doi.org/10.1136/bmjopen-2018-026201"
+  },
+  "yang2025_pbm_herpes": {
+   "source": "Yang et coll. · Lasers Med Sci 2025, photobiomodulation (laser doux) dans l'herpès labial (5 essais)",
+   "url": "https://doi.org/10.1007/s10103-025-04648-9"
+  },
+  "balach2026_rro_vitd": {
+   "source": "Balach et coll. · J Cosmet Dermatol 2026, injection de vaccin ROR contre vitamine D3 dans les verrues (méta-analyse)",
+   "url": "https://doi.org/10.1111/jocd.70618"
+  },
+  "wang2025_zinc_verrues": {
+   "source": "Wang et coll. · PLoS One 2025, sulfate de zinc par la bouche dans les verrues (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1371/journal.pone.0323051"
+  },
+  "xu2024_verrues_nma": {
+   "source": "Xu et coll. · J Evid Based Med 2024, traitements des verrues plantaires (33 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1111/jebm.12586"
+  },
+  "pagani2026_exercice_ulcere": {
+   "source": "Pagani et coll. · Wound Repair Regen 2026, exercice physique et ulcère veineux de jambe (méta-analyse)",
+   "url": "https://doi.org/10.1111/wrr.70176"
+  },
+  "pei2023_chiva": {
+   "source": "Pei et coll. · Medicine (Baltimore) 2023, CHIVA guidée par échographie contre chirurgie classique (14 études)",
+   "url": "https://doi.org/10.1097/MD.0000000000035442"
+  },
+  "pompilio2022_sulodexide": {
+   "source": "Pompilio et coll. · Eur Rev Med Pharmacol Sci 2022, sulodexide et syndrome post-thrombotique (méta-analyses)",
+   "url": "https://doi.org/10.26355/eurrev_202212_30688"
+  },
+  "buso2025_bromelaine": {
+   "source": "Buso et coll. · Vasa 2025, bromélaïne et vitamine C liposomale dans la maladie veineuse chronique (revue)",
+   "url": "https://doi.org/10.1024/0301-1526/a001184"
+  },
+  "guo2026_tetracycline_hp": {
+   "source": "Guo et coll. · J Gastroenterol Hepatol 2026, quadrithérapie avec tétracycline semi-synthétique contre H. pylori (13 études, 3 667 participants)",
+   "url": "https://doi.org/10.1111/jgh.70348"
+  },
+  "liu2025_probio_bismuth": {
+   "source": "Liu et coll. · Int J Antimicrob Agents 2025, probiotiques et quadrithérapie bismuth (19 essais, 2 973 patients)",
+   "url": "https://doi.org/10.1016/j.ijantimicag.2025.107600"
+  },
+  "zhang2025_probio_avant": {
+   "source": "Zhang et coll. · Ann Med 2025, probiotiques pris avant l'éradication d'H. pylori (12 essais, 2 144 participants)",
+   "url": "https://doi.org/10.1080/07853890.2025.2533431"
+  },
+  "mishra2026_probio_seul": {
+   "source": "Mishra et coll. · Microb Pathog 2026, probiotiques seuls contre H. pylori (28 études)",
+   "url": "https://doi.org/10.1016/j.micpath.2026.108316"
+  },
+  "abozeid2025_naftifine": {
+   "source": "Abo Zeid et coll. · Arch Dermatol Res 2025, naftifine dans les mycoses de la peau (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00403-025-04044-x"
+  },
+  "fu2026_neticonazole": {
+   "source": "Fu et coll. · Mycoses 2026, néticonazole 1 % contre bifonazole (essai multicentrique, 422 patients)",
+   "url": "https://doi.org/10.1111/myc.70223"
+  },
+  "ikeda2013_the_vert": {
+   "source": "Ikeda et coll. · Foot (Edinb) 2013, bain de pieds aux polyphénols de thé vert (essai contre placebo)",
+   "url": "https://doi.org/10.1016/j.foot.2013.01.001"
+  },
+  "romero2012_ageratina": {
+   "source": "Romero-Cerecero et coll. · J Altern Complement Med 2012, Ageratina pichinchensis contre kétoconazole (essai en double aveugle)",
+   "url": "https://doi.org/10.1089/acm.2011.0319"
   }
  },
  "maladies": [
@@ -26042,6 +26150,11 @@
      "id": "grossesse",
      "nom": "Anémie de la grossesse",
      "niveau": "modere"
+    },
+    {
+     "id": "enfant",
+     "nom": "Enfant et adolescent",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -26097,6 +26210,83 @@
      ],
      "source": "revamp_malawi",
      "resume": "Pas mieux que le fer oral"
+    },
+    {
+     "id": "fer_quotidien_enfant",
+     "nom": "Fer par la bouche chaque jour (enfant)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Selon l'âge et le poids (prescription)",
+     "duree": "Selon les essais",
+     "population": "Enfants et adolescents (revue Cochrane)",
+     "effet": "Réduit l'anémie par manque de fer ; pas d'effet sur la croissance (17 essais, 5 534 enfants) ni sur la toux, la fièvre ou les infections respiratoires.",
+     "mecanisme": "Reconstitue les réserves de fer pour fabriquer l'hémoglobine.",
+     "zones": [
+      "spleen",
+      "heart"
+     ],
+     "source": "cochrane2026_fer_enfant",
+     "resume": "Efficace et sans effet sur la croissance"
+    },
+    {
+     "id": "fer_cognition_enfant",
+     "nom": "Fer chez l'enfant anémique : intelligence et attention",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "17 revues systématiques",
+     "effet": "Petit gain d'intelligence, de mémoire et d'attention chez l'enfant anémique ; aucun gain chez l'enfant sans carence.",
+     "mecanisme": "Le fer sert au cerveau en développement.",
+     "zones": [
+      "brain"
+     ],
+     "source": "caballero2026_fer_cognition",
+     "resume": "Utile seulement si carence"
+    },
+    {
+     "id": "probiotiques_fer",
+     "nom": "Probiotiques en plus du fer (enfant)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "12 essais chinois, 1 342 enfants",
+     "effet": "Hémoglobine +8,6 g/L et ferritine +5,6 µg/L de plus ; gain jugé inférieur au seuil cliniquement important.",
+     "mecanisme": "Meilleure absorption intestinale du fer.",
+     "zones": [
+      "colon"
+     ],
+     "source": "hu2026_probiotiques_fer",
+     "resume": "Petit gain"
+    },
+    {
+     "id": "mediterraneen_fer",
+     "nom": "Régime méditerranéen (adulte obèse)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "adulte"
+     ],
+     "dose": "Alimentation",
+     "duree": "Selon les études",
+     "population": "38 études",
+     "effet": "Le plus protecteur pour le fer ; le régime cétogène pourrait réduire l'absorption ; le jeûne intermittent baisse la ferritine dans les limites normales.",
+     "mecanisme": "Moins d'inflammation (moins d'hepcidine), vitamine C et fer disponible.",
+     "zones": [
+      "colon"
+     ],
+     "source": "lavignera2026_regimes_fer",
+     "resume": "Le régime le plus favorable"
     }
    ],
    "guerison": [
@@ -26115,6 +26305,35 @@
       }
      ],
      "risques": "Moins d'effets indésirables que le fer oral dans cette méta-analyse ; un autre essai (REVAMP) n'a pas montré d'avantage."
+    },
+    {
+     "id": "h_fer_probio_vitc",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Fer un jour sur deux + probiotiques + alimentation méditerranéenne",
+     "objectif": "Corriger plus vite le manque de fer par la bouche",
+     "raisonnement": "La prise un jour sur deux améliore l'absorption, les probiotiques ajoutent un petit gain d'hémoglobine et le régime méditerranéen limite l'inflammation qui bloque le fer. Ces trois leviers agissent à des niveaux différents.",
+     "a_tester": "Essai à trois bras : fer seul, fer + probiotiques, fer + probiotiques + conseils alimentaires ; hémoglobine et ferritine à 8 semaines.",
+     "risques": "Troubles digestifs ; chercher la cause du manque de fer (saignement) avant de traiter.",
+     "composants": [
+      {
+       "nom": "Fer un jour sur deux",
+       "role": "apport",
+       "ref": "fer_alterne"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "absorption",
+       "ref": "probiotiques_fer"
+      },
+      {
+       "nom": "Régime méditerranéen",
+       "role": "moins d'inflammation",
+       "ref": "mediterraneen_fer"
+      }
+     ],
+     "source": "hu2026_probiotiques_fer",
+     "source2": "lavignera2026_regimes_fer"
     }
    ],
    "pistes": []
@@ -26726,6 +26945,26 @@
      ],
      "source": "skoog2019_penicilline",
      "resume": "5 jours aussi efficaces que 10"
+    },
+    {
+     "id": "acupuncture_gorge",
+     "nom": "Acupuncture (infection aiguë de la gorge)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Séances d'acupuncture",
+     "duree": "Selon les essais",
+     "population": "19 essais, 1 701 patients (surtout Chine)",
+     "effet": "Taux de réponse supérieur aux antibiotiques, douleur et durée du mal de gorge réduites, moins d'effets indésirables ; pas de différence sur la CRP.",
+     "mecanisme": "Modulation de la douleur et de l'inflammation.",
+     "prudence": "Ne remplace pas l'antibiotique en cas d'angine à streptocoque confirmée (risque de rhumatisme articulaire aigu).",
+     "zones": [
+      "pharynx"
+     ],
+     "source": "zhang2023_acupuncture_gorge",
+     "resume": "Soulage la douleur"
     }
    ],
    "guerison": [
@@ -26970,6 +27209,11 @@
      "id": "bacterienne",
      "nom": "Conjonctivite bactérienne",
      "niveau": "faible"
+    },
+    {
+     "id": "virale",
+     "nom": "Conjonctivite virale (adénovirus)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -27025,6 +27269,48 @@
      ],
      "source": "everitt2006_conj",
      "resume": "Moitié moins d'antibiotiques"
+    },
+    {
+     "id": "dexamethasone_conj",
+     "nom": "Collyre avec dexaméthasone (associé à antibiotique ou antiseptique)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "bacterienne",
+      "virale"
+     ],
+     "dose": "Collyre selon prescription",
+     "duree": "Quelques jours",
+     "population": "Méta-analyse",
+     "effet": "Guérison clinique plus fréquente qu'avec un traitement sans corticoïde (OR 1,51) ; pas plus d'effets indésirables oculaires (OR 1,33, non significatif).",
+     "mecanisme": "Calme l'inflammation pendant que l'antiseptique ou l'antibiotique agit.",
+     "prudence": "Corticoïde dans l'œil seulement sur avis d'un ophtalmologiste : dangereux en cas d'herpès de l'œil, risque de glaucome.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "putri2025_corticoide_conj",
+     "resume": "Guérit plus souvent"
+    },
+    {
+     "id": "keratoconj_local",
+     "nom": "Traitements locaux de la conjonctivite épidémique à adénovirus",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "virale"
+     ],
+     "dose": "Collyres antiviraux, antiseptiques ou corticoïdes",
+     "duree": "7 jours à 6 mois",
+     "population": "10 essais, 892 participants",
+     "effet": "Preuves de certitude faible à très faible ; aucun traitement local n'a démontré clairement qu'il raccourcit la maladie.",
+     "mecanisme": "Viser le virus ou l'inflammation.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "cochrane2022_keratoconj",
+     "resume": "Aucun traitement prouvé"
     }
    ],
    "guerison": [
@@ -27043,6 +27329,30 @@
      ],
      "risques": "Consulter si douleur, baisse de vision ou lentilles.",
      "source": "chen2023_conjonctivite"
+    },
+    {
+     "id": "h_conj_povidone_dexa",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Povidone iodée + dexaméthasone dans la conjonctivite à adénovirus",
+     "objectif": "Raccourcir la conjonctivite virale et ses séquelles",
+     "raisonnement": "La povidone iodée agit sur les virus et les bactéries ; la méta-analyse montre que la dexaméthasone associée à un antiseptique améliore la guérison sans plus d'effets indésirables. Aucun traitement local n'étant prouvé seul (Cochrane), la combinaison est la piste la plus logique.",
+     "a_tester": "Essai contre larmes artificielles : durée des symptômes, disparition du virus, opacités de la cornée à 1 mois.",
+     "risques": "Corticoïde dangereux en cas d'herpès oculaire ; irritation par la povidone ; surveillance par un ophtalmologiste.",
+     "composants": [
+      {
+       "nom": "Povidone iodée",
+       "role": "antiseptique",
+       "ref": "povidone_conj"
+      },
+      {
+       "nom": "Dexaméthasone",
+       "role": "anti-inflammatoire",
+       "ref": "dexamethasone_conj"
+      }
+     ],
+     "source": "putri2025_corticoide_conj",
+     "source2": "cochrane2022_keratoconj"
     }
    ],
    "pistes": []
@@ -27113,9 +27423,134 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "aciclovir_creme",
+     "nom": "Crème d'aciclovir ou de penciclovir",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "Crème plusieurs fois par jour dès les premiers signes",
+     "duree": "Quelques jours",
+     "population": "7 essais, 3 475 participants (aciclovir)",
+     "effet": "Guérison environ 1 jour plus rapide qu'un placebo (aciclovir −0,88 jour ; penciclovir −1,20 jour), effets indésirables comparables.",
+     "mecanisme": "Bloque la multiplication du virus.",
+     "zones": [
+      "skin"
+     ],
+     "source": "cochrane2026_herpes",
+     "resume": "Gagne un jour"
+    },
+    {
+     "id": "propolis_gh2002",
+     "nom": "Crème à la propolis (extrait GH 2002, 0,5 %)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "5 fois par jour sur les lèvres",
+     "duree": "Jusqu'à guérison",
+     "population": "Essai en double aveugle",
+     "effet": "Croûte ou cicatrisation en 3 jours contre 4 avec l'aciclovir ; mieux sur la douleur, la brûlure et le gonflement ; aucune allergie.",
+     "mecanisme": "Action antivirale et anti-inflammatoire.",
+     "zones": [
+      "skin"
+     ],
+     "source": "jautova2019_propolis",
+     "resume": "Un jour plus vite que l'aciclovir"
+    },
+    {
+     "id": "olivier_creme",
+     "nom": "Crème à l'extrait de feuille d'olivier",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "Crème",
+     "duree": "Jusqu'à guérison",
+     "population": "Essai randomisé en double aveugle",
+     "effet": "Moins de saignement, de démangeaisons et de douleur au 3e jour et traitement plus court qu'avec l'aciclovir.",
+     "mecanisme": "Polyphénols antiviraux (oleuropéine).",
+     "zones": [
+      "skin"
+     ],
+     "source": "toulabi2022_olivier",
+     "resume": "Mieux que l'aciclovir"
+    },
+    {
+     "id": "kanuka_miel",
+     "nom": "Miel médical de kanuka",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "Application locale",
+     "duree": "Jusqu'à guérison",
+     "population": "Essai randomisé en pharmacie",
+     "effet": "Même délai de guérison que l'aciclovir 5 % (9 contre 8 jours, HR 1,06, non significatif).",
+     "mecanisme": "Effet antimicrobien et cicatrisant du miel.",
+     "zones": [
+      "skin"
+     ],
+     "source": "semprini2019_kanuka",
+     "resume": "Aussi efficace que l'aciclovir"
+    },
+    {
+     "id": "photobiomodulation_herpes",
+     "nom": "Laser doux (photobiomodulation)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "Séances de laser de faible puissance",
+     "duree": "Selon les essais",
+     "population": "5 essais (risque de biais élevé)",
+     "effet": "Guérison 1,2 jour plus rapide, lésion plus petite au 3e jour et moins de douleur que le traitement habituel.",
+     "mecanisme": "La lumière stimule la cicatrisation.",
+     "zones": [
+      "skin"
+     ],
+     "source": "yang2025_pbm_herpes",
+     "resume": "Guérit plus vite"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_herpes_valaciclovir_propolis_laser",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Valaciclovir minute + crème à la propolis + laser doux",
+     "objectif": "Arrêter le bouton de fièvre avant la vésicule",
+     "raisonnement": "Le valaciclovir par la bouche bloque le virus, la propolis a fait mieux que l'aciclovir en crème et le laser doux accélère la cicatrisation. Ces trois traitements agissent sur des étapes différentes (virus, inflammation, peau) et n'ont jamais été associés.",
+     "a_tester": "Essai au premier picotement : proportion de crises sans vésicule et délai de guérison.",
+     "risques": "Allergie à la propolis chez les personnes allergiques aux produits de la ruche ; valaciclovir à adapter si les reins sont malades.",
+     "composants": [
+      {
+       "nom": "Valaciclovir",
+       "role": "antiviral",
+       "ref": "valaciclovir_clobetasol"
+      },
+      {
+       "nom": "Propolis",
+       "role": "antiviral et anti-inflammatoire",
+       "ref": "propolis_gh2002"
+      },
+      {
+       "nom": "Laser doux",
+       "role": "cicatrisation",
+       "ref": "photobiomodulation_herpes"
+      }
+     ],
+     "source": "jautova2019_propolis",
+     "source2": "yang2025_pbm_herpes"
+    }
+   ],
    "pistes": [
     {
      "id": "p_propolis_melisse",
@@ -27203,6 +27638,64 @@
      "zones": [
       "skin"
      ]
+    },
+    {
+     "id": "ror_intralesionnel",
+     "nom": "Injection de vaccin ROR dans la verrue",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mains_pieds"
+     ],
+     "dose": "Injection dans la verrue (protocoles des essais)",
+     "duree": "Plusieurs séances",
+     "population": "Méta-analyse d'essais",
+     "effet": "Disparition complète plus fréquente qu'avec la vitamine D3 injectée (RR 0,85 pour la vitamine D3) ; dans un essai : 62 % de disparition complète avec le ROR, 54 % avec la vitamine D3.",
+     "mecanisme": "Réveille l'immunité contre le virus HPV, y compris dans les verrues non injectées.",
+     "zones": [
+      "skin"
+     ],
+     "source": "balach2026_rro_vitd",
+     "resume": "Immunothérapie efficace"
+    },
+    {
+     "id": "zinc_verrues",
+     "nom": "Sulfate de zinc par la bouche",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "mains_pieds"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse d'essais",
+     "effet": "Ajouté au traitement habituel, réduit nettement les récidives à 6 mois ; nausées et vomissements fréquents.",
+     "mecanisme": "Le zinc soutient l'immunité cellulaire.",
+     "zones": [
+      "skin"
+     ],
+     "source": "wang2025_zinc_verrues",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "cantharidine_pps",
+     "nom": "Cantharidine 1 % + podophyllotoxine 20 % + acide salicylique 30 %",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "mains_pieds"
+     ],
+     "dose": "Application locale par un médecin",
+     "duree": "Selon les essais",
+     "population": "33 essais (verrues plantaires)",
+     "effet": "Classée première pour la guérison complète ; seule avec la bléomycine à faire mieux que l'absence de traitement, alors que l'acide salicylique seul et la cryothérapie n'y parviennent pas.",
+     "mecanisme": "Détruit les cellules infectées par blocage de la division cellulaire.",
+     "prudence": "Produit irritant appliqué par un professionnel ; podophyllotoxine interdite pendant la grossesse.",
+     "zones": [
+      "skin"
+     ],
+     "source": "xu2024_verrues_nma",
+     "resume": "Le plus efficace en local"
     }
    ],
    "guerison": [
@@ -27221,8 +27714,33 @@
      ],
      "risques": "Irritation locale possible.",
      "source": "kwok2012_verrues"
+    },
+    {
+     "id": "h_verrues_ror_zinc",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Vaccin ROR injecté + zinc par la bouche",
+     "objectif": "Faire disparaître les verrues et empêcher leur retour",
+     "raisonnement": "Le ROR injecté stimule l'immunité contre le virus et le zinc réduit les récidives ; ces deux approches renforcent l'immunité de manières différentes et n'ont jamais été associées.",
+     "a_tester": "Essai : ROR seul contre ROR + zinc ; disparition complète et récidive à 6 mois.",
+     "risques": "Douleur et rougeur à l'injection ; nausées avec le zinc ; ROR contre-indiqué pendant la grossesse et en cas d'immunité affaiblie.",
+     "composants": [
+      {
+       "nom": "Vaccin ROR",
+       "role": "immunité",
+       "ref": "ror_intralesionnel"
+      },
+      {
+       "nom": "Zinc",
+       "role": "anti-récidive",
+       "ref": "zinc_verrues"
+      }
+     ],
+     "source": "balach2026_rro_vitd",
+     "source2": "wang2025_zinc_verrues"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "alopecie",
@@ -28144,6 +28662,86 @@
      ],
      "source": "evra_long_terme",
      "resume": "Guérison plus rapide, moins de récidives"
+    },
+    {
+     "id": "exercice_ulcere_veineux",
+     "nom": "Programme d'exercice physique (ulcère veineux)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "ulcere"
+     ],
+     "dose": "Programme à domicile ou à l'hôpital",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse",
+     "effet": "Ajouté aux soins habituels, augmente la guérison de l'ulcère (RR 1,69 à l'hôpital, 1,22 à domicile).",
+     "mecanisme": "La contraction du mollet pompe le sang veineux.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "pagani2026_exercice_ulcere",
+     "resume": "Cicatrise plus d'ulcères"
+    },
+    {
+     "id": "chiva",
+     "nom": "CHIVA guidée par échographie",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "symptomatiques"
+     ],
+     "dose": "Chirurgie conservatrice de la veine",
+     "duree": "Une intervention",
+     "population": "14 études",
+     "effet": "Opération plus courte (−13,6 min), moins de saignement, moins d'incisions, hospitalisation plus courte (−3,4 jours) et moins de récidives (OR 0,36) que l'ablation classique.",
+     "mecanisme": "Corrige le reflux en gardant la veine saphène.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "pei2023_chiva",
+     "resume": "Moins de récidives"
+    },
+    {
+     "id": "sulodexide_ulcere",
+     "nom": "Sulodexide",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "ulcere"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "2 essais randomisés (+ études observationnelles)",
+     "effet": "Amélioration significative de la cicatrisation complète de l'ulcère dans les deux essais regroupés.",
+     "mecanisme": "Protège la paroi des vaisseaux et fluidifie le sang.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "pompilio2022_sulodexide",
+     "resume": "Aide l'ulcère à cicatriser"
+    },
+    {
+     "id": "bromelaine_vitc",
+     "nom": "Bromélaïne + vitamine C",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomatiques"
+     ],
+     "dose": "Compléments (combinés à d'autres)",
+     "duree": "Selon les études",
+     "population": "Revue d'études",
+     "effet": "Symptômes et œdème semblent améliorés, sans problème de sécurité majeur ; études dédiées nécessaires.",
+     "mecanisme": "Anti-inflammatoire et protection du collagène des veines.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "buso2025_bromelaine",
+     "resume": "Piste peu prouvée"
     }
    ],
    "guerison": [
@@ -28166,6 +28764,35 @@
       }
      ],
      "risques": "Gestes peu invasifs ; complications rares non détaillées ici."
+    },
+    {
+     "id": "h_ulcere_veineux_triple",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Traitement de la veine + exercice du mollet + sulodexide",
+     "objectif": "Fermer l'ulcère veineux et éviter qu'il revienne",
+     "raisonnement": "Supprimer le reflux tôt accélère la cicatrisation, l'exercice améliore la pompe du mollet et le sulodexide protège la microcirculation. Chacun a montré un bénéfice séparé ; leur association n'a jamais été testée.",
+     "a_tester": "Essai : ablation précoce + compression, avec ou sans exercice et sulodexide ; ulcère fermé à 24 semaines et récidive à 1 an.",
+     "risques": "Saignement avec le sulodexide (prudence avec anticoagulants) ; douleurs pendant l'exercice.",
+     "composants": [
+      {
+       "nom": "Ablation endoveineuse précoce",
+       "role": "supprime le reflux",
+       "ref": "ablation_endoveineuse_precoce"
+      },
+      {
+       "nom": "Exercice",
+       "role": "pompe du mollet",
+       "ref": "exercice_ulcere_veineux"
+      },
+      {
+       "nom": "Sulodexide",
+       "role": "microcirculation",
+       "ref": "sulodexide_ulcere"
+      }
+     ],
+     "source": "pagani2026_exercice_ulcere",
+     "source2": "pompilio2022_sulodexide"
     }
    ],
    "pistes": []
@@ -28240,6 +28867,85 @@
       "stomach",
       "small_intestine"
      ]
+    },
+    {
+     "id": "tetracycline_semi_hp",
+     "nom": "Quadrithérapie avec doxycycline ou minocycline",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Selon protocole",
+     "duree": "10 à 14 jours",
+     "population": "13 études, 3 667 participants",
+     "effet": "Éradication 91,8 % contre 85,6 % et moins d'effets indésirables (32 % contre 39,2 %) ; la minocycline donne plus de vertiges et maux de tête.",
+     "mecanisme": "Tétracyclines mieux tolérées que la tétracycline classique.",
+     "zones": [
+      "stomach",
+      "small_intestine"
+     ],
+     "source": "guo2026_tetracycline_hp",
+     "resume": "Plus efficace et mieux toléré"
+    },
+    {
+     "id": "probio_bismuth",
+     "nom": "Probiotiques avec la quadrithérapie bismuth",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Saccharomyces boulardii ou mélange de souches",
+     "duree": "Pendant le traitement",
+     "population": "19 essais, 2 973 patients",
+     "effet": "Éradication plus fréquente (OR 1,49), surtout avec S. boulardii (OR 1,62) ou un mélange de souches (OR 1,66).",
+     "mecanisme": "Protège la flore et réduit les effets secondaires qui font arrêter le traitement.",
+     "zones": [
+      "stomach",
+      "small_intestine"
+     ],
+     "source": "liu2025_probio_bismuth",
+     "resume": "Améliore l'éradication"
+    },
+    {
+     "id": "probio_avant_hp",
+     "nom": "Probiotiques pris avant l'éradication",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Avant le traitement",
+     "population": "12 essais, 2 144 participants",
+     "effet": "Éradication 80,3 % contre 70,5 % (RR 1,14) et moins d'effets indésirables (16 % contre 28,3 %).",
+     "mecanisme": "Réduit la charge bactérienne et prépare la flore.",
+     "zones": [
+      "stomach",
+      "small_intestine"
+     ],
+     "source": "zhang2025_probio_avant",
+     "resume": "Préparer avant le traitement"
+    },
+    {
+     "id": "reuteri_seul",
+     "nom": "Probiotiques seuls (Lactobacillus reuteri)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Selon les essais",
+     "duree": "4 semaines",
+     "population": "28 études",
+     "effet": "Réduit la colonisation par H. pylori mais l'éradication totale n'est que de 16,8 % ; ne remplace pas les antibiotiques.",
+     "mecanisme": "Concurrence la bactérie dans l'estomac.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "mishra2026_probio_seul",
+     "resume": "Insuffisant seul"
     }
    ],
    "guerison": [
@@ -28258,8 +28964,43 @@
      ],
      "risques": "Effets indésirables digestifs des antibiotiques.",
      "source": "ford2016_hpylori"
+    },
+    {
+     "id": "h_hp_preprobio_vonoprazan_doxy",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Probiotiques avant + vonoprazan, bismuth et doxycycline + S. boulardii pendant",
+     "objectif": "Éradiquer H. pylori au premier essai avec peu d'effets secondaires",
+     "raisonnement": "Les probiotiques avant le traitement réduisent la charge bactérienne, le vonoprazan bloque l'acide plus fort, la doxycycline fait mieux et est mieux tolérée que la tétracycline, et S. boulardii pendant le traitement améliore l'éradication. Cette séquence complète n'a jamais été testée.",
+     "a_tester": "Essai contre quadrithérapie bismuth classique : éradication confirmée par test respiratoire 4 semaines après.",
+     "risques": "Effets digestifs ; doxycycline interdite pendant la grossesse et chez le jeune enfant ; sensibilité au soleil.",
+     "composants": [
+      {
+       "nom": "Probiotiques avant",
+       "role": "prépare",
+       "ref": "probio_avant_hp"
+      },
+      {
+       "nom": "Vonoprazan",
+       "role": "anti-acide",
+       "ref": "vonoprazan_hp"
+      },
+      {
+       "nom": "Doxycycline + bismuth",
+       "role": "antibiotique",
+       "ref": "tetracycline_semi_hp"
+      },
+      {
+       "nom": "S. boulardii",
+       "role": "flore",
+       "ref": "probio_bismuth"
+      }
+     ],
+     "source": "guo2026_tetracycline_hp",
+     "source2": "zhang2025_probio_avant"
     }
-   ]
+   ],
+   "pistes": []
   },
   {
    "id": "pied_athlete",
@@ -28331,6 +29072,82 @@
      ],
      "source": "li2014_terbinafine",
      "resume": "Une application, 86 % de guérison fongique"
+    },
+    {
+     "id": "naftifine",
+     "nom": "Naftifine en gel ou crème",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "peau"
+     ],
+     "dose": "Une application par jour",
+     "duree": "2 semaines",
+     "population": "Méta-analyse d'essais contre placebo",
+     "effet": "Efficacité du traitement près de 4 fois supérieure au placebo (RR 3,93), sans plus d'effets indésirables.",
+     "mecanisme": "Allylamine qui bloque la fabrication de la paroi du champignon.",
+     "zones": [
+      "skin"
+     ],
+     "source": "abozeid2025_naftifine",
+     "resume": "Efficace en 2 semaines"
+    },
+    {
+     "id": "neticonazole",
+     "nom": "Néticonazole 1 % en crème",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "peau"
+     ],
+     "dose": "Crème",
+     "duree": "4 semaines",
+     "population": "422 patients",
+     "effet": "Réponse clinique 80,1 % contre 72,0 % avec le bifonazole (non inférieur) et champignon éliminé plus souvent 2 semaines après (84,3 % contre 71,0 %).",
+     "mecanisme": "Antifongique azolé.",
+     "zones": [
+      "skin"
+     ],
+     "source": "fu2026_neticonazole",
+     "resume": "Élimine mieux le champignon"
+    },
+    {
+     "id": "bain_the_vert",
+     "nom": "Bain de pieds aux polyphénols de thé vert",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "peau"
+     ],
+     "dose": "Bain de pieds",
+     "duree": "12 semaines",
+     "population": "Essai contre eau tiède",
+     "effet": "Amélioration globale meilleure que l'eau tiède seule, mais pas de différence sur la surface atteinte, la récidive ni l'examen au microscope.",
+     "mecanisme": "Polyphénols antifongiques.",
+     "zones": [
+      "skin"
+     ],
+     "source": "ikeda2013_the_vert",
+     "resume": "Effet modeste"
+    },
+    {
+     "id": "ageratina",
+     "nom": "Extrait d'Ageratina pichinchensis",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "peau"
+     ],
+     "dose": "Crème",
+     "duree": "Selon l'essai",
+     "population": "Essai en double aveugle contre kétoconazole",
+     "effet": "Guérison 34 à 42 % selon les groupes, sans différence avec le kétoconazole ; meilleure à forte concentration.",
+     "mecanisme": "Plante antifongique mexicaine.",
+     "zones": [
+      "skin"
+     ],
+     "source": "romero2012_ageratina",
+     "resume": "Aussi efficace que le kétoconazole"
     }
    ],
    "guerison": [
@@ -28349,6 +29166,30 @@
      ],
      "risques": "Récidive possible ; garder les pieds secs.",
      "source": "crawford2007_pied"
+    },
+    {
+     "id": "h_pied_naftifine_the",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Naftifine 2 semaines + bain de thé vert pour éviter la récidive",
+     "objectif": "Guérir et empêcher le retour du champignon",
+     "raisonnement": "La naftifine guérit vite ; le bain de thé vert, sans effet sur l'éradication, améliore les symptômes et pourrait aider l'entretien. La récidive est le vrai problème du pied d'athlète.",
+     "a_tester": "Essai : naftifine puis bain de thé vert hebdomadaire contre naftifine seule ; récidive à 6 mois.",
+     "risques": "Irritation locale ; traiter aussi les ongles atteints et les chaussures.",
+     "composants": [
+      {
+       "nom": "Naftifine",
+       "role": "guérit",
+       "ref": "naftifine"
+      },
+      {
+       "nom": "Thé vert",
+       "role": "entretien",
+       "ref": "bain_the_vert"
+      }
+     ],
+     "source": "abozeid2025_naftifine",
+     "source2": "ikeda2013_the_vert"
     }
    ],
    "pistes": []

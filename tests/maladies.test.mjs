@@ -730,3 +730,9 @@ test('Lot 48 : épilepsie, eczéma, hémorroïdes, hépatite D',()=>{
  assert.ok(m('epilepsie').substances.some(s=>s.id==='cenobamate')&&m('eczema').substances.some(s=>s.id==='rocatinlimab'));
  assert.ok(m('hemorroides').substances.some(s=>s.id==='polidocanol_mousse')&&m('hepatite_d').guerison.some(g=>g.id==='h_hdv_double'));
 });
+
+test('Lot 49 : anémie, angine, conjonctivite, herpès, verrues, varices, ulcère, pied d\'athlète',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['anemie_fer','fer_quotidien_enfant'],['angine','acupuncture_gorge'],['conjonctivite','dexamethasone_conj'],['herpes_labial','propolis_gh2002'],['verrues','ror_intralesionnel'],['varices','chiva'],['ulcere','tetracycline_semi_hp'],['pied_athlete','naftifine']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});
