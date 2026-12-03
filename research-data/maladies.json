@@ -3148,6 +3148,122 @@
   "cochrane2026_neoadj": {
    "source": "Elderfield et coll. · Cochrane 2026, chimiothérapie avant ou après la chirurgie dans le cancer avancé de l'ovaire (5 essais, 2 380 patientes)",
    "url": "https://doi.org/10.1002/14651858.CD005343.pub8"
+  },
+  "singh2026_medit": {
+   "source": "Singh et coll. · Indian J Gastroenterol 2026, régime méditerranéen dans les MICI (méta-analyse, 8 études)",
+   "url": "https://doi.org/10.1007/s12664-026-01966-w"
+  },
+  "huang2026_tmf": {
+   "source": "Huang et coll. · Adv Ther 2026, transplantation fécale dans la rectocolite (16 essais randomisés)",
+   "url": "https://doi.org/10.1007/s12325-025-03431-0"
+  },
+  "estevinho2024_probio": {
+   "source": "Estevinho et coll. · United European Gastroenterol J 2024, probiotiques dans les MICI (45 essais randomisés)",
+   "url": "https://doi.org/10.1002/ueg2.12636"
+  },
+  "niu2024_upa": {
+   "source": "Niu et coll. · Clin Drug Investig 2024, upadacitinib dans Crohn et la rectocolite (8 études, 2 818 patients)",
+   "url": "https://doi.org/10.1007/s40261-024-01364-0"
+  },
+  "veto2026": {
+   "source": "Neelam et coll. · Aliment Pharmacol Ther 2026, VETO, védolizumab + tofacitinib dans la rectocolite réfractaire",
+   "url": "https://doi.org/10.1111/apt.70309"
+  },
+  "biostop2026": {
+   "source": "Berset et coll. · J Crohns Colitis 2026, BIOSTOP, arrêt ou poursuite de l'anti-TNF en rémission (172 patients)",
+   "url": "https://doi.org/10.1093/ecco-jcc/jjag110"
+  },
+  "shirazi2025_montelukast": {
+   "source": "Masnadi Shirazi et coll. · BMC Gastroenterol 2025, montélukast pour maintenir la rémission de la rectocolite (194 patients)",
+   "url": "https://doi.org/10.1186/s12876-025-03733-1"
+  },
+  "restoreuc2025": {
+   "source": "Caenepeel et coll. · Clin Gastroenterol Hepatol 2025, RESTORE-UC, transplantation fécale arrêtée pour inefficacité (72 patients)",
+   "url": "https://doi.org/10.1016/j.cgh.2024.05.017"
+  },
+  "beradiant3ans": {
+   "source": "Warren et coll. · Br J Dermatol 2025, BE RADIANT à 3 ans, bimékizumab contre sécukinumab",
+   "url": "https://doi.org/10.1093/bjd/ljaf032"
+  },
+  "lebwohl2026_tirzepatide": {
+   "source": "Lebwohl et coll. · JAMA Dermatol 2026, ixékizumab avec ou sans tirzépatide chez les patients en surpoids (274 patients)",
+   "url": "https://doi.org/10.1001/jamadermatol.2026.1753"
+  },
+  "iconic2026": {
+   "source": "Stein Gold et coll. · Br J Dermatol 2026, ICONIC-ADVANCE 1 et 2, icotrokinra oral à 1 an (1 505 patients)",
+   "url": "https://doi.org/10.1093/bjd/ljag264"
+  },
+  "huo2026_poids": {
+   "source": "Huo et coll. · Front Nutr 2026, interventions sur le poids dans le psoriasis (9 essais, 1 066 participants)",
+   "url": "https://doi.org/10.3389/fnut.2026.1912400"
+  },
+  "du2026_plantes_pso": {
+   "source": "Du et coll. · Front Med 2026, composés végétaux dans le psoriasis (84 essais, 7 544 patients, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fmed.2026.1844822"
+  },
+  "sang2023_datura": {
+   "source": "Sang et coll. · BMC Complement Med Ther 2023, extraits de Datura metel dans le psoriasis (séries de cas, 1 778 patients)",
+   "url": "https://doi.org/10.1186/s12906-023-04159-6"
+  },
+  "wu2026_exercice_sii": {
+   "source": "Wu et coll. · Front Med 2026, exercice physique dans le syndrome de l'intestin irritable (10 études, 437 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1771521"
+  },
+  "mahdi2026_melatonine": {
+   "source": "Mahdi et coll. · J Gastroenterol Hepatol 2026, mélatonine dans l'intestin irritable (7 essais, 391 participants)",
+   "url": "https://doi.org/10.1111/jgh.70743"
+  },
+  "zhong2026_rifaximine": {
+   "source": "Zhong et coll. · J Gastroenterol Hepatol 2026, probiotiques en consolidation après rifaximine (143 patients)",
+   "url": "https://doi.org/10.1111/jgh.70672"
+  },
+  "vermeijden2026_menthe": {
+   "source": "Vermeijden et coll. · Clin Gastroenterol Hepatol 2026, huile de menthe poivrée chez l'enfant (228 enfants)",
+   "url": "https://doi.org/10.1016/j.cgh.2026.01.014"
+  },
+  "lee2026_fodmap_rifax": {
+   "source": "Lee et coll. · Clin Gastroenterol Hepatol 2026, rifaximine contre régime pauvre en FODMAP (essai randomisé)",
+   "url": "https://doi.org/10.1016/j.cgh.2026.04.014"
+  },
+  "ganzevoort2026_hypnose": {
+   "source": "Ganzevoort et coll. · Br J Gen Pract 2026, hypnothérapie pour les douleurs abdominales de l'enfant en médecine générale (152 enfants)",
+   "url": "https://doi.org/10.3399/BJGP.2025.0459"
+  },
+  "zhang2026_moxibustion": {
+   "source": "Zhang et coll. · Front Med 2026, thérapies externes chinoises dans l'intestin irritable à diarrhée (22 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fmed.2026.1867631"
+  },
+  "xiao2026_probio_age": {
+   "source": "Xiao et coll. · Clin Nutr 2026, probiotique multisouche dans la constipation chronique après 45 ans (essai contre placebo)",
+   "url": "https://doi.org/10.1016/j.clnu.2026.106598"
+  },
+  "yoneda2026_eau_mg": {
+   "source": "Yoneda et coll. · Neurogastroenterol Motil 2026, eau minérale riche en magnésium et transit (essai randomisé)",
+   "url": "https://doi.org/10.1111/nmo.70378"
+  },
+  "agarwal2025_elobixibat": {
+   "source": "Agarwal et coll. · Indian J Gastroenterol 2025, élobixibat dans la constipation chronique (150 patients, Inde)",
+   "url": "https://doi.org/10.1007/s12664-024-01719-7"
+  },
+  "cook2025_lcs": {
+   "source": "Cook et coll. · J Nutr 2025, lait fermenté à Lacticaseibacillus paracasei Shirota et selles dures (essai randomisé)",
+   "url": "https://doi.org/10.1016/j.tjnut.2025.02.021"
+  },
+  "preecha2026_prucalopride_pd": {
+   "source": "Preechakawin et coll. · Am J Gastroenterol 2026, prucalopride dans la constipation de la maladie de Parkinson (57 patients)",
+   "url": "https://doi.org/10.14309/ajg.0000000000003771"
+  },
+  "huang2026_tmf_constip": {
+   "source": "Huang et coll. · Front Microbiol 2026, transplantation fécale dans la constipation chronique (12 essais, 1 040 patients)",
+   "url": "https://doi.org/10.3389/fmicb.2026.1900353"
+  },
+  "mou2026_fibres": {
+   "source": "Mou et coll. · Food Funct 2026, types de fibres dans la constipation chronique (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1039/d6fo00286b"
+  },
+  "liu2026_acupuncture_opioides": {
+   "source": "Liu et coll. · Front Med 2026, acupuncture et constipation due aux opioïdes chez les patients atteints de cancer (36 essais, 3 351 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1869529"
   }
  },
  "maladies": [
@@ -15228,6 +15344,16 @@
      "id": "active",
      "nom": "Poussée légère à modérée",
      "niveau": "modere"
+    },
+    {
+     "id": "remission",
+     "nom": "En rémission (entretien)",
+     "niveau": "faible"
+    },
+    {
+     "id": "refractaire",
+     "nom": "Réfractaire à plusieurs traitements",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -15312,9 +15438,165 @@
      ],
      "source": "octave",
      "resume": "Rémission à 1 an : 41 % contre 11 %"
+    },
+    {
+     "id": "regime_mediterraneen_rch",
+     "nom": "Régime méditerranéen",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "active",
+      "remission"
+     ],
+     "dose": "Alimentation de type méditerranéen",
+     "duree": "Selon les études",
+     "population": "8 études",
+     "effet": "Rémission clinique chez 62 % (56 % dans la rectocolite).",
+     "mecanisme": "Fibres, polyphénols et oméga-3 calment l'inflammation et nourrissent une flore saine.",
+     "zones": [
+      "colon"
+     ],
+     "source": "singh2026_medit",
+     "resume": "6 patients sur 10 en rémission"
+    },
+    {
+     "id": "tmf_rch_ma2026",
+     "nom": "Transplantation fécale (méta-analyse 2026)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "active"
+     ],
+     "dose": "Coloscopie, lavement ou les deux",
+     "duree": "Phase d'induction",
+     "population": "16 essais randomisés",
+     "effet": "Rémission clinique RR 1,81 ; coloscopie + lavement le plus efficace (RR 2,39). Gélules et sonde nasale : résultats imprécis.",
+     "mecanisme": "Remplace une flore déséquilibrée.",
+     "prudence": "Un essai belge (RESTORE-UC) a été arrêté pour inefficacité : le choix du donneur compte.",
+     "zones": [
+      "colon"
+     ],
+     "source": "huang2026_tmf",
+     "source2": "restoreuc2025",
+     "resume": "Rémission presque doublée"
+    },
+    {
+     "id": "probiotiques_rch",
+     "nom": "Probiotiques (surtout associés au 5-ASA)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "active",
+      "remission"
+     ],
+     "dose": "Probiotiques multisouches",
+     "duree": "Selon les essais",
+     "population": "45 essais randomisés",
+     "effet": "Rémission clinique doublée dans la rectocolite (OR 2,00), surtout avec le 5-ASA dans les formes légères à modérées (OR 2,35) ; moins de rechutes.",
+     "mecanisme": "Rééquilibrent la flore.",
+     "zones": [
+      "colon"
+     ],
+     "source": "estevinho2024_probio",
+     "resume": "Rémission doublée"
+    },
+    {
+     "id": "upadacitinib_rch",
+     "nom": "Upadacitinib",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "active"
+     ],
+     "dose": "Comprimés quotidiens",
+     "duree": "Induction puis entretien",
+     "population": "8 études, 2 818 patients",
+     "effet": "Rémission clinique chez 25,4 % dans la rectocolite (45,8 % dans Crohn).",
+     "mecanisme": "Inhibiteur de JAK1.",
+     "zones": [
+      "colon"
+     ],
+     "source": "niu2024_upa",
+     "resume": "1 sur 4 en rémission"
+    },
+    {
+     "id": "veto_combinaison",
+     "nom": "Védolizumab + tofacitinib ensemble (réfractaire)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "refractaire"
+     ],
+     "dose": "Les deux traitements associés",
+     "duree": "34 semaines en moyenne",
+     "population": "24 patients après échec de l'anti-TNF et d'un 2e traitement",
+     "effet": "À 8 semaines, 17 répondent et 5 sont en rémission ; 3 ont dû être opérés.",
+     "mecanisme": "Deux mécanismes : blocage de l'arrivée des cellules inflammatoires et des JAK.",
+     "prudence": "Petite cohorte sans groupe témoin.",
+     "zones": [
+      "colon"
+     ],
+     "source": "veto2026",
+     "resume": "Évite la chirurgie chez la plupart"
+    },
+    {
+     "id": "arret_anti_tnf",
+     "nom": "Arrêter l'anti-TNF en rémission",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "remission"
+     ],
+     "dose": "Arrêt contre poursuite",
+     "duree": "2 ans",
+     "population": "172 patients en rémission",
+     "effet": "Poussées : 52 % après arrêt contre 12 % en poursuivant ; rémission endoscopique 80 % contre 96 %.",
+     "mecanisme": "La maladie revient souvent sans traitement.",
+     "prudence": "Arrêter expose à 4 fois plus de poussées.",
+     "zones": [
+      "colon"
+     ],
+     "source": "biostop2026",
+     "resume": "Arrêter fait rechuter 1 sur 2"
+    },
+    {
+     "id": "montelukast_rch",
+     "nom": "Montélukast (antiasthmatique) en entretien",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "remission"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Selon l'essai",
+     "population": "194 patients en rémission",
+     "effet": "Rechutes 32 contre 76 ; période sans rechute plus longue (27,3 contre 20,9 semaines).",
+     "mecanisme": "Bloque les leucotriènes, médiateurs de l'inflammation de l'intestin.",
+     "zones": [
+      "colon"
+     ],
+     "source": "shirazi2025_montelukast",
+     "resume": "Rechutes divisées par 2"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "remission_medit",
+     "type": "obtenue",
+     "titre": "Rémission avec le régime méditerranéen",
+     "objectif": "Rémission clinique",
+     "resultat": "Dans 7 études (223 participants), 62 % des patients atteignent la rémission clinique avec le régime méditerranéen ; 56 % dans la rectocolite.",
+     "composants": [
+      {
+       "nom": "Régime méditerranéen",
+       "role": "fruits, légumes, huile d'olive, poisson, peu de viande transformée",
+       "ref": "regime_mediterraneen_rch"
+      }
+     ],
+     "risques": "Études petites et hétérogènes ; souvent en plus du traitement habituel.",
+     "source": "singh2026_medit"
+    }
+   ],
    "pistes": []
   },
   {
@@ -15589,9 +15871,140 @@
      ],
      "source": "metop",
      "resume": "PASI 75 : 41 % contre 10 %"
+    },
+    {
+     "id": "bimekizumab_pso",
+     "nom": "Bimékizumab",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Injections sous la peau",
+     "duree": "3 ans",
+     "population": "654 patients (BE RADIANT)",
+     "effet": "Peau complètement nette chez 74,9 % à 1 an contre 52,8 % sous sécukinumab ; 68,8 % à 3 ans.",
+     "mecanisme": "Anticorps contre IL-17A et IL-17F.",
+     "zones": [
+      "skin"
+     ],
+     "source": "beradiant3ans",
+     "resume": "Peau nette chez 3 sur 4"
+    },
+    {
+     "id": "icotrokinra",
+     "nom": "Icotrokinra (comprimé anti-IL-23)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Un comprimé par jour",
+     "duree": "52 semaines",
+     "population": "1 505 patients",
+     "effet": "70 à 75 % avec une peau nette ou presque (PASI 90), environ 50 % totalement nette (PASI 100), réponse stable jusqu'à 1 an.",
+     "mecanisme": "Peptide oral qui bloque le récepteur de l'IL-23.",
+     "zones": [
+      "skin"
+     ],
+     "source": "iconic2026",
+     "resume": "Premier anti-IL-23 en comprimé"
+    },
+    {
+     "id": "ixe_tirzepatide",
+     "nom": "Ixékizumab + tirzépatide (surpoids)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Les deux en injections",
+     "duree": "36 semaines",
+     "population": "274 patients en surpoids ou obèses",
+     "effet": "Peau nette (PASI 100) chez 40,6 % contre 29,0 % sous ixékizumab seul ; peau nette et ≥ 10 % de poids perdu chez 27,1 % contre 5,8 %.",
+     "mecanisme": "Perdre du graisse viscérale réduit l'inflammation qui entretient le psoriasis.",
+     "zones": [
+      "skin"
+     ],
+     "source": "lebwohl2026_tirzepatide",
+     "resume": "Perdre du poids blanchit davantage la peau"
+    },
+    {
+     "id": "regime_hypocalorique_pso",
+     "nom": "Régime pauvre en calories (+ exercice)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Régime hypocalorique",
+     "duree": "Selon les essais",
+     "population": "9 essais, 1 066 participants",
+     "effet": "Perte de 7,97 kg et IMC −2,89 avec le régime hypocalorique ; régime + exercice : meilleure tendance sur le PASI (−2,48), non significative.",
+     "mecanisme": "Moins de tissu adipeux inflammatoire.",
+     "zones": [
+      "skin"
+     ],
+     "source": "huo2026_poids",
+     "resume": "Perte de poids nette, effet cutané incertain"
+    },
+    {
+     "id": "plantes_pso",
+     "nom": "Composés végétaux (tripterygium glycosides + traitement local)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "modere"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "84 essais, 7 544 patients",
+     "effet": "Les associations font mieux que les traitements seuls ; tripterygium glycosides + traitement local : plus forte baisse du PASI (−13,96).",
+     "mecanisme": "Immunosuppresseurs et anti-inflammatoires d'origine végétale.",
+     "prudence": "Tripterygium : toxicité connue (foie, fertilité) — usage médical seulement.",
+     "zones": [
+      "skin"
+     ],
+     "source": "du2026_plantes_pso",
+     "resume": "Tripterygium en tête"
+    },
+    {
+     "id": "datura_pso",
+     "nom": "Extraits de Datura metel",
+     "type": "naturel",
+     "force": "cas",
+     "dose": "Perfusion ou voie orale (Chine)",
+     "duree": "Selon les séries",
+     "population": "9 séries de cas, 1 778 patients",
+     "effet": "Taux de « guérison » rapporté de 48 % en perfusion et 42 % par voie orale.",
+     "mecanisme": "Alcaloïdes de la plante.",
+     "prudence": "Séries sans groupe témoin ; Datura très toxique (alcaloïdes anticholinergiques) : jamais en automédication.",
+     "zones": [
+      "skin"
+     ],
+     "source": "sang2023_datura",
+     "resume": "Guérisons rapportées, plante dangereuse"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "peau_blanchie_bimekizumab",
+     "type": "obtenue",
+     "titre": "Peau entièrement blanchie, maintenue 3 ans",
+     "objectif": "Disparition complète des plaques (PASI 100)",
+     "resultat": "Sous bimékizumab, 74,9 % des patients ont une peau complètement nette à 1 an et 68,8 % la gardent à 3 ans ; avec l'icotrokinra oral, environ 50 % ont une peau complètement nette entre les semaines 24 et 52.",
+     "composants": [
+      {
+       "nom": "Bimékizumab",
+       "role": "bloque IL-17A et IL-17F",
+       "ref": "bimekizumab_pso"
+      }
+     ],
+     "risques": "Rémission sous traitement continu ; candidoses buccales fréquentes sous bimékizumab (non détaillé dans le résumé).",
+     "source": "beradiant3ans",
+     "source2": "iconic2026"
+    }
+   ],
    "pistes": []
   },
   {
@@ -15810,6 +16223,145 @@
      ],
      "source": "atlantis",
      "resume": "Symptômes − 27 points"
+    },
+    {
+     "id": "melatonine_sii",
+     "nom": "Mélatonine",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Selon les essais (souvent 3 mg le soir)",
+     "duree": "Selon les essais",
+     "population": "7 essais, 391 participants",
+     "effet": "Symptômes modérés à sévères réduits de moitié (RR 0,52) ; douleurs moins fréquentes, transit amélioré.",
+     "mecanisme": "La mélatonine règle la motricité et la sensibilité de l'intestin.",
+     "zones": [
+      "colon"
+     ],
+     "rr": 0.52,
+     "bas": 0.39,
+     "haut": 0.71,
+     "source": "mahdi2026_melatonine",
+     "resume": "Symptômes réduits de moitié"
+    },
+    {
+     "id": "rifaximine_probio_consolidation",
+     "nom": "Probiotiques après une cure de rifaximine (forme diarrhéique)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Probiotique (Medilac-S) en consolidation",
+     "duree": "Suivi prolongé",
+     "population": "143 patients ayant répondu à la rifaximine",
+     "effet": "Rechutes 40,0 % contre 58,3 % avec la rifaximine seule.",
+     "mecanisme": "Prolonge le rééquilibrage de la flore obtenu par l'antibiotique.",
+     "zones": [
+      "colon",
+      "small_intestine"
+     ],
+     "source": "zhong2026_rifaximine",
+     "resume": "Moins de rechutes"
+    },
+    {
+     "id": "rifaximine_vs_fodmap",
+     "nom": "Rifaximine ou régime pauvre en FODMAP",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Antibiotique 2 semaines ou régime",
+     "duree": "5 semaines",
+     "population": "Essai randomisé",
+     "effet": "Les deux améliorent autant la douleur, les ballonnements et le score de sévérité ; le test respiratoire ne prédit pas bien la réponse.",
+     "mecanisme": "Moins de fermentation dans l'intestin.",
+     "zones": [
+      "colon"
+     ],
+     "source": "lee2026_fodmap_rifax",
+     "resume": "Antibiotique et régime font jeu égal"
+    },
+    {
+     "id": "exercice_sii",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Programmes variés",
+     "duree": "Selon les essais",
+     "population": "10 études, 437 patients",
+     "effet": "Symptômes mieux réduits que dans les groupes témoins ; pas d'effet net sur la qualité de vie ni l'anxiété.",
+     "mecanisme": "Motricité intestinale et stress.",
+     "zones": [
+      "colon"
+     ],
+     "source": "wu2026_exercice_sii",
+     "resume": "Symptômes réduits"
+    },
+    {
+     "id": "moxibustion_sii",
+     "nom": "Moxibustion, tuina, électro-acupuncture (forme diarrhéique)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "22 essais",
+     "effet": "Moxibustion et tuina en tête pour le taux d'efficacité ; électro-acupuncture la meilleure pour les symptômes et la douleur.",
+     "mecanisme": "Stimulation de points d'acupuncture par la chaleur, le massage ou le courant.",
+     "zones": [
+      "colon"
+     ],
+     "source": "zhang2026_moxibustion",
+     "resume": "Moxibustion et électro-acupuncture en tête"
+    },
+    {
+     "id": "menthe_enfant",
+     "nom": "Huile de menthe poivrée chez l'enfant",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Gélules ou bonbons",
+     "duree": "Selon l'essai",
+     "population": "228 enfants de 8 à 18 ans",
+     "effet": "Pas mieux que le placebo : succès 44,0 % contre 37,3 %.",
+     "mecanisme": "Relâche les muscles de l'intestin.",
+     "prudence": "Résultat négatif chez l'enfant (l'effet chez l'adulte reste indiqué dans la fiche menthe poivrée).",
+     "zones": [
+      "colon"
+     ],
+     "source": "vermeijden2026_menthe",
+     "resume": "Inefficace chez l'enfant"
+    },
+    {
+     "id": "hypnose_enfant",
+     "nom": "Hypnothérapie (enfant)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Séances d'hypnose",
+     "duree": "12 mois",
+     "population": "152 enfants",
+     "effet": "Meilleur soulagement à 3 et 6 mois (aOR 2,74 et 4,26), mais plus de différence à 12 mois (79,5 % contre 74,3 %).",
+     "mecanisme": "Agit sur l'axe cerveau-intestin.",
+     "zones": [
+      "colon",
+      "brain"
+     ],
+     "source": "ganzevoort2026_hypnose",
+     "resume": "Soulage plus vite"
     }
    ],
    "guerison": [],
@@ -15919,9 +16471,198 @@
      ],
      "source": "peg_enfant2025",
      "resume": "Premier choix chez l'enfant"
+    },
+    {
+     "id": "probiotique_multisouche_age",
+     "nom": "Probiotique multisouche (après 45 ans)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Quotidien",
+     "duree": "28 jours",
+     "population": "Adultes d'âge moyen et âgés",
+     "effet": "4,53 selles complètes par semaine contre 2,40 sous placebo ; ballonnements nettement réduits (0,70 contre 2,60).",
+     "mecanisme": "Augmente Faecalibacterium, lactobacilles et bifidobactéries.",
+     "zones": [
+      "colon"
+     ],
+     "source": "xiao2026_probio_age",
+     "resume": "Selles presque doublées"
+    },
+    {
+     "id": "eau_magnesium",
+     "nom": "Eau minérale riche en magnésium",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "En remplacement de l'eau habituelle",
+     "duree": "2 semaines",
+     "population": "Volontaires sains",
+     "effet": "Selles plus molles et plus fréquentes qu'avec une eau douce.",
+     "mecanisme": "Le magnésium retient l'eau dans l'intestin.",
+     "prudence": "Étudiée chez des personnes en bonne santé ; prudence en cas d'insuffisance rénale.",
+     "zones": [
+      "colon"
+     ],
+     "source": "yoneda2026_eau_mg",
+     "resume": "Transit amélioré simplement"
+    },
+    {
+     "id": "elobixibat",
+     "nom": "Élobixibat",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "2 semaines",
+     "population": "150 patients en Inde",
+     "effet": "+1,15 selle spontanée par semaine de plus que le placebo.",
+     "mecanisme": "Bloque la réabsorption des acides biliaires, qui stimulent le côlon.",
+     "zones": [
+      "colon"
+     ],
+     "source": "agarwal2025_elobixibat",
+     "resume": "Plus de selles spontanées"
+    },
+    {
+     "id": "lait_fermente_lcs",
+     "nom": "Lait fermenté à L. paracasei Shirota",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Une bouteille par jour",
+     "duree": "Selon l'essai",
+     "population": "Adultes aux selles dures",
+     "effet": "Moins de patients avec des selles dures fréquentes (OR 0,34) et meilleure qualité de vie.",
+     "mecanisme": "Probiotique qui ramollit les selles.",
+     "zones": [
+      "colon"
+     ],
+     "source": "cook2025_lcs",
+     "resume": "Selles moins dures"
+    },
+    {
+     "id": "prucalopride_parkinson",
+     "nom": "Prucalopride (constipation de la maladie de Parkinson)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "8 semaines",
+     "population": "57 patients parkinsoniens",
+     "effet": "+3,2 selles spontanées par semaine contre +1,6 sous placebo.",
+     "mecanisme": "Stimule les récepteurs 5-HT4 qui font avancer le contenu du côlon.",
+     "zones": [
+      "colon"
+     ],
+     "source": "preecha2026_prucalopride_pd",
+     "resume": "Efficace aussi dans Parkinson"
+    },
+    {
+     "id": "tmf_constipation",
+     "nom": "Transplantation fécale",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Selon les études",
+     "duree": "Selon les études",
+     "population": "12 essais (1 040 patients) et études non randomisées",
+     "effet": "Taux de réponse augmenté (RR 1,21 après correction du biais de publication).",
+     "mecanisme": "Remplace une flore lente.",
+     "prudence": "Biais de publication probable.",
+     "zones": [
+      "colon"
+     ],
+     "source": "huang2026_tmf_constip",
+     "resume": "Réponse un peu meilleure"
+    },
+    {
+     "id": "fibres_types",
+     "nom": "Choisir sa fibre : visqueuse soluble ou insoluble",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Psyllium et fibres visqueuses, ou son de blé",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse en réseau",
+     "effet": "Les fibres solubles visqueuses améliorent plutôt la consistance, la fréquence et les efforts de poussée ; les insolubles plutôt le score global de symptômes.",
+     "mecanisme": "Les fibres visqueuses forment un gel qui hydrate les selles.",
+     "zones": [
+      "colon"
+     ],
+     "source": "mou2026_fibres",
+     "resume": "Fibre adaptée au symptôme"
+    },
+    {
+     "id": "acupuncture_opioides",
+     "nom": "Acupuncture (constipation due aux opioïdes, cancer)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Séances, avec laxatif osmotique",
+     "duree": "Selon les essais",
+     "population": "36 essais, 3 351 patients",
+     "effet": "Associée à un laxatif osmotique, l'acupuncture (auriculaire, pression ou points) améliore les selles et les symptômes plus que le laxatif seul.",
+     "mecanisme": "Stimulation nerveuse de la motricité.",
+     "zones": [
+      "colon"
+     ],
+     "source": "liu2026_acupuncture_opioides",
+     "resume": "Renforce les laxatifs"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_constipation_flore",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Kiwi + fibre visqueuse + probiotique multisouche + eau riche en magnésium",
+     "objectif": "Transit normal sans laxatif médicamenteux",
+     "raisonnement": "Chaque mesure agit sur un levier différent : eau dans les selles (magnésium, fibre visqueuse), flore (probiotique), motricité et volume (kiwi). Chacune a montré un effet seule ; leur somme pourrait dépasser un laxatif.",
+     "a_tester": "Essai de 8 semaines : association contre polyéthylène glycol, nombre de selles complètes spontanées.",
+     "risques": "Ballonnements au début ; magnésium à éviter en cas d'insuffisance rénale.",
+     "composants": [
+      {
+       "nom": "Kiwi",
+       "role": "volume et motricité",
+       "ref": "kiwi"
+      },
+      {
+       "nom": "Fibre visqueuse (psyllium)",
+       "role": "selles hydratées",
+       "ref": "fibres_types"
+      },
+      {
+       "nom": "Probiotique multisouche",
+       "role": "flore",
+       "ref": "probiotique_multisouche_age"
+      },
+      {
+       "nom": "Eau riche en magnésium",
+       "role": "eau dans l'intestin",
+       "ref": "eau_magnesium"
+      }
+     ],
+     "source": "xiao2026_probio_age",
+     "source2": "mou2026_fibres"
+    }
+   ],
    "pistes": []
   },
   {
