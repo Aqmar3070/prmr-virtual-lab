@@ -766,3 +766,9 @@ test('Lot 54 : insuffisance rénale chronique approfondie (dialyse, anémie, int
  for(const s of ['hemoadsorption','exercice_pendant_dialyse','daprodustat','amidon_resistant','szc_raasi','statines_mrc']) assert.ok(m.substances.some(x=>x.id===s),s);
  assert.ok(m.guerison.some(g=>g.id==='h_mrc_intestin_toxines'));
 });
+
+test('Lot 55 : fibrose, VIH, glioblastome, polykystose, DT1, insuffisance cardiaque, MASH, Parkinson',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['fibrose_pulmonaire','cyclophosphamide_exacerbation'],['vih','bnab_longue_duree'],['glioblastome','radio_ultra_hypo'],['polykystose','nephrectomie_simultanee'],['dt1','liraglutide_dt1'],['insuffisance_cardiaque','digoxine_faible'],['mash','hiit_foie'],['parkinson','corps_esprit_parkinson']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});

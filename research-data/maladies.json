@@ -4524,6 +4524,126 @@
   "leng2026_muscle_mrc": {
    "source": "Leng et coll. · Front Nutr 2026, bicarbonate, cholécalciférol et protéines sur le muscle dans la MRC (22 études, 2 879 patients)",
    "url": "https://doi.org/10.3389/fnut.2026.1698991"
+  },
+  "wang2026_exercice_fpi": {
+   "source": "Wang et coll. · Front Med 2026, exercices structurés dans la fibrose pulmonaire (11 études, 503 patients)",
+   "url": "https://doi.org/10.3389/fmed.2026.1875852"
+  },
+  "farhan2026_oxygene": {
+   "source": "Farhan et coll. · Ther Adv Respir Dis 2026, oxygène de déambulation dans les maladies pulmonaires interstitielles (méta-analyse)",
+   "url": "https://doi.org/10.1177/17534666261510714"
+  },
+  "naccache2022_exafip": {
+   "source": "Naccache et coll. · Lancet Respir Med 2022, essai EXAFIP : cyclophosphamide dans l'exacerbation aiguë (120 patients)",
+   "url": "https://doi.org/10.1016/S2213-2600(21)00354-4"
+  },
+  "kondoh2020_thrombomoduline": {
+   "source": "Kondoh et coll. · Am J Respir Crit Care Med 2020, thrombomoduline alfa dans l'exacerbation aiguë (essai contre placebo)",
+   "url": "https://doi.org/10.1164/rccm.201909-1818OC"
+  },
+  "nathan2019_rise_iip": {
+   "source": "Nathan et coll. · Lancet Respir Med 2019, essai RISE-IIP : riociguat et hypertension pulmonaire des pneumopathies interstitielles",
+   "url": "https://doi.org/10.1016/S2213-2600(19)30250-4"
+  },
+  "lee2026_rio": {
+   "source": "Lee et coll. · Lancet HIV 2026, essai RIO : anticorps neutralisants à longue durée et arrêt des antirétroviraux (68 participants)",
+   "url": "https://doi.org/10.1016/S2352-3018(26)00059-7"
+  },
+  "heysell2026_atlas": {
+   "source": "Heysell et coll. · Lancet Infect Dis 2026, essai ATLAS : antituberculeux immédiats ou à forte dose dans le sepsis lié au VIH (437 patients)",
+   "url": "https://doi.org/10.1016/S1473-3099(25)00747-9"
+  },
+  "bai2026_omega3_vih": {
+   "source": "Bai et coll. · Front Nutr 2026, oméga-3 chez l'adulte vivant avec le VIH (21 essais, 1 118 participants)",
+   "url": "https://doi.org/10.3389/fnut.2026.1746723"
+  },
+  "zhang2026_muscu_vih": {
+   "source": "Zhang et coll. · Front Immunol 2026, musculation, inflammation et lymphocytes T dans le VIH (15 essais)",
+   "url": "https://doi.org/10.3389/fimmu.2026.1949799"
+  },
+  "firdous2026_ceto_gbm": {
+   "source": "Firdous et coll. · Neurol Sci 2026, régime cétogène dans le glioblastome (méta-analyse)",
+   "url": "https://doi.org/10.1007/s10072-026-09035-y"
+  },
+  "dejong2026_hypofractionne": {
+   "source": "de Jong et coll. · Radiother Oncol 2026, radiothérapie ultra-hypofractionnée contre classique (135 patients)",
+   "url": "https://doi.org/10.1016/j.radonc.2026.111726"
+  },
+  "lassman2025_bn007": {
+   "source": "Lassman et coll. · J Clin Oncol 2025, essai BN007 : ipilimumab + nivolumab dans le glioblastome non méthylé (159 patients)",
+   "url": "https://doi.org/10.1200/JCO-25-00618"
+  },
+  "golla2026_epcog": {
+   "source": "Golla et coll. · Neuro Oncol 2026, essai EPCOG : soins palliatifs précoces dans le glioblastome (217 patients)",
+   "url": "https://doi.org/10.1093/neuonc/noaf230"
+  },
+  "prudhomme2023_nephrectomie": {
+   "source": "Prudhomme et coll. · Minerva Urol Nephrol 2023, néphrectomie et embolisation des reins polykystiques (revue)",
+   "url": "https://doi.org/10.23736/S2724-6051.22.04972-2"
+  },
+  "xu2022_nephrectomie_greffe": {
+   "source": "Xu et coll. · Transplant Rev 2022, néphrectomie en même temps que la greffe ou séparée (7 études, 385 patients)",
+   "url": "https://doi.org/10.1016/j.trre.2021.100652"
+  },
+  "zhang2026_vitd_dt1": {
+   "source": "Zhang et coll. · BMC Endocr Disord 2026, vitamine D chez l'enfant diabétique de type 1 (9 essais, 370 enfants)",
+   "url": "https://doi.org/10.1186/s12902-026-02448-y"
+  },
+  "zhang2026_boucle_fermee": {
+   "source": "Zhang et coll. · Pediatr Diabetes 2026, boucle fermée hybride avant 7 ans (méta-analyse d'essais)",
+   "url": "https://doi.org/10.48130/pedi-0026-0006"
+  },
+  "yadav2026_cellules_dt1": {
+   "source": "Yadav et coll. · Indian J Med Res 2026, cellules souches dans le diabète de type 1 (méta-analyse d'essais)",
+   "url": "https://doi.org/10.25259/IJMR_2655_2025"
+  },
+  "dejgaard2024_newlira": {
+   "source": "Dejgaard et coll. · Diabetes Obes Metab 2024, essai NewLira : liraglutide au début du diabète de type 1 (68 adultes)",
+   "url": "https://doi.org/10.1111/dom.15889"
+  },
+  "zielinski2022_treg_rituximab": {
+   "source": "Zieliński et coll. · Diabetes Obes Metab 2022, lymphocytes T régulateurs + anti-CD20 au début du diabète de type 1 (essai de phase 1/2)",
+   "url": "https://doi.org/10.1111/dom.14723"
+  },
+  "hajduczok2022_telesurveillance_ic": {
+   "source": "Hajduczok et coll. · Heart Fail Rev 2022, télésurveillance par dispositifs implantés dans l'insuffisance cardiaque (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1007/s10741-021-10150-5"
+  },
+  "vanveldhuisen2026_digoxine": {
+   "source": "van Veldhuisen et coll. · Nat Med 2026, digoxine faible dose dans l'insuffisance cardiaque (essai randomisé)",
+   "url": "https://doi.org/10.1038/s41591-026-04406-6"
+  },
+  "schleef2026_ultrafiltration": {
+   "source": "Schleef et coll. · ESC Heart Fail 2026, ultrafiltration dans le syndrome cardiorénal sévère (46 patients)",
+   "url": "https://doi.org/10.1093/eschf/xvag133"
+  },
+  "jaber2025_hp_foie": {
+   "source": "Jaber et coll. · Curr Med Sci 2025, éradication d'H. pylori dans la stéatose du foie (4 essais, 453 patients)",
+   "url": "https://doi.org/10.1007/s11596-025-00001-x"
+  },
+  "kawaguchi2021_mediterraneen_foie": {
+   "source": "Kawaguchi et coll. · Semin Liver Dis 2021, régime méditerranéen dans la stéatose (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1055/s-0041-1723751"
+  },
+  "xiong2021_exercice_foie": {
+   "source": "Xiong et coll. · Int J Environ Res Public Health 2021, types d'exercice dans la stéatose (méta-analyse)",
+   "url": "https://doi.org/10.3390/ijerph18063242"
+  },
+  "bai2026_corps_esprit_parkinson": {
+   "source": "Bai et coll. · Front Aging Neurosci 2026, exercices corps-esprit dans la maladie de Parkinson (43 études, 2 337 patients)",
+   "url": "https://doi.org/10.3389/fnagi.2026.1982103"
+  },
+  "wang2026_dose_exercice_parkinson": {
+   "source": "Wang et coll. · J Neurol 2026, type et dose d'exercice dans la maladie de Parkinson (plus de 100 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.1007/s00415-026-14189-y"
+  },
+  "yang2026_microbiote_parkinson": {
+   "source": "Yang et coll. · Front Microbiol 2026, thérapies du microbiote dans la maladie de Parkinson (19 essais, 1 156 participants)",
+   "url": "https://doi.org/10.3389/fmicb.2026.1907410"
+  },
+  "fernandes2026_cannabis_parkinson": {
+   "source": "Fernandes et coll. · Rev Neurol 2026, cannabinoïdes dans la maladie de Parkinson (7 essais)",
+   "url": "https://doi.org/10.1016/j.neurol.2026.10.009"
   }
  },
  "maladies": [
@@ -8418,6 +8538,103 @@
      ],
      "source": "sildorf2012_gluten",
      "resume": "Sans insuline 20 mois (1 enfant)"
+    },
+    {
+     "id": "vitd_dt1_enfant",
+     "nom": "Vitamine D chez l'enfant",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recent",
+      "installe"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "9 essais, 370 enfants",
+     "effet": "Un peu moins d'insuline nécessaire (−0,13 U/kg/jour) ; pas d'effet sur l'HbA1c ni sur le peptide C.",
+     "mecanisme": "Régulation immunitaire et sensibilité à l'insuline.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "zhang2026_vitd_dt1",
+     "resume": "Petit effet"
+    },
+    {
+     "id": "boucle_fermee_enfant",
+     "nom": "Boucle fermée hybride avant 7 ans",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Pompe + capteur connectés",
+     "duree": "Au long cours",
+     "population": "Méta-analyse d'essais",
+     "effet": "Meilleur équilibre du sucre sans plus d'acidocétose ni d'hypoglycémie grave.",
+     "mecanisme": "L'algorithme ajuste l'insuline automatiquement.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "zhang2026_boucle_fermee",
+     "resume": "Meilleur contrôle chez le petit"
+    },
+    {
+     "id": "cellules_souches_dt1",
+     "nom": "Cellules souches",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse d'essais (certitude très faible)",
+     "effet": "Améliorations minimes de l'HbA1c et du peptide C, sans importance clinique démontrée.",
+     "mecanisme": "Moduler l'immunité ou régénérer.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "yadav2026_cellules_dt1",
+     "resume": "Pas encore prouvé"
+    },
+    {
+     "id": "liraglutide_dt1",
+     "nom": "Liraglutide au début du diabète de type 1",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Injection quotidienne",
+     "duree": "52 semaines",
+     "population": "68 adultes",
+     "effet": "Peptide C maintenu (contre baisse sous placebo) et besoins en insuline réduits (0,23 contre 0,43 U/kg/jour) ; effet perdu 6 semaines après l'arrêt.",
+     "mecanisme": "Protège et stimule les cellules bêta restantes.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "dejgaard2024_newlira",
+     "resume": "Prolonge la lune de miel"
+    },
+    {
+     "id": "treg_rituximab",
+     "nom": "Lymphocytes T régulateurs + rituximab",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "recent"
+     ],
+     "dose": "Perfusion de cellules + anticorps",
+     "duree": "Selon l'essai",
+     "population": "Petit essai de phase 1/2",
+     "effet": "Peptide C mieux préservé et plus de rémissions qu'avec chaque traitement seul, jusqu'à 21 mois.",
+     "mecanisme": "Ajoute des cellules qui calment l'attaque et retire les lymphocytes B.",
+     "zones": [
+      "pancreas",
+      "spleen"
+     ],
+     "source": "zielinski2022_treg_rituximab",
+     "resume": "Combinaison prometteuse"
     }
    ],
    "lacune": "Aucune substance naturelle avec un essai randomisé démontrant un effet sur le diabète de type 1 n'a été retrouvée dans les sources consultées à ce jour.",
@@ -8526,6 +8743,34 @@
      "risques": "Infections (baricitinib) ; tension basse, ralentissement du cœur (vérapamil).",
      "source": "bandit_baricitinib",
      "source2": "verapamil"
+    },
+    {
+     "id": "h_dt1_teplizumab_liraglutide_verapamil",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Téplizumab + vérapamil + liraglutide dès le diagnostic",
+     "objectif": "Garder ses propres cellules à insuline le plus longtemps possible",
+     "raisonnement": "Le téplizumab freine l'attaque immunitaire, le vérapamil protège les cellules bêta du stress et le liraglutide maintient leur sécrétion. Chacun a préservé le peptide C ; les trois n'ont jamais été associés.",
+     "a_tester": "Essai : peptide C et besoins en insuline à 2 ans.",
+     "risques": "Baisse des lymphocytes et éruption (téplizumab) ; bradycardie et hypotension (vérapamil) ; nausées (liraglutide).",
+     "composants": [
+      {
+       "nom": "Téplizumab",
+       "role": "immunité",
+       "ref": "teplizumab"
+      },
+      {
+       "nom": "Vérapamil",
+       "role": "protège les cellules bêta",
+       "ref": "verapamil"
+      },
+      {
+       "nom": "Liraglutide",
+       "role": "sécrétion",
+       "ref": "liraglutide_dt1"
+      }
+     ],
+     "source": "dejgaard2024_newlira"
     }
    ],
    "pistes": [
@@ -10090,6 +10335,66 @@
      "source": "cai2019_terazosine",
      "source2": "schultz2022_terazosine",
      "resume": "Plus d’énergie dans le cerveau (essai pilote)"
+    },
+    {
+     "id": "corps_esprit_parkinson",
+     "nom": "Exercices corps-esprit (danse, qi gong, tai-chi)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "Plusieurs séances par semaine",
+     "duree": "Selon les essais",
+     "population": "43 études (2 337 patients) ; plus de 100 essais en réseau",
+     "effet": "Plus fort effet sur les symptômes moteurs (taille d'effet 0,65) ; la danse améliore l'équilibre, le qi gong la mobilité ; plus d'exercice par semaine, plus de bénéfice.",
+     "mecanisme": "Mouvements coordonnés qui entraînent le cerveau moteur.",
+     "zones": [
+      "brain"
+     ],
+     "source": "wang2026_dose_exercice_parkinson",
+     "source2": "bai2026_corps_esprit_parkinson",
+     "resume": "Le meilleur exercice"
+    },
+    {
+     "id": "probio_parkinson",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "Par la bouche",
+     "duree": "Selon les essais",
+     "population": "19 essais, 1 156 participants",
+     "effet": "Plus de selles spontanées (+1,9 par semaine) ; pas d'effet clair sur les symptômes moteurs.",
+     "mecanisme": "Rééquilibre le microbiote.",
+     "zones": [
+      "colon"
+     ],
+     "source": "yang2026_microbiote_parkinson",
+     "resume": "Contre la constipation"
+    },
+    {
+     "id": "cannabis_parkinson",
+     "nom": "Cannabinoïdes",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "7 essais",
+     "effet": "Pas de bénéfice net ; plus de confusion (RR 4,4) et de vertiges (RR 2,8).",
+     "mecanisme": "Récepteurs cannabinoïdes des noyaux gris.",
+     "zones": [
+      "brain"
+     ],
+     "source": "fernandes2026_cannabis_parkinson",
+     "resume": "Plus de risques que de bénéfices"
     }
    ],
    "lacune": "La lévodopa du commerce reste la référence des symptômes ; la source qui la classe n'a pas encore été intégrée au registre.",
@@ -10145,6 +10450,34 @@
      "risques": "Chirurgie et immunosuppression ; nausées (lixisénatide).",
      "source": "bemdaneprocel",
      "source2": "lixisenatide"
+    },
+    {
+     "id": "h_parkinson_exercice_glp1",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Lixisénatide + exercice intense + danse ou qi gong",
+     "objectif": "Ralentir la progression motrice",
+     "raisonnement": "Le lixisénatide a ralenti la progression motrice dans un essai ; l'exercice intense et le corps-esprit améliorent les symptômes avec un effet dose. Associer un traitement possiblement protecteur et un entraînement intensif n'a pas été testé.",
+     "a_tester": "Essai : score UPDRS III sans traitement à 18 mois.",
+     "risques": "Nausées et perte de poids (lixisénatide) ; chutes à l'exercice.",
+     "composants": [
+      {
+       "nom": "Lixisénatide",
+       "role": "neuroprotection",
+       "ref": "lixisenatide"
+      },
+      {
+       "nom": "Exercice intense",
+       "role": "progression",
+       "ref": "exercice_intense"
+      },
+      {
+       "nom": "Corps-esprit",
+       "role": "équilibre",
+       "ref": "corps_esprit_parkinson"
+      }
+     ],
+     "source": "wang2026_dose_exercice_parkinson"
     }
    ],
    "pistes": []
@@ -10369,6 +10702,65 @@
      ],
      "source": "care_hf",
      "resume": "Décès − 36 %"
+    },
+    {
+     "id": "telesurveillance_implant",
+     "nom": "Télésurveillance par dispositif implanté",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "autre"
+     ],
+     "dose": "Suivi à distance",
+     "duree": "Au long cours",
+     "population": "Méta-analyse d'essais",
+     "effet": "Pas de baisse des décès ni des hospitalisations ; la mesure de la pression pulmonaire pourrait réduire les hospitalisations pour insuffisance cardiaque.",
+     "mecanisme": "Détecter tôt la congestion.",
+     "zones": [
+      "heart"
+     ],
+     "source": "hajduczok2022_telesurveillance_ic",
+     "resume": "Utile surtout avec la pression pulmonaire"
+    },
+    {
+     "id": "digoxine_faible",
+     "nom": "Digoxine faible dose",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "autre"
+     ],
+     "dose": "Faible dose",
+     "duree": "Selon l'essai",
+     "population": "Essai randomisé",
+     "effet": "Pas de baisse significative des aggravations ni des décès cardiovasculaires (HR 0,93) ; bien tolérée.",
+     "mecanisme": "Renforce la contraction du cœur et ralentit le rythme.",
+     "zones": [
+      "heart"
+     ],
+     "source": "vanveldhuisen2026_digoxine",
+     "resume": "Pas de bénéfice"
+    },
+    {
+     "id": "ultrafiltration_cardiorenal",
+     "nom": "Ultrafiltration dans le syndrome cardiorénal sévère",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "autre"
+     ],
+     "dose": "Dialyse péritonéale d'ultrafiltration",
+     "duree": "Selon l'essai",
+     "population": "46 patients",
+     "effet": "Événements 63 % contre 87 % (non significatif) ; qualité de vie un peu mieux maintenue ; un décès lié à la technique.",
+     "mecanisme": "Retire l'eau en excès quand les diurétiques échouent.",
+     "zones": [
+      "heart",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "schleef2026_ultrafiltration",
+     "resume": "Piste pour les cas réfractaires"
     }
    ],
    "guerison": [
@@ -10883,6 +11275,85 @@
      ],
      "source": "purpose1",
      "resume": "0 infection sur 2 134 femmes"
+    },
+    {
+     "id": "bnab_longue_duree",
+     "nom": "Anticorps neutralisants à longue durée (3BNC117-LS + 10-1074-LS)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Perfusion",
+     "duree": "Arrêt des antirétroviraux sous surveillance",
+     "population": "68 participants",
+     "effet": "À 20 semaines sans antirétroviraux, 75 % sans rebond du virus contre 11 % sous placebo (HR 0,09).",
+     "mecanisme": "Neutralisent le virus et aident l'immunité à le contrôler.",
+     "prudence": "Uniquement dans un essai : l'arrêt des antirétroviraux expose au rebond du virus et à la transmission.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "lee2026_rio",
+     "resume": "Contrôle sans traitement quotidien"
+    },
+    {
+     "id": "atlas_tb_sepsis",
+     "nom": "Antituberculeux immédiats ou à forte dose (sepsis lié au VIH)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Traitement antituberculeux",
+     "duree": "Selon l'essai",
+     "population": "437 patients (Tanzanie, Ouganda)",
+     "effet": "Pour tous les patients, pas de baisse de la mortalité à 28 jours ; mais si la tuberculose est ensuite confirmée, le traitement immédiat à dose classique réduit les décès (12 % contre 34 %, HR 0,32).",
+     "mecanisme": "La tuberculose est la première cause de sepsis mortel chez la personne vivant avec le VIH.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "heysell2026_atlas",
+     "resume": "Traiter vite sauve des vies"
+    },
+    {
+     "id": "omega3_vih",
+     "nom": "Oméga-3",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "21 essais, 1 118 participants",
+     "effet": "Petites améliorations des graisses du sang et de l'inflammation.",
+     "mecanisme": "Anti-inflammatoire.",
+     "zones": [
+      "heart"
+     ],
+     "source": "bai2026_omega3_vih",
+     "resume": "Petit effet"
+    },
+    {
+     "id": "musculation_vih",
+     "nom": "Musculation",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Programme",
+     "duree": "Selon les essais",
+     "population": "15 essais",
+     "effet": "Aucun effet démontré sur les marqueurs d'inflammation ni sur les lymphocytes T.",
+     "mecanisme": "Supposé anti-inflammatoire.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "zhang2026_muscu_vih",
+     "resume": "Pas d'effet immunitaire"
     }
    ],
    "guerison": [
@@ -10934,6 +11405,29 @@
      ],
      "risques": "Ne concerne qu'une petite minorité de patients traités tôt ; ne jamais arrêter son traitement sans suivi médical (rebond du virus).",
      "source": "visconti"
+    },
+    {
+     "id": "h_vih_bnab_vaccin",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antirétroviraux très précoces puis anticorps neutralisants pour une rémission sans traitement",
+     "objectif": "Rémission durable sans antirétroviraux quotidiens",
+     "raisonnement": "Le traitement très précoce limite le réservoir du virus et les anticorps neutralisants à longue durée ont empêché le rebond chez 75 % des participants. Commencer tôt puis relayer par les anticorps pourrait permettre une rémission plus durable.",
+     "a_tester": "Essai : proportion sans rebond à 1 an après arrêt des antirétroviraux.",
+     "risques": "Rebond viral et transmission ; résistance aux anticorps.",
+     "composants": [
+      {
+       "nom": "Antirétroviraux précoces",
+       "role": "petit réservoir",
+       "ref": "arv_precoces"
+      },
+      {
+       "nom": "Anticorps neutralisants",
+       "role": "contrôle",
+       "ref": "bnab_longue_duree"
+      }
+     ],
+     "source": "lee2026_rio"
     }
    ],
    "pistes": []
@@ -13195,6 +13689,66 @@
      ],
      "source": "cusi2016_pioglitazone",
      "resume": "Disparition chez 51 %"
+    },
+    {
+     "id": "hp_eradication_foie",
+     "nom": "Éradication d'Helicobacter pylori",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "steatose"
+     ],
+     "dose": "Traitement antibiotique",
+     "duree": "1 à 2 semaines",
+     "population": "4 essais, 453 patients",
+     "effet": "Moins de graisse dans le foie et moins d'inflammation (TNF-α) qu'avec l'hygiène de vie seule.",
+     "mecanisme": "La bactérie favoriserait l'inflammation et la résistance à l'insuline.",
+     "zones": [
+      "liver",
+      "stomach"
+     ],
+     "source": "jaber2025_hp_foie",
+     "resume": "Piste inattendue"
+    },
+    {
+     "id": "mediterraneen_foie",
+     "nom": "Régime méditerranéen",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "steatose",
+      "mash"
+     ],
+     "dose": "Alimentation",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse d'essais",
+     "effet": "Moins de graisse dans le foie et moins de résistance à l'insuline.",
+     "mecanisme": "Graisses de qualité, fibres et polyphénols.",
+     "zones": [
+      "liver"
+     ],
+     "source": "kawaguchi2021_mediterraneen_foie",
+     "resume": "Le régime de référence"
+    },
+    {
+     "id": "hiit_foie",
+     "nom": "Exercice fractionné intense (HIIT)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "steatose",
+      "mash"
+     ],
+     "dose": "Séances courtes et intenses",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse",
+     "effet": "Baisse nette des enzymes du foie (ALAT −6,2).",
+     "mecanisme": "Brûle la graisse du foie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "xiong2021_exercice_foie",
+     "resume": "Efficace en peu de temps"
     }
    ],
    "guerison": [
@@ -13262,6 +13816,35 @@
      "risques": "Troubles digestifs sous sémaglutide ; diarrhée sous résmétirom.",
      "source": "essence",
      "source2": "vilarGomez"
+    },
+    {
+     "id": "h_mash_med_hiit_semaglutide",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Sémaglutide + régime méditerranéen + HIIT",
+     "objectif": "Faire disparaître l'inflammation du foie",
+     "raisonnement": "Le sémaglutide résout la MASH chez une partie des patients, le régime méditerranéen et le HIIT réduisent la graisse du foie indépendamment de la perte de poids. Leur combinaison structurée n'a pas été testée.",
+     "a_tester": "Essai : résolution de la MASH à la biopsie ou à l'IRM à 72 semaines.",
+     "risques": "Nausées ; perte musculaire si les protéines manquent.",
+     "composants": [
+      {
+       "nom": "Sémaglutide",
+       "role": "poids et foie",
+       "ref": "semaglutide_foie"
+      },
+      {
+       "nom": "Méditerranéen",
+       "role": "alimentation",
+       "ref": "mediterraneen_foie"
+      },
+      {
+       "nom": "HIIT",
+       "role": "graisse du foie",
+       "ref": "hiit_foie"
+      }
+     ],
+     "source": "kawaguchi2021_mediterraneen_foie",
+     "source2": "xiong2021_exercice_foie"
     }
    ],
    "pistes": []
@@ -13964,6 +14547,82 @@
      ],
      "source": "ceteg",
      "resume": "Survie médiane 48 mois contre 31"
+    },
+    {
+     "id": "ceto_gbm_meta",
+     "nom": "Régime cétogène avec le traitement standard",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Régime cétogène",
+     "duree": "Pendant le traitement",
+     "population": "Méta-analyse",
+     "effet": "Sans danger et faisable, pourrait prolonger la survie ; seulement des troubles digestifs légers et de la fatigue.",
+     "mecanisme": "Prive la tumeur de glucose.",
+     "zones": [
+      "brain"
+     ],
+     "source": "firdous2026_ceto_gbm",
+     "resume": "Sûr, à confirmer"
+    },
+    {
+     "id": "radio_ultra_hypo",
+     "nom": "Radiothérapie ultra-courte (6 × 6 Gy)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "6 séances de 6 Gy",
+     "duree": "2 semaines",
+     "population": "135 patients",
+     "effet": "Survie plus courte : 13,0 mois contre 21,0 avec la radiothérapie classique. À éviter.",
+     "mecanisme": "Fortes doses par séance.",
+     "zones": [
+      "brain"
+     ],
+     "source": "dejong2026_hypofractionne",
+     "resume": "Moins bien"
+    },
+    {
+     "id": "ipi_nivo_gbm",
+     "nom": "Ipilimumab + nivolumab (non méthylé)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Perfusions",
+     "duree": "Selon l'essai",
+     "population": "159 patients",
+     "effet": "Pas d'amélioration de la survie sans progression par rapport au témozolomide.",
+     "mecanisme": "Double immunothérapie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "lassman2025_bn007",
+     "resume": "Inefficace"
+    },
+    {
+     "id": "palliatif_precoce_gbm",
+     "nom": "Soins palliatifs précoces",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Consultations dès le diagnostic",
+     "duree": "Au long cours",
+     "population": "217 patients",
+     "effet": "Qualité de vie à 6 mois en faveur de l'intervention (non significative), meilleure après ajustement sur la différence de survie.",
+     "mecanisme": "Gérer tôt les symptômes et l'accompagnement.",
+     "zones": [
+      "brain"
+     ],
+     "source": "golla2026_epcog",
+     "resume": "Meilleur accompagnement"
     }
    ],
    "guerison": [
@@ -15629,6 +16288,46 @@
      "source": "riwanto2016_2dg",
      "source2": "atwood2024_2dg",
      "resume": "Kystes − 48 % chez le rat"
+    },
+    {
+     "id": "nephrectomie_avant_greffe",
+     "nom": "Ablation d'un rein polykystique avant greffe (ou embolisation)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Chirurgie ou embolisation",
+     "duree": "Une fois",
+     "population": "Revue",
+     "effet": "L'ablation d'un rein avant la greffe a le moins de complications graves ; l'embolisation réduit le volume du rein de 49 % en 6 mois.",
+     "mecanisme": "Faire de la place pour le greffon et soulager.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "prudhomme2023_nephrectomie",
+     "resume": "Faire de la place"
+    },
+    {
+     "id": "nephrectomie_simultanee",
+     "nom": "Ablation du rein en même temps que la greffe",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Une seule opération",
+     "duree": "Une fois",
+     "population": "7 études, 385 patients",
+     "effet": "Moins de temps opératoire cumulé et moins de transfusions qu'en deux temps.",
+     "mecanisme": "Une anesthésie au lieu de deux.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "xu2022_nephrectomie_greffe",
+     "resume": "Une seule opération"
     }
    ],
    "guerison": [
@@ -22625,6 +23324,11 @@
      "id": "installee",
      "nom": "Installée",
      "niveau": "eleve"
+    },
+    {
+     "id": "exacerbation",
+     "nom": "Exacerbation aiguë",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -22750,9 +23454,138 @@
      "source": "rangarajan2018_metformine",
      "source2": "sato2016_metformine_nox4",
      "resume": "Fibrose installée régressée (souris)"
+    },
+    {
+     "id": "exercice_corps_esprit_fpi",
+     "nom": "Exercice structuré (dont corps-esprit)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Programme supervisé",
+     "duree": "Selon les études",
+     "population": "11 études, 503 patients",
+     "effet": "Marche de 6 minutes +39 m ; l'entraînement corps-esprit améliore aussi la capacité vitale.",
+     "mecanisme": "Meilleure endurance et respiration.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "wang2026_exercice_fpi",
+     "resume": "Plus d'endurance"
+    },
+    {
+     "id": "oxygene_deambulation",
+     "nom": "Oxygène portable pendant l'effort",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Oxygène pendant la marche",
+     "duree": "Au long cours",
+     "population": "Méta-analyse",
+     "effet": "Meilleure capacité d'effort et oxygénation ; pas de bénéfice constant sur l'essoufflement ou la qualité de vie.",
+     "mecanisme": "Compense la baisse d'oxygène à l'effort.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "farhan2026_oxygene",
+     "resume": "Marcher plus"
+    },
+    {
+     "id": "cyclophosphamide_exacerbation",
+     "nom": "Cyclophosphamide ajouté à la cortisone (exacerbation)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "exacerbation"
+     ],
+     "dose": "Perfusions",
+     "duree": "Selon l'essai",
+     "population": "120 patients",
+     "effet": "Plus de décès à 3 mois : 45 % contre 31 % avec le placebo. À éviter.",
+     "mecanisme": "Immunosuppresseur.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "naccache2022_exafip",
+     "resume": "Néfaste"
+    },
+    {
+     "id": "thrombomoduline_fpi",
+     "nom": "Thrombomoduline alfa (exacerbation)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "exacerbation"
+     ],
+     "dose": "Perfusion",
+     "duree": "Selon l'essai",
+     "population": "Essai contre placebo",
+     "effet": "Pas d'amélioration de la survie à 90 jours, plus de saignements (23,8 % contre 10,5 %).",
+     "mecanisme": "Anticoagulant et anti-inflammatoire.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "kondoh2020_thrombomoduline",
+     "resume": "Inutile"
+    },
+    {
+     "id": "riociguat_iip",
+     "nom": "Riociguat (hypertension pulmonaire liée à la fibrose)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Comprimés",
+     "duree": "Essai arrêté",
+     "population": "147 patients",
+     "effet": "Essai arrêté : plus d'effets graves (37 % contre 23 %) et plus de décès. Contre-indiqué.",
+     "mecanisme": "Dilate les vaisseaux pulmonaires.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "nathan2019_rise_iip",
+     "resume": "Dangereux"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_fpi_antifibrose_readapt_o2",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Nintédanib ou nérandomilast + réadaptation corps-esprit + oxygène à l'effort",
+     "objectif": "Ralentir la fibrose et garder l'autonomie",
+     "raisonnement": "Les antifibrosants ralentissent la perte de souffle, l'exercice corps-esprit améliore la capacité vitale et l'oxygène permet de s'entraîner davantage. Cette prise en charge simultanée n'a pas été évaluée.",
+     "a_tester": "Essai : capacité vitale et marche de 6 minutes à 1 an.",
+     "risques": "Diarrhée avec le nintédanib ; désaturation à l'effort sans oxygène suffisant.",
+     "composants": [
+      {
+       "nom": "Nintédanib",
+       "role": "fibrose",
+       "ref": "nintedanib"
+      },
+      {
+       "nom": "Exercice corps-esprit",
+       "role": "souffle",
+       "ref": "exercice_corps_esprit_fpi"
+      },
+      {
+       "nom": "Oxygène",
+       "role": "effort",
+       "ref": "oxygene_deambulation"
+      }
+     ],
+     "source": "wang2026_exercice_fpi"
+    }
+   ],
    "pistes": [
     {
      "id": "p_mebendazole_fpi",
