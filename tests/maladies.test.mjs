@@ -790,3 +790,11 @@ test('Lots 57-58 : deuxième passage — guérisons (CAR-T lupus, pancréas MSI-
   for(const s of [h.source,h.source2])assert.match(registre.sources[s].url,/^https:\/\/doi\.org\//);
  }
 });
+
+test('Lot 59 : guérisons rapportées (Crohn, rectocolite, pelade, HTAP) et pistes NLRP3 (HTAP, drépanocytose)',async()=>{
+ const {pourPistes}=await import('../src/maladies.mjs');
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,g] of [['crohn','crohn_hsct_4ans'],['alopecie','pelade_nutrition_gueri'],['htap','htap_portopulmonaire_gueri']]) assert.ok(m(d).guerison.some(x=>x.id===g),g);
+ assert.ok(m('rch').substances.some(s=>s.id==='ceto_rch_cas'));
+ for(const [d,p] of [['htap','p_dapansutrile_htap'],['drepanocytose','p_dapansutrile_drepano']]) assert.ok(pourPistes(m(d),[],'').pistes.some(x=>x.id===p),p);
+});

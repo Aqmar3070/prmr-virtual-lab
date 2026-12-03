@@ -4812,6 +4812,34 @@
   "tsuji2020_nlrp3_pso": {
    "source": "Tsuji et coll. · Cell Death Discov 2020, NLRP3 et IL-1β des kératinocytes dans le psoriasis",
    "url": "https://doi.org/10.1038/s41420-020-0245-8"
+  },
+  "kaiser2026_hsct_crohn": {
+   "source": "Kaiser Junior et coll. · Int Med Case Rep J 2026, rémission de la maladie de Crohn et fermeture d'une fistule après autogreffe non myéloablative",
+   "url": "https://doi.org/10.2147/IMCRJ.S550993"
+  },
+  "ukovic2023_cded_grossesse": {
+   "source": "Ukovic et coll. · ACG Case Rep J 2023, régime d'exclusion de Crohn + nutrition partielle pendant la grossesse",
+   "url": "https://doi.org/10.14309/crj.0000000000001078"
+  },
+  "calabrese2025_ceto_rch": {
+   "source": "Calabrese et coll. · Front Psychiatry 2025, rémission d'une rectocolite et d'un TOC avec un régime cétogène",
+   "url": "https://doi.org/10.3389/fpsyt.2025.1541414"
+  },
+  "harvey2020_pelade_nutrition": {
+   "source": "Harvey et coll. · Cureus 2020, pelade de l'enfant guérie par alimentation et compléments",
+   "url": "https://doi.org/10.7759/cureus.11371"
+  },
+  "chang2024_portopulmonaire": {
+   "source": "Chang et coll. · Tex Heart Inst J 2024, hypertension portopulmonaire sévère résolue (tréprostinil inhalé puis greffe du foie)",
+   "url": "https://doi.org/10.14503/THIJ-23-8209"
+  },
+  "kour2023_nlrp3_drepano": {
+   "source": "Kour et coll. · Front Pharmacol 2023, inhibition de l'inflammasome NLRP3 induit par l'hème chez la souris drépanocytaire",
+   "url": "https://doi.org/10.3389/fphar.2023.1123734"
+  },
+  "al2022_nlrp3_htap": {
+   "source": "Al-Qazazi et coll. · Am J Respir Crit Care Med 2022, l'activation de NLRP3 des macrophages favorise l'insuffisance du ventricule droit dans l'HTAP",
+   "url": "https://doi.org/10.1164/rccm.202110-2274OC"
   }
  },
  "maladies": [
@@ -9616,7 +9644,29 @@
      "source": "folarin2026_greffe_drepano"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_drepano",
+     "nom": "Dapansutrile contre l'inflammation déclenchée par l'hème",
+     "type": "medicament",
+     "situation": "Drépanocytose avec crises vaso-occlusives répétées malgré l'hydroxyurée.",
+     "lesion": "L'hème libéré par les globules rouges détruits active l'inflammasome NLRP3, ce qui enflamme les vaisseaux et favorise les crises.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Chez la souris drépanocytaire, l'hème active NLRP3 ; le bloquer (par le flurbiprofène) réduit l'inflammation et les marqueurs de douleur (Kour 2023).",
+     "lien": "Un inhibiteur direct de NLRP3 pourrait couper l'inflammation des vaisseaux à la source, en plus de l'hydroxyurée.",
+     "formulation": "Chez un malade drépanocytaire avec des crises fréquentes, le dapansutrile pourrait éventuellement réduire l'inflammation des vaisseaux et les crises.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et drépanocytose (recherche du 03/12/2026).",
+     "a_verifier": "Chez la souris Berkeley : crises provoquées, IL-1β ; puis essai pilote sur le nombre de crises.",
+     "prudence": "Jamais testé dans la drépanocytose ; ne remplace ni l'hydroxyurée ni la pénicilline préventive.",
+     "zones": [
+      "spleen",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "kour2023_nlrp3_drepano"
+    }
+   ]
   },
   {
    "id": "hta",
@@ -21072,6 +21122,49 @@
      ],
      "source": "admire2_2026",
      "resume": "Pas mieux que le placebo"
+    },
+    {
+     "id": "hsct_crohn_cas",
+     "nom": "Autogreffe de cellules souches non myéloablative (Crohn réfractaire avec fistule)",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "fistule",
+      "moderee_severe"
+     ],
+     "dose": "Autogreffe",
+     "duree": "Une fois",
+     "population": "Cas rapporté, suivi 4 ans",
+     "effet": "Guérison apparente de la maladie et fistule recto-vaginale fermée, sans récidive 4 ans après.",
+     "mecanisme": "Remet à zéro le système immunitaire.",
+     "prudence": "Un seul cas ; l'autogreffe expose à des infections graves et n'est proposée qu'en dernier recours dans des centres spécialisés.",
+     "zones": [
+      "colon",
+      "small_intestine"
+     ],
+     "source": "kaiser2026_hsct_crohn",
+     "resume": "Guérison apparente à 4 ans"
+    },
+    {
+     "id": "cded_grossesse_cas",
+     "nom": "Régime d'exclusion de Crohn + nutrition partielle pendant la grossesse",
+     "type": "regime",
+     "force": "cas",
+     "stades": [
+      "legere",
+      "moderee_severe"
+     ],
+     "dose": "Régime + formule nutritive",
+     "duree": "Grossesse et après",
+     "population": "Cas rapporté",
+     "effet": "Rémission clinique et biologique sans aucun médicament, poids de naissance normal, rémission maintenue après l'accouchement.",
+     "mecanisme": "Retire les aliments qui abîment la barrière intestinale.",
+     "prudence": "Un seul cas ; suivi par un gastro-entérologue et une diététicienne indispensable pendant la grossesse.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "ukovic2023_cded_grossesse",
+     "resume": "Rémission sans médicament"
     }
    ],
    "guerison": [
@@ -21109,6 +21202,50 @@
      ],
      "risques": "Contrainte de ne manger que des formules liquides pendant les cycles.",
      "source": "cdhope2026"
+    },
+    {
+     "id": "crohn_hsct_4ans",
+     "type": "obtenue",
+     "titre": "Guérison apparente et fistule fermée 4 ans après autogreffe",
+     "objectif": "Maladie de Crohn réfractaire éteinte",
+     "resultat": "Plus de signes de maladie et fistule recto-vaginale fermée 4 ans après l'autogreffe non myéloablative.",
+     "composants": [
+      {
+       "nom": "Autogreffe",
+       "role": "réinitialise l'immunité",
+       "ref": "hsct_crohn_cas"
+      }
+     ],
+     "risques": "Infections graves, toxicité de la chimiothérapie de préparation.",
+     "source": "kaiser2026_hsct_crohn"
+    },
+    {
+     "id": "h_crohn_nutrition_jeune_ldn",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Régime d'exclusion + nutrition partielle + régime imitant le jeûne + naltrexone faible dose",
+     "objectif": "Rémission durable avec peu de médicaments",
+     "raisonnement": "Le régime d'exclusion avec nutrition partielle obtient la rémission, le régime imitant le jeûne renouvelle la muqueuse et la naltrexone faible dose module l'immunité. Combinaison non testée, adaptée aux formes légères à modérées.",
+     "a_tester": "Essai : rémission sans cortisone à 24 semaines et calprotectine.",
+     "risques": "Perte de poids ; rêves intenses avec la naltrexone.",
+     "composants": [
+      {
+       "nom": "Régime d'exclusion",
+       "role": "barrière",
+       "ref": "cded_pen"
+      },
+      {
+       "nom": "Jeûne imité",
+       "role": "renouvellement",
+       "ref": "regime_jeune_crohn"
+      },
+      {
+       "nom": "Naltrexone faible dose",
+       "role": "immunité",
+       "ref": "ldn_crohn"
+      }
+     ],
+     "source": "ukovic2023_cded_grossesse"
     }
    ],
    "pistes": []
@@ -21367,6 +21504,26 @@
      ],
      "source": "shirazi2025_montelukast",
      "resume": "Rechutes divisées par 2"
+    },
+    {
+     "id": "ceto_rch_cas",
+     "nom": "Régime cétogène personnalisé",
+     "type": "regime",
+     "force": "cas",
+     "stades": [
+      "active"
+     ],
+     "dose": "Régime cétogène formulé",
+     "duree": "12 semaines",
+     "population": "Cas rapporté",
+     "effet": "Rémission clinique de la rectocolite en 3 semaines (scores à 0), perte de 12 % du poids.",
+     "mecanisme": "Le bêta-hydroxybutyrate calme l'inflammation et nourrit la muqueuse.",
+     "prudence": "Un seul cas ; régime à encadrer par un professionnel, surtout en cas de dénutrition.",
+     "zones": [
+      "colon"
+     ],
+     "source": "calabrese2025_ceto_rch",
+     "resume": "Rémission en 3 semaines"
     }
    ],
    "guerison": [
@@ -21385,6 +21542,39 @@
      ],
      "risques": "Études petites et hétérogènes ; souvent en plus du traitement habituel.",
      "source": "singh2026_medit"
+    },
+    {
+     "id": "h_rch_microbiote_alimentation",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Transplantation fécale multi-donneurs + régime méditerranéen + probiotiques + curcumine",
+     "objectif": "Rémission sans cortisone et sans rechute",
+     "raisonnement": "La transplantation fécale rétablit le microbiote, le régime méditerranéen et les probiotiques l'entretiennent et la curcumine calme la muqueuse. Toutes ont induit des rémissions séparément ; l'entretien combiné après greffe fécale n'a pas été testé.",
+     "a_tester": "Essai : rémission sans cortisone à 1 an.",
+     "risques": "Infection transmise par la greffe fécale (donneurs dépistés) ; ballonnements.",
+     "composants": [
+      {
+       "nom": "Transplantation fécale",
+       "role": "microbiote",
+       "ref": "tmf_rch_ma2026"
+      },
+      {
+       "nom": "Méditerranéen",
+       "role": "entretien",
+       "ref": "regime_mediterraneen_rch"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "entretien",
+       "ref": "probiotiques_rch"
+      },
+      {
+       "nom": "Curcumine",
+       "role": "muqueuse",
+       "ref": "curcumine_rch"
+      }
+     ],
+     "source": "calabrese2025_ceto_rch"
     }
    ],
    "pistes": []
@@ -25487,6 +25677,28 @@
      ],
      "source": "hua2026_exercice_htap",
      "resume": "Probablement utile, à préciser"
+    },
+    {
+     "id": "portopulmonaire_cas",
+     "nom": "Trithérapie (tadalafil, macitentan, tréprostinil inhalé) puis greffe du foie",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "classe2_3"
+     ],
+     "dose": "Trithérapie puis greffe",
+     "duree": "Jusqu'à la greffe",
+     "population": "Cas rapporté (hypertension portopulmonaire)",
+     "effet": "Hypertension pulmonaire sévère résolue, greffe du foie possible, pas de récidive et arrêt de la plupart des traitements.",
+     "mecanisme": "Abaisser la pression pulmonaire rend la greffe possible ; la greffe supprime la cause.",
+     "prudence": "Concerne l'hypertension pulmonaire liée à la cirrhose ; un seul cas.",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "liver"
+     ],
+     "source": "chang2024_portopulmonaire",
+     "resume": "Guérie après greffe"
     }
    ],
    "guerison": [
@@ -25518,9 +25730,47 @@
      ],
      "source": "advance_outcomes2026",
      "source2": "grunig2024_mt"
+    },
+    {
+     "id": "htap_portopulmonaire_gueri",
+     "type": "obtenue",
+     "titre": "Hypertension portopulmonaire résolue après traitement puis greffe du foie",
+     "objectif": "Disparition de l'hypertension pulmonaire",
+     "resultat": "Pas de récidive après la greffe, la plupart des traitements arrêtés.",
+     "composants": [
+      {
+       "nom": "Trithérapie + greffe",
+       "role": "pont puis guérison",
+       "ref": "portopulmonaire_cas"
+      }
+     ],
+     "risques": "Risques de la greffe du foie et de l'immunosuppression.",
+     "source": "chang2024_portopulmonaire"
     }
    ],
-   "pistes": []
+   "pistes": [
+    {
+     "id": "p_dapansutrile_htap",
+     "nom": "Dapansutrile pour protéger le ventricule droit",
+     "type": "medicament",
+     "situation": "HTAP avec un ventricule droit qui commence à faiblir malgré les vasodilatateurs.",
+     "lesion": "Les macrophages activent l'inflammasome NLRP3, qui libère de l'IL-1β et fait défaillir le ventricule droit.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "Dans l'HTAP, l'activation de NLRP3 des macrophages favorise l'insuffisance du ventricule droit ; la bloquer protège le ventricule chez l'animal (Al-Qazazi 2022).",
+     "lien": "Le dapansutrile, déjà utilisable chez l'humain, pourrait reproduire cette protection du cœur droit.",
+     "formulation": "Chez un malade atteint d'HTAP dont le ventricule droit faiblit, le dapansutrile pourrait éventuellement ralentir l'insuffisance cardiaque droite.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile (OLT1177) et hypertension pulmonaire (recherche du 03/12/2026).",
+     "a_verifier": "Chez le rat (monocrotaline ou Sugen-hypoxie) : fonction du ventricule droit ; puis essai pilote mesurant l'échographie du cœur droit.",
+     "prudence": "Jamais testé dans l'HTAP ; à ajouter aux traitements habituels, jamais à leur place.",
+     "zones": [
+      "heart",
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "al2022_nlrp3_htap"
+    }
+   ]
   },
   {
    "id": "thalassemie",
@@ -34234,9 +34484,69 @@
      ],
      "source": "cohair2026",
      "resume": "3 sur 4 gardent leurs cheveux"
+    },
+    {
+     "id": "nutrition_pelade_cas",
+     "nom": "Alimentation non raffinée + zinc, vitamines A et D, huile de poisson (enfant)",
+     "type": "regime",
+     "force": "cas",
+     "stades": [
+      "pelade"
+     ],
+     "dose": "Alimentation + sulfate de zinc + multinutriments + huile de poisson avec vitamine D",
+     "duree": "5 mois",
+     "population": "Cas rapporté (enfant de 8 ans)",
+     "effet": "Rémission complète de la pelade en 5 mois.",
+     "mecanisme": "Corrige les manques de zinc et de vitamine D associés à la pelade.",
+     "prudence": "Un seul cas ; doser zinc et vitamine D avant de supplémenter ; la pelade guérit parfois spontanément.",
+     "zones": [
+      "skin"
+     ],
+     "source": "harvey2020_pelade_nutrition",
+     "resume": "Repousse complète"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "pelade_nutrition_gueri",
+     "type": "obtenue",
+     "titre": "Pelade de l'enfant guérie par l'alimentation et les compléments",
+     "objectif": "Repousse complète",
+     "resultat": "Repousse complète en 5 mois avec alimentation riche en vitamines A et D, zinc et huile de poisson.",
+     "composants": [
+      {
+       "nom": "Nutrition ciblée",
+       "role": "corrige les carences",
+       "ref": "nutrition_pelade_cas"
+      }
+     ],
+     "risques": "Excès de zinc (manque de cuivre) ou de vitamine D si non surveillé.",
+     "source": "harvey2020_pelade_nutrition"
+    },
+    {
+     "id": "h_pelade_jak_zinc_vitd",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Inhibiteur de JAK + zinc + vitamine D, puis arrêt progressif du JAK",
+     "objectif": "Repousse durable après l'arrêt du médicament",
+     "raisonnement": "Les anti-JAK font repousser mais la pelade revient souvent à l'arrêt ; corriger zinc et vitamine D pourrait aider à maintenir la repousse. Cette stratégie de relais n'a pas été évaluée.",
+     "a_tester": "Essai : proportion gardant la repousse 6 mois après l'arrêt du JAK.",
+     "risques": "Infections, thromboses (anti-JAK) ; surdosage en zinc.",
+     "composants": [
+      {
+       "nom": "Anti-JAK",
+       "role": "repousse",
+       "ref": "jak_pelade"
+      },
+      {
+       "nom": "Nutrition",
+       "role": "maintien",
+       "ref": "nutrition_pelade_cas"
+      }
+     ],
+     "source": "harvey2020_pelade_nutrition"
+    }
+   ],
    "pistes": []
   },
   {
