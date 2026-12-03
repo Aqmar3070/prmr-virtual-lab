@@ -4428,6 +4428,102 @@
   "lee2026_silymarine": {
    "source": "Lee et coll. · Nutrients 2026, silymarine dans les maladies chroniques du foie (47 études)",
    "url": "https://doi.org/10.3390/nu18213685"
+  },
+  "lu2026_hemoadsorption": {
+   "source": "Lu et coll. · Nat Commun 2026, hémoadsorption ajoutée à l'hémodialyse (essai randomisé multicentrique)",
+   "url": "https://doi.org/10.1038/s41467-026-71079-7"
+  },
+  "xie2026_thiamine_folates": {
+   "source": "Xie et coll. · Ren Fail 2026, thiamine + acide folique et troubles cognitifs en hémodialyse (essai en double aveugle)",
+   "url": "https://doi.org/10.1080/0886022X.2026.2658981"
+  },
+  "chen2026_kunxian": {
+   "source": "Chen et coll. · Ren Fail 2026, gélule Kunxian (Tripterygium) dans la néphropathie diabétique (essai de 48 semaines)",
+   "url": "https://doi.org/10.1080/0886022X.2026.2755136"
+  },
+  "paniagua2025_telesurveillance_dp": {
+   "source": "Paniagua et coll. · Nephrol Dial Transplant 2025, télésurveillance de la dialyse péritonéale automatisée (essai par grappes)",
+   "url": "https://doi.org/10.1093/ndt/gfae188"
+  },
+  "walsh2025_achieve": {
+   "source": "Walsh et coll. · Lancet 2025, essai ACHIEVE : spironolactone en dialyse (2 538 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(25)01198-5"
+  },
+  "adenwalla2025_cyclehd": {
+   "source": "Adenwalla et coll. · PLoS One 2025, CYCLE-HD : vélo pendant la dialyse, suivi à 5 ans",
+   "url": "https://doi.org/10.1371/journal.pone.0332389"
+  },
+  "tabibi2023_exercice_dialyse": {
+   "source": "Tabibi et coll. · BMC Nephrol 2023, exercice pendant la dialyse et survie (essai randomisé, 74 patients)",
+   "url": "https://doi.org/10.1186/s12882-023-03158-6"
+  },
+  "morrone2022_calcifediol": {
+   "source": "Morrone et coll. · J Nephrol 2022, calcifédiol en hémodialyse (essai randomisé, 284 patients)",
+   "url": "https://doi.org/10.1007/s40620-021-01104-z"
+  },
+  "bellizzi2022_vlpd": {
+   "source": "Bellizzi et coll. · Am J Clin Nutr 2022, régime très pauvre en protéines (essai pragmatique, 223 patients)",
+   "url": "https://doi.org/10.1093/ajcn/nqab417"
+  },
+  "sasso2021_multifactoriel": {
+   "source": "Sasso et coll. · Cardiovasc Diabetol 2021, intervention multifactorielle dans la néphropathie diabétique (suivi 13 ans)",
+   "url": "https://doi.org/10.1186/s12933-021-01343-1"
+  },
+  "rodas2026_melatonine_hd": {
+   "source": "Rodas-Utani et coll. · Biomed Res Int 2026, mélatonine en hémodialyse (10 essais, 616 participants)",
+   "url": "https://doi.org/10.1155/bmri/1895152"
+  },
+  "adar2026_complements_albumine": {
+   "source": "Adar et coll. · Am J Manag Care 2026, compléments nutritionnels et albumine en hémodialyse (8 essais)",
+   "url": "https://doi.org/10.37765/ajmc.2026.89998"
+  },
+  "xiao2026_exercice_coeur_hd": {
+   "source": "Xiao et coll. · BMJ Open 2026, exercice pendant la dialyse et cœur (14 études, 934 participants)",
+   "url": "https://doi.org/10.1136/bmjopen-2026-121587"
+  },
+  "yang2026_exercice_mrc": {
+   "source": "Yang et coll. · Front Med 2026, exercice dans la MRC non dialysée (18 essais, 938 participants)",
+   "url": "https://doi.org/10.3389/fmed.2026.1868774"
+  },
+  "mishra2026_daprodustat": {
+   "source": "Mishra et coll. · Curr Rev Clin Exp Pharmacol 2026, daprodustat contre érythropoïétine (méta-analyse)",
+   "url": "https://doi.org/10.2174/0127724328377421251117050736"
+  },
+  "zhang2024_amidon_resistant": {
+   "source": "Zhang et coll. · Ren Fail 2024, amidon résistant dans la MRC (10 essais, 355 patients)",
+   "url": "https://doi.org/10.1080/0886022X.2024.2416609"
+  },
+  "liu2024_probio_mrc": {
+   "source": "Liu et coll. · Front Nutr 2024, probiotiques et synbiotiques dans la MRC (21 essais)",
+   "url": "https://doi.org/10.3389/fnut.2024.1434613"
+  },
+  "yang2024_bicarbonate_cjasn": {
+   "source": "Yang et coll. · Clin J Am Soc Nephrol 2024, bicarbonate de sodium dans la MRC avec acidose (14 essais, 2 037 patients)",
+   "url": "https://doi.org/10.2215/CJN.0000000000000487"
+  },
+  "lu2024_prurit_acupuncture": {
+   "source": "Lu et coll. · Front Neurol 2024, acupuncture contre les démangeaisons des dialysés (27 essais, 1 969 patients)",
+   "url": "https://doi.org/10.3389/fneur.2024.1342788"
+  },
+  "chong2022_roxadustat": {
+   "source": "Chong et coll. · Front Pharmacol 2022, roxadustat et risque infectieux (méta-analyse)",
+   "url": "https://doi.org/10.3389/fphar.2022.967532"
+  },
+  "malekmakan2022_curcuma_proteinurie": {
+   "source": "Malekmakan et coll. · Iran J Kidney Dis 2022, curcuma et protéinurie dans la MRC (méta-analyse d'essais)",
+   "url": "https://doi.org/10.52547/ijkd.6772"
+  },
+  "ghukasyan2026_szc": {
+   "source": "Ghukasyan et coll. · Nefrología 2026, cyclosilicate de zirconium pour garder les bloqueurs du système rénine (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.nefroe.2026.501532"
+  },
+  "ghayda2021_statines": {
+   "source": "Ghayda et coll. · Eur Rev Med Pharmacol Sci 2021, statines et mortalité dans la MRC, en dialyse et après greffe (revue de méta-analyses)",
+   "url": "https://doi.org/10.26355/eurrev_202103_25433"
+  },
+  "leng2026_muscle_mrc": {
+   "source": "Leng et coll. · Front Nutr 2026, bicarbonate, cholécalciférol et protéines sur le muscle dans la MRC (22 études, 2 879 patients)",
+   "url": "https://doi.org/10.3389/fnut.2026.1698991"
   }
  },
  "maladies": [
@@ -6459,6 +6555,478 @@
       "kidney_l",
       "kidney_r"
      ]
+    },
+    {
+     "id": "hemoadsorption",
+     "nom": "Hémoadsorption ajoutée à l'hémodialyse",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Cartouche d'adsorption pendant certaines séances",
+     "duree": "Au long cours",
+     "population": "Essai randomisé multicentrique",
+     "effet": "Moins de décès toutes causes, moins de décès cardiovasculaires (HR 0,66) et moins d'événements cardiaques majeurs (HR 0,77) ; infections et troubles de la tension comparables.",
+     "mecanisme": "Retire les toxines urémiques liées aux protéines que la dialyse classique laisse.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "heart"
+     ],
+     "source": "lu2026_hemoadsorption",
+     "resume": "Moins de décès en dialyse"
+    },
+    {
+     "id": "thiamine_folates_hd",
+     "nom": "Thiamine + acide folique (dialyse)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "Selon l'essai",
+     "population": "Essai multicentrique en double aveugle",
+     "effet": "Fonction cognitive améliorée ; moins d'événements indésirables (31,8 % contre 62,0 %), surtout cardiovasculaires et cérébraux (13,1 % contre 25,9 %) ; même mortalité.",
+     "mecanisme": "Corrige les carences en vitamines B perdues en dialyse.",
+     "zones": [
+      "brain"
+     ],
+     "source": "xie2026_thiamine_folates",
+     "resume": "Cerveau et vaisseaux protégés"
+    },
+    {
+     "id": "kunxian",
+     "nom": "Gélule Kunxian (Tripterygium) + irbésartan",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "G2",
+      "G3a",
+      "G3b"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "48 semaines",
+     "population": "Néphropathie diabétique (essai randomisé)",
+     "effet": "Rémission de la protéinurie 57,5 % contre 25 % et moins d'événements rénaux graves (10 % contre 32,5 %), avec une filtration qui baisse moins vite.",
+     "mecanisme": "Anti-inflammatoire et immunomodulateur.",
+     "prudence": "Le Tripterygium peut être toxique (foie, sang, fertilité) : uniquement en préparation contrôlée et sous surveillance.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "chen2026_kunxian",
+     "resume": "Protéinurie divisée"
+    },
+    {
+     "id": "telesurveillance_dp",
+     "nom": "Télésurveillance de la dialyse péritonéale à domicile",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Suivi à distance des séances",
+     "duree": "Au long cours",
+     "population": "Essai par grappes",
+     "effet": "Sans télésurveillance, plus de décès (55 contre 33), de décès cardiovasculaires et d'hospitalisations.",
+     "mecanisme": "Détecte tôt les problèmes de dialyse.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "paniagua2025_telesurveillance_dp",
+     "resume": "Sauve des vies"
+    },
+    {
+     "id": "spironolactone_dialyse",
+     "nom": "Spironolactone en dialyse",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G5"
+     ],
+     "dose": "25 mg",
+     "duree": "Médiane 1,8 an",
+     "population": "2 538 patients (ACHIEVE)",
+     "effet": "Essai arrêté pour inefficacité : pas de baisse des décès cardiovasculaires ni des hospitalisations.",
+     "mecanisme": "Bloque l'aldostérone.",
+     "zones": [
+      "heart"
+     ],
+     "source": "walsh2025_achieve",
+     "resume": "Inutile"
+    },
+    {
+     "id": "exercice_pendant_dialyse",
+     "nom": "Exercice pendant la dialyse",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Au moins 60 minutes, 3 fois par semaine",
+     "duree": "6 mois",
+     "population": "74 patients ; 14 études (934 participants) ; CYCLE-HD",
+     "effet": "Survie à 1 an 94 % contre 73 % dans un essai ; fraction d'éjection et rigidité artérielle améliorées ; mais 6 mois de vélo n'ont pas changé la mortalité à 5 ans dans CYCLE-HD.",
+     "mecanisme": "Améliore le cœur, les vaisseaux et l'élimination des toxines.",
+     "zones": [
+      "heart",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "tabibi2023_exercice_dialyse",
+     "source2": "xiao2026_exercice_coeur_hd",
+     "resume": "Utile s'il est poursuivi"
+    },
+    {
+     "id": "calcifediol_hd",
+     "nom": "Calcifédiol en hémodialyse",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "Selon l'essai",
+     "population": "284 patients",
+     "effet": "Pas d'effet sur la mortalité (HR 1,03) ni sur les décès cardiovasculaires.",
+     "mecanisme": "Corrige le manque de vitamine D.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "morrone2022_calcifediol",
+     "resume": "Pas d'effet sur la survie"
+    },
+    {
+     "id": "vlpd_suivi",
+     "nom": "Régime très pauvre en protéines supplémenté",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "G4"
+     ],
+     "dose": "0,6 g/kg/jour contre 0,8",
+     "duree": "Médiane 74 mois",
+     "population": "223 patients suivis par néphrologue",
+     "effet": "Pas moins de dialyses ni de décès qu'avec le régime pauvre en protéines classique (HR 1,17).",
+     "mecanisme": "Réduire le travail du rein.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "bellizzi2022_vlpd",
+     "resume": "Pas mieux que le régime simple"
+    },
+    {
+     "id": "multifactoriel_dt2",
+     "nom": "Prise en charge multifactorielle intensive (diabète + rein)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4"
+     ],
+     "dose": "Objectifs serrés de tension, sucre, cholestérol",
+     "duree": "Environ 4 ans, suivi 13 ans",
+     "population": "Néphropathie diabétique de type 2",
+     "effet": "Événements cardiaques majeurs réduits de 53 % (HR 0,47) et décès de 47 % (HR 0,53).",
+     "mecanisme": "Agir sur tous les facteurs de risque en même temps.",
+     "zones": [
+      "heart",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "sasso2021_multifactoriel",
+     "resume": "Moitié moins de décès"
+    },
+    {
+     "id": "melatonine_hd",
+     "nom": "Mélatonine en hémodialyse",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Le soir",
+     "duree": "Selon les essais",
+     "population": "10 essais, 616 participants",
+     "effet": "Pourrait allonger le sommeil et améliorer la qualité de vie (certitude faible), sans effet grave.",
+     "mecanisme": "Rétablit le rythme du sommeil perturbé par l'urémie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "rodas2026_melatonine_hd",
+     "resume": "Meilleur sommeil"
+    },
+    {
+     "id": "complements_albumine_hd",
+     "nom": "Compléments nutritionnels oraux ou pendant la dialyse",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Compléments ou nutrition par la machine",
+     "duree": "Selon les essais",
+     "population": "8 essais, 382 patients",
+     "effet": "Albumine augmentée de 0,37 g/dL.",
+     "mecanisme": "Compense les pertes et la dénutrition.",
+     "zones": [
+      "liver"
+     ],
+     "source": "adar2026_complements_albumine",
+     "resume": "Corrige la dénutrition"
+    },
+    {
+     "id": "exercice_mrc_non_dialyse",
+     "nom": "Exercice dans la MRC avant la dialyse",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4"
+     ],
+     "dose": "Programme d'entraînement",
+     "duree": "Selon les essais",
+     "population": "18 essais, 938 participants",
+     "effet": "Marche plus rapide, moins de fatigue, meilleure condition cardiorespiratoire et meilleure force des jambes.",
+     "mecanisme": "Lutte contre la fragilité.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "heart"
+     ],
+     "source": "yang2026_exercice_mrc",
+     "resume": "Moins fragile"
+    },
+    {
+     "id": "daprodustat",
+     "nom": "Daprodustat contre l'anémie",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Au long cours",
+     "population": "Méta-analyse d'essais",
+     "effet": "Hémoglobine augmentée (+1,9 g/dL avant dialyse, +1,7 en dialyse) aussi bien qu'avec l'érythropoïétine ; meilleure utilisation du fer (hepcidine abaissée).",
+     "mecanisme": "Imite le manque d'oxygène pour faire fabriquer l'érythropoïétine par le corps.",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "mishra2026_daprodustat",
+     "resume": "Comprimé au lieu d'injection"
+    },
+    {
+     "id": "roxadustat_infections",
+     "nom": "Roxadustat : signal infectieux",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Comprimés",
+     "duree": "Au long cours",
+     "population": "Méta-analyse avec analyse séquentielle",
+     "effet": "Plus de septicémies et de cellulites qu'avec un placebo, et hausse de la mortalité et des effets graves.",
+     "mecanisme": "Modifie le métabolisme du fer et l'immunité.",
+     "prudence": "Surveiller les infections ; préférer d'autres options chez les patients à haut risque infectieux.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "chong2022_roxadustat",
+     "resume": "Prudence"
+    },
+    {
+     "id": "amidon_resistant",
+     "nom": "Amidon résistant (fibres)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "10 essais, 355 patients",
+     "effet": "Baisse de l'indoxyl sulfate (toxine urémique) et de l'urée ; pas d'effet sur l'inflammation.",
+     "mecanisme": "Nourrit les bonnes bactéries et réduit la production de toxines dans l'intestin.",
+     "zones": [
+      "colon",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "zhang2024_amidon_resistant",
+     "resume": "Moins de toxines"
+    },
+    {
+     "id": "probio_mrc",
+     "nom": "Probiotiques et synbiotiques",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "21 essais",
+     "effet": "Baisse de l'urée et de la CRP (inflammation).",
+     "mecanisme": "Moins de toxines intestinales.",
+     "zones": [
+      "colon"
+     ],
+     "source": "liu2024_probio_mrc",
+     "resume": "Petit bénéfice"
+    },
+    {
+     "id": "bicarbonate_hospitalisations",
+     "nom": "Bicarbonate de sodium : filtration et hospitalisations",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4"
+     ],
+     "dose": "Comprimés",
+     "duree": "Au moins 12 mois",
+     "population": "14 essais, 2 037 patients ; 14 études, 1 380 patients",
+     "effet": "Filtration mieux préservée, hospitalisations divisées par près de trois (OR 0,37) et muscles du bras plus épais ; effet plus net si le bicarbonate sanguin est sous 22 mmol/L.",
+     "mecanisme": "Corrige l'acidose qui abîme le rein et fait fondre les muscles.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "yang2024_bicarbonate_cjasn",
+     "resume": "Moins d'hospitalisations"
+    },
+    {
+     "id": "acupuncture_prurit",
+     "nom": "Acupuncture contre les démangeaisons des dialysés",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "27 essais, 1 969 patients",
+     "effet": "Démangeaisons nettement réduites (−2,6 points sur 10) quand l'acupuncture s'ajoute au traitement habituel.",
+     "mecanisme": "Modulation nerveuse de la démangeaison.",
+     "zones": [
+      "skin"
+     ],
+     "source": "lu2024_prurit_acupuncture",
+     "resume": "Soulage le prurit"
+    },
+    {
+     "id": "curcuma_proteinurie",
+     "nom": "Curcuma : protéinurie",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "G2",
+      "G3a",
+      "G3b"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse d'essais",
+     "effet": "Baisse significative de la protéinurie.",
+     "mecanisme": "Anti-inflammatoire et antioxydant.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "malekmakan2022_curcuma_proteinurie",
+     "resume": "Moins de protéines dans l'urine"
+    },
+    {
+     "id": "szc_raasi",
+     "nom": "Cyclosilicate de zirconium sodique (potassium élevé)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4"
+     ],
+     "dose": "Sachet quotidien",
+     "duree": "Au long cours",
+     "population": "Méta-analyse",
+     "effet": "Permet plus souvent de garder (RR 1,26) ou d'augmenter (RR 1,47) les médicaments protecteurs du rein, avec moins d'arrêts (RR 0,56).",
+     "mecanisme": "Fixe le potassium dans l'intestin.",
+     "zones": [
+      "colon",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "ghukasyan2026_szc",
+     "resume": "Garder les protecteurs du rein"
+    },
+    {
+     "id": "statines_mrc",
+     "nom": "Statines selon le stade",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Au long cours",
+     "population": "Revue de méta-analyses",
+     "effet": "Moins de décès avant la dialyse (RR 0,77) et moins de décès cardiovasculaires après greffe (RR 0,67) ; aucun effet chez les dialysés.",
+     "mecanisme": "Baisse du cholestérol et de l'inflammation des artères.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ghayda2021_statines",
+     "resume": "À commencer avant la dialyse"
+    },
+    {
+     "id": "cholecalciferol_muscle",
+     "nom": "Cholécalciférol (vitamine D3) pour les muscles",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "G3a",
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "22 études, 2 879 patients",
+     "effet": "Meilleur pour augmenter la masse musculaire (taille d'effet 0,68) que le bicarbonate ou les protéines.",
+     "mecanisme": "La vitamine D agit sur la fibre musculaire.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "leng2026_muscle_mrc",
+     "resume": "Plus de muscle"
     }
    ],
    "guerison": [
@@ -6690,6 +7258,146 @@
      "risques": "Peu de risques propres ; coût du bilan.",
      "source": "parodonteEcr2026",
      "source2": "ppcCohorte2025"
+    },
+    {
+     "id": "h_mrc_dialyse_complete",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Hémoadsorption + exercice pendant la dialyse + thiamine/folates + compléments nutritionnels",
+     "objectif": "Vivre plus longtemps et mieux en dialyse",
+     "raisonnement": "L'hémoadsorption retire les toxines que la dialyse laisse et réduit les décès, l'exercice protège le cœur, la thiamine et les folates réduisent les événements vasculaires et la nutrition corrige la dénutrition. Ces quatre mesures agissent sur des causes différentes de décès et n'ont jamais été réunies.",
+     "a_tester": "Essai pragmatique : mortalité, hospitalisations et qualité de vie à 2 ans.",
+     "risques": "Coût des cartouches ; chute de tension pendant l'exercice ; surveillance du potassium et du phosphore avec les compléments.",
+     "composants": [
+      {
+       "nom": "Hémoadsorption",
+       "role": "toxines",
+       "ref": "hemoadsorption"
+      },
+      {
+       "nom": "Exercice pendant la dialyse",
+       "role": "cœur",
+       "ref": "exercice_pendant_dialyse"
+      },
+      {
+       "nom": "Thiamine + folates",
+       "role": "vaisseaux et cerveau",
+       "ref": "thiamine_folates_hd"
+      },
+      {
+       "nom": "Compléments",
+       "role": "nutrition",
+       "ref": "complements_albumine_hd"
+      }
+     ],
+     "source": "lu2026_hemoadsorption",
+     "source2": "tabibi2023_exercice_dialyse"
+    },
+    {
+     "id": "h_mrc_diabete_multifactoriel_kunxian",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Prise en charge multifactorielle + iSGLT2 + finérénone + Kunxian (néphropathie diabétique)",
+     "objectif": "Arrêter la perte de fonction rénale",
+     "raisonnement": "La prise en charge multifactorielle divise les décès par deux ; iSGLT2 et finérénone protègent le rein ; le Kunxian a divisé la protéinurie dans un essai. Le Kunxian n'a jamais été ajouté aux iSGLT2 et à la finérénone.",
+     "a_tester": "Essai : pente de la filtration et événements rénaux à 3 ans.",
+     "risques": "Hyperkaliémie (finérénone) ; toxicité du Tripterygium (foie, sang, fertilité) ; infections génitales (iSGLT2).",
+     "composants": [
+      {
+       "nom": "Multifactoriel",
+       "role": "tous les facteurs",
+       "ref": "multifactoriel_dt2"
+      },
+      {
+       "nom": "Dapagliflozine",
+       "role": "rein",
+       "ref": "dapagliflozine"
+      },
+      {
+       "nom": "Finérénone",
+       "role": "fibrose",
+       "ref": "finerenone"
+      },
+      {
+       "nom": "Kunxian",
+       "role": "protéinurie",
+       "ref": "kunxian"
+      }
+     ],
+     "source": "sasso2021_multifactoriel",
+     "source2": "chen2026_kunxian"
+    },
+    {
+     "id": "h_mrc_intestin_toxines",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Amidon résistant + probiotiques + AST-120 + bicarbonate",
+     "objectif": "Réduire les toxines urémiques et ralentir la MRC",
+     "raisonnement": "L'amidon résistant et les probiotiques réduisent la fabrication de toxines dans l'intestin, l'AST-120 les capte et le bicarbonate corrige l'acidose qui accélère la perte de fonction. Attaquer les toxines à trois niveaux n'a jamais été testé.",
+     "a_tester": "Essai : indoxyl sulfate, pente de la filtration et hospitalisations à 2 ans.",
+     "risques": "Ballonnements ; constipation avec l'AST-120 ; surcharge en sel avec le bicarbonate (œdèmes, tension).",
+     "composants": [
+      {
+       "nom": "Amidon résistant",
+       "role": "moins de toxines produites",
+       "ref": "amidon_resistant"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "flore",
+       "ref": "probio_mrc"
+      },
+      {
+       "nom": "AST-120",
+       "role": "capte les toxines",
+       "ref": "ast120"
+      },
+      {
+       "nom": "Bicarbonate",
+       "role": "acidose",
+       "ref": "bicarbonate_hospitalisations"
+      }
+     ],
+     "source": "zhang2024_amidon_resistant",
+     "source2": "yang2024_bicarbonate_cjasn"
+    },
+    {
+     "id": "h_mrc_szc_quadruple",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Cyclosilicate de zirconium pour tenir la quadrithérapie rénale (bloqueur + iSGLT2 + finérénone + sémaglutide)",
+     "objectif": "Ne jamais arrêter les protecteurs du rein à cause du potassium",
+     "raisonnement": "L'hyperkaliémie fait souvent arrêter les bloqueurs du système rénine et la finérénone ; le cyclosilicate permet de les garder. Associer les quatre protecteurs démontrés avec ce garde-fou n'a pas été testé.",
+     "a_tester": "Essai : proportion restant sous quatre traitements et pente de la filtration à 3 ans.",
+     "risques": "Œdèmes (sodium du cyclosilicate) ; hypotension ; nausées avec le sémaglutide.",
+     "composants": [
+      {
+       "nom": "Cyclosilicate",
+       "role": "potassium",
+       "ref": "szc_raasi"
+      },
+      {
+       "nom": "Losartan",
+       "role": "pression dans le rein",
+       "ref": "losartan"
+      },
+      {
+       "nom": "Dapagliflozine",
+       "role": "rein",
+       "ref": "dapagliflozine"
+      },
+      {
+       "nom": "Finérénone",
+       "role": "fibrose",
+       "ref": "finerenone"
+      },
+      {
+       "nom": "Sémaglutide",
+       "role": "inflammation",
+       "ref": "semaglutide_rein"
+      }
+     ],
+     "source": "ghukasyan2026_szc"
     }
    ],
    "profil_patient": {

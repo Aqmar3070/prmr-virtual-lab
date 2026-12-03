@@ -760,3 +760,9 @@ test('Lot 53 : hépatite B, myélome, IgA, SLA, cancers rares, arthrose, foie, c
  for(const [d,s] of [['hepatite_b','na_pegifn'],['myelome','belantamab_bvd'],['nephropathie_iga','iga_nma_remission'],['sla','tdcs_sla'],['cancers_rares','mohs_dfsp'],['arthrose','ucmsc_genou'],['cancer_foie','vitk2_chc'],['cirrhose','probio_cirrhose']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 54 : insuffisance rénale chronique approfondie (dialyse, anémie, intestin, potassium)',()=>{
+ const m=registre.maladies.find(x=>x.id==='mrc');
+ for(const s of ['hemoadsorption','exercice_pendant_dialyse','daprodustat','amidon_resistant','szc_raasi','statines_mrc']) assert.ok(m.substances.some(x=>x.id===s),s);
+ assert.ok(m.guerison.some(g=>g.id==='h_mrc_intestin_toxines'));
+});
