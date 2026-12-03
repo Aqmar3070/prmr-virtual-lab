@@ -4068,6 +4068,118 @@
   "obrien2026_neuropalu": {
    "source": "O'Brien et coll. · Neurocrit Care 2026, ventilation ou sérum salé hypertonique dans le neuropaludisme avec œdème cérébral (essai de phase 3)",
    "url": "https://doi.org/10.1007/s12028-026-02540-0"
+  },
+  "manzoor2026_azithro_ceftri": {
+   "source": "Manzoor et coll. · BMC Infect Dis 2026, azithromycine contre ceftriaxone dans la typhoïde de l'enfant (6 essais, 492 enfants)",
+   "url": "https://doi.org/10.1186/s12879-026-14103-x"
+  },
+  "mccann2022_porteur": {
+   "source": "McCann et coll. · PLoS One 2022, antibiotiques pour le portage chronique de la typhoïde (8 études)",
+   "url": "https://doi.org/10.1371/journal.pone.0272043"
+  },
+  "lamichhane2026_tcv": {
+   "source": "Lamichhane et coll. · Infection 2026, vaccins conjugués contre la typhoïde (5 essais, plus de 120 000 participants)",
+   "url": "https://doi.org/10.1007/s15010-025-02719-1"
+  },
+  "esfahani2026_grippe_greffe": {
+   "source": "Esfahani et coll. · JAMMI 2026, vaccination antigrippale des greffés d'organe (13 essais, 2 298 participants)",
+   "url": "https://doi.org/10.3138/jammi-2025-0037"
+  },
+  "ariozTunc2024_probio_vaccin": {
+   "source": "Arioz Tunc et coll. · Age Ageing 2024, probiotiques et réponse au vaccin chez la personne âgée (revue d'essais)",
+   "url": "https://doi.org/10.1093/ageing/afae033"
+  },
+  "panda2_2025": {
+   "source": "Essai PANDA II · 2025, vaccination antigrippale à l'hôpital dans l'insuffisance cardiaque aiguë",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40897187/"
+  },
+  "bernholm2026_danflu": {
+   "source": "Bernholm et coll. · Eur J Clin Microbiol Infect Dis 2026, DANFLU-1 : vaccin forte dose selon les maladies associées (12 477 participants)",
+   "url": "https://doi.org/10.1007/s10096-026-05408-5"
+  },
+  "li2026_ortho_atropine": {
+   "source": "Li et coll. · Front Med 2026, orthokératologie + atropine contre orthokératologie seule (18 essais, 1 669 enfants)",
+   "url": "https://doi.org/10.3389/fmed.2026.1786718"
+  },
+  "ren2026_exercice_myopie": {
+   "source": "Ren et coll. · BMC Pediatr 2026, exercice physique et myopie de l'enfant (31 études, 9 892 enfants)",
+   "url": "https://doi.org/10.1186/s12887-026-07266-8"
+  },
+  "martinez2025_nutrition_myopie": {
+   "source": "Martinez-Perez et coll. · Nutrients 2025, compléments nutritionnels et myopie (9 essais)",
+   "url": "https://doi.org/10.3390/nu18010004"
+  },
+  "peng2026_complements_migraine": {
+   "source": "Peng et coll. · Front Nutr 2026, compléments contre la migraine (14 essais, 791 participants, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fnut.2026.1911863"
+  },
+  "abouelmagd2026_melatonine": {
+   "source": "Abouelmagd et coll. · Curr Pain Headache Rep 2026, mélatonine en prévention de la migraine (9 essais, 788 patients)",
+   "url": "https://doi.org/10.1007/s11916-025-01461-5"
+  },
+  "ogrezeanu2026_aerobie": {
+   "source": "Ogrezeanu et coll. · Headache 2026, dose d'exercice aérobie contre la migraine (15 études)",
+   "url": "https://doi.org/10.1111/head.15070"
+  },
+  "xie2026_non_medic_migraine": {
+   "source": "Xie et coll. · Clin J Pain 2026, traitements non médicamenteux de la migraine (59 essais, 10 020 participants)",
+   "url": "https://doi.org/10.1097/AJP.0000000000001351"
+  },
+  "capozzi2024_coelio_myome": {
+   "source": "Capozzi et coll. · Eur J Obstet Gynecol Reprod Biol 2024, myomectomie par cœlioscopie contre chirurgie ouverte (9 études)",
+   "url": "https://doi.org/10.1016/j.ejogrb.2024.10.038"
+  },
+  "lei2023_guizhi_fuling": {
+   "source": "Lei et coll. · BMC Complement Med Ther 2023, Guizhi Fuling + mifépristone faible dose (28 essais, 2 813 patientes)",
+   "url": "https://doi.org/10.1186/s12906-023-03842-y"
+  },
+  "liu2027_recidive_fibromes": {
+   "source": "Liu et coll. · J Ethnopharmacol 2027, plantes chinoises et récidive des fibromes après chirurgie (16 essais)",
+   "url": "https://doi.org/10.1016/j.jep.2026.121203"
+  },
+  "he2026_exercice_lupus": {
+   "source": "He et coll. · Lupus Sci Med 2026, exercice dans le lupus (12 essais, 470 participants)",
+   "url": "https://doi.org/10.1136/lupus-2026-002027"
+  },
+  "lu2026_vitd_lupus": {
+   "source": "Lu et coll. · Autoimmun Rev 2026, vitamine D dans le lupus (10 essais, 847 participants)",
+   "url": "https://doi.org/10.1016/j.autrev.2026.104057"
+  },
+  "zeng2025_msc": {
+   "source": "Zeng et coll. · Stem Cell Res Ther 2025, cellules souches mésenchymateuses dans les maladies auto-immunes (42 essais)",
+   "url": "https://doi.org/10.1186/s13287-025-04184-x"
+  },
+  "ellaboudy2025_vite_thal": {
+   "source": "ElLaboudy et coll. · Clin Nutr 2025, vitamine E 12 mois chez l'enfant thalassémique transfusé (essai contre placebo)",
+   "url": "https://doi.org/10.1016/j.clnu.2025.05.003"
+  },
+  "septian2026_thal_support": {
+   "source": "Septian et coll. · Biol Res Nurs 2026, traitements de soutien de la thalassémie (revue systématique)",
+   "url": "https://doi.org/10.1177/10998004251406267"
+  },
+  "ahmed2026_crispr": {
+   "source": "Ahmed et coll. · Mol Biotechnol 2026, CRISPR/Cas9 dans la thalassémie et la drépanocytose (revue des essais)",
+   "url": "https://doi.org/10.1007/s12033-025-01368-x"
+  },
+  "tsokkou2026_vitamines_endo": {
+   "source": "Tsokkou et coll. · Int J Mol Sci 2026, vitamines D, C et E dans l'endométriose (revue d'essais)",
+   "url": "https://doi.org/10.3390/ijms27031476"
+  },
+  "mena2026_kine_endo": {
+   "source": "Mena-González et coll. · Braz J Phys Ther 2026, kinésithérapie dans l'endométriose (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.bjpt.2026.101620"
+  },
+  "teihoo2026_selenium": {
+   "source": "Teihoomaneshfard et coll. · Biol Trace Elem Res 2026, sélénium organique et endométriome (essai en triple aveugle)",
+   "url": "https://doi.org/10.1007/s12011-025-04837-1"
+  },
+  "cao2026_reoperation_endo": {
+   "source": "Cao et coll. · Eur J Obstet Gynecol Reprod Biol 2026, fertilité après une ou plusieurs chirurgies d'endométriose (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.ejogrb.2026.115011"
+  },
+  "rabelo2026_fodmap_endo": {
+   "source": "Rabelo et coll. · J Hum Nutr Diet 2026, régime pauvre en FODMAP dans l'endométriose (3 études, 90 femmes)",
+   "url": "https://doi.org/10.1111/jhn.70353"
   }
  },
  "maladies": [
@@ -11499,6 +11611,63 @@
      ],
      "source": "elaris_uf",
      "resume": "Saignements contrôlés : 72 % contre 9 %"
+    },
+    {
+     "id": "myomectomie_coelio",
+     "nom": "Myomectomie par cœlioscopie",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une intervention",
+     "population": "9 études",
+     "effet": "Moins de complications après l'opération que la chirurgie ouverte (taille d'effet 0,67).",
+     "mecanisme": "Retire les fibromes par de petites incisions.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "capozzi2024_coelio_myome",
+     "resume": "Moins de complications"
+    },
+    {
+     "id": "guizhi_fuling_mfp",
+     "nom": "Guizhi Fuling + mifépristone faible dose",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Capsules + comprimé",
+     "duree": "Selon les essais",
+     "population": "28 essais, 2 813 patientes (Chine)",
+     "effet": "Fibromes et utérus plus petits, règles moins abondantes et plus d'efficacité qu'avec la mifépristone seule.",
+     "mecanisme": "Plantes + blocage de la progestérone.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "lei2023_guizhi_fuling",
+     "resume": "Réduit le volume"
+    },
+    {
+     "id": "plantes_recidive_fibromes",
+     "nom": "Plantes chinoises après myomectomie",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Après la chirurgie",
+     "population": "16 essais",
+     "effet": "Moins de récidives qu'en l'absence de traitement (OR 0,22).",
+     "mecanisme": "Action supposée sur les hormones et la circulation.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "liu2027_recidive_fibromes",
+     "resume": "Moins de récidives"
     }
    ],
    "guerison": [
@@ -11544,6 +11713,35 @@
      "risques": "Enzymes du foie sous EGCG ; perte osseuse limitée par l'estradiol.",
      "source": "liberty",
      "source2": "roshdy"
+    },
+    {
+     "id": "h_fibromes_chir_vitd_egcg",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Myomectomie par cœlioscopie puis vitamine D + EGCG pour éviter la récidive",
+     "objectif": "Ne pas revoir de fibromes après l'opération",
+     "raisonnement": "La chirurgie enlève les fibromes mais ils reviennent souvent ; la vitamine D et l'EGCG freinent la croissance des fibromes. Les utiliser comme prévention de récidive après chirurgie n'a pas été testé.",
+     "a_tester": "Essai : récidive à l'échographie à 2 ans.",
+     "risques": "EGCG à forte dose toxique pour le foie ; surveiller le bilan hépatique.",
+     "composants": [
+      {
+       "nom": "Myomectomie",
+       "role": "retire",
+       "ref": "myomectomie_coelio"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "freine",
+       "ref": "vitamine_d_fibromes"
+      },
+      {
+       "nom": "EGCG",
+       "role": "freine",
+       "ref": "egcg"
+      }
+     ],
+     "source": "capozzi2024_coelio_myome",
+     "source2": "liu2027_recidive_fibromes"
     }
    ],
    "pistes": []
@@ -16802,6 +17000,64 @@
      ],
      "source": "hcq_canada1991",
      "resume": "Poussées 2,5 fois plus fréquentes à l'arrêt"
+    },
+    {
+     "id": "exercice_lupus",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "actif"
+     ],
+     "dose": "Programme modéré",
+     "duree": "Selon les essais",
+     "population": "12 essais, 470 participants",
+     "effet": "Moins de fatigue, de douleur et de dépression, meilleure condition physique ; aucune aggravation de l'activité du lupus.",
+     "mecanisme": "Effet anti-inflammatoire et sur l'humeur.",
+     "zones": [
+      "heart"
+     ],
+     "source": "he2026_exercice_lupus",
+     "resume": "Sans danger et utile"
+    },
+    {
+     "id": "vitd_lupus",
+     "nom": "Vitamine D",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "actif"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "10 essais, 847 participants",
+     "effet": "Activité du lupus réduite (taille d'effet −0,54) et compléments C3 et C4 améliorés ; pas d'effet sur la fatigue ni les anticorps anti-ADN.",
+     "mecanisme": "Régule les lymphocytes.",
+     "zones": [
+      "skin"
+     ],
+     "source": "lu2026_vitd_lupus",
+     "resume": "Calme la maladie"
+    },
+    {
+     "id": "msc_autoimmun",
+     "nom": "Cellules souches mésenchymateuses",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "refractaire"
+     ],
+     "dose": "Perfusion",
+     "duree": "Selon les essais",
+     "population": "42 essais, toutes maladies auto-immunes",
+     "effet": "Pourraient améliorer plusieurs maladies auto-immunes ; données sur le lupus encore limitées.",
+     "mecanisme": "Calment le système immunitaire.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "zeng2025_msc",
+     "resume": "Piste en cours"
     }
    ],
    "guerison": [
@@ -16819,6 +17075,40 @@
       }
      ],
      "source": "muller_cart"
+    },
+    {
+     "id": "h_lupus_hcq_vitd_exercice",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Hydroxychloroquine + vitamine D + oméga-3 + exercice",
+     "objectif": "Lupus calme avec moins de cortisone",
+     "raisonnement": "L'hydroxychloroquine est la base, la vitamine D réduit l'activité, les oméga-3 l'inflammation et l'exercice la fatigue. Ces mesures simples n'ont jamais été évaluées ensemble.",
+     "a_tester": "Essai : activité (SLEDAI), dose de cortisone et fatigue à 1 an.",
+     "risques": "Toxicité de l'œil avec l'hydroxychloroquine (contrôle annuel) ; excès de vitamine D.",
+     "composants": [
+      {
+       "nom": "Hydroxychloroquine",
+       "role": "base",
+       "ref": "hydroxychloroquine_lupus"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "immunité",
+       "ref": "vitd_lupus"
+      },
+      {
+       "nom": "Oméga-3",
+       "role": "inflammation",
+       "ref": "omega3_lupus"
+      },
+      {
+       "nom": "Exercice",
+       "role": "fatigue",
+       "ref": "exercice_lupus"
+      }
+     ],
+     "source": "lu2026_vitd_lupus",
+     "source2": "he2026_exercice_lupus"
     }
    ],
    "pistes": []
@@ -21226,6 +21516,65 @@
      ],
      "source": "osteo_thal2023",
      "resume": "Os renforcé ; le zinc aussi"
+    },
+    {
+     "id": "vite_thal",
+     "nom": "Vitamine E (enfant transfusé)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "dependante"
+     ],
+     "dose": "Selon l'essai (400 UI par jour dans un essai voisin)",
+     "duree": "12 mois",
+     "population": "Enfants, essai contre placebo",
+     "effet": "Moins de transfusions, ferritine et fer du foie réduits, hémoglobine et fer du cœur (T2*) améliorés ; meilleurs résultats avec le déférasirox.",
+     "mecanisme": "Antioxydant qui protège les globules et les organes chargés en fer.",
+     "zones": [
+      "liver",
+      "heart"
+     ],
+     "source": "ellaboudy2025_vite_thal",
+     "resume": "Protège du fer"
+    },
+    {
+     "id": "the_vert_thal",
+     "nom": "Thé vert",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "dependante"
+     ],
+     "dose": "Selon les études",
+     "duree": "Selon les études",
+     "population": "Revue systématique",
+     "effet": "Réduit les marqueurs de stress oxydatif, la ferritine et le fer du foie.",
+     "mecanisme": "Les catéchines fixent le fer et freinent son absorption.",
+     "zones": [
+      "liver"
+     ],
+     "source": "septian2026_thal_support",
+     "resume": "Aide à baisser le fer"
+    },
+    {
+     "id": "crispr_bcl11a",
+     "nom": "Édition génétique CRISPR (BCL11A ou gènes de la gamma-globine)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "dependante"
+     ],
+     "dose": "Cellules du patient modifiées, une fois",
+     "duree": "Une fois",
+     "population": "Revue des essais cliniques",
+     "effet": "Réactive l'hémoglobine fœtale et rend les patients indépendants des transfusions.",
+     "mecanisme": "Coupe le frein de l'hémoglobine fœtale.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "ahmed2026_crispr",
+     "resume": "Guérison fonctionnelle en une fois"
     }
    ],
    "guerison": [
@@ -21262,6 +21611,35 @@
      ],
      "risques": "Effets du conditionnement (infections, infertilité possible) ; suivi médian de 20 mois seulement ; coût très élevé.",
      "source": "exacel_thal"
+    },
+    {
+     "id": "h_thal_chelation_antiox",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Déférasirox + vitamine E + thé vert + luspatercept",
+     "objectif": "Moins de transfusions et organes protégés du fer",
+     "raisonnement": "Le luspatercept réduit les besoins en transfusion, le déférasirox retire le fer, la vitamine E et le thé vert protègent contre le stress oxydatif et freinent l'absorption du fer. L'ensemble n'a jamais été testé.",
+     "a_tester": "Essai : nombre de transfusions, fer du foie et du cœur (IRM) à 1 an.",
+     "risques": "Atteinte rénale avec le déférasirox ; thromboses avec le luspatercept.",
+     "composants": [
+      {
+       "nom": "Luspatercept",
+       "role": "moins de transfusions",
+       "ref": "luspatercept"
+      },
+      {
+       "nom": "Vitamine E",
+       "role": "antioxydant",
+       "ref": "vite_thal"
+      },
+      {
+       "nom": "Thé vert",
+       "role": "fer",
+       "ref": "the_vert_thal"
+      }
+     ],
+     "source": "ellaboudy2025_vite_thal",
+     "source2": "septian2026_thal_support"
     }
    ],
    "pistes": []
@@ -22171,9 +22549,141 @@
      "source": "horne2019_dca",
      "source2": "leow2021_epic",
      "resume": "Lésions réduites (souris)"
+    },
+    {
+     "id": "vitamines_dce_endo",
+     "nom": "Vitamines D, C et E",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Revue d'essais randomisés",
+     "effet": "Moins de douleur pelvienne et de règles douloureuses et moins de stress oxydatif ; pas plus de grossesses.",
+     "mecanisme": "Antioxydants et régulation immunitaire.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "tsokkou2026_vitamines_endo",
+     "resume": "Calme la douleur"
+    },
+    {
+     "id": "kine_endo",
+     "nom": "Kinésithérapie (massage, étirements, électrothérapie, exercice)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse (certitude modérée)",
+     "effet": "Moins de douleur pendant les rapports et de douleur pelvienne, meilleure qualité de vie.",
+     "mecanisme": "Détend le plancher pelvien et module la douleur.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "mena2026_kine_endo",
+     "resume": "Moins de douleur"
+    },
+    {
+     "id": "selenium_endo",
+     "nom": "Sélénium organique",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Selon l'essai",
+     "duree": "3 mois",
+     "population": "Essai en triple aveugle",
+     "effet": "Endométriomes plus petits et moins de douleurs (règles, rapports, urine, selles) que le placebo.",
+     "mecanisme": "Antioxydant.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "teihoo2026_selenium",
+     "resume": "Réduit les kystes"
+    },
+    {
+     "id": "fodmap_endo",
+     "nom": "Régime pauvre en FODMAP",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Alimentation",
+     "duree": "3,5 mois en moyenne",
+     "population": "3 études, 90 femmes",
+     "effet": "Amélioration de la douleur et de la qualité de vie.",
+     "mecanisme": "Moins de fermentation et de troubles digestifs associés.",
+     "zones": [
+      "colon"
+     ],
+     "source": "rabelo2026_fodmap_endo",
+     "resume": "Aide le ventre"
+    },
+    {
+     "id": "reoperation_endo",
+     "nom": "Éviter de réopérer (fertilité)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "—",
+     "duree": "—",
+     "population": "Méta-analyse",
+     "effet": "Grossesse par transfert d'embryon 2,5 fois plus probable après une première chirurgie qu'après une réopération.",
+     "mecanisme": "Chaque chirurgie abîme la réserve de l'ovaire.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "cao2026_reoperation_endo",
+     "resume": "Une seule chirurgie si possible"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_endo_relugolix_antiox_kine",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Relugolix combiné + NAC + sélénium + kinésithérapie pelvienne",
+     "objectif": "Contrôler la douleur et faire régresser les kystes sans réopérer",
+     "raisonnement": "Le relugolix supprime les hormones qui nourrissent les lésions, la NAC et le sélénium réduisent les kystes par effet antioxydant, et la kinésithérapie traite la douleur musculaire. Cette association n'a jamais été testée et éviterait des réopérations nuisibles à la fertilité.",
+     "a_tester": "Essai : douleur, taille des endométriomes et réserve ovarienne (AMH) à 6 mois.",
+     "risques": "Perte osseuse et bouffées de chaleur avec le relugolix ; pas de grossesse pendant le traitement.",
+     "composants": [
+      {
+       "nom": "Relugolix",
+       "role": "hormones",
+       "ref": "relugolix_endo"
+      },
+      {
+       "nom": "NAC",
+       "role": "antioxydant",
+       "ref": "nac_endo"
+      },
+      {
+       "nom": "Sélénium",
+       "role": "kystes",
+       "ref": "selenium_endo"
+      },
+      {
+       "nom": "Kinésithérapie",
+       "role": "douleur",
+       "ref": "kine_endo"
+      }
+     ],
+     "source": "teihoo2026_selenium",
+     "source2": "mena2026_kine_endo"
+    }
+   ],
    "pistes": []
   },
   {
@@ -24152,6 +24662,11 @@
      "id": "compliquee",
      "nom": "Forme compliquée",
      "niveau": "eleve"
+    },
+    {
+     "id": "porteur",
+     "nom": "Portage chronique (porteur sain)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -24230,6 +24745,64 @@
      ],
      "source": "batool2024_vaccins_typhoide",
      "resume": "Le vaccin conjugué en tête"
+    },
+    {
+     "id": "azithro_vs_ceftriaxone",
+     "nom": "Azithromycine par la bouche ou ceftriaxone injectable (enfant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "6 essais, 492 enfants",
+     "effet": "Même guérison (RR 0,98), même délai de disparition de la fièvre et mêmes effets indésirables.",
+     "mecanisme": "Deux antibiotiques actifs sur la salmonelle.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "manzoor2026_azithro_ceftri",
+     "resume": "La bouche vaut l'injection"
+    },
+    {
+     "id": "tcv_efficacite",
+     "nom": "Vaccin conjugué contre la typhoïde (enfant et adolescent)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Une injection",
+     "duree": "—",
+     "population": "5 essais, plus de 120 000 participants",
+     "effet": "Protège à 83 % ; résultat non significatif avant 2 ans ; bonne tolérance.",
+     "mecanisme": "Anticorps contre l'enveloppe Vi de la bactérie.",
+     "zones": [
+      "small_intestine"
+     ],
+     "source": "lamichhane2026_tcv",
+     "resume": "Protection forte"
+    },
+    {
+     "id": "fluoroquinolone_porteur",
+     "nom": "Fluoroquinolone pour éliminer le portage",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "porteur"
+     ],
+     "dose": "Une cure",
+     "duree": "Selon les études",
+     "population": "8 études anciennes",
+     "effet": "Élimination chez 92 % contre 68 % avec l'amoxicilline.",
+     "mecanisme": "Antibiotique qui pénètre dans la vésicule biliaire.",
+     "prudence": "Études anciennes, avant les souches résistantes : vérifier la sensibilité de la souche.",
+     "zones": [
+      "liver"
+     ],
+     "source": "mccann2022_porteur",
+     "resume": "Élimine le portage"
     }
    ],
    "guerison": [
@@ -24248,6 +24821,30 @@
      ],
      "risques": "Choisir l'antibiotique selon les résistances locales.",
      "source": "effa2008_azithro"
+    },
+    {
+     "id": "h_typhoide_vaccin_porteur",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Vaccin conjugué pour tout le foyer + recherche et traitement des porteurs",
+     "objectif": "Arrêter la transmission dans la famille",
+     "raisonnement": "Le vaccin conjugué protège à 83 % et les porteurs chroniques entretiennent la circulation ; associer vaccination du foyer et traitement des porteurs pourrait couper la chaîne.",
+     "a_tester": "Essai par grappes de foyers : nouveaux cas à 2 ans.",
+     "risques": "Résistance aux antibiotiques ; coût du dépistage des porteurs.",
+     "composants": [
+      {
+       "nom": "Vaccin conjugué",
+       "role": "protège",
+       "ref": "tcv_efficacite"
+      },
+      {
+       "nom": "Traitement des porteurs",
+       "role": "supprime la source",
+       "ref": "fluoroquinolone_porteur"
+      }
+     ],
+     "source": "lamichhane2026_tcv",
+     "source2": "mccann2022_porteur"
     }
    ],
    "pistes": []
@@ -24615,9 +25212,112 @@
      ],
      "source": "livieratos2026_grippe",
      "resume": "Hospitalisations pour grippe en baisse"
+    },
+    {
+     "id": "vaccin_greffes",
+     "nom": "Vaccin forte dose chez les greffés d'organe",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Vaccin forte dose",
+     "duree": "Chaque saison",
+     "population": "13 essais, 2 298 greffés",
+     "effet": "Réponse en anticorps nettement meilleure (H1N1 RR 2,27 ; H3N2 RR 1,61), sans plus de rejets.",
+     "mecanisme": "Plus d'antigène pour un système immunitaire freiné.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "esfahani2026_grippe_greffe",
+     "resume": "Mieux chez les greffés"
+    },
+    {
+     "id": "probio_vaccin_grippe",
+     "nom": "Probiotiques pour améliorer le vaccin (personne âgée)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Lactobacilles",
+     "duree": "Autour de la vaccination",
+     "population": "Revue d'essais",
+     "effet": "Plus de séroconversion pour les trois souches (H1N1 OR 2,74 ; H3N2 OR 1,90 ; B OR 1,72).",
+     "mecanisme": "Le microbiote influence la réponse immunitaire.",
+     "zones": [
+      "colon"
+     ],
+     "source": "ariozTunc2024_probio_vaccin",
+     "resume": "Vaccin plus efficace"
+    },
+    {
+     "id": "vaccin_insuffisance_cardiaque",
+     "nom": "Vaccination pendant l'hospitalisation pour insuffisance cardiaque",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Vaccin antigrippal",
+     "duree": "Une dose",
+     "population": "Essai PANDA II",
+     "effet": "Améliore la survie et réduit les réhospitalisations sur 12 mois.",
+     "mecanisme": "La grippe déclenche des décompensations cardiaques.",
+     "zones": [
+      "heart"
+     ],
+     "source": "panda2_2025",
+     "resume": "Sauve des vies"
+    },
+    {
+     "id": "forte_dose_comorbidites",
+     "nom": "Vaccin forte dose quel que soit l'état de santé (65-79 ans)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Vaccin forte dose",
+     "duree": "Une saison",
+     "population": "12 477 participants (DANFLU-1)",
+     "effet": "Moins d'hospitalisations pour pneumonie et grippe et moins de décès qu'avec la dose standard, sans différence selon le nombre de maladies associées.",
+     "mecanisme": "Réponse immunitaire plus forte.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "bernholm2026_danflu",
+     "resume": "Bénéfice pour tous"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_grippe_fortedose_probio",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Vaccin forte dose + probiotiques chez la personne âgée fragile",
+     "objectif": "Meilleure protection des plus fragiles",
+     "raisonnement": "Le vaccin forte dose réduit les hospitalisations et les probiotiques augmentent la réponse au vaccin ; leur association n'a pas été testée.",
+     "a_tester": "Essai : séroconversion et grippe confirmée pendant la saison.",
+     "risques": "Infections à probiotiques rares chez les très immunodéprimés.",
+     "composants": [
+      {
+       "nom": "Vaccin forte dose",
+       "role": "protège",
+       "ref": "vaccin_forte_dose"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "amplifie la réponse",
+       "ref": "probio_vaccin_grippe"
+      }
+     ],
+     "source": "ariozTunc2024_probio_vaccin",
+     "source2": "bernholm2026_danflu"
+    }
+   ],
    "pistes": [
     {
      "id": "p_sureau_baloxavir",
@@ -25290,6 +25990,66 @@
      ],
      "source": "atom3",
      "resume": "Pas de prévention à 0,01 %"
+    },
+    {
+     "id": "ortho_atropine",
+     "nom": "Orthokératologie + atropine faible dose",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Lentilles de nuit + collyre",
+     "duree": "Selon les essais",
+     "population": "18 essais, 1 669 enfants",
+     "effet": "Allongement de l'œil nettement plus freiné qu'avec les lentilles seules (taille d'effet −0,66) ; pas de différence d'acuité sans correction.",
+     "mecanisme": "Deux mécanismes différents qui freinent l'allongement de l'œil.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "li2026_ortho_atropine",
+     "resume": "Mieux à deux"
+    },
+    {
+     "id": "exercice_myopie",
+     "nom": "Exercice physique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Programmes d'activité",
+     "duree": "Selon les études",
+     "population": "31 études, 9 892 enfants",
+     "effet": "Meilleure acuité visuelle, petite amélioration de la myopie et léger freinage de l'allongement de l'œil.",
+     "mecanisme": "Moins de vision de près et souvent plus de lumière extérieure.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "ren2026_exercice_myopie",
+     "resume": "Aide un peu"
+    },
+    {
+     "id": "carotenoides_myopie",
+     "nom": "Caroténoïdes (crocétine, lutéine) et anthocyanes",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "enfant"
+     ],
+     "dose": "Compléments",
+     "duree": "Selon les essais",
+     "population": "9 essais",
+     "effet": "Moins de fatigue visuelle et léger effet sur l'allongement dans un essai ; aucune réduction claire de la progression de la myopie.",
+     "mecanisme": "Antioxydants de la rétine.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "martinez2025_nutrition_myopie",
+     "resume": "Pas de frein prouvé"
     }
    ],
    "guerison": [
@@ -25302,6 +26062,29 @@
      "composants": [],
      "risques": "Légère tendance à la surcorrection ; suivi à long terme encore court selon les auteurs ; tous les yeux ne sont pas opérables.",
      "source": "friedrich2026_lasik"
+    },
+    {
+     "id": "h_myopie_triple",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Orthokératologie + atropine 0,01 % + 2 heures dehors par jour",
+     "objectif": "Arrêter presque complètement la progression de la myopie",
+     "raisonnement": "L'association lentilles-atropine fait mieux que chacune seule, et le temps à l'extérieur agit par un troisième mécanisme (lumière). La triple association n'a pas été testée.",
+     "a_tester": "Essai à 2 ans : allongement de l'œil comparé à orthokératologie + atropine.",
+     "risques": "Infection de la cornée avec les lentilles de nuit (hygiène stricte) ; éblouissement avec l'atropine.",
+     "composants": [
+      {
+       "nom": "Orthokératologie + atropine",
+       "role": "freine l'œil",
+       "ref": "ortho_atropine"
+      },
+      {
+       "nom": "Temps à l'extérieur",
+       "role": "lumière",
+       "ref": "exterieur_myopie"
+      }
+     ],
+     "source": "li2026_ortho_atropine"
     }
    ],
    "pistes": []
@@ -26694,9 +27477,98 @@
      ],
      "source": "zhao2017_acupuncture",
      "resume": "Une crise de moins par mois que le faux traitement"
+    },
+    {
+     "id": "probiotiques_migraine",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "14 essais, 791 participants (méta-analyse en réseau)",
+     "effet": "Plus forte baisse des crises : −2,6 par mois contre placebo ; coenzyme Q10 −1,9 ; vitamines −1,85 ; magnésium non significatif.",
+     "mecanisme": "Axe intestin-cerveau.",
+     "zones": [
+      "colon",
+      "brain"
+     ],
+     "source": "peng2026_complements_migraine",
+     "resume": "Moins de crises"
+    },
+    {
+     "id": "melatonine_migraine",
+     "nom": "Mélatonine",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "Le soir",
+     "duree": "Selon les essais",
+     "population": "9 essais, 788 patients",
+     "effet": "Moins de jours de migraine (−1,5 par mois), crises plus courtes (−5 h), plus de répondeurs (RR 1,38) et meilleur sommeil ; aussi efficace que l'amitriptyline ou le propranolol.",
+     "mecanisme": "Régule le rythme veille-sommeil et calme l'inflammation.",
+     "zones": [
+      "brain"
+     ],
+     "source": "abouelmagd2026_melatonine",
+     "resume": "Simple et efficace"
+    },
+    {
+     "id": "aerobie_migraine",
+     "nom": "Exercice aérobie (au moins 200 minutes)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "Au moins 200 minutes au total",
+     "duree": "Selon les études",
+     "population": "15 études ; 59 essais en réseau",
+     "effet": "Baisse de l'intensité de la douleur (relation en U avec la dose) ; l'exercice vient juste après la neurostimulation parmi les traitements non médicamenteux.",
+     "mecanisme": "Endorphines et régulation de la douleur.",
+     "zones": [
+      "brain"
+     ],
+     "source": "ogrezeanu2026_aerobie",
+     "source2": "xie2026_non_medic_migraine",
+     "resume": "Bouger réduit la douleur"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_migraine_naturel_combo",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Mélatonine + probiotiques + coenzyme Q10 + exercice aérobie",
+     "objectif": "Prévention sans médicament lourd",
+     "raisonnement": "Chacun réduit les crises par une voie différente (sommeil, intestin, énergie des mitochondries, douleur). Leur association n'a jamais été testée.",
+     "a_tester": "Essai factoriel : jours de migraine par mois à 12 semaines.",
+     "risques": "Somnolence avec la mélatonine ; troubles digestifs.",
+     "composants": [
+      {
+       "nom": "Mélatonine",
+       "role": "sommeil",
+       "ref": "melatonine_migraine"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "intestin",
+       "ref": "probiotiques_migraine"
+      },
+      {
+       "nom": "Exercice",
+       "role": "douleur",
+       "ref": "aerobie_migraine"
+      }
+     ],
+     "source": "peng2026_complements_migraine",
+     "source2": "abouelmagd2026_melatonine"
+    }
+   ],
    "pistes": [
     {
      "id": "p_magnesium_gingembre",
