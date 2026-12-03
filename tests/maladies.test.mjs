@@ -736,3 +736,9 @@ test('Lot 49 : anémie, angine, conjonctivite, herpès, verrues, varices, ulcèr
  for(const [d,s] of [['anemie_fer','fer_quotidien_enfant'],['angine','acupuncture_gorge'],['conjonctivite','dexamethasone_conj'],['herpes_labial','propolis_gh2002'],['verrues','ror_intralesionnel'],['varices','chiva'],['ulcere','tetracycline_semi_hp'],['pied_athlete','naftifine']])
   assert.ok(m(d).substances.some(x=>x.id===s),d);
 });
+
+test('Lot 50 : hépatite C, mélanome, leucémies, lymphome, polyarthrite, vitiligo, hémophilie, paludisme',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['hepatite_c','aad_aigu_8sem'],['melanome','mrna4157_pembro'],['leucemies','hma_entretien'],['lymphome','autogreffe_ptcl'],['polyarthrite','jak_mtx'],['vitiligo','vitd_uvb'],['hemophilie','kine_hemophilie'],['paludisme','ivermectine_masse']])
+  assert.ok(m(d).substances.some(x=>x.id===s),d);
+});

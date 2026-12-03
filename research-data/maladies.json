@@ -3944,6 +3944,130 @@
   "romero2012_ageratina": {
    "source": "Romero-Cerecero et coll. · J Altern Complement Med 2012, Ageratina pichinchensis contre kétoconazole (essai en double aveugle)",
    "url": "https://doi.org/10.1089/acm.2011.0319"
+  },
+  "mansour2026_vhc_aigu": {
+   "source": "Mansour et coll. · Virol J 2026, antiviraux directs dans l'hépatite C aiguë (14 études, 1 078 patients)",
+   "url": "https://doi.org/10.1186/s12985-026-03307-x"
+  },
+  "carnovale2019_vhc_diabete": {
+   "source": "Carnovale et coll. · Acta Diabetol 2019, guérison de l'hépatite C et contrôle du diabète (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00592-018-1257-1"
+  },
+  "wang2025_tebentafusp": {
+   "source": "Wang et coll. · Front Oncol 2025, tébentafusp dans le mélanome uvéal métastatique (18 études)",
+   "url": "https://doi.org/10.3389/fonc.2025.1667282"
+  },
+  "vandenhoek2026_chopin": {
+   "source": "van den Hoek et coll. · Lancet Oncol 2026, essai CHOPIN : perfusion du foie + ipilimumab et nivolumab (76 patients)",
+   "url": "https://doi.org/10.1016/S1470-2045(25)00720-X"
+  },
+  "robert2025_ebin": {
+   "source": "Robert et coll. · Lancet Oncol 2025, essai EBIN : encorafénib-binimétinib puis ipilimumab-nivolumab (271 patients)",
+   "url": "https://doi.org/10.1016/S1470-2045(25)00133-0"
+  },
+  "weber2024_mrna4157": {
+   "source": "Weber et coll. · Lancet 2024, essai KEYNOTE-942 : vaccin ARNm personnalisé mRNA-4157 + pembrolizumab (157 patients)",
+   "url": "https://doi.org/10.1016/S0140-6736(23)02268-7"
+  },
+  "desmedt2024_vidme": {
+   "source": "De Smedt et coll. · Br J Dermatol 2024, essai ViDMe : vitamine D à forte dose dans le mélanome",
+   "url": "https://doi.org/10.1093/bjd/ljae257"
+  },
+  "long2024_kn006": {
+   "source": "Long et coll. · Ann Oncol 2024, KEYNOTE-006 : pembrolizumab contre ipilimumab, suivi à 10 ans (834 patients)",
+   "url": "https://doi.org/10.1016/j.annonc.2024.08.2330"
+  },
+  "li2023_medicaments_ici": {
+   "source": "Li et coll. · Front Immunol 2023, médicaments associés et efficacité de l'immunothérapie (revue de revues)",
+   "url": "https://doi.org/10.3389/fimmu.2023.1218386"
+  },
+  "ibrahim2026_venetoclax": {
+   "source": "Ibrahim et coll. · Blood Adv 2026, traitement intensif contre agents hypométhylants ± vénétoclax chez la personne âgée (méta-analyse)",
+   "url": "https://doi.org/10.1182/bloodadvances.2025016877"
+  },
+  "sherban2022_hma_entretien": {
+   "source": "Sherban et coll. · Leuk Res 2022, entretien par agents hypométhylants dans la LAM en rémission (6 essais)",
+   "url": "https://doi.org/10.1016/j.leukres.2021.106773"
+  },
+  "grover2022_cart_lal": {
+   "source": "Grover et coll. · Blood Adv 2022, cellules CAR-T dans la LAL B de l'adulte (méta-analyse)",
+   "url": "https://doi.org/10.1182/bloodadvances.2020003482"
+  },
+  "zeng2021_lal_phplus": {
+   "source": "Zeng et coll. · Cancer Med 2021, greffe allogénique contre inhibiteur de tyrosine kinase + chimiothérapie dans la LAL Ph+ (15 études, 959 patients)",
+   "url": "https://doi.org/10.1002/cam4.4413"
+  },
+  "rivera2024_nkt_pd1": {
+   "source": "Rivera-Francia et coll. · Leuk Lymphoma 2024, anti-PD-1 dans le lymphome NK/T réfractaire (synthèse)",
+   "url": "https://doi.org/10.1080/10428194.2023.2264431"
+  },
+  "girard2024_ptcl_autogreffe": {
+   "source": "Girard et coll. · Bone Marrow Transplant 2024, autogreffe en première rémission des lymphomes T périphériques (méta-analyse)",
+   "url": "https://doi.org/10.1038/s41409-024-02254-x"
+  },
+  "swain2026_hodgkin_age": {
+   "source": "Swain et coll. · Hematol Oncol 2026, nouveaux médicaments en première ligne du lymphome de Hodgkin après 60 ans (méta-analyse)",
+   "url": "https://doi.org/10.1002/hon.70215"
+  },
+  "liu2022_jak_mtx": {
+   "source": "Liu et coll. · Front Immunol 2022, inhibiteurs de JAK seuls ou avec méthotrexate (3 essais, 2 290 patients)",
+   "url": "https://doi.org/10.3389/fimmu.2022.977265"
+  },
+  "liao2022_sarcopenie_pr": {
+   "source": "Liao et coll. · Clin Rehabil 2022, exercice et perte musculaire dans la polyarthrite (9 essais)",
+   "url": "https://doi.org/10.1177/02692155211035539"
+  },
+  "cao2025_melanocytes": {
+   "source": "Cao et coll. · Arch Dermatol Res 2025, greffe de mélanocytes dans le vitiligo stable (17 études, 1 199 patients)",
+   "url": "https://doi.org/10.1007/s00403-025-03846-3"
+  },
+  "liu2022_vitd_uvb": {
+   "source": "Liu et coll. · Int Immunopharmacol 2022, analogues de la vitamine D + photothérapie dans le vitiligo (14 études, 642 patients)",
+   "url": "https://doi.org/10.1016/j.intimp.2022.108789"
+  },
+  "alsmadi2023_vitd_vitiligo": {
+   "source": "Al-Smadi et coll. · Cells 2023, vitamine D locale dans le vitiligo (revue systématique)",
+   "url": "https://doi.org/10.3390/cells12192387"
+  },
+  "demeco2025_acupuncture_hemo": {
+   "source": "Demeco et coll. · Haemophilia 2025, acupuncture et douleur articulaire de l'hémophile (4 études, 37 patients)",
+   "url": "https://doi.org/10.1111/hae.70109"
+  },
+  "chen2025_kine_hemophilie": {
+   "source": "Chen et coll. · Haemophilia 2025, kinésithérapie et qualité de vie dans l'hémophilie (8 essais, 298 patients)",
+   "url": "https://doi.org/10.1111/hae.15120"
+  },
+  "ullah2022_antifibrino_dents": {
+   "source": "Ullah et coll. · Clin Appl Thromb Hemost 2022, antifibrinolytiques lors des extractions dentaires chez l'hémophile (2 essais)",
+   "url": "https://doi.org/10.1177/10760296221114862"
+  },
+  "nkola2026_artemisia": {
+   "source": "Nkola et coll. · Infect Dis Poverty 2026, tisane d'Artemisia annua et synergie de ses composés (30 études)",
+   "url": "https://doi.org/10.1186/s40249-026-01486-x"
+  },
+  "yakoob2018_vita_palu": {
+   "source": "Yakoob et coll. · J Epidemiol Glob Health 2018, vitamine A et paludisme (méta-analyse)",
+   "url": "https://doi.org/10.2991/j.jegh.2018.04.104"
+  },
+  "cochrane2026_fer_palu": {
+   "source": "Itzkovich et coll. · Cochrane Database Syst Rev 2026, fer chez l'enfant en zone de paludisme",
+   "url": "https://doi.org/10.1002/14651858.CD006589.pub5"
+  },
+  "abuelazm2024_pfspz": {
+   "source": "Abuelazm et coll. · Infection 2024, vaccins à sporozoïtes atténués PfSPZ (19 essais)",
+   "url": "https://doi.org/10.1007/s15010-024-02174-4"
+  },
+  "wwarn2024_malnutrition": {
+   "source": "WWARN · Lancet Glob Health 2024, malnutrition et échec des combinaisons à base d'artémisinine (36 études, 11 301 enfants)",
+   "url": "https://doi.org/10.1016/S2214-109X(24)00003-2"
+  },
+  "some2025_ivermectine": {
+   "source": "Somé et coll. · Lancet Infect Dis 2025, essai RIMDAMAL II : ivermectine de masse répétée (Burkina Faso)",
+   "url": "https://doi.org/10.1016/S1473-3099(24)00751-5"
+  },
+  "obrien2026_neuropalu": {
+   "source": "O'Brien et coll. · Neurocrit Care 2026, ventilation ou sérum salé hypertonique dans le neuropaludisme avec œdème cérébral (essai de phase 3)",
+   "url": "https://doi.org/10.1007/s12028-026-02540-0"
   }
  },
  "maladies": [
@@ -11949,6 +12073,11 @@
      "id": "chronique",
      "nom": "Infection chronique",
      "niveau": "modere"
+    },
+    {
+     "id": "aigue",
+     "nom": "Hépatite C aiguë ou récente",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -12028,6 +12157,46 @@
      ],
      "source": "synch_silymarine",
      "resume": "Pas de bénéfice (essai randomisé)"
+    },
+    {
+     "id": "aad_aigu_8sem",
+     "nom": "Antiviraux directs dès l'infection aiguë (8 semaines)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Deux antiviraux directs",
+     "duree": "8 semaines",
+     "population": "14 études, 1 078 patients",
+     "effet": "Guérison virale 97,7 % ; 99,4 % avec 8 semaines contre 84,8 % avec 4 semaines ; même résultat avec ou sans VIH.",
+     "mecanisme": "Bloque la multiplication du virus avant qu'il s'installe.",
+     "zones": [
+      "liver"
+     ],
+     "source": "mansour2026_vhc_aigu",
+     "resume": "Guérit presque tous"
+    },
+    {
+     "id": "vhc_guerison_diabete",
+     "nom": "Guérir l'hépatite C améliore le diabète",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Antiviraux directs",
+     "duree": "Selon les études",
+     "population": "Diabétiques avec hépatite C",
+     "effet": "Après guérison, HbA1c −0,45 % et glycémie à jeun −22 mg/dL en moyenne.",
+     "mecanisme": "Le virus favorise la résistance à l'insuline ; l'éliminer la réduit.",
+     "prudence": "Surveiller la glycémie pendant le traitement : risque d'hypoglycémie si les doses d'antidiabétiques ne sont pas adaptées.",
+     "zones": [
+      "liver",
+      "pancreas"
+     ],
+     "source": "carnovale2019_vhc_diabete",
+     "resume": "Bénéfice sur le sucre"
     }
    ],
    "guerison": [
@@ -12046,6 +12215,29 @@
      ],
      "risques": "Réinfection possible ; interactions médicamenteuses.",
      "source": "astral1"
+    },
+    {
+     "id": "h_vhc_aigu_sur_place",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Dépistage sur place + traitement immédiat de 8 semaines",
+     "objectif": "Guérir l'infection récente et couper la transmission",
+     "raisonnement": "Le traitement de 8 semaines guérit 99 % des infections récentes ; le traiter le jour du dépistage, avant la phase chronique, éviterait les perdus de vue et les nouvelles contaminations dans l'entourage.",
+     "a_tester": "Étude de mise en œuvre dans un centre à risque : proportion guérie et nouvelles infections à 1 an.",
+     "risques": "Interactions médicamenteuses des antiviraux ; réinfection possible si l'exposition continue.",
+     "composants": [
+      {
+       "nom": "Antiviraux directs 8 semaines",
+       "role": "guérit",
+       "ref": "aad_aigu_8sem"
+      },
+      {
+       "nom": "Sofosbuvir-velpatasvir",
+       "role": "schéma pangénotypique",
+       "ref": "sofosbuvir_velpatasvir"
+      }
+     ],
+     "source": "mansour2026_vhc_aigu"
     }
    ],
    "pistes": []
@@ -12562,6 +12754,142 @@
      ],
      "source": "s1801",
      "resume": "Sans événement à 2 ans : 72 % contre 49 %"
+    },
+    {
+     "id": "mrna4157_pembro",
+     "nom": "Vaccin ARNm personnalisé (mRNA-4157) + pembrolizumab après chirurgie",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "Vaccin fabriqué à partir de la tumeur + pembrolizumab",
+     "duree": "Environ 1 an",
+     "population": "157 patients (essai de phase 2b)",
+     "effet": "Rechute ou décès 22 % contre 40 % ; survie sans rechute à 18 mois 79 % contre 62 % (HR 0,56, p = 0,053).",
+     "mecanisme": "Apprend au système immunitaire à reconnaître les mutations propres à la tumeur.",
+     "zones": [
+      "skin"
+     ],
+     "source": "weber2024_mrna4157",
+     "resume": "Moins de rechutes"
+    },
+    {
+     "id": "pembrolizumab_10ans",
+     "nom": "Pembrolizumab (mélanome avancé) : suivi à 10 ans",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Perfusion",
+     "duree": "Jusqu'à 2 ans",
+     "population": "834 patients",
+     "effet": "Médiane de survie 32,7 mois, plus du double de celle de l'ipilimumab ; bénéfice confirmé à 10 ans.",
+     "mecanisme": "Anti-PD-1 : lève le frein du système immunitaire.",
+     "zones": [
+      "skin",
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "long2024_kn006",
+     "resume": "Survie longue"
+    },
+    {
+     "id": "perfusion_foie_ipinivo",
+     "nom": "Perfusion du foie + ipilimumab et nivolumab (mélanome uvéal)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Perfusion de chimiothérapie dans le foie + immunothérapie",
+     "duree": "Selon l'essai",
+     "population": "76 patients",
+     "effet": "Survie sans progression à 1 an 54,7 % contre 15,8 % avec la perfusion seule (HR 0,34) ; effets graves chez 82 %.",
+     "mecanisme": "Traiter les métastases du foie tout en stimulant l'immunité.",
+     "zones": [
+      "liver"
+     ],
+     "source": "vandenhoek2026_chopin",
+     "resume": "Contrôle les métastases du foie"
+    },
+    {
+     "id": "tebentafusp",
+     "nom": "Tébentafusp (mélanome uvéal métastatique)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Perfusion chaque semaine",
+     "duree": "Jusqu'à progression",
+     "population": "18 études, surtout HLA-A*02:01 positif",
+     "effet": "Réponse partielle 7 %, réponse complète rare (1 %) ; son intérêt principal est l'allongement de la survie.",
+     "mecanisme": "Relie les lymphocytes T à une protéine de la tumeur (gp100).",
+     "prudence": "Réservé aux patients HLA-A*02:01 ; syndrome de libération de cytokines.",
+     "zones": [
+      "liver"
+     ],
+     "source": "wang2025_tebentafusp",
+     "resume": "Allonge la survie"
+    },
+    {
+     "id": "ebin_induction",
+     "nom": "Thérapie ciblée avant l'immunothérapie (BRAF muté)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Encorafénib + binimétinib puis ipilimumab + nivolumab",
+     "duree": "Selon l'essai",
+     "population": "271 patients",
+     "effet": "Aucun gain : survie sans progression 9 mois dans les deux groupes (HR 0,87).",
+     "mecanisme": "Préparer la tumeur avant l'immunothérapie.",
+     "zones": [
+      "skin"
+     ],
+     "source": "robert2025_ebin",
+     "resume": "Inutile"
+    },
+    {
+     "id": "vitd_melanome",
+     "nom": "Vitamine D à forte dose chaque mois",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "Forte dose mensuelle",
+     "duree": "Plusieurs années",
+     "population": "Essai ViDMe contre placebo",
+     "effet": "Augmente la vitamine D dans le sang mais n'améliore pas la survie sans rechute.",
+     "mecanisme": "Hypothèse d'action sur l'immunité, non confirmée.",
+     "zones": [
+      "skin"
+     ],
+     "source": "desmedt2024_vidme",
+     "resume": "Pas d'effet"
+    },
+    {
+     "id": "medicaments_ici_melanome",
+     "nom": "Antibiotiques et anti-acides pendant l'immunothérapie",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "—",
+     "duree": "—",
+     "population": "Revue de revues",
+     "effet": "Antibiotiques et inhibiteurs de la pompe à protons réduisent l'efficacité de l'immunothérapie dans plusieurs cancers, mais pas dans le mélanome selon cette revue.",
+     "mecanisme": "Perturbation du microbiote intestinal.",
+     "zones": [
+      "colon"
+     ],
+     "source": "li2023_medicaments_ici",
+     "resume": "Moins préoccupant dans le mélanome"
     }
    ],
    "guerison": [
@@ -12583,6 +12911,53 @@
      ],
      "risques": "Effets immunitaires graves fréquents (intestin, foie, glandes hormonales).",
      "source": "checkmate067_10ans"
+    },
+    {
+     "id": "h_melanome_neo_vaccin",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Pembrolizumab avant chirurgie + vaccin ARNm personnalisé après",
+     "objectif": "Éviter la rechute du mélanome opéré",
+     "raisonnement": "Le pembrolizumab avant chirurgie améliore la survie sans événement et le vaccin ARNm personnalisé réduit les rechutes après chirurgie. Les deux n'ont jamais été associés en séquence.",
+     "a_tester": "Essai : pembrolizumab néoadjuvant puis pembrolizumab avec ou sans vaccin ARNm ; survie sans rechute à 3 ans.",
+     "risques": "Effets immunitaires (thyroïde, colite, hépatite) ; fièvre et fatigue après le vaccin.",
+     "composants": [
+      {
+       "nom": "Pembrolizumab avant chirurgie",
+       "role": "immunité préopératoire",
+       "ref": "pembrolizumab_neoadjuvant"
+      },
+      {
+       "nom": "Vaccin mRNA-4157",
+       "role": "cible les mutations",
+       "ref": "mrna4157_pembro"
+      }
+     ],
+     "source": "weber2024_mrna4157"
+    },
+    {
+     "id": "h_uveal_foie_tebentafusp",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Perfusion du foie + tébentafusp (mélanome uvéal HLA-A*02:01)",
+     "objectif": "Contrôler les métastases du foie et prolonger la survie",
+     "raisonnement": "La perfusion du foie détruit les métastases hépatiques et le tébentafusp est le seul traitement qui allonge la survie dans le mélanome uvéal. Associer le traitement local et cet immunothérapie ciblée n'a pas été testé.",
+     "a_tester": "Essai de phase 2 : survie sans progression et toxicité.",
+     "risques": "Toxicité hépatique et syndrome de libération de cytokines cumulés.",
+     "composants": [
+      {
+       "nom": "Perfusion du foie",
+       "role": "local",
+       "ref": "perfusion_foie_ipinivo"
+      },
+      {
+       "nom": "Tébentafusp",
+       "role": "immunité ciblée",
+       "ref": "tebentafusp"
+      }
+     ],
+     "source": "vandenhoek2026_chopin",
+     "source2": "wang2025_tebentafusp"
     }
    ],
    "pistes": []
@@ -14623,6 +14998,16 @@
      "id": "lal_enfant",
      "nom": "Leucémie aiguë lymphoblastique de l'enfant",
      "niveau": "eleve"
+    },
+    {
+     "id": "lam_agee",
+     "nom": "Leucémie aiguë myéloïde du sujet âgé",
+     "niveau": "eleve"
+    },
+    {
+     "id": "lal_adulte",
+     "nom": "Leucémie aiguë lymphoblastique de l'adulte",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -14691,6 +15076,88 @@
       "femur_l",
       "femur_r"
      ]
+    },
+    {
+     "id": "venetoclax_hma",
+     "nom": "Vénétoclax + azacitidine (ou cytarabine faible dose)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "lam_agee"
+     ],
+     "dose": "Comprimés + injections",
+     "duree": "Cycles continus",
+     "population": "Méta-analyse (personnes âgées)",
+     "effet": "Comparé au vénétoclax associé, la chimiothérapie intensive pourrait réduire la mortalité à 1 an (RR 0,72) et permettre plus de greffes, avec une certitude très faible ; sans vénétoclax, les agents hypométhylants font moins bien.",
+     "mecanisme": "Bloque BCL-2 et réactive les gènes suppresseurs de tumeur.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "spleen"
+     ],
+     "source": "ibrahim2026_venetoclax",
+     "resume": "Choix selon l'état général"
+    },
+    {
+     "id": "hma_entretien",
+     "nom": "Entretien par azacitidine en première rémission (sans greffe)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "lam_agee"
+     ],
+     "dose": "Agent hypométhylant",
+     "duree": "Selon les essais",
+     "population": "6 essais",
+     "effet": "Survie améliorée (HR 0,80), mortalité à 1 an réduite (RR 0,61) et moins de rechutes à 6 mois (RR 0,59).",
+     "mecanisme": "Empêche les cellules leucémiques résiduelles de repousser.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "sherban2022_hma_entretien",
+     "resume": "Moins de rechutes"
+    },
+    {
+     "id": "cart_lal_adulte",
+     "nom": "Cellules CAR-T (LAL B de l'adulte en rechute)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "lal_adulte"
+     ],
+     "dose": "Une perfusion de cellules modifiées",
+     "duree": "Une fois",
+     "population": "Méta-analyse",
+     "effet": "Taux élevé de rémission précoce, nettement mieux que la chimiothérapie de rattrapage ; rechutes fréquentes ; syndrome de cytokines grave 27 %, atteinte neurologique grave 14 %.",
+     "mecanisme": "Lymphocytes du patient modifiés pour attaquer CD19.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "spleen"
+     ],
+     "source": "grover2022_cart_lal",
+     "resume": "Rémission mais rechutes"
+    },
+    {
+     "id": "itk_chimio_phplus",
+     "nom": "Inhibiteur de tyrosine kinase + chimiothérapie (LAL Ph+)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "lal_adulte"
+     ],
+     "dose": "Imatinib, dasatinib ou ponatinib + chimiothérapie",
+     "duree": "Selon les études",
+     "population": "15 études, 959 patients",
+     "effet": "Même survie globale qu'avec la greffe allogénique (HR 0,76, non significatif) ; la greffe protège mieux de la rechute (HR 0,48) mais tue plus par toxicité.",
+     "mecanisme": "Bloque BCR-ABL.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "zeng2021_lal_phplus",
+     "resume": "Alternative à la greffe"
     }
    ],
    "guerison": [
@@ -14731,6 +15198,30 @@
      ],
      "risques": "Allergies à l'asparaginase, nécrose osseuse, thromboses, infections fongiques graves.",
      "source": "pui2009_lal"
+    },
+    {
+     "id": "h_lam_ven_puis_entretien",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Vénétoclax + azacitidine puis entretien prolongé par azacitidine orale",
+     "objectif": "Garder la rémission chez la personne âgée sans greffe",
+     "raisonnement": "Le vénétoclax associé obtient la rémission chez la personne âgée et l'entretien par agents hypométhylants réduit la mortalité et les rechutes. Le meilleur moment pour arrêter le vénétoclax et passer à l'entretien seul n'est pas établi.",
+     "a_tester": "Essai : arrêt du vénétoclax après maladie résiduelle négative et entretien seul, contre poursuite ; survie et rechute à 2 ans.",
+     "risques": "Baisse des globules (infections) ; rechute si l'arrêt est trop précoce.",
+     "composants": [
+      {
+       "nom": "Vénétoclax + azacitidine",
+       "role": "rémission",
+       "ref": "venetoclax_hma"
+      },
+      {
+       "nom": "Entretien hypométhylant",
+       "role": "anti-rechute",
+       "ref": "hma_entretien"
+      }
+     ],
+     "source": "sherban2022_hma_entretien",
+     "source2": "ibrahim2026_venetoclax"
     }
    ],
    "pistes": []
@@ -15976,6 +16467,11 @@
      "id": "rechute",
      "nom": "Lymphome B à grandes cellules en rechute précoce",
      "niveau": "eleve"
+    },
+    {
+     "id": "lymphome_t",
+     "nom": "Lymphomes T (périphériques et NK/T)",
+     "niveau": "eleve"
     }
    ],
    "substances": [
@@ -16060,6 +16556,64 @@
      ],
      "source": "zuma7_survie",
      "resume": "En vie à 4 ans : 55 % contre 46 %"
+    },
+    {
+     "id": "anti_pd1_nkt",
+     "nom": "Pembrolizumab ou autre anti-PD-1 (lymphome NK/T réfractaire)",
+     "type": "medicament",
+     "force": "cas",
+     "stades": [
+      "lymphome_t"
+     ],
+     "dose": "Perfusion",
+     "duree": "Selon les cas",
+     "population": "Cas publiés et petits essais",
+     "effet": "Réponse 84,5 % et réponse complète 61,6 %, quelle que soit l'expression de PD-L1.",
+     "mecanisme": "Le virus EBV rend ces tumeurs très sensibles à l'immunothérapie.",
+     "prudence": "Données surtout issues de cas rapportés à haut risque de biais : à confirmer par des essais contrôlés avant toute généralisation.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "rivera2024_nkt_pd1",
+     "resume": "Très bonnes réponses"
+    },
+    {
+     "id": "autogreffe_ptcl",
+     "nom": "Autogreffe en première rémission (lymphome T périphérique)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "lymphome_t"
+     ],
+     "dose": "Chimiothérapie intensive + autogreffe",
+     "duree": "Une fois",
+     "population": "Méta-analyse",
+     "effet": "Survie améliorée (HR 0,59) et moins de progression (HR 0,61), surtout dans le sous-type angio-immunoblastique (HR 0,43).",
+     "mecanisme": "Détruire les cellules restantes par une forte dose de chimiothérapie.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "girard2024_ptcl_autogreffe",
+     "resume": "Plus de survie"
+    },
+    {
+     "id": "hodgkin_age_nivo",
+     "nom": "Nouveaux médicaments en première ligne après 60 ans (Hodgkin)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "hodgkin"
+     ],
+     "dose": "Schémas à base de nivolumab ou brentuximab",
+     "duree": "Selon les études",
+     "population": "Méta-analyse",
+     "effet": "Meilleure efficacité et moins de toxicité que la chimiothérapie classique ; le nivolumab fait mieux que le brentuximab (comparaison indirecte).",
+     "mecanisme": "Immunothérapie ou anticorps ciblant CD30.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "swain2026_hodgkin_age",
+     "resume": "Mieux toléré chez les âgés"
     }
    ],
    "guerison": [
@@ -16081,6 +16635,24 @@
      ],
      "risques": "Effets immunitaires peu fréquents ; recul encore limité (2 ans).",
      "source": "s1826_hodgkin"
+    },
+    {
+     "id": "h_nkt_pd1_premiere_ligne",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Anti-PD-1 dès la première ligne avec la radiothérapie (lymphome NK/T localisé)",
+     "objectif": "Guérir sans chimiothérapie lourde",
+     "raisonnement": "Les anti-PD-1 donnent 61,6 % de réponses complètes en rechute ; la radiothérapie est la base du traitement des formes localisées. Les associer dès le départ pourrait éviter la toxicité de l'asparaginase.",
+     "a_tester": "Essai de phase 2 : réponse complète et survie sans progression à 2 ans.",
+     "risques": "Effets immunitaires ; perte de chance si la chimiothérapie standard est retirée sans preuve.",
+     "composants": [
+      {
+       "nom": "Anti-PD-1",
+       "role": "immunité",
+       "ref": "anti_pd1_nkt"
+      }
+     ],
+     "source": "rivera2024_nkt_pd1"
     }
    ],
    "pistes": []
@@ -16347,6 +16919,47 @@
       "femur_l",
       "femur_r"
      ]
+    },
+    {
+     "id": "jak_mtx",
+     "nom": "Inhibiteur de JAK + méthotrexate",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recente"
+     ],
+     "dose": "Tofacitinib, baricitinib ou filgotinib + méthotrexate",
+     "duree": "52 semaines",
+     "population": "3 essais, 2 290 patients",
+     "effet": "Plus de patients avec forte amélioration (ACR50 +5 points, ACR70 +5,6 points) qu'avec l'inhibiteur de JAK seul.",
+     "mecanisme": "Double blocage de l'inflammation.",
+     "prudence": "Risque de thrombose, d'infections et d'événements cardiaques avec les inhibiteurs de JAK après 65 ans ou chez les fumeurs.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "liu2022_jak_mtx",
+     "resume": "Mieux à deux"
+    },
+    {
+     "id": "exercice_sarcopenie_pr",
+     "nom": "Exercice contre la fonte musculaire",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "recente"
+     ],
+     "dose": "Programme d'exercices",
+     "duree": "Selon les essais",
+     "population": "9 essais",
+     "effet": "Augmente la masse musculaire (taille d'effet 0,77), d'autant plus que la maladie est récente.",
+     "mecanisme": "Contre la perte musculaire causée par l'inflammation.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "liao2022_sarcopenie_pr",
+     "resume": "Commencer tôt"
     }
    ],
    "guerison": [
@@ -16368,6 +16981,35 @@
      ],
      "risques": "Rémission sous traitement, pas sans traitement.",
      "source": "ticora"
+    },
+    {
+     "id": "h_pr_jak_mtx_exercice",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Contrôle serré + méthotrexate et inhibiteur de JAK + exercice précoce + oméga-3",
+     "objectif": "Rémission durable et muscles préservés",
+     "raisonnement": "Le contrôle serré obtient la rémission, la combinaison méthotrexate-JAK donne plus de fortes réponses, l'exercice précoce protège les muscles et les oméga-3 réduisent l'inflammation. Ces leviers sont complémentaires et n'ont jamais été combinés dans un même protocole.",
+     "a_tester": "Essai pragmatique : rémission (DAS28) et masse musculaire à 1 an.",
+     "risques": "Infections et thromboses avec les inhibiteurs de JAK ; méthotrexate interdit pendant la grossesse.",
+     "composants": [
+      {
+       "nom": "Méthotrexate + JAK",
+       "role": "immunité",
+       "ref": "jak_mtx"
+      },
+      {
+       "nom": "Exercice",
+       "role": "muscles",
+       "ref": "exercice_sarcopenie_pr"
+      },
+      {
+       "nom": "Oméga-3",
+       "role": "anti-inflammatoire",
+       "ref": "huile_poisson_pr"
+      }
+     ],
+     "source": "liu2022_jak_mtx",
+     "source2": "liao2022_sarcopenie_pr"
     }
    ],
    "pistes": []
@@ -17315,6 +17957,11 @@
      "id": "limite",
      "nom": "Étendue ≤ 10 % du corps",
      "niveau": "modere"
+    },
+    {
+     "id": "stable",
+     "nom": "Vitiligo stable (sans nouvelle tache depuis au moins un an)",
+     "niveau": "faible"
     }
    ],
    "substances": [
@@ -17390,9 +18037,95 @@
      ],
      "source": "hilight_vitiligo",
      "resume": "Un succès de plus pour 9 patients traités"
+    },
+    {
+     "id": "greffe_melanocytes",
+     "nom": "Greffe de mélanocytes du patient (+ photothérapie)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "stable"
+     ],
+     "dose": "Greffe de cellules cultivées ou non",
+     "duree": "Une ou plusieurs séances",
+     "population": "17 études, 1 199 patients",
+     "effet": "Cellules cultivées et suspension non cultivée aussi efficaces ; l'ajout de photothérapie améliore nettement le résultat.",
+     "mecanisme": "Apporte de nouvelles cellules pigmentaires dans la tache.",
+     "zones": [
+      "skin"
+     ],
+     "source": "cao2025_melanocytes",
+     "resume": "Repigmente le vitiligo stable"
+    },
+    {
+     "id": "vitd_uvb",
+     "nom": "Tacalcitol ou calcipotriol + UVB à spectre étroit",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "limite"
+     ],
+     "dose": "Pommade + séances UVB",
+     "duree": "Selon les essais",
+     "population": "14 études, 642 patients",
+     "effet": "Plus de réponses (RR 1,67), moins d'échecs (RR 0,43) et plus d'excellentes réponses (RR 7,48) qu'avec les UVB seuls ; le tacalcitol fait mieux que le calcipotriol.",
+     "mecanisme": "La vitamine D stimule les mélanocytes que les UVB activent.",
+     "zones": [
+      "skin"
+     ],
+     "source": "liu2022_vitd_uvb",
+     "resume": "Améliore les UVB"
+    },
+    {
+     "id": "corticoide_vitd_local",
+     "nom": "Corticoïde local + analogue de la vitamine D",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "limite"
+     ],
+     "dose": "Application locale",
+     "duree": "Selon les études",
+     "population": "Revue systématique",
+     "effet": "Plus efficace que la vitamine D seule et moins d'effets secondaires du corticoïde ; vitamine D3 + microaiguilles efficace dans le vitiligo stable.",
+     "mecanisme": "Calme l'attaque immunitaire et stimule la repigmentation.",
+     "zones": [
+      "skin"
+     ],
+     "source": "alsmadi2023_vitd_vitiligo",
+     "resume": "Association utile"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_vitiligo_rux_uvb_vitd",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Crème au ruxolitinib + UVB à spectre étroit + tacalcitol",
+     "objectif": "Repigmentation plus rapide et plus complète",
+     "raisonnement": "Le ruxolitinib arrête l'attaque immunitaire, les UVB activent les mélanocytes et le tacalcitol améliore nettement la réponse aux UVB. La triple association n'a jamais été testée.",
+     "a_tester": "Essai : ruxolitinib seul contre ruxolitinib + UVB + tacalcitol ; repigmentation du visage (F-VASI75) à 24 semaines.",
+     "risques": "Brûlure et irritation ; risque théorique de cancer de la peau avec UVB et anti-JAK au long cours.",
+     "composants": [
+      {
+       "nom": "Ruxolitinib crème",
+       "role": "stoppe l'attaque",
+       "ref": "ruxolitinib_creme"
+      },
+      {
+       "nom": "UVB à domicile",
+       "role": "repigmente",
+       "ref": "uvb_domicile_vitiligo"
+      },
+      {
+       "nom": "Tacalcitol",
+       "role": "amplifie",
+       "ref": "vitd_uvb"
+      }
+     ],
+     "source": "liu2022_vitd_uvb"
+    }
+   ],
    "pistes": [
     {
      "id": "p_ldn_vitiligo",
@@ -20649,6 +21382,69 @@
      ],
      "source": "hemo_non_facteur2026",
      "resume": "Jusqu'à 29 saignements de moins par an"
+    },
+    {
+     "id": "kine_hemophilie",
+     "nom": "Kinésithérapie et exercice thérapeutique",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "b_severe",
+      "a_inhibiteurs"
+     ],
+     "dose": "Programme supervisé",
+     "duree": "Selon les essais",
+     "population": "8 essais, 298 patients",
+     "effet": "Qualité de vie améliorée (taille d'effet 0,92), davantage avec l'exercice thérapeutique (1,02).",
+     "mecanisme": "Renforce les muscles qui protègent les articulations.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "chen2025_kine_hemophilie",
+     "resume": "Meilleure qualité de vie"
+    },
+    {
+     "id": "antifibrinolytique_dent",
+     "nom": "Acide tranexamique lors des extractions dentaires",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "b_severe",
+      "a_inhibiteurs"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Autour de l'extraction",
+     "population": "2 essais, 59 patients",
+     "effet": "Risque de saignement après extraction réduit de 84 % (RR 0,16).",
+     "mecanisme": "Empêche la dissolution du caillot.",
+     "zones": [
+      "skull"
+     ],
+     "source": "ullah2022_antifibrino_dents",
+     "resume": "Protège la bouche"
+    },
+    {
+     "id": "acupuncture_hemophilie",
+     "nom": "Acupuncture contre la douleur articulaire",
+     "type": "geste",
+     "force": "cas",
+     "stades": [
+      "b_severe",
+      "a_inhibiteurs"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les études",
+     "population": "4 études, 37 patients",
+     "effet": "Douleur réduite, moins d'antalgiques et meilleure qualité de vie, sans saignement notable.",
+     "mecanisme": "Modulation de la douleur.",
+     "prudence": "Très petit nombre de patients ; à faire seulement sous traitement préventif efficace et par un praticien informé du trouble de la coagulation.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "demeco2025_acupuncture_hemo",
+     "resume": "Soulage sans saigner"
     }
    ],
    "guerison": [
@@ -20667,6 +21463,29 @@
      ],
      "risques": "Réponse immunitaire contre le vecteur ; effet variable d'une personne à l'autre ; nouvelle administration souvent impossible.",
      "source": "dargaud2026_genique"
+    },
+    {
+     "id": "h_hemo_emicizumab_kine",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Prophylaxie par emicizumab + programme d'exercice pour réparer les articulations",
+     "objectif": "Protéger et récupérer les articulations",
+     "raisonnement": "L'emicizumab supprime presque les saignements et rend l'exercice plus sûr ; l'exercice améliore la qualité de vie. Mesurer si l'association fait régresser l'arthropathie n'a pas été fait.",
+     "a_tester": "Essai : score articulaire (HJHS) et IRM à 1 an.",
+     "risques": "Saignement à l'effort ; thrombose si l'emicizumab est associé au complexe prothrombinique activé.",
+     "composants": [
+      {
+       "nom": "Emicizumab",
+       "role": "prévient les saignements",
+       "ref": "emicizumab"
+      },
+      {
+       "nom": "Exercice",
+       "role": "articulations",
+       "ref": "kine_hemophilie"
+      }
+     ],
+     "source": "chen2025_kine_hemophilie"
     }
    ],
    "pistes": []
@@ -23097,6 +23916,143 @@
      ],
      "source": "r21_phase3",
      "resume": "Paludisme − 68 à − 75 %"
+    },
+    {
+     "id": "artemisia_synergie",
+     "nom": "Tisane d'Artemisia annua : synergie de composés",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Tisane de plante entière",
+     "duree": "Selon les études",
+     "population": "30 études (surtout laboratoire)",
+     "effet": "La plante entière est 3 à 5 fois plus active au laboratoire que l'artémisinine pure à même dose ; synergie avec lutéoline, quercétine et casticine.",
+     "mecanisme": "Plus de quarante composés agissent sur plusieurs cibles du parasite.",
+     "prudence": "Ne remplace pas une combinaison à base d'artémisinine : doses non standardisées et risque de favoriser la résistance.",
+     "zones": [
+      "liver",
+      "spleen"
+     ],
+     "source": "nkola2026_artemisia",
+     "resume": "Synergie au laboratoire"
+    },
+    {
+     "id": "vitamine_a_palu",
+     "nom": "Vitamine A",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "prevention",
+      "grave"
+     ],
+     "dose": "Selon les essais",
+     "duree": "—",
+     "population": "Méta-analyse d'essais",
+     "effet": "Aucun bénéfice ni en prévention ni en traitement, y compris dans le paludisme grave de l'enfant.",
+     "mecanisme": "Hypothèse d'un soutien de l'immunité, non confirmée.",
+     "zones": [
+      "liver"
+     ],
+     "source": "yakoob2018_vita_palu",
+     "resume": "Inutile"
+    },
+    {
+     "id": "fer_zone_palu",
+     "nom": "Fer chez l'enfant en zone de paludisme",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Fer par la bouche",
+     "duree": "Selon les essais",
+     "population": "16 essais, 7 843 enfants",
+     "effet": "N'augmente pas le paludisme (RR 0,93) et réduit un peu le paludisme grave (RR 0,90) : peut être donné là où la prévention et le traitement sont disponibles.",
+     "mecanisme": "Corrige l'anémie sans favoriser le parasite.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "cochrane2026_fer_palu",
+     "resume": "Sans danger"
+    },
+    {
+     "id": "pfspz_vaccin",
+     "nom": "Vaccins à sporozoïtes atténués (PfSPZ)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Injections",
+     "duree": "Selon les essais",
+     "population": "19 essais",
+     "effet": "Moins de parasites dans le sang qu'avec un placebo (RR 0,65 ; 0,42 pour la version chimio-atténuée), sans plus d'effets indésirables.",
+     "mecanisme": "Le parasite entier affaibli entraîne l'immunité du foie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "abuelazm2024_pfspz",
+     "resume": "Protection partielle"
+    },
+    {
+     "id": "ivermectine_masse",
+     "nom": "Ivermectine distribuée à toute la population",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Forte dose répétée",
+     "duree": "Saison de transmission",
+     "population": "14 villages (Burkina Faso)",
+     "effet": "Pas de baisse du paludisme chez l'enfant (rapport d'incidence 0,96), alors que tous les villages avaient de nouvelles moustiquaires.",
+     "mecanisme": "Tue les moustiques qui piquent les personnes traitées.",
+     "zones": [
+      "skin"
+     ],
+     "source": "some2025_ivermectine",
+     "resume": "Pas d'effet ajouté"
+    },
+    {
+     "id": "neuropalu_ventilation",
+     "nom": "Ventilation ou sérum salé hypertonique (œdème cérébral)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "grave"
+     ],
+     "dose": "En réanimation",
+     "duree": "—",
+     "population": "57 enfants (Malawi)",
+     "effet": "Aucun des deux ne réduit la mortalité à 7 jours ni les séquelles neurologiques.",
+     "mecanisme": "Réduire la pression dans le crâne.",
+     "zones": [
+      "brain"
+     ],
+     "source": "obrien2026_neuropalu",
+     "resume": "Pas de bénéfice"
+    },
+    {
+     "id": "malnutrition_act",
+     "nom": "Malnutrition et échec du traitement",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "simple"
+     ],
+     "dose": "—",
+     "duree": "—",
+     "population": "36 études, 11 301 enfants",
+     "effet": "L'enfant maigre a plus de parasites au 2e jour, plus d'échecs (HR 1,14) et plus de réinfections.",
+     "mecanisme": "Moins bonne absorption du médicament et immunité affaiblie.",
+     "zones": [
+      "liver",
+      "spleen"
+     ],
+     "source": "wwarn2024_malnutrition",
+     "resume": "Nourrir améliore le traitement"
     }
    ],
    "guerison": [
@@ -23115,6 +24071,58 @@
      ],
      "risques": "Résistances en extension dans certaines régions : suivre les recommandations nationales.",
      "source": "sinclair2009_act"
+    },
+    {
+     "id": "h_palu_act_nutrition",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Combinaison à base d'artémisinine + aliment thérapeutique chez l'enfant maigre",
+     "objectif": "Réduire l'échec et les réinfections",
+     "raisonnement": "La malnutrition augmente l'échec et la réinfection ; corriger la nutrition pendant le traitement pourrait améliorer l'absorption et l'immunité. Le fer, sans danger en zone de paludisme, corrigerait l'anémie.",
+     "a_tester": "Essai chez l'enfant maigre : ACT seule contre ACT + aliment thérapeutique + fer ; échec à 28 jours et réinfection à 3 mois.",
+     "risques": "Troubles digestifs ; le fer doit être donné là où le paludisme est diagnostiqué et traité.",
+     "composants": [
+      {
+       "nom": "ACT",
+       "role": "tue le parasite",
+       "ref": "act_palu"
+      },
+      {
+       "nom": "Nutrition",
+       "role": "améliore la réponse",
+       "ref": "malnutrition_act"
+      },
+      {
+       "nom": "Fer",
+       "role": "anémie",
+       "ref": "fer_zone_palu"
+      }
+     ],
+     "source": "wwarn2024_malnutrition",
+     "source2": "cochrane2026_fer_palu"
+    },
+    {
+     "id": "h_palu_r21_pfspz",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Vaccin R21 + vaccin à sporozoïtes entiers",
+     "objectif": "Protection plus large et plus durable",
+     "raisonnement": "R21 cible une seule protéine du sporozoïte alors que PfSPZ présente le parasite entier ; les combiner pourrait couvrir plus d'antigènes.",
+     "a_tester": "Essai d'infection contrôlée puis en zone d'endémie : protection à 12 mois.",
+     "risques": "Réactions au vaccin ; logistique du PfSPZ (conservation dans l'azote liquide).",
+     "composants": [
+      {
+       "nom": "R21",
+       "role": "anticorps anti-CSP",
+       "ref": "vaccin_r21"
+      },
+      {
+       "nom": "PfSPZ",
+       "role": "immunité du foie",
+       "ref": "pfspz_vaccin"
+      }
+     ],
+     "source": "abuelazm2024_pfspz"
     }
    ],
    "pistes": []
