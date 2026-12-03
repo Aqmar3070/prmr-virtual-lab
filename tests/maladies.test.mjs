@@ -871,3 +871,9 @@ test('Lot 71 : foie approfondi (cirrhose et stéatohépatite)',()=>{
  for(const s of ['efruxifermin_mash','survodutide','dapagliflozine_mash']) assert.ok(m('mash').substances.some(x=>x.id===s),s);
  assert.ok(m('cirrhose').pistes.some(p=>p.id==='p_bimagrumab_cirrhose'));
 });
+
+test('Lot 72 : insuffisance cardiaque approfondie (13 traitements testés, récupération, schéma pour patients noirs)',()=>{
+ const m=registre.maladies.find(x=>x.id==='insuffisance_cardiaque');
+ for(const s of ['betabloquant_ic','iec_ic','hydralazine_isosorbide','titration_rapide','tafamidis']) assert.ok(m.substances.some(x=>x.id===s),s);
+ assert.ok(m.guerison.some(g=>g.id==='h_ic_afrique'));
+});

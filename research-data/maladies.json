@@ -5612,6 +5612,70 @@
   "foie_sarcopenie": {
    "source": "Tantai et coll. (2022) · J Hepatol · fonte musculaire et survie dans la cirrhose (méta-analyse)",
    "url": "https://doi.org/10.1016/j.jhep.2021.11.006"
+  },
+  "ic_merit": {
+   "source": "MERIT-HF (1999) · Lancet · métoprolol dans l'insuffisance cardiaque",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10376614/"
+  },
+  "ic_cibis2": {
+   "source": "CIBIS-II (1999) · Lancet · bisoprolol dans l'insuffisance cardiaque",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10023943/"
+  },
+  "ic_solvd": {
+   "source": "Yusuf et coll. (1991) · N Engl J Med · essai SOLVD (énalapril)",
+   "url": "https://doi.org/10.1056/NEJM199108013250501"
+  },
+  "ic_aheft": {
+   "source": "Taylor et coll. (2004) · N Engl J Med · essai A-HeFT (patients noirs)",
+   "url": "https://doi.org/10.1056/NEJMoa042934"
+  },
+  "ic_victoria": {
+   "source": "Armstrong et coll. (2020) · N Engl J Med · essai VICTORIA (vériciguat)",
+   "url": "https://doi.org/10.1056/NEJMoa1915928"
+  },
+  "ic_galactic": {
+   "source": "Teerlink et coll. (2021) · N Engl J Med · essai GALACTIC-HF (omecamtiv mecarbil)",
+   "url": "https://doi.org/10.1056/NEJMoa2025797"
+  },
+  "ic_shift": {
+   "source": "Swedberg et coll. (2010) · Lancet · essai SHIFT (ivabradine)",
+   "url": "https://doi.org/10.1016/S0140-6736(10)61198-1"
+  },
+  "ic_hfaction": {
+   "source": "O'Connor et coll. (2009) · JAMA · essai HF-ACTION (exercice)",
+   "url": "https://doi.org/10.1001/jama.2009.454"
+  },
+  "ic_sodium": {
+   "source": "Ezekowitz et coll. (2022) · Lancet · essai SODIUM-HF (sel)",
+   "url": "https://doi.org/10.1016/S0140-6736(22)00369-5"
+  },
+  "ic_strong": {
+   "source": "Mebazaa et coll. (2022) · Lancet · essai STRONG-HF (augmentation rapide des doses)",
+   "url": "https://doi.org/10.1016/S0140-6736(22)02076-1"
+  },
+  "ic_advor": {
+   "source": "Mullens et coll. (2022) · N Engl J Med · essai ADVOR (acétazolamide)",
+   "url": "https://doi.org/10.1056/NEJMoa2203094"
+  },
+  "ic_coapt": {
+   "source": "Stone et coll. (2018) · N Engl J Med · essai COAPT (réparation de la valve mitrale)",
+   "url": "https://doi.org/10.1056/NEJMoa1806640"
+  },
+  "ic_castle": {
+   "source": "Marrouche et coll. (2018) · N Engl J Med · essai CASTLE-AF (ablation de la fibrillation)",
+   "url": "https://doi.org/10.1056/NEJMoa1707855"
+  },
+  "ic_attract": {
+   "source": "Maurer et coll. (2018) · N Engl J Med · essai ATTR-ACT (tafamidis)",
+   "url": "https://doi.org/10.1056/NEJMoa1805689"
+  },
+  "ic_tredhf": {
+   "source": "Halliday et coll. (2019) · Lancet · essai TRED-HF (arrêt du traitement après récupération)",
+   "url": "https://doi.org/10.1016/S0140-6736(18)32484-X"
+  },
+  "ic_aheft_sglt2": {
+   "source": "Étude observationnelle (2025) · Int J Clin Pharmacol Ther · empagliflozine + hydralazine-isosorbide chez des patients noirs",
+   "url": "https://doi.org/10.5414/CP204854"
   }
  },
  "maladies": [
@@ -12345,6 +12409,271 @@
      ],
      "source": "pm34736968",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "betabloquant_ic",
+     "nom": "Bêtabloquant (bisoprolol, métoprolol, carvédilol)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Dose augmentée progressivement",
+     "duree": "Au long cours",
+     "population": "2 grands essais (MERIT-HF, CIBIS-II)",
+     "effet": "Décès −34 % (RR 0,66 dans les deux essais) ; morts subites −41 à −44 %.",
+     "mecanisme": "Protège le cœur de l'excès d'adrénaline.",
+     "prudence": "Commencer bas, augmenter lentement ; fatigue au début ; asthme sévère.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_merit",
+     "resume": "Décès −34 %"
+    },
+    {
+     "id": "iec_ic",
+     "nom": "Inhibiteur de l'enzyme de conversion (énalapril)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Dose augmentée progressivement",
+     "duree": "Au long cours",
+     "population": "Essai SOLVD (2 569 patients)",
+     "effet": "Décès 35,2 % contre 39,7 % (−16 %) ; décès par aggravation de l'insuffisance −22 %.",
+     "mecanisme": "Relâche les vaisseaux et soulage le cœur.",
+     "prudence": "Toux, potassium et créatinine à surveiller.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_solvd",
+     "resume": "Décès −16 %"
+    },
+    {
+     "id": "hydralazine_isosorbide",
+     "nom": "Hydralazine + dinitrate d'isosorbide (patients noirs)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Comprimé associé",
+     "duree": "Au long cours",
+     "population": "Essai A-HeFT chez des patients noirs",
+     "effet": "Décès 6,2 % contre 10,2 % (−43 %) ; premières hospitalisations 16,4 % contre 22,4 %.",
+     "mecanisme": "Donne du monoxyde d'azote et relâche les vaisseaux.",
+     "prudence": "Maux de tête, vertiges ; en plus du traitement de base.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_aheft",
+     "resume": "Décès −43 %"
+    },
+    {
+     "id": "vericiguat",
+     "nom": "Vériciguat",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Comprimé",
+     "duree": "11 mois en moyenne",
+     "population": "Essai VICTORIA (5 050 patients après une aggravation)",
+     "effet": "Décès cardiovasculaire ou hospitalisation 35,5 % contre 38,5 % (HR 0,90).",
+     "mecanisme": "Stimule la voie du GMP cyclique (vasodilatation).",
+     "prudence": "Baisse de tension ; ne pas associer aux nitrés.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_victoria",
+     "resume": "−10 % d'événements"
+    },
+    {
+     "id": "omecamtiv",
+     "nom": "Omecamtiv mecarbil",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Comprimé",
+     "duree": "22 mois en moyenne",
+     "population": "Essai GALACTIC-HF (8 232 patients)",
+     "effet": "Événements 37,0 % contre 39,1 % (HR 0,92) ; aucune baisse des décès cardiovasculaires.",
+     "mecanisme": "Renforce la contraction du muscle cardiaque.",
+     "prudence": "Non disponible en pharmacie dans la plupart des pays ; bénéfice modeste.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_galactic",
+     "resume": "Effet modeste"
+    },
+    {
+     "id": "ivabradine",
+     "nom": "Ivabradine (cœur rapide malgré bêtabloquant)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Comprimé",
+     "duree": "23 mois en moyenne",
+     "population": "Essai SHIFT (6 558 patients)",
+     "effet": "Décès cardiovasculaire ou hospitalisation 24 % contre 29 % (HR 0,82) ; hospitalisations −26 %.",
+     "mecanisme": "Ralentit le cœur.",
+     "prudence": "Troubles visuels lumineux ; rythme trop lent.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_shift",
+     "resume": "Moins d'hospitalisations"
+    },
+    {
+     "id": "exercice_ic",
+     "nom": "Réadaptation par l'exercice",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Programme supervisé puis à domicile",
+     "duree": "Plus de 2 ans",
+     "population": "Essai HF-ACTION (2 331 patients)",
+     "effet": "Décès ou hospitalisation : HR 0,93 (non significatif) ; baisse modeste et significative après ajustement.",
+     "mecanisme": "Muscles et vaisseaux mieux entraînés.",
+     "prudence": "Programme encadré ; adhésion difficile avec le temps.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_hfaction",
+     "resume": "Bénéfice modeste"
+    },
+    {
+     "id": "sel_ic",
+     "nom": "Réduction du sel (moins de 100 mmol par jour)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Régime",
+     "duree": "12 mois",
+     "population": "Essai SODIUM-HF (806 patients)",
+     "effet": "Événements 15 % contre 17 % (HR 0,89, non significatif).",
+     "mecanisme": "Moins de rétention d'eau.",
+     "prudence": "Pas de bénéfice démontré sur les décès ou les hospitalisations ; ne pas manger trop peu.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_sodium",
+     "resume": "Pas de bénéfice net"
+    },
+    {
+     "id": "titration_rapide",
+     "nom": "Augmentation rapide des doses après une hospitalisation",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Doses maximales en 2 semaines, visites rapprochées",
+     "duree": "6 mois",
+     "population": "Essai STRONG-HF (1 078 patients)",
+     "effet": "Réhospitalisation ou décès à 180 jours 15,2 % contre 23,3 % (RR 0,66).",
+     "mecanisme": "Les traitements protecteurs atteignent vite leur pleine dose.",
+     "prudence": "Surveillance étroite de la tension, du potassium et des reins.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_strong",
+     "resume": "Réhospitalisations −34 %"
+    },
+    {
+     "id": "acetazolamide_ic",
+     "nom": "Acétazolamide avec le diurétique (poussée aiguë)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Injection pendant 3 jours",
+     "duree": "3 jours",
+     "population": "Essai ADVOR (519 patients)",
+     "effet": "Œdèmes disparus chez 42,2 % contre 30,5 % (RR 1,46).",
+     "mecanisme": "Fait éliminer plus de sel par les reins.",
+     "prudence": "À l'hôpital ; surveiller le bicarbonate et la fonction rénale.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_advor",
+     "resume": "Œdèmes mieux résorbés"
+    },
+    {
+     "id": "mitraclip",
+     "nom": "Réparation de la valve mitrale par cathéter",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Geste par cathéter",
+     "duree": "Une intervention",
+     "population": "Essai COAPT (614 patients)",
+     "effet": "Hospitalisations 35,8 % par an contre 67,9 % (HR 0,53) ; moins de décès à 2 ans.",
+     "mecanisme": "Supprime la fuite de la valve mitrale.",
+     "prudence": "Centre spécialisé ; seulement pour certaines fuites mitrales.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_coapt",
+     "resume": "Hospitalisations −47 %"
+    },
+    {
+     "id": "ablation_fa_ic",
+     "nom": "Ablation de la fibrillation auriculaire",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "fer"
+     ],
+     "dose": "Geste par cathéter",
+     "duree": "Une ou plusieurs interventions",
+     "population": "Essai CASTLE-AF (363 patients)",
+     "effet": "Décès toutes causes 13,4 % contre 25,0 % (HR 0,53) ; hospitalisations 20,7 % contre 35,9 %.",
+     "mecanisme": "Rétablit un rythme régulier.",
+     "prudence": "Centre spécialisé ; complications possibles du geste.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_castle",
+     "resume": "Décès −47 %"
+    },
+    {
+     "id": "tafamidis",
+     "nom": "Tafamidis (amylose à transthyrétine)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Comprimé",
+     "duree": "30 mois",
+     "population": "Essai ATTR-ACT (441 patients)",
+     "effet": "Décès 29,5 % contre 42,9 % (HR 0,70) ; hospitalisations −32 %.",
+     "mecanisme": "Stabilise la protéine qui se dépose dans le cœur.",
+     "prudence": "Seulement pour l'amylose cardiaque confirmée ; coûteux.",
+     "zones": [
+      "heart"
+     ],
+     "source": "ic_attract",
+     "resume": "Décès −30 %"
     }
    ],
    "guerison": [
@@ -12423,6 +12752,55 @@
      ],
      "risques": "Pas de groupe sans bromocriptine : on ne peut pas séparer l'effet du médicament de la récupération naturelle. La bromocriptine arrête la lactation.",
      "source": "hilfiker2017_bromocriptine"
+    },
+    {
+     "id": "ic_tredhf",
+     "type": "obtenue",
+     "titre": "Cœur récupéré : ne pas arrêter le traitement",
+     "objectif": "Garder un cœur redevenu normal",
+     "resultat": "Chez des patients dont le cœur était redevenu normal, 44 % ont rechuté dans les 6 mois après l'arrêt du traitement, contre aucun parmi ceux qui l'ont poursuivi.",
+     "composants": [
+      {
+       "nom": "Traitement de fond poursuivi",
+       "role": "maintient la guérison"
+      }
+     ],
+     "risques": "La récupération n'est pas toujours une guérison définitive.",
+     "source": "ic_tredhf"
+    },
+    {
+     "id": "h_ic_afrique",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Patients noirs : 4 traitements de base + hydralazine-isosorbide, à dose pleine en 2 semaines",
+     "objectif": "Réduire au maximum les décès et les réhospitalisations",
+     "composants": [
+      {
+       "nom": "Hydralazine + isosorbide",
+       "role": "décès −43 % chez les patients noirs",
+       "ref": "hydralazine_isosorbide"
+      },
+      {
+       "nom": "Dapagliflozine",
+       "role": "aggravations −26 %",
+       "ref": "dapagliflozine_ic"
+      },
+      {
+       "nom": "Bêtabloquant",
+       "role": "décès −34 %",
+       "ref": "betabloquant_ic"
+      },
+      {
+       "nom": "Augmentation rapide des doses",
+       "role": "réhospitalisations −34 %",
+       "ref": "titration_rapide"
+      }
+     ],
+     "raisonnement": "L'hydralazine-isosorbide a été testée avant l'ère des gliflozines ; une seule étude observationnelle les associe. Aucun essai n'a testé ce schéma complet à titration rapide.",
+     "a_tester": "Essai en Afrique de l'Ouest : décès et réhospitalisations à 1 an, tension, fonction rénale.",
+     "risques": "Baisse de tension, vertiges ; surveillance du potassium et des reins.",
+     "source": "ic_aheft",
+     "source2": "ic_aheft_sglt2"
     }
    ],
    "pistes": []
