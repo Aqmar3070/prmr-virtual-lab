@@ -4180,6 +4180,130 @@
   "rabelo2026_fodmap_endo": {
    "source": "Rabelo et coll. · J Hum Nutr Diet 2026, régime pauvre en FODMAP dans l'endométriose (3 études, 90 femmes)",
    "url": "https://doi.org/10.1111/jhn.70353"
+  },
+  "giudiceandrea2026_nam": {
+   "source": "Giudiceandrea et coll. · Nutrients 2026, nicotinamide dans le glaucome (revue des études humaines)",
+   "url": "https://doi.org/10.3390/nu18172885"
+  },
+  "dhivagaran2026_thc_oeil": {
+   "source": "Dhivagaran et coll. · Can J Ophthalmol 2026, THC et pression de l'œil (5 études, 99 patients)",
+   "url": "https://doi.org/10.1016/j.jcjo.2026.04.003"
+  },
+  "sebhat2026_ahmed_clearpath": {
+   "source": "Sebhat et coll. · Graefes Arch 2026, valve Ahmed ClearPath (18 études, 339 yeux)",
+   "url": "https://doi.org/10.1007/s00417-025-07064-5"
+  },
+  "cruz2024_melatonine_dose": {
+   "source": "Cruz-Sanabria et coll. · J Pineal Res 2024, dose et horaire de la mélatonine (méta-analyse dose-réponse)",
+   "url": "https://doi.org/10.1111/jpi.12985"
+  },
+  "sutanto2022_tryptophane": {
+   "source": "Sutanto et coll. · Nutr Rev 2022, tryptophane et qualité du sommeil (méta-analyse)",
+   "url": "https://doi.org/10.1093/nutrit/nuab027"
+  },
+  "lopresti2026_magnesium_sommeil": {
+   "source": "Lopresti et coll. · J Diet Suppl 2026, magnésium et sommeil (revue d'essais)",
+   "url": "https://doi.org/10.1080/19390211.2026.2719670"
+  },
+  "yang2026_acupuncture_insomnie": {
+   "source": "Yang et coll. · Front Med 2026, acupuncture et plantes dans l'insomnie chronique (59 essais, méta-analyse en réseau)",
+   "url": "https://doi.org/10.3389/fmed.2026.1961539"
+  },
+  "osullivan2026_musculation": {
+   "source": "O'Sullivan et coll. · JAMA Netw Open 2026, musculation et dépression (80 essais, 6 123 participants)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.44254"
+  },
+  "zhang2026_probio_depression": {
+   "source": "Zhang et coll. · Front Nutr 2026, probiotiques dans la dépression (9 essais, 460 participants)",
+   "url": "https://doi.org/10.3389/fnut.2026.1900466"
+  },
+  "zhang2025_pharmacogenomique": {
+   "source": "Zhang et coll. · BMJ Ment Health 2025, antidépresseur guidé par les gènes (méta-analyse)",
+   "url": "https://doi.org/10.1136/bmjment-2025-301726"
+  },
+  "kong2025_omega3_dep": {
+   "source": "Kong et coll. · J Affect Disord 2025, oméga-3 dans la dépression (méta-analyse d'essais)",
+   "url": "https://doi.org/10.1016/j.jad.2025.03.006"
+  },
+  "yang2025_acupuncture_dep": {
+   "source": "Yang et coll. · Gen Hosp Psychiatry 2025, acupuncture ajoutée aux antidépresseurs (66 études, 5 744 participants)",
+   "url": "https://doi.org/10.1016/j.genhosppsych.2025.09.002"
+  },
+  "gonzalez2025_exercice_manuel": {
+   "source": "González-Gómez et coll. · Eur J Pain 2025, exercice contre thérapie manuelle dans la lombalgie (6 essais, 743 patients)",
+   "url": "https://doi.org/10.1002/ejp.70090"
+  },
+  "zhang2026_baduanjin": {
+   "source": "Zhang et coll. · Complement Ther Med 2026, exercices chinois traditionnels dans la lombalgie (43 essais)",
+   "url": "https://doi.org/10.1016/j.ctim.2026.103458"
+  },
+  "gencturk2024_plantes_hpv": {
+   "source": "Gençtürk et coll. · Rev Assoc Med Bras 2024, plantes et infection à HPV du col (5 essais, 662 femmes)",
+   "url": "https://doi.org/10.1590/1806-9282.20240141"
+  },
+  "liu2024_hsil_local": {
+   "source": "Liu et coll. · Eur J Obstet Gynecol Reprod Biol 2024, médicaments locaux dans les lésions précancéreuses de haut grade (8 essais, 523 patientes)",
+   "url": "https://doi.org/10.1016/j.ejogrb.2024.02.036"
+  },
+  "shi2026_acupuncture_col": {
+   "source": "Shi et coll. · J Pain Symptom Manage 2026, acupuncture et douleur du cancer du col (8 essais, 627 participantes)",
+   "url": "https://doi.org/10.1016/j.jpainsymman.2025.12.013"
+  },
+  "dixit2026_autoprelevement": {
+   "source": "Dixit et coll. · Gynecol Oncol 2026, autoprélèvement HPV contre dépistage classique (31 études, 98 346 femmes)",
+   "url": "https://doi.org/10.1016/j.ygyno.2026.05.019"
+  },
+  "unno2026_prep02": {
+   "source": "Unno et coll. · Ann Surg 2026, essai Prep-02/JSAP05 : gemcitabine + S-1 avant chirurgie (364 patients)",
+   "url": "https://doi.org/10.1097/SLA.0000000000006730"
+  },
+  "seelen2026_pelican": {
+   "source": "Seelen et coll. · JAMA Netw Open 2026, essai PELICAN : radiofréquence + chimiothérapie (188 patients)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.3861"
+  },
+  "uemura2026_elementaire": {
+   "source": "Uemura et coll. · Clin Nutr ESPEN 2026, alimentation élémentaire précoce pendant la chimiothérapie (essai randomisé, 60 patients)",
+   "url": "https://doi.org/10.1016/j.clnesp.2026.103106"
+  },
+  "she2026_prehab_pancreas": {
+   "source": "She et coll. · BMC Cancer 2026, préhabilitation avec exercice avant chirurgie du foie et du pancréas (15 études, 1 643 patients)",
+   "url": "https://doi.org/10.1186/s12885-026-16581-3"
+  },
+  "liu2026_omega3_pancreas": {
+   "source": "Liu et coll. · PeerJ 2026, oméga-3 et état nutritionnel dans le cancer du pancréas (9 essais)",
+   "url": "https://doi.org/10.7717/peerj.21323"
+  },
+  "kebir2026_ahsct_alemtuzumab": {
+   "source": "Kebir et coll. · Mult Scler Relat Disord 2026, autogreffe contre alemtuzumab dans la SEP (10 études, 1 887 patients)",
+   "url": "https://doi.org/10.1016/j.msard.2026.107904"
+  },
+  "hall2026_vitd_sep": {
+   "source": "Hall et coll. · Brain Behav 2026, vitamine D, poussées et IRM dans la SEP (11 études)",
+   "url": "https://doi.org/10.1002/brb3.71692"
+  },
+  "blanca2026_probio_sep": {
+   "source": "Blanca-Serrano et coll. · Clin Nutr 2026, probiotiques dans la SEP (6 essais, 282 participants)",
+   "url": "https://doi.org/10.1016/j.clnu.2026.106747"
+  },
+  "hamm2026_cannabinoides_sep": {
+   "source": "Hamm-Buiar et coll. · Br J Clin Pharmacol 2026, cannabinoïdes et spasticité dans la SEP (27 études, plus de 3 000 participants)",
+   "url": "https://doi.org/10.1002/bcp.70719"
+  },
+  "guo2026_msc_sep": {
+   "source": "Guo et coll. · Front Immunol 2026, cellules souches mésenchymateuses dans la SEP progressive (3 essais, 143 patients)",
+   "url": "https://doi.org/10.3389/fimmu.2026.1861624"
+  },
+  "lu2025_ciclosporine_cataracte": {
+   "source": "Lu et coll. · Int Ophthalmol 2025, ciclosporine en collyre contre la sécheresse après chirurgie de la cataracte (9 essais, 451 patients)",
+   "url": "https://doi.org/10.1007/s10792-025-03570-x"
+  },
+  "serrano2025_diquafosol": {
+   "source": "Serrano-Robles et coll. · Int J Mol Sci 2025, diquafosol contre larmes artificielles (méta-analyse)",
+   "url": "https://doi.org/10.3390/ijms26178113"
+  },
+  "rakhimova2026_mix_match": {
+   "source": "Rakhimova et coll. · Medicina (Kaunas) 2026, implants trifocal et à profondeur de champ étendue associés (méta-analyse)",
+   "url": "https://doi.org/10.3390/medicina62061112"
   }
  },
  "maladies": [
@@ -10978,6 +11102,11 @@
       "vagina",
       "pelvis"
      ]
+    },
+    {
+     "id": "precancer",
+     "nom": "Infection HPV et lésion précancéreuse",
+     "niveau": "modere"
     }
    ],
    "substances": [
@@ -11061,6 +11190,82 @@
      ],
      "source": "denny2005_depister_traiter",
      "resume": "Lésions graves − 77 % (test HPV)"
+    },
+    {
+     "id": "autoprelevement_hpv",
+     "nom": "Autoprélèvement vaginal pour le test HPV",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Écouvillon fait par la femme elle-même",
+     "duree": "Selon le programme",
+     "population": "31 études, 98 346 femmes",
+     "effet": "Sensibilité 74,5 % (88,6 % par le soignant), meilleure que l'inspection visuelle et que le frottis ; spécificité comparable.",
+     "mecanisme": "Permet de dépister les femmes qui ne viennent pas à la consultation.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "dixit2026_autoprelevement",
+     "resume": "Dépister plus de femmes"
+    },
+    {
+     "id": "medicament_local_hsil",
+     "nom": "Médicaments locaux pour les lésions de haut grade",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "precancer"
+     ],
+     "dose": "Crèmes ou gels sur le col",
+     "duree": "Selon les essais",
+     "population": "8 essais, 523 patientes",
+     "effet": "Régression 59,9 % (contre 37,8 % sous placebo et 69,9 % après chirurgie, sans différence significative avec la chirurgie).",
+     "mecanisme": "Imiquimod, cidofovir ou autres détruisent les cellules infectées.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "liu2024_hsil_local",
+     "resume": "Alternative à la chirurgie"
+    },
+    {
+     "id": "plantes_hpv",
+     "nom": "Plantes contre l'infection HPV",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "precancer"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "5 essais, 662 femmes",
+     "effet": "Négativation du HPV non significative dans l'ensemble (OR 1,86), significative dans 3 essais sur 5.",
+     "mecanisme": "Antiviraux et immunostimulants végétaux.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "gencturk2024_plantes_hpv",
+     "resume": "Résultats irréguliers"
+    },
+    {
+     "id": "acupuncture_douleur_col",
+     "nom": "Acupuncture contre la douleur du cancer",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "8 essais, 627 participantes",
+     "effet": "Douleur nettement plus soulagée qu'avec les antalgiques seuls (taille d'effet −1,00), meilleure fonction digestive et autonomie.",
+     "mecanisme": "Modulation de la douleur.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "shi2026_acupuncture_col",
+     "resume": "Soulage"
     }
    ],
    "guerison": [
@@ -11125,6 +11330,30 @@
      ],
      "risques": "Effets indésirables graves 59 % contre 48 %. Nécessite radiothérapie et curiethérapie, peu disponibles dans certains pays.",
      "source": "interlace"
+    },
+    {
+     "id": "h_col_autoprelev_local",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Autoprélèvement + traitement local des lésions sans chirurgie",
+     "objectif": "Dépister et traiter dans les zones sans gynécologue",
+     "raisonnement": "L'autoprélèvement atteint les femmes non dépistées et les traitements locaux font régresser 60 % des lésions de haut grade. Associer les deux permettrait un parcours complet à domicile ou en centre de santé.",
+     "a_tester": "Essai par grappes : lésions de haut grade guéries à 1 an et cancers évités.",
+     "risques": "Irritation locale ; lésions non régressées à opérer ; suivi indispensable.",
+     "composants": [
+      {
+       "nom": "Autoprélèvement",
+       "role": "dépiste",
+       "ref": "autoprelevement_hpv"
+      },
+      {
+       "nom": "Traitement local",
+       "role": "fait régresser",
+       "ref": "medicament_local_hsil"
+      }
+     ],
+     "source": "dixit2026_autoprelevement",
+     "source2": "liu2024_hsil_local"
     }
    ],
    "pistes": []
@@ -12811,9 +13040,135 @@
      ],
      "source": "polo",
      "resume": "Progression retardée, survie inchangée"
+    },
+    {
+     "id": "neoadjuvant_gs",
+     "nom": "Gemcitabine + S-1 avant la chirurgie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "opere"
+     ],
+     "dose": "Chimiothérapie préopératoire",
+     "duree": "2 cycles",
+     "population": "364 patients (essai de phase 2/3)",
+     "effet": "Survie médiane 37,0 mois contre 26,6 avec chirurgie immédiate (HR 0,73) et moins de rechutes (HR 0,77).",
+     "mecanisme": "Traite tôt les micrométastases.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "unno2026_prep02",
+     "resume": "Survie prolongée"
+    },
+    {
+     "id": "radiofrequence_pancreas",
+     "nom": "Radiofréquence de la tumeur + chimiothérapie",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Ablation par radiofréquence",
+     "duree": "Une fois",
+     "population": "188 patients",
+     "effet": "Pas de gain de survie : 12,1 mois contre 11,6 avec chimiothérapie seule.",
+     "mecanisme": "Détruire la tumeur par la chaleur.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "seelen2026_pelican",
+     "resume": "Inutile"
+    },
+    {
+     "id": "alimentation_elementaire",
+     "nom": "Alimentation élémentaire dès le début de la chimiothérapie",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Supplément nutritionnel élémentaire",
+     "duree": "5,6 mois en médiane",
+     "population": "60 patients (essai randomisé)",
+     "effet": "Plus de réponses (44,4 % contre 10,3 %), contrôle de la maladie 96,3 % contre 73,3 % et survie 21,4 mois contre 12,8 (HR 0,55).",
+     "mecanisme": "Préserve l'état nutritionnel et la force pour supporter la chimiothérapie.",
+     "zones": [
+      "pancreas",
+      "small_intestine"
+     ],
+     "source": "uemura2026_elementaire",
+     "resume": "Mieux nourri, vit plus longtemps"
+    },
+    {
+     "id": "prehab_pancreas",
+     "nom": "Préhabilitation avec exercice avant la chirurgie",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "opere"
+     ],
+     "dose": "Exercice + nutrition + soutien",
+     "duree": "Avant l'opération",
+     "population": "15 études, 1 643 patients",
+     "effet": "Marche de 6 minutes +31 m et meilleure qualité de vie ; tendance à moins de complications (OR 0,70, non significatif).",
+     "mecanisme": "Arriver plus fort à l'opération.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "she2026_prehab_pancreas",
+     "resume": "Meilleure récupération"
+    },
+    {
+     "id": "omega3_pancreas",
+     "nom": "Oméga-3",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "9 essais",
+     "effet": "Petite prise de poids, sans effet sur la masse musculaire.",
+     "mecanisme": "Freine l'inflammation de la cachexie.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "liu2026_omega3_pancreas",
+     "resume": "Effet modeste"
     }
    ],
-   "guerison": [],
+   "guerison": [
+    {
+     "id": "h_pancreas_neo_nutrition_prehab",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Chimiothérapie avant chirurgie + alimentation élémentaire + préhabilitation",
+     "objectif": "Opérer plus de patients et augmenter la survie",
+     "raisonnement": "La chimiothérapie préopératoire prolonge la survie, l'alimentation élémentaire améliore la réponse à la chimiothérapie et la préhabilitation la récupération. Ces trois mesures n'ont jamais été combinées dans un parcours.",
+     "a_tester": "Essai : survie à 3 ans et proportion de patients arrivant à la chirurgie.",
+     "risques": "Toxicité de la chimiothérapie ; diarrhée avec l'alimentation élémentaire.",
+     "composants": [
+      {
+       "nom": "Gemcitabine + S-1 avant chirurgie",
+       "role": "tumeur",
+       "ref": "neoadjuvant_gs"
+      },
+      {
+       "nom": "Alimentation élémentaire",
+       "role": "nutrition",
+       "ref": "alimentation_elementaire"
+      },
+      {
+       "nom": "Préhabilitation",
+       "role": "forme",
+       "ref": "prehab_pancreas"
+      }
+     ],
+     "source": "unno2026_prep02",
+     "source2": "uemura2026_elementaire"
+    }
+   ],
    "pistes": [
     {
      "id": "p_vitc_itraconazole",
@@ -17968,6 +18323,102 @@
      ],
      "source": "mist2019",
      "resume": "Progression − 93 %"
+    },
+    {
+     "id": "ahsct_vs_alemtuzumab",
+     "nom": "Autogreffe de cellules souches contre alemtuzumab",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "poussees"
+     ],
+     "dose": "Autogreffe",
+     "duree": "Une fois",
+     "population": "10 études, 1 887 patients",
+     "effet": "Handicap amélioré deux fois plus souvent (HR 2,12), moins de poussées (HR 0,33) et plus souvent aucune activité de la maladie ; effets indésirables comparables.",
+     "mecanisme": "Remet à zéro le système immunitaire.",
+     "zones": [
+      "brain"
+     ],
+     "source": "kebir2026_ahsct_alemtuzumab",
+     "resume": "Supérieure à l'alemtuzumab"
+    },
+    {
+     "id": "vitd_sep_revue",
+     "nom": "Vitamine D : effet sur les poussées",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "poussees"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "11 études",
+     "effet": "Ne réduit pas de façon constante les poussées ; résultats variables à l'IRM.",
+     "mecanisme": "Régulation immunitaire supposée.",
+     "zones": [
+      "brain"
+     ],
+     "source": "hall2026_vitd_sep",
+     "resume": "Pas de baisse des poussées"
+    },
+    {
+     "id": "probio_sep",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "poussees",
+      "progressive"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "6 essais, 282 participants",
+     "effet": "Moins de fatigue et de douleur ; pas d'effet sur le handicap.",
+     "mecanisme": "Axe intestin-cerveau et inflammation.",
+     "zones": [
+      "colon"
+     ],
+     "source": "blanca2026_probio_sep",
+     "resume": "Moins de fatigue"
+    },
+    {
+     "id": "thc_cbd_spasticite",
+     "nom": "Extrait THC:CBD contre la spasticité",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "progressive"
+     ],
+     "dose": "Pulvérisation buccale",
+     "duree": "Selon les essais",
+     "population": "27 études, plus de 3 000 participants",
+     "effet": "Spasticité ressentie réduite (−0,8 point sur 10), le plus efficace des cannabinoïdes.",
+     "mecanisme": "Récepteurs cannabinoïdes de la moelle.",
+     "zones": [
+      "brain"
+     ],
+     "source": "hamm2026_cannabinoides_sep",
+     "resume": "Assouplit un peu"
+    },
+    {
+     "id": "msc_sep_prog",
+     "nom": "Cellules souches mésenchymateuses (forme progressive)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "progressive"
+     ],
+     "dose": "Injection",
+     "duree": "Selon les essais",
+     "population": "3 essais, 143 patients",
+     "effet": "Sans danger mais pas d'amélioration du handicap.",
+     "mecanisme": "Effet anti-inflammatoire et réparateur espéré.",
+     "zones": [
+      "brain"
+     ],
+     "source": "guo2026_msc_sep",
+     "resume": "Pas d'effet"
     }
    ],
    "guerison": [
@@ -23609,6 +24060,67 @@
      ],
      "source": "emgt",
      "resume": "Progression 45 % contre 62 %"
+    },
+    {
+     "id": "ahmed_clearpath",
+     "nom": "Valve de drainage Ahmed ClearPath",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "angle_ouvert"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une intervention",
+     "population": "18 études, 339 yeux",
+     "effet": "Pression de l'œil réduite de 43 à 62 % et collyres réduits de 71 à 83 % ; au moins aussi efficace que l'implant de Baerveldt avec moins de complications.",
+     "mecanisme": "Évacue le liquide de l'œil vers un réservoir.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "sebhat2026_ahmed_clearpath",
+     "resume": "Pour les glaucomes difficiles"
+    },
+    {
+     "id": "thc_glaucome",
+     "nom": "THC (cannabis)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "angle_ouvert"
+     ],
+     "dose": "Selon les études",
+     "duree": "Effet de quelques heures",
+     "population": "5 études, 99 patients",
+     "effet": "Baisse maximale de pression de 14,7 % en moyenne (33 % en perfusion), non significative par la bouche ou en inhalation.",
+     "mecanisme": "Récepteurs cannabinoïdes de l'œil.",
+     "prudence": "Effet trop court et effets psychoactifs : non recommandé pour traiter le glaucome ; risque de baisse de la pression sanguine du nerf optique.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "dhivagaran2026_thc_oeil",
+     "resume": "Effet bref"
+    },
+    {
+     "id": "nam_revue",
+     "nom": "Nicotinamide à forte dose : état des preuves",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "angle_ouvert"
+     ],
+     "dose": "Forte dose",
+     "duree": "Court terme",
+     "population": "Études humaines",
+     "effet": "Premiers signaux d'amélioration de la fonction visuelle à court terme, mais pas assez de preuves pour un usage courant.",
+     "mecanisme": "Recharge le NAD des cellules du nerf optique.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "giudiceandrea2026_nam",
+     "resume": "Prometteur, à confirmer"
     }
    ],
    "guerison": [],
@@ -26367,6 +26879,66 @@
      ],
      "source": "hodge2007_attente",
      "resume": "Attendre coûte de la vue et des chutes"
+    },
+    {
+     "id": "ciclosporine_postop",
+     "nom": "Ciclosporine en collyre après l'opération",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Collyre",
+     "duree": "Après chirurgie",
+     "population": "9 essais, 451 patients",
+     "effet": "Larmes plus stables (+1,95 s) et cornée moins abîmée ; corrige la sécheresse de l'œil après l'opération.",
+     "mecanisme": "Calme l'inflammation de la surface de l'œil.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "lu2025_ciclosporine_cataracte",
+     "resume": "Moins d'œil sec"
+    },
+    {
+     "id": "diquafosol",
+     "nom": "Diquafosol 3 % en collyre",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Collyre",
+     "duree": "4 à 12 semaines",
+     "population": "Méta-analyse",
+     "effet": "Plus efficace que les larmes artificielles contre la sécheresse après la cataracte, avec plus d'effets indésirables légers (RR 1,81).",
+     "mecanisme": "Stimule la sécrétion de larmes et de mucus.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "serrano2025_diquafosol",
+     "resume": "Mieux que les larmes artificielles"
+    },
+    {
+     "id": "mix_match_implants",
+     "nom": "Implant trifocal dans un œil, à profondeur étendue dans l'autre",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "installee"
+     ],
+     "dose": "Choix des implants",
+     "duree": "Une fois",
+     "population": "Méta-analyse (certitude très faible)",
+     "effet": "Bonne vision de loin, intermédiaire et de près avec les deux yeux.",
+     "mecanisme": "Les deux implants se complètent.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "rakhimova2026_mix_match",
+     "resume": "Vision à toutes distances"
     }
    ],
    "guerison": [
@@ -26395,6 +26967,29 @@
      ],
      "risques": "Infection intraoculaire rare, inflammation, décollement de rétine. L'attente de plus de 6 mois expose à une perte de vue et à plus de chutes.",
      "source": "laidlaw1998_cataracte"
+    },
+    {
+     "id": "h_cataracte_chir_surface",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Chirurgie + ciclosporine avant et après l'opération",
+     "objectif": "Vision nette sans œil sec",
+     "raisonnement": "La sécheresse de l'œil fausse les mesures avant l'opération et gêne après ; la ciclosporine améliore la surface de l'œil. La commencer avant la chirurgie pourrait améliorer le calcul de l'implant et le confort.",
+     "a_tester": "Essai : précision de la correction et symptômes à 3 mois.",
+     "risques": "Brûlure à l'instillation.",
+     "composants": [
+      {
+       "nom": "Chirurgie",
+       "role": "retire le cristallin",
+       "ref": "chirurgie_cataracte"
+      },
+      {
+       "nom": "Ciclosporine",
+       "role": "surface de l'œil",
+       "ref": "ciclosporine_postop"
+      }
+     ],
+     "source": "lu2025_ciclosporine_cataracte"
     }
    ],
    "pistes": []
@@ -29939,6 +30534,82 @@
      ],
      "source": "cannabis_insomnie2026",
      "resume": "Pas d'effet utile démontré"
+    },
+    {
+     "id": "melatonine_horaire",
+     "nom": "Mélatonine 4 mg, 3 heures avant le coucher",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Environ 4 mg",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse dose-réponse d'essais",
+     "effet": "Prendre la mélatonine 3 heures avant le coucher et à 4 mg serait plus efficace que le schéma habituel (2 mg, 30 minutes avant).",
+     "mecanisme": "Avance l'horloge interne.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cruz2024_melatonine_dose",
+     "resume": "L'horaire compte"
+    },
+    {
+     "id": "tryptophane",
+     "nom": "Tryptophane (au moins 1 g)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Au moins 1 g",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse",
+     "effet": "Améliore la qualité du sommeil, surtout à partir de 1 g.",
+     "mecanisme": "Précurseur de la sérotonine et de la mélatonine.",
+     "zones": [
+      "brain"
+     ],
+     "source": "sutanto2022_tryptophane",
+     "resume": "Sommeil de meilleure qualité"
+    },
+    {
+     "id": "magnesium_sommeil",
+     "nom": "Magnésium",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "Revue d'essais",
+     "effet": "Ne peut pas être recommandé contre l'insomnie : bénéfices modestes et irréguliers, certitude faible.",
+     "mecanisme": "Relaxation neuromusculaire supposée.",
+     "zones": [
+      "brain"
+     ],
+     "source": "lopresti2026_magnesium_sommeil",
+     "resume": "Peu d'effet"
+    },
+    {
+     "id": "acupuncture_insomnie",
+     "nom": "Acupuncture (± plantes)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "59 essais",
+     "effet": "Acupuncture + plantes classée première pour l'efficacité globale, acupuncture seule première pour la qualité du sommeil, devant les somnifères.",
+     "mecanisme": "Régulation du système nerveux.",
+     "zones": [
+      "brain"
+     ],
+     "source": "yang2026_acupuncture_insomnie",
+     "resume": "Mieux classée que les somnifères"
     }
    ],
    "guerison": [
@@ -29957,6 +30628,35 @@
      ],
      "risques": "Peu d'effets indésirables ; fatigue passagère au début de la restriction du sommeil.",
      "source": "furukawa2024_tcci"
+    },
+    {
+     "id": "h_insomnie_tcc_melatonine_acu",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "TCC de l'insomnie + mélatonine bien dosée + acupuncture",
+     "objectif": "Guérir l'insomnie chronique sans somnifère",
+     "raisonnement": "La TCC est le traitement de référence, la mélatonine prise tôt recale l'horloge et l'acupuncture améliore la qualité du sommeil. Ces trois approches, de mécanismes différents, n'ont pas été combinées.",
+     "a_tester": "Essai : TCC seule contre TCC + mélatonine + acupuncture ; rémission (ISI < 8) à 6 mois.",
+     "risques": "Somnolence le matin avec la mélatonine ; restriction du sommeil fatigante au début de la TCC.",
+     "composants": [
+      {
+       "nom": "TCC",
+       "role": "base",
+       "ref": "tcc_insomnie"
+      },
+      {
+       "nom": "Mélatonine 3 h avant",
+       "role": "horloge",
+       "ref": "melatonine_horaire"
+      },
+      {
+       "nom": "Acupuncture",
+       "role": "qualité",
+       "ref": "acupuncture_insomnie"
+      }
+     ],
+     "source": "cruz2024_melatonine_dose",
+     "source2": "yang2026_acupuncture_insomnie"
     }
    ],
    "pistes": []
@@ -30065,6 +30765,103 @@
      ],
      "source": "cobra",
      "resume": "Aussi efficace que la TCC, moins coûteuse"
+    },
+    {
+     "id": "musculation_depression",
+     "nom": "Musculation",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Au moins 4 jours par semaine, séances courtes possibles",
+     "duree": "Au moins 3 semaines",
+     "population": "80 essais, 6 123 participants",
+     "effet": "Effet antidépresseur modéré face à l'absence d'activité et plus fort chez les personnes atteintes de maladie mentale (0,40 contre 0,11).",
+     "mecanisme": "Neuroplasticité, inflammation et estime de soi.",
+     "zones": [
+      "brain"
+     ],
+     "source": "osullivan2026_musculation",
+     "resume": "Efficace"
+    },
+    {
+     "id": "probio_depression",
+     "nom": "Probiotiques",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Selon les essais",
+     "duree": "Selon les essais",
+     "population": "9 essais, 460 participants",
+     "effet": "Baisse modeste des symptômes (taille d'effet −0,43).",
+     "mecanisme": "Axe intestin-cerveau.",
+     "zones": [
+      "colon",
+      "brain"
+     ],
+     "source": "zhang2026_probio_depression",
+     "resume": "Petit effet"
+    },
+    {
+     "id": "pharmacogenomique",
+     "nom": "Antidépresseur choisi selon les gènes",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Test génétique avant prescription",
+     "duree": "—",
+     "population": "Méta-analyse d'essais",
+     "effet": "Plus de réponses à 8 semaines (RR 1,23) et 12 semaines (RR 1,29) et plus de rémissions à 8 semaines (RR 1,37).",
+     "mecanisme": "Évite les médicaments mal métabolisés.",
+     "zones": [
+      "brain",
+      "liver"
+     ],
+     "source": "zhang2025_pharmacogenomique",
+     "resume": "Bon médicament plus vite"
+    },
+    {
+     "id": "omega3_depression",
+     "nom": "Oméga-3 (EPA ≥ DHA)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "episode"
+     ],
+     "dose": "1 000 à 1 500 mg par jour, EPA/DHA entre 1:1 et 2:1",
+     "duree": "Plus de 8 semaines",
+     "population": "Méta-analyse d'essais",
+     "effet": "Pourrait réduire les symptômes, mais pas plus de réponses ni de rémissions que le placebo.",
+     "mecanisme": "Anti-inflammatoire des membranes neuronales.",
+     "zones": [
+      "brain"
+     ],
+     "source": "kong2025_omega3_dep",
+     "resume": "Effet incertain"
+    },
+    {
+     "id": "acupuncture_antidep",
+     "nom": "Acupuncture ajoutée aux antidépresseurs",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Séances",
+     "duree": "Selon les essais",
+     "population": "66 études, 5 744 participants",
+     "effet": "Score de Hamilton nettement plus bas (taille d'effet −1,19) et moins d'effets secondaires des antidépresseurs.",
+     "mecanisme": "Régulation des neurotransmetteurs.",
+     "zones": [
+      "brain"
+     ],
+     "source": "yang2025_acupuncture_dep",
+     "resume": "Renforce et protège"
     }
    ],
    "guerison": [
@@ -30083,6 +30880,35 @@
       }
      ],
      "risques": "Vertiges, dissociation, hausse de tension : administré sous surveillance médicale."
+    },
+    {
+     "id": "h_dep_pgx_muscu_acu",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antidépresseur guidé par les gènes + musculation + acupuncture",
+     "objectif": "Rémission plus rapide et moins d'effets secondaires",
+     "raisonnement": "Le test génétique choisit le bon médicament, la musculation agit sur le cerveau par une autre voie et l'acupuncture renforce l'effet tout en réduisant les effets secondaires. L'association n'a pas été testée.",
+     "a_tester": "Essai : rémission à 8 semaines contre antidépresseur standard seul.",
+     "risques": "Coût du test ; surveillance du risque suicidaire en début de traitement.",
+     "composants": [
+      {
+       "nom": "Choix guidé par les gènes",
+       "role": "bon médicament",
+       "ref": "pharmacogenomique"
+      },
+      {
+       "nom": "Musculation",
+       "role": "cerveau",
+       "ref": "musculation_depression"
+      },
+      {
+       "nom": "Acupuncture",
+       "role": "renfort",
+       "ref": "acupuncture_antidep"
+      }
+     ],
+     "source": "zhang2025_pharmacogenomique",
+     "source2": "osullivan2026_musculation"
     }
    ],
    "pistes": []
@@ -30205,6 +31031,44 @@
      ],
      "source": "cochrane2026_manipulation",
      "resume": "Mieux que rien, pas mieux que les autres"
+    },
+    {
+     "id": "exercice_vs_manuel",
+     "nom": "Exercice plutôt que thérapie manuelle",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Programme d'exercices",
+     "duree": "Selon les essais",
+     "population": "6 essais, 743 patients",
+     "effet": "Petit avantage durable de l'exercice sur le handicap (taille d'effet −0,25), peu important cliniquement.",
+     "mecanisme": "Renforcement actif contre traitement passif.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "gonzalez2025_exercice_manuel",
+     "resume": "Léger avantage à l'exercice"
+    },
+    {
+     "id": "baduanjin",
+     "nom": "Exercices chinois (Baduanjin, Yijinjing, tai-chi) + soins habituels",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Séances régulières",
+     "duree": "Selon les essais",
+     "population": "43 essais",
+     "effet": "Baisse de la douleur seulement lorsqu'ils sont associés aux soins habituels ; Baduanjin et Wuqinxi améliorent le handicap.",
+     "mecanisme": "Mouvements lents, respiration et équilibre.",
+     "zones": [
+      "pelvis"
+     ],
+     "source": "zhang2026_baduanjin",
+     "resume": "Utile en plus"
     }
    ],
    "guerison": [
@@ -30226,6 +31090,29 @@
      ],
      "risques": "Concerne la douleur « primaire », sans cause grave identifiée : un examen médical reste nécessaire avant.",
      "source": "ashar2022_prt"
+    },
+    {
+     "id": "h_lombalgie_retraitement_baduanjin",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Exercice + Baduanjin, après retraitement de la douleur",
+     "objectif": "Disparition durable de la douleur chronique",
+     "raisonnement": "Le retraitement de la douleur a rendu beaucoup de patients sans douleur ; les exercices chinois et l'exercice général réduisent la douleur et le handicap par le mouvement. L'association n'a jamais été testée.",
+     "a_tester": "Essai : proportion sans douleur à 1 an.",
+     "risques": "Peu de risques ; vérifier l'absence de signe d'alerte (fièvre, déficit neurologique).",
+     "composants": [
+      {
+       "nom": "Exercice",
+       "role": "renforcement",
+       "ref": "exercice_lombalgie"
+      },
+      {
+       "nom": "Baduanjin",
+       "role": "mouvement",
+       "ref": "baduanjin"
+      }
+     ],
+     "source": "zhang2026_baduanjin"
     }
    ],
    "pistes": []
