@@ -679,5 +679,65 @@
   "pm": "gingivitis[mh] OR gingivitis[tiab] OR periodontitis[tiab]",
   "ct": "Gingivitis",
   "ot": "MONDO_0002508"
+ },
+ "infarctus": {
+  "pm": "\"myocardial infarction\"[mh] OR \"myocardial infarction\"[tiab]",
+  "ct": "Myocardial Infarction",
+  "ot": "MONDO_0005068"
+ },
+ "angor": {
+  "pm": "\"angina, stable\"[mh] OR \"stable angina\"[tiab] OR \"chronic coronary\"[tiab]",
+  "ct": "Stable Angina",
+  "ot": "EFO_0003913"
+ },
+ "avc": {
+  "pm": "\"ischemic stroke\"[mh] OR \"ischemic stroke\"[tiab] OR \"ischaemic stroke\"[tiab]",
+  "ct": "Ischemic Stroke",
+  "ot": "MONDO_0005098"
+ },
+ "hemorragie_meningee": {
+  "pm": "\"subarachnoid hemorrhage\"[mh] OR \"subarachnoid haemorrhage\"[tiab] OR \"subarachnoid hemorrhage\"[tiab]",
+  "ct": "Subarachnoid Hemorrhage",
+  "ot": "MONDO_0005099"
+ },
+ "fibrillation": {
+  "pm": "\"atrial fibrillation\"[mh] OR \"atrial fibrillation\"[tiab]",
+  "ct": "Atrial Fibrillation",
+  "ot": "MONDO_0004981"
+ },
+ "embolie": {
+  "pm": "\"pulmonary embolism\"[mh] OR \"pulmonary embolism\"[tiab]",
+  "ct": "Pulmonary Embolism",
+  "ot": "MONDO_0005279"
+ },
+ "phlebite": {
+  "pm": "\"venous thrombosis\"[mh] OR \"deep vein thrombosis\"[tiab]",
+  "ct": "Deep Vein Thrombosis",
+  "ot": "EFO_0003907"
+ },
+ "arterite": {
+  "pm": "\"peripheral arterial disease\"[mh] OR \"peripheral artery disease\"[tiab] OR claudication[tiab]",
+  "ct": "Peripheral Arterial Disease",
+  "ot": "MONDO_0005386"
+ },
+ "hypotension": {
+  "pm": "\"hypotension, orthostatic\"[mh] OR \"orthostatic hypotension\"[tiab]",
+  "ct": "Orthostatic Hypotension",
+  "ot": "MONDO_0005469"
+ },
+ "pericardite": {
+  "pm": "pericarditis[mh] OR pericarditis[tiab]",
+  "ct": "Pericarditis",
+  "ot": "MONDO_0005904"
+ },
+ "raynaud": {
+  "pm": "\"raynaud disease\"[mh] OR raynaud[tiab]",
+  "ct": "Raynaud Disease",
+  "ot": "MONDO_0008364"
+ },
+ "ulcere_jambe": {
+  "pm": "\"varicose ulcer\"[mh] OR \"venous leg ulcer\"[tiab]",
+  "ct": "Varicose Ulcer",
+  "ot": "EFO_1001923"
  }
 }
