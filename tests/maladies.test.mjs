@@ -911,3 +911,7 @@ test('Fiches nouvelles (série 1) : 19 infections fréquentes avec traitements c
 test('Fiches nouvelles (série 2) : 15 affections courantes',()=>{
  for(const id of ['poux','impetigo','furoncle','cellulite_peau','pyelonephrite','coqueluche','laryngite','bronchiolite','otite_externe','carie','intoxication_alimentaire','deshydratation','carence_b12','hepatite_a','gingivite']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
 });
+
+test('Fiches nouvelles (série 3) : cœur et vaisseaux',()=>{
+ for(const id of ['infarctus','angor','avc','hemorragie_meningee','fibrillation','embolie','phlebite','arterite','hypotension','pericardite','raynaud','ulcere_jambe']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+});

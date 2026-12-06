@@ -6256,6 +6256,94 @@
   "f_chx": {
    "source": "Karamani et coll. (2022) · Oral Health Prev Dent · chlorhexidine et gingivite (méta-analyse)",
    "url": "https://doi.org/10.3290/j.ohpd.b3170043"
+  },
+  "f_angioplastie": {
+   "source": "Keeley et coll. (2003) · Lancet · angioplastie primaire contre thrombolyse (23 essais)",
+   "url": "https://doi.org/10.1016/S0140-6736(03)12113-7"
+  },
+  "f_colcot": {
+   "source": "Tardif et coll. (2019) · N Engl J Med · essai COLCOT (colchicine après infarctus)",
+   "url": "https://doi.org/10.1056/NEJMoa1912388"
+  },
+  "f_ctt": {
+   "source": "Baigent et coll. (2010) · Lancet · statines intensives (170 000 participants)",
+   "url": "https://doi.org/10.1016/S0140-6736(10)61350-5"
+  },
+  "f_ssass": {
+   "source": "Neal et coll. (2021) · N Engl J Med · essai SSaSS (sel de substitution)",
+   "url": "https://doi.org/10.1056/NEJMoa2105675"
+  },
+  "f_ischemia": {
+   "source": "Maron et coll. (2020) · N Engl J Med · essai ISCHEMIA (angine stable)",
+   "url": "https://doi.org/10.1056/NEJMoa1915922"
+  },
+  "f_thrombectomie": {
+   "source": "Saver et coll. (2016) · JAMA · délai de thrombectomie et résultats (méta-analyse HERMES)",
+   "url": "https://doi.org/10.1001/jama.2016.13647"
+  },
+  "f_alteplase": {
+   "source": "Emberson et coll. (2014) · Lancet · thrombolyse par altéplase (méta-analyse individuelle)",
+   "url": "https://doi.org/10.1016/S0140-6736(14)60584-5"
+  },
+  "f_nimodipine": {
+   "source": "Dorhout Mees et coll. (2007) · Cochrane · inhibiteurs calciques et hémorragie méningée",
+   "url": "https://doi.org/10.1002/14651858.CD000277.pub3"
+  },
+  "f_aristotle": {
+   "source": "Granger et coll. (2011) · N Engl J Med · essai ARISTOTLE (apixaban)",
+   "url": "https://doi.org/10.1056/NEJMoa1107039"
+  },
+  "f_east": {
+   "source": "Kirchhof et coll. (2020) · N Engl J Med · essai EAST-AFNET 4 (contrôle précoce du rythme)",
+   "url": "https://doi.org/10.1056/NEJMoa2019422"
+  },
+  "f_legacy_poids": {
+   "source": "Abed et coll. (2013) · JAMA · perte de poids et fibrillation auriculaire",
+   "url": "https://doi.org/10.1001/jama.2013.280521"
+  },
+  "f_einstein_pe": {
+   "source": "Büller et coll. (2012) · N Engl J Med · essai EINSTEIN-PE (rivaroxaban)",
+   "url": "https://doi.org/10.1056/NEJMoa1113572"
+  },
+  "f_amplify": {
+   "source": "Agnelli et coll. (2013) · N Engl J Med · essai AMPLIFY (apixaban)",
+   "url": "https://doi.org/10.1056/NEJMoa1302507"
+  },
+  "f_sox": {
+   "source": "Kahn et coll. (2014) · Lancet · essai SOX (bas de contention après phlébite)",
+   "url": "https://doi.org/10.1016/S0140-6736(13)61902-9"
+  },
+  "f_compass_pad": {
+   "source": "Anand et coll. (2018) · Lancet · COMPASS, artériopathie des jambes (rivaroxaban + aspirine)",
+   "url": "https://doi.org/10.1016/S0140-6736(17)32409-1"
+  },
+  "f_marche_claudication": {
+   "source": "Lane et coll. (2017) · Cochrane · exercice et claudication",
+   "url": "https://doi.org/10.1002/14651858.CD000990.pub4"
+  },
+  "f_midodrine": {
+   "source": "Parsaik et coll. (2013) · J Gen Intern Med · midodrine et hypotension orthostatique (méta-analyse)",
+   "url": "https://doi.org/10.1007/s11606-013-2520-3"
+  },
+  "f_icap": {
+   "source": "Imazio et coll. (2013) · N Engl J Med · essai ICAP (colchicine et péricardite)",
+   "url": "https://doi.org/10.1056/NEJMoa1208536"
+  },
+  "f_raynaud_icc": {
+   "source": "Thompson et coll. (2005) · Rheumatology · inhibiteurs calciques et Raynaud (méta-analyse)",
+   "url": "https://doi.org/10.1093/rheumatology/keh390"
+  },
+  "f_ginkgo_raynaud": {
+   "source": "Muir et coll. (2002) · Vasc Med · Ginkgo biloba et maladie de Raynaud",
+   "url": "https://doi.org/10.1191/1358863x02vm455oa"
+  },
+  "f_compression_ulcere": {
+   "source": "Shi et coll. (2021) · Cochrane · compression et ulcère veineux",
+   "url": "https://doi.org/10.1002/14651858.CD013397.pub2"
+  },
+  "f_ptx_ulcere": {
+   "source": "Jull et coll. (2012) · Cochrane · pentoxifylline et ulcère de jambe",
+   "url": "https://doi.org/10.1002/14651858.CD001733.pub3"
   }
  },
  "maladies": [
@@ -47300,6 +47388,1147 @@
      "a_tester": "Étude : saignement à 1 mois.",
      "risques": "Coloration des dents.",
      "source": "f_chx"
+    }
+   ]
+  },
+  {
+   "id": "infarctus",
+   "nom": "Infarctus du myocarde",
+   "synonymes": [
+    "infarctus",
+    "crise cardiaque",
+    "syndrome coronarien aigu"
+   ],
+   "zones": [
+    "heart"
+   ],
+   "description": "Obstruction brutale d'une artère du cœur : douleur serrant la poitrine, souvent vers le bras gauche ou la mâchoire. Urgence : appeler les secours immédiatement.",
+   "source": "f_angioplastie",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Infarctus aigu (urgence)",
+     "niveau": "eleve"
+    },
+    {
+     "id": "apres",
+     "nom": "Après l'infarctus",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "angioplastie_primaire",
+     "nom": "Angioplastie primaire (désobstruction par cathéter)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "En urgence",
+     "duree": "Une intervention",
+     "population": "Méta-analyse de 23 essais",
+     "effet": "Décès 7 % contre 9 % avec la thrombolyse ; réinfarctus 3 % contre 7 % ; AVC 1 % contre 2 %.",
+     "mecanisme": "Rouvre l'artère avec un ballon et un stent.",
+     "prudence": "Le plus tôt possible ; thrombolyse si aucun centre accessible rapidement.",
+     "source": "f_angioplastie",
+     "resume": "Décès −22 %",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "statine_intensive",
+     "nom": "Statine à forte dose",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "apres"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "À vie",
+     "population": "Méta-analyse de 26 essais (170 000 participants)",
+     "effet": "Événements vasculaires majeurs −15 % de plus qu'avec une dose standard ; AVC ischémique −16 %.",
+     "mecanisme": "Baisse le mauvais cholestérol.",
+     "prudence": "Douleurs musculaires possibles.",
+     "source": "f_ctt",
+     "resume": "Événements −15 %",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "colchicine_infarctus",
+     "nom": "Colchicine à faible dose",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "apres"
+     ],
+     "dose": "0,5 mg par jour",
+     "duree": "23 mois",
+     "population": "Essai COLCOT (4 745 patients)",
+     "effet": "Événements 5,5 % contre 7,1 % (HR 0,77) ; AVC −74 %.",
+     "mecanisme": "Calme l'inflammation des artères.",
+     "prudence": "Troubles digestifs ; interactions médicamenteuses.",
+     "source": "f_colcot",
+     "resume": "Événements −23 %",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "sel_substitut_coeur",
+     "nom": "Sel de substitution (enrichi en potassium)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "apres"
+     ],
+     "dose": "À la place du sel de cuisine",
+     "duree": "Environ 5 ans",
+     "population": "Essai SSaSS (20 995 personnes à risque)",
+     "effet": "Événements cardiovasculaires majeurs −13 % et décès −12 %.",
+     "mecanisme": "Moins de sodium, plus de potassium : tension plus basse.",
+     "prudence": "Déconseillé en cas de maladie rénale avancée ou de potassium élevé.",
+     "source": "f_ssass",
+     "resume": "Décès −12 %",
+     "zones": [
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_infarctus_apres",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Après l'infarctus : statine forte + colchicine + sel de substitution",
+     "objectif": "Éviter le 2e infarctus et l'AVC",
+     "composants": [
+      {
+       "nom": "Statine forte",
+       "role": "cholestérol",
+       "ref": "statine_intensive"
+      },
+      {
+       "nom": "Colchicine",
+       "role": "inflammation",
+       "ref": "colchicine_infarctus"
+      },
+      {
+       "nom": "Sel de substitution",
+       "role": "tension",
+       "ref": "sel_substitut_coeur"
+      }
+     ],
+     "raisonnement": "Trois mécanismes différents, chacun prouvé séparément ; leur réunion n'a pas été évaluée en Afrique.",
+     "a_tester": "Essai : récidives à 3 ans.",
+     "risques": "Potassium et reins à surveiller.",
+     "source": "f_colcot",
+     "source2": "f_ssass"
+    }
+   ]
+  },
+  {
+   "id": "angor",
+   "nom": "Angine de poitrine",
+   "synonymes": [
+    "angine de poitrine",
+    "angor stable",
+    "douleur thoracique d'effort"
+   ],
+   "zones": [
+    "heart"
+   ],
+   "description": "Douleur de poitrine à l'effort due à des artères du cœur rétrécies ; elle cède au repos. Signal d'alerte avant l'infarctus.",
+   "source": "f_ischemia",
+   "stades": [
+    {
+     "id": "stable",
+     "nom": "Angor stable",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "traitement_medical_angor",
+     "nom": "Traitement médical optimal (sans stent d'emblée)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stable"
+     ],
+     "dose": "Statine, aspirine, anti-angineux",
+     "duree": "Au long cours",
+     "population": "Essai ISCHEMIA (5 179 patients)",
+     "effet": "Événements à 5 ans 18,2 % contre 16,4 % avec une stratégie invasive d'emblée : pas de différence nette.",
+     "mecanisme": "Protège les artères et réduit le besoin en oxygène du cœur.",
+     "prudence": "Stent si les douleurs persistent malgré les médicaments.",
+     "source": "f_ischemia",
+     "resume": "Aussi bien qu'un stent d'emblée",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "statine_angor",
+     "nom": "Statine à forte dose",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stable"
+     ],
+     "dose": "Comprimé",
+     "duree": "À vie",
+     "population": "Méta-analyse de 26 essais",
+     "effet": "Infarctus et décès coronaires −13 % de plus qu'avec une dose standard.",
+     "mecanisme": "Baisse le cholestérol.",
+     "prudence": "Douleurs musculaires possibles.",
+     "source": "f_ctt",
+     "resume": "Infarctus −13 %",
+     "zones": [
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_angor",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Médicaments optimaux + marche quotidienne + sel de substitution",
+     "objectif": "Soulager et éviter l'infarctus",
+     "composants": [
+      {
+       "nom": "Traitement médical",
+       "role": "protège",
+       "ref": "traitement_medical_angor"
+      },
+      {
+       "nom": "Statine",
+       "role": "cholestérol",
+       "ref": "statine_angor"
+      }
+     ],
+     "raisonnement": "Le traitement médical est aussi efficace qu'un stent d'emblée ; l'ajout d'une hygiène de vie pourrait réduire encore les événements. Non évalué tel quel.",
+     "a_tester": "Essai : douleurs et événements à 3 ans.",
+     "risques": "Douleur au repos ou prolongée : urgence.",
+     "source": "f_ischemia",
+     "source2": "f_ctt"
+    }
+   ]
+  },
+  {
+   "id": "avc",
+   "nom": "Accident vasculaire cérébral",
+   "synonymes": [
+    "accident vasculaire cérébral",
+    "attaque cérébrale",
+    "AVC ischémique"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Arrêt brutal du sang dans une partie du cerveau : visage qui tombe, bras faible, parole troublée. Urgence absolue : chaque minute compte.",
+   "source": "f_alteplase",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "AVC aigu (urgence)",
+     "niveau": "eleve"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention de la récidive",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "thrombolyse_avc",
+     "nom": "Thrombolyse (altéplase) dans les 4 h 30",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Perfusion à l'hôpital",
+     "duree": "Une fois",
+     "population": "Méta-analyse de 6 756 patients",
+     "effet": "Dans les 3 h : bon rétablissement 32,9 % contre 23,1 % ; bénéfice moindre ensuite et absent après 4 h 30.",
+     "mecanisme": "Dissout le caillot.",
+     "prudence": "Risque d'hémorragie cérébrale ; scanner obligatoire avant.",
+     "source": "f_alteplase",
+     "resume": "Rétablissement +10 points",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "thrombectomie",
+     "nom": "Thrombectomie (retrait du caillot par cathéter)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "En urgence",
+     "duree": "Une intervention",
+     "population": "Méta-analyse de 5 essais (1 287 patients)",
+     "effet": "Chaque heure de retard réduit l'indépendance fonctionnelle (OR 0,81 par heure).",
+     "mecanisme": "Retire le caillot d'une grosse artère.",
+     "prudence": "Centre spécialisé ; plus c'est tôt, mieux c'est.",
+     "source": "f_thrombectomie",
+     "resume": "Plus tôt = moins de handicap",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "sel_substitut_avc",
+     "nom": "Sel de substitution (prévention)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "À la place du sel",
+     "duree": "Environ 5 ans",
+     "population": "Essai SSaSS (20 995 personnes, 73 % avec antécédent d'AVC)",
+     "effet": "AVC −14 %, événements majeurs −13 %, décès −12 %.",
+     "mecanisme": "Moins de sodium, plus de potassium.",
+     "prudence": "Déconseillé en cas de maladie rénale avancée.",
+     "source": "f_ssass",
+     "resume": "AVC −14 %",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "statine_avc",
+     "nom": "Statine à forte dose (prévention)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Comprimé",
+     "duree": "À vie",
+     "population": "Méta-analyse de 26 essais",
+     "effet": "AVC ischémique −16 % de plus qu'avec une dose standard.",
+     "mecanisme": "Baisse le cholestérol.",
+     "prudence": "Douleurs musculaires possibles.",
+     "source": "f_ctt",
+     "resume": "AVC −16 %",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_avc_prevention",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Après un AVC : sel de substitution + statine forte",
+     "objectif": "Éviter la récidive",
+     "composants": [
+      {
+       "nom": "Sel de substitution",
+       "role": "tension",
+       "ref": "sel_substitut_avc"
+      },
+      {
+       "nom": "Statine",
+       "role": "cholestérol",
+       "ref": "statine_avc"
+      }
+     ],
+     "raisonnement": "Deux mécanismes complémentaires, chacun prouvé ; association non évaluée en Afrique.",
+     "a_tester": "Essai : récidives à 3 ans.",
+     "risques": "Potassium et reins à surveiller.",
+     "source": "f_ssass",
+     "source2": "f_ctt"
+    }
+   ]
+  },
+  {
+   "id": "hemorragie_meningee",
+   "nom": "Rupture d'anévrisme cérébral (hémorragie méningée)",
+   "synonymes": [
+    "hémorragie méningée",
+    "rupture d'anévrisme"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Saignement autour du cerveau par rupture d'un anévrisme : mal de tête brutal et violent « en coup de tonnerre ». Urgence absolue.",
+   "source": "f_nimodipine",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Phase aiguë (urgence)",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "nimodipine",
+     "nom": "Nimodipine par la bouche",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Comprimés toutes les 4 heures",
+     "duree": "21 jours",
+     "population": "Revue Cochrane de 16 essais (3 361 patients)",
+     "effet": "Mauvaise évolution réduite de 33 % (RR 0,67) ; moins d'ischémie secondaire.",
+     "mecanisme": "Évite le spasme des artères du cerveau.",
+     "prudence": "À l'hôpital ; l'anévrisme doit être fermé (chirurgie ou cathéter).",
+     "source": "f_nimodipine",
+     "resume": "Séquelles −33 %",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hsa",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Fermeture précoce de l'anévrisme + nimodipine",
+     "objectif": "Éviter le resaignement et le spasme",
+     "composants": [
+      {
+       "nom": "Nimodipine",
+       "role": "spasme",
+       "ref": "nimodipine"
+      }
+     ],
+     "raisonnement": "La nimodipine réduit les séquelles ; la fermeture rapide de l'anévrisme évite le resaignement. Stratégie standard peu évaluée en Afrique.",
+     "a_tester": "Étude : séquelles à 3 mois.",
+     "risques": "Baisse de tension.",
+     "source": "f_nimodipine"
+    }
+   ]
+  },
+  {
+   "id": "fibrillation",
+   "nom": "Fibrillation auriculaire",
+   "synonymes": [
+    "fibrillation auriculaire",
+    "arythmie",
+    "cœur irrégulier"
+   ],
+   "zones": [
+    "heart"
+   ],
+   "description": "Rythme du cœur irrégulier et rapide : palpitations, essoufflement. Le danger principal est l'AVC par caillot.",
+   "source": "f_aristotle",
+   "stades": [
+    {
+     "id": "fa",
+     "nom": "Fibrillation auriculaire",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "apixaban_fa",
+     "nom": "Apixaban (anticoagulant)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fa"
+     ],
+     "dose": "Comprimé 2 fois par jour",
+     "duree": "À vie",
+     "population": "Essai ARISTOTLE (18 201 patients)",
+     "effet": "AVC ou embolie 1,27 % contre 1,60 % par an avec la warfarine ; hémorragies graves −31 % ; décès −11 %.",
+     "mecanisme": "Empêche la formation de caillots.",
+     "prudence": "Saignements ; dose adaptée au rein et à l'âge.",
+     "source": "f_aristotle",
+     "resume": "AVC évités",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "controle_rythme_precoce",
+     "nom": "Contrôle précoce du rythme (médicament ou ablation)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "fa"
+     ],
+     "dose": "Dès le diagnostic",
+     "duree": "5 ans",
+     "population": "Essai EAST-AFNET 4 (2 789 patients)",
+     "effet": "Événements cardiovasculaires 3,9 contre 5,0 pour 100 patients par an (HR 0,79).",
+     "mecanisme": "Rétablit un rythme normal tôt.",
+     "prudence": "Suivi cardiologique.",
+     "source": "f_east",
+     "resume": "Événements −21 %",
+     "zones": [
+      "heart"
+     ]
+    },
+    {
+     "id": "perte_poids_fa",
+     "nom": "Perte de poids et contrôle des facteurs de risque",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "fa"
+     ],
+     "dose": "Régime + suivi",
+     "duree": "15 mois",
+     "population": "Essai randomisé (150 patients en surpoids)",
+     "effet": "Perte de 14,3 kg contre 3,6 ; symptômes de fibrillation nettement réduits.",
+     "mecanisme": "Moins de graisse autour du cœur et de pression sur l'oreillette.",
+     "prudence": "Programme encadré.",
+     "source": "f_legacy_poids",
+     "resume": "Moins de crises",
+     "zones": [
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_fa",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Anticoagulant + contrôle précoce du rythme + perte de poids",
+     "objectif": "Éviter l'AVC et faire reculer la fibrillation",
+     "composants": [
+      {
+       "nom": "Apixaban",
+       "role": "AVC",
+       "ref": "apixaban_fa"
+      },
+      {
+       "nom": "Contrôle du rythme",
+       "role": "rythme",
+       "ref": "controle_rythme_precoce"
+      },
+      {
+       "nom": "Perte de poids",
+       "role": "cause",
+       "ref": "perte_poids_fa"
+      }
+     ],
+     "raisonnement": "Trois actions complémentaires prouvées séparément ; leur réunion n'a pas été évaluée.",
+     "a_tester": "Essai : AVC et rechutes à 3 ans.",
+     "risques": "Saignements.",
+     "source": "f_aristotle",
+     "source2": "f_legacy_poids"
+    }
+   ]
+  },
+  {
+   "id": "embolie",
+   "nom": "Embolie pulmonaire",
+   "synonymes": [
+    "embolie pulmonaire",
+    "caillot dans le poumon"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r",
+    "heart"
+   ],
+   "description": "Caillot qui bloque une artère du poumon : essoufflement brutal, douleur de poitrine. Urgence.",
+   "source": "f_einstein_pe",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Embolie pulmonaire",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "rivaroxaban_ep",
+     "nom": "Rivaroxaban par la bouche",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés",
+     "duree": "3 mois ou plus",
+     "population": "Essai EINSTEIN-PE (4 832 patients)",
+     "effet": "Récidives 2,1 % contre 1,8 % avec le traitement classique (équivalent) ; hémorragies graves divisées par 2 (1,1 % contre 2,2 %).",
+     "mecanisme": "Anticoagulant.",
+     "prudence": "Saignements ; rein et grossesse : adapter.",
+     "source": "f_einstein_pe",
+     "resume": "Moins d'hémorragies",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "ep_guerison",
+     "type": "obtenue",
+     "titre": "Guérison sous anticoagulant",
+     "objectif": "Dissoudre le caillot et éviter la récidive",
+     "resultat": "Récidive chez environ 2 % seulement sous rivaroxaban.",
+     "composants": [
+      {
+       "nom": "Rivaroxaban",
+       "role": "anticoagulant",
+       "ref": "rivaroxaban_ep"
+      }
+     ],
+     "risques": "Durée à décider selon la cause.",
+     "source": "f_einstein_pe"
+    },
+    {
+     "id": "h_ep_cause",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Anticoagulant + recherche de la cause (immobilisation, cancer, pilule)",
+     "objectif": "Éviter la récidive",
+     "composants": [
+      {
+       "nom": "Rivaroxaban",
+       "role": "traite",
+       "ref": "rivaroxaban_ep"
+      }
+     ],
+     "raisonnement": "Traiter la cause permet de décider la durée du traitement. Non évalué ici.",
+     "a_tester": "Étude : récidives à 2 ans.",
+     "risques": "Saignements.",
+     "source": "f_einstein_pe"
+    }
+   ]
+  },
+  {
+   "id": "phlebite",
+   "nom": "Phlébite (thrombose veineuse profonde)",
+   "synonymes": [
+    "phlébite",
+    "thrombose veineuse profonde",
+    "caillot dans la jambe"
+   ],
+   "zones": [
+    "femur_l",
+    "femur_r"
+   ],
+   "description": "Caillot dans une veine profonde de la jambe : mollet gonflé, chaud, douloureux. Risque d'embolie pulmonaire.",
+   "source": "f_amplify",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Phlébite aiguë",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "apixaban_tvp",
+     "nom": "Apixaban par la bouche",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés",
+     "duree": "3 à 6 mois",
+     "population": "Essai AMPLIFY (5 395 patients)",
+     "effet": "Récidives 2,3 % contre 2,7 % (équivalent) ; hémorragies graves 0,6 % contre 1,8 %.",
+     "mecanisme": "Anticoagulant.",
+     "prudence": "Saignements.",
+     "source": "f_amplify",
+     "resume": "Hémorragies −69 %",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ]
+    },
+    {
+     "id": "bas_contention_tvp",
+     "nom": "Bas de contention après phlébite",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Bas porté chaque jour",
+     "duree": "2 ans",
+     "population": "Essai SOX (806 patients)",
+     "effet": "Pas de prévention du syndrome post-thrombotique (14,2 % contre 12,7 %).",
+     "mecanisme": "—",
+     "prudence": "Utiles seulement pour soulager un gonflement.",
+     "source": "f_sox",
+     "resume": "Pas de prévention",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "tvp_guerison",
+     "type": "obtenue",
+     "titre": "Guérison sous anticoagulant",
+     "objectif": "Dissoudre le caillot",
+     "resultat": "Récidive chez 2,3 % seulement sous apixaban.",
+     "composants": [
+      {
+       "nom": "Apixaban",
+       "role": "anticoagulant",
+       "ref": "apixaban_tvp"
+      }
+     ],
+     "risques": "Durée selon la cause.",
+     "source": "f_amplify"
+    },
+    {
+     "id": "h_tvp_marche",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Anticoagulant + marche précoce",
+     "objectif": "Récupérer plus vite",
+     "composants": [
+      {
+       "nom": "Apixaban",
+       "role": "traite",
+       "ref": "apixaban_tvp"
+      }
+     ],
+     "raisonnement": "Marcher tôt sous anticoagulant pourrait réduire le gonflement et la douleur. Non évalué ici.",
+     "a_tester": "Essai : douleurs à 1 mois.",
+     "risques": "Saignements.",
+     "source": "f_amplify"
+    }
+   ]
+  },
+  {
+   "id": "arterite",
+   "nom": "Artériopathie des jambes",
+   "synonymes": [
+    "artérite des jambes",
+    "artériopathie oblitérante",
+    "claudication"
+   ],
+   "zones": [
+    "femur_l",
+    "femur_r",
+    "aorta"
+   ],
+   "description": "Rétrécissement des artères des jambes : douleur du mollet à la marche qui cède à l'arrêt. Fréquente chez le fumeur et le diabétique.",
+   "source": "f_marche_claudication",
+   "stades": [
+    {
+     "id": "claudication",
+     "nom": "Douleur à la marche",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "marche_claudication",
+     "nom": "Programme de marche supervisée",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "claudication"
+     ],
+     "dose": "30 à 60 min, 3 fois par semaine",
+     "duree": "3 mois ou plus",
+     "population": "Revue Cochrane de 32 essais (1 835 patients)",
+     "effet": "Distance de marche sans douleur +82 m et maximale +120 m.",
+     "mecanisme": "Développe des petits vaisseaux de dérivation.",
+     "prudence": "Plaies des pieds : avis médical avant.",
+     "source": "f_marche_claudication",
+     "resume": "+120 m de marche",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "aorta"
+     ]
+    },
+    {
+     "id": "rivaroxaban_aspirine_pad",
+     "nom": "Rivaroxaban faible dose + aspirine",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "claudication"
+     ],
+     "dose": "2,5 mg 2 fois par jour + aspirine",
+     "duree": "2 ans",
+     "population": "Essai COMPASS (7 470 patients)",
+     "effet": "Décès, infarctus ou AVC −28 % ; complications graves des jambes et amputations −46 %.",
+     "mecanisme": "Anticoagulant et antiplaquettaire.",
+     "prudence": "Saignements.",
+     "source": "f_compass_pad",
+     "resume": "Amputations −46 %",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "aorta"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_arterite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Marche supervisée + rivaroxaban-aspirine + arrêt du tabac",
+     "objectif": "Marcher plus et éviter l'amputation",
+     "composants": [
+      {
+       "nom": "Marche",
+       "role": "distance",
+       "ref": "marche_claudication"
+      },
+      {
+       "nom": "Rivaroxaban + aspirine",
+       "role": "complications",
+       "ref": "rivaroxaban_aspirine_pad"
+      }
+     ],
+     "raisonnement": "Mécanismes complémentaires prouvés séparément ; réunion non évaluée.",
+     "a_tester": "Essai : amputations et distance à 2 ans.",
+     "risques": "Saignements.",
+     "source": "f_marche_claudication",
+     "source2": "f_compass_pad"
+    }
+   ]
+  },
+  {
+   "id": "hypotension",
+   "nom": "Hypotension orthostatique",
+   "synonymes": [
+    "hypotension orthostatique",
+    "tension qui chute en se levant",
+    "vertiges au lever"
+   ],
+   "zones": [
+    "brain",
+    "heart"
+   ],
+   "description": "Chute de tension en se levant : vertiges, vision trouble, risque de chute. Souvent liée aux médicaments ou à la déshydratation.",
+   "source": "f_midodrine",
+   "stades": [
+    {
+     "id": "orthostatique",
+     "nom": "Hypotension orthostatique",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "midodrine",
+     "nom": "Midodrine",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "orthostatique"
+     ],
+     "dose": "Comprimés",
+     "duree": "Selon les essais",
+     "population": "Méta-analyse de 7 essais (325 patients)",
+     "effet": "Tension debout +21,5 mmHg après prise ; symptômes améliorés ; pas de différence nette contre placebo pour la tension couchée-debout.",
+     "mecanisme": "Resserre les vaisseaux.",
+     "prudence": "Tension trop haute en position couchée ; ne pas prendre le soir.",
+     "source": "f_midodrine",
+     "resume": "Symptômes améliorés",
+     "zones": [
+      "brain",
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hypotension",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Revoir les médicaments + boire et se lever lentement + midodrine si besoin",
+     "objectif": "Éviter les chutes",
+     "composants": [
+      {
+       "nom": "Midodrine",
+       "role": "tension debout",
+       "ref": "midodrine"
+      }
+     ],
+     "raisonnement": "Corriger d'abord les causes (médicaments, déshydratation) avant d'ajouter un traitement. Non évalué ici.",
+     "a_tester": "Étude : chutes à 6 mois.",
+     "risques": "Hypertension couchée.",
+     "source": "f_midodrine"
+    }
+   ]
+  },
+  {
+   "id": "pericardite",
+   "nom": "Péricardite",
+   "synonymes": [
+    "péricardite"
+   ],
+   "zones": [
+    "heart"
+   ],
+   "description": "Inflammation de l'enveloppe du cœur : douleur de poitrine qui augmente en respirant et diminue penché en avant.",
+   "source": "f_icap",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Péricardite aiguë",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "colchicine_pericardite",
+     "nom": "Colchicine ajoutée à l'anti-inflammatoire",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "0,5 mg 1 à 2 fois par jour",
+     "duree": "3 mois",
+     "population": "Essai ICAP (240 patients)",
+     "effet": "Récidive ou persistance 16,7 % contre 37,5 % ; rémission à 1 semaine 85 % contre 58 %.",
+     "mecanisme": "Calme l'inflammation.",
+     "prudence": "Troubles digestifs ; dose réduite si rein fragile.",
+     "source": "f_icap",
+     "resume": "Récidives divisées par 2",
+     "zones": [
+      "heart"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "pericardite_guerison",
+     "type": "obtenue",
+     "titre": "Rémission en une semaine",
+     "objectif": "Faire disparaître l'inflammation",
+     "resultat": "85 % de rémissions à 1 semaine avec la colchicine.",
+     "composants": [
+      {
+       "nom": "Colchicine",
+       "role": "anti-inflammatoire",
+       "ref": "colchicine_pericardite"
+      }
+     ],
+     "risques": "Rechercher une cause (tuberculose en Afrique).",
+     "source": "f_icap"
+    },
+    {
+     "id": "h_pericardite_tb",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Colchicine + dépistage de la tuberculose",
+     "objectif": "Ne pas manquer une cause curable",
+     "composants": [
+      {
+       "nom": "Colchicine",
+       "role": "inflammation",
+       "ref": "colchicine_pericardite"
+      }
+     ],
+     "raisonnement": "En Afrique, la tuberculose est une cause fréquente qui demande son propre traitement. Non évalué ici.",
+     "a_tester": "Étude : causes retrouvées.",
+     "risques": "Troubles digestifs.",
+     "source": "f_icap"
+    }
+   ]
+  },
+  {
+   "id": "raynaud",
+   "nom": "Syndrome de Raynaud",
+   "synonymes": [
+    "syndrome de Raynaud",
+    "doigts blancs au froid"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Doigts qui deviennent blancs puis bleus au froid ou au stress, par spasme des petites artères.",
+   "source": "f_raynaud_icc",
+   "stades": [
+    {
+     "id": "primaire",
+     "nom": "Raynaud primaire",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "nifedipine_raynaud",
+     "nom": "Nifédipine (inhibiteur calcique)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "primaire"
+     ],
+     "dose": "Comprimés",
+     "duree": "Plusieurs semaines",
+     "population": "Méta-analyse de 8 essais",
+     "effet": "Environ 3 à 5 crises de moins par semaine et crises moins intenses.",
+     "mecanisme": "Dilate les petites artères.",
+     "prudence": "Maux de tête, chevilles gonflées.",
+     "source": "f_raynaud_icc",
+     "resume": "Moins de crises",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "ginkgo_raynaud",
+     "nom": "Ginkgo biloba",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "primaire"
+     ],
+     "dose": "Gélules",
+     "duree": "10 semaines",
+     "population": "Essai contre placebo",
+     "effet": "Crises par semaine −56 % contre −27 % sous placebo.",
+     "mecanisme": "Améliore la circulation des petits vaisseaux.",
+     "prudence": "Saignements avec anticoagulants.",
+     "source": "f_ginkgo_raynaud",
+     "resume": "Crises −56 %",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_raynaud",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Protection du froid + Ginkgo, nifédipine si insuffisant",
+     "objectif": "Réduire les crises",
+     "composants": [
+      {
+       "nom": "Ginkgo",
+       "role": "circulation",
+       "ref": "ginkgo_raynaud"
+      },
+      {
+       "nom": "Nifédipine",
+       "role": "si besoin",
+       "ref": "nifedipine_raynaud"
+      }
+     ],
+     "raisonnement": "Commencer par une plante bien tolérée et réserver la nifédipine aux formes gênantes. Non évalué.",
+     "a_tester": "Essai : crises par semaine.",
+     "risques": "Interactions du Ginkgo.",
+     "source": "f_ginkgo_raynaud",
+     "source2": "f_raynaud_icc"
+    }
+   ]
+  },
+  {
+   "id": "ulcere_jambe",
+   "nom": "Ulcère de jambe veineux",
+   "synonymes": [
+    "ulcère variqueux",
+    "plaie de jambe qui ne guérit pas"
+   ],
+   "zones": [
+    "femur_l",
+    "femur_r",
+    "skin"
+   ],
+   "description": "Plaie de la jambe due au mauvais retour du sang veineux, qui guérit lentement.",
+   "source": "f_compression_ulcere",
+   "stades": [
+    {
+     "id": "ulcere",
+     "nom": "Ulcère veineux",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "compression_ulcere",
+     "nom": "Bandes ou bas de compression",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "ulcere"
+     ],
+     "dose": "Chaque jour",
+     "duree": "Jusqu'à cicatrisation",
+     "population": "Revue Cochrane de 14 études (1 391 patients)",
+     "effet": "Cicatrisation complète environ 2 fois plus rapide (HR 2,17).",
+     "mecanisme": "Fait remonter le sang veineux.",
+     "prudence": "Vérifier d'abord les artères (pas de compression si artérite sévère).",
+     "source": "f_compression_ulcere",
+     "resume": "Cicatrisation ×2",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "skin"
+     ]
+    },
+    {
+     "id": "pentoxifylline_ulcere",
+     "nom": "Pentoxifylline",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "ulcere"
+     ],
+     "dose": "Comprimés",
+     "duree": "Plusieurs mois",
+     "population": "Revue Cochrane de 12 essais (864 patients)",
+     "effet": "Guérison ou amélioration nette plus fréquente (RR 1,70), aussi avec la compression (RR 1,56).",
+     "mecanisme": "Fluidifie le sang dans les petits vaisseaux.",
+     "prudence": "Troubles digestifs.",
+     "source": "f_ptx_ulcere",
+     "resume": "Guérison +70 %",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_ulcere",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Compression + pentoxifylline + marche",
+     "objectif": "Cicatriser plus vite",
+     "composants": [
+      {
+       "nom": "Compression",
+       "role": "retour veineux",
+       "ref": "compression_ulcere"
+      },
+      {
+       "nom": "Pentoxifylline",
+       "role": "microcirculation",
+       "ref": "pentoxifylline_ulcere"
+      }
+     ],
+     "raisonnement": "L'association compression + pentoxifylline a été testée ; ajouter la marche (pompe du mollet) n'a pas été évalué.",
+     "a_tester": "Essai : cicatrisation à 3 mois.",
+     "risques": "Troubles digestifs.",
+     "source": "f_compression_ulcere",
+     "source2": "f_ptx_ulcere"
     }
    ]
   }
