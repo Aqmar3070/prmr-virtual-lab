@@ -5700,6 +5700,154 @@
   "pm_abra": {
    "source": "Ramakrishnan et coll. (2025) · Lancet Respir Med · essai ABRA (benralizumab en crise)",
    "url": "https://doi.org/10.1016/S2213-2600(24)00299-6"
+  },
+  "cafe_mrc": {
+   "source": "Kanbay et coll. (2021) · J Ren Nutr · café et rein (méta-analyse)",
+   "url": "https://doi.org/10.1053/j.jrn.2020.08.004"
+  },
+  "cafe_dt2": {
+   "source": "Carlström et coll. (2018) · Nutr Rev · café et diabète de type 2 (méta-analyse)",
+   "url": "https://doi.org/10.1093/nutrit/nuy014"
+  },
+  "cafe_parkinson": {
+   "source": "Hong et coll. (2020) · Nutrients · caféine et Parkinson (méta-analyse)",
+   "url": "https://doi.org/10.3390/nu12061860"
+  },
+  "cafe_alzheimer": {
+   "source": "Li et coll. (2024) · Food Funct · thé, café et démence (méta-analyse)",
+   "url": "https://doi.org/10.1039/d4fo01750a"
+  },
+  "cafe_insuffisance_cardiaque": {
+   "source": "Étude UK Biobank (2023) · Nutr Metab Cardiovasc Dis · café et insuffisance cardiaque",
+   "url": "https://doi.org/10.1016/j.numecd.2023.07.011"
+  },
+  "cafe_hta": {
+   "source": "Haghighatdoost et coll. (2023) · Nutrients · café et hypertension (méta-analyse)",
+   "url": "https://doi.org/10.3390/nu15133060"
+  },
+  "cafe_cancer_sein": {
+   "source": "Li et coll. (2021) · Ann Palliat Med · café et cancer du sein (méta-analyse)",
+   "url": "https://doi.org/10.21037/apm-20-1962"
+  },
+  "cafe_cancer_prostate": {
+   "source": "Chen et coll. (2021) · BMJ Open · café et cancer de la prostate (méta-analyse)",
+   "url": "https://doi.org/10.1136/bmjopen-2020-038902"
+  },
+  "cafe_cancer_colorectal": {
+   "source": "Mackintosh et coll. (2020) · JAMA Oncol · café et survie dans le cancer colorectal métastatique",
+   "url": "https://doi.org/10.1001/jamaoncol.2020.3938"
+  },
+  "cafe_melanome": {
+   "source": "Micek et coll. (2018) · Int J Food Sci Nutr · café et mélanome (méta-analyse)",
+   "url": "https://doi.org/10.1080/09637486.2017.1373752"
+  },
+  "cafe_mash": {
+   "source": "Chen et coll. (2019) · Clin Nutr · café et foie gras (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.clnu.2018.11.030"
+  },
+  "cafe_goutte": {
+   "source": "Zhang et coll. (2016) · BMJ Open · café, acide urique et goutte (méta-analyse)",
+   "url": "https://doi.org/10.1136/bmjopen-2015-009809"
+  },
+  "cafe_depression": {
+   "source": "Grosso et coll. (2016) · Mol Nutr Food Res · café et dépression (méta-analyse)",
+   "url": "https://doi.org/10.1002/mnfr.201500620"
+  },
+  "cafe_constipation": {
+   "source": "Sinz et coll. (2023) · J Gastrointest Surg · café après chirurgie digestive (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1007/s11605-023-05702-z"
+  },
+  "cafe_migraine": {
+   "source": "Derry et coll. (2014) · Cochrane · caféine ajoutée aux antidouleurs",
+   "url": "https://doi.org/10.1002/14651858.CD009281.pub3"
+  },
+  "cafe_asthme": {
+   "source": "Welsh et coll. (2010) · Cochrane · caféine et asthme",
+   "url": "https://doi.org/10.1002/14651858.CD001112.pub2"
+  },
+  "cafe_sep": {
+   "source": "Rastkar et coll. (2025) · Neurodegener Dis Manag · café et sclérose en plaques (méta-analyse)",
+   "url": "https://doi.org/10.1080/17582024.2025.2587546"
+  },
+  "cafe_osteoporose": {
+   "source": "Sheng et coll. (2014) · Osteoporos Int · café et fracture de hanche (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00198-013-2563-7"
+  },
+  "cafe_reflux": {
+   "source": "Muftah et coll. (2026) · Clin Transl Gastroenterol · café et reflux (méta-analyse)",
+   "url": "https://doi.org/10.14309/ctg.0000000000000996"
+  },
+  "cafe_insomnie": {
+   "source": "Gardiner et coll. (2023) · Sleep Med Rev · caféine et sommeil (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.smrv.2023.101764"
+  },
+  "cafe_anemie_fer": {
+   "source": "Morck et coll. (1983) · Am J Clin Nutr · le café freine l'absorption du fer",
+   "url": "https://doi.org/10.1093/ajcn/37.3.416"
+  },
+  "cafe_cancer_orl": {
+   "source": "Alqutub et coll. (2026) · Eur J Cancer Prev · café et cancers ORL (méta-analyse)",
+   "url": "https://doi.org/10.1097/CEJ.0000000000001012"
+  },
+  "cafe_cancer_estomac": {
+   "source": "Xie et coll. (2016) · Asia Pac J Clin Nutr · café et cancer de l'estomac (méta-analyse)",
+   "url": "https://doi.org/10.6133/apjcn.092015.07"
+  },
+  "cafe_cancer_ovaire": {
+   "source": "Salari-Moghaddam et coll. (2019) · J Clin Endocrinol Metab · café et cancer de l'ovaire (méta-analyse)",
+   "url": "https://doi.org/10.1210/jc.2019-00637"
+  },
+  "cafe_cancer_pancreas": {
+   "source": "Lu et coll. (2024) · Nutrients · café et cancer du pancréas (randomisation mendélienne)",
+   "url": "https://doi.org/10.3390/nu16213723"
+  },
+  "cafe_glioblastome": {
+   "source": "Pranata et coll. (2022) · Br J Nutr · café, thé et gliome (méta-analyse)",
+   "url": "https://doi.org/10.1017/S0007114521000830"
+  },
+  "cafe_polyarthrite": {
+   "source": "Asoudeh et coll. (2022) · Front Nutr · café et polyarthrite (méta-analyse)",
+   "url": "https://doi.org/10.3389/fnut.2022.822557"
+  },
+  "cafe_intestin_irritable": {
+   "source": "Lee et coll. (2023) · Nutrients · café et intestin irritable (méta-analyse)",
+   "url": "https://doi.org/10.3390/nu15224745"
+  },
+  "cafe_alopecie": {
+   "source": "Dhurat et coll. (2017) · Skin Pharmacol Physiol · lotion à la caféine contre minoxidil",
+   "url": "https://doi.org/10.1159/000481141"
+  },
+  "cafe_fibromes": {
+   "source": "Li et coll. (2026) · Int J Gynaecol Obstet · caféine et fibromes (NHANES)",
+   "url": "https://doi.org/10.1002/ijgo.70727"
+  },
+  "cafe_endometriose": {
+   "source": "Kechagias et coll. (2021) · Nutrients · caféine et endométriose (méta-analyse)",
+   "url": "https://doi.org/10.3390/nu13103457"
+  },
+  "cafe_dt1": {
+   "source": "Watson et coll. (2000) · Diabetes Care · caféine et hypoglycémies (diabète de type 1)",
+   "url": "https://doi.org/10.2337/diacare.23.4.455"
+  },
+  "cafe_polykystose": {
+   "source": "McKenzie et coll. (2018) · BMC Nephrol · caféine et polykystose (cohorte CRISP)",
+   "url": "https://doi.org/10.1186/s12882-018-1182-0"
+  },
+  "cafe_cataracte": {
+   "source": "Qi et coll. (2024) · Clin Nutr ESPEN · café, thé et cataracte (UK Biobank)",
+   "url": "https://doi.org/10.1016/j.clnesp.2024.05.006"
+  },
+  "cafe_diverticulite": {
+   "source": "Zhou et coll. (2025) · Food Sci Nutr · café et maladies digestives (cohorte)",
+   "url": "https://doi.org/10.1002/fsn3.71271"
+  },
+  "cafe_sla": {
+   "source": "Zhang et coll. (2022) · ALS FTD · café et SLA (randomisation mendélienne)",
+   "url": "https://doi.org/10.1080/21678421.2022.2047204"
+  },
+  "cafe_cancer_poumon": {
+   "source": "Jabbari et coll. (2024) · Sci Rep · café et cancer du poumon (méta-analyse)",
+   "url": "https://doi.org/10.1038/s41598-024-62619-6"
   }
  },
  "maladies": [
@@ -8203,6 +8351,32 @@
      ],
      "source": "leng2026_muscle_mrc",
      "resume": "Plus de muscle"
+    },
+    {
+     "id": "cafe_mrc",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "G1",
+      "G2",
+      "G3a",
+      "G3b",
+      "G4",
+      "G5"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse de 12 études (505 841 personnes)",
+     "effet": "Risque de maladie rénale chronique −14 % (RR 0,86), davantage à partir de 2 tasses par jour.",
+     "mecanisme": "Hypothèse : polyphénols antioxydants, meilleure sensibilité à l'insuline.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. En cas d'insuffisance rénale avancée, attention au potassium du café.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "cafe_mrc",
+     "resume": "Moins de maladie rénale"
     }
    ],
    "guerison": [
@@ -9328,6 +9502,28 @@
      ],
      "source": "jiang2026_telemedecine_dt2",
      "resume": "Meilleur contrôle"
+    },
+    {
+     "id": "cafe_dt2",
+     "nom": "Café",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "prediabete",
+      "diabete",
+      "diabete_rein"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "30 études (1 185 210 personnes)",
+     "effet": "Risque de diabète −29 % pour environ 5 tasses par jour (RR 0,71) ; −6 % par tasse quotidienne.",
+     "mecanisme": "Acide chlorogénique et magnésium : meilleure sensibilité à l'insuline.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "cafe_dt2",
+     "resume": "Diabète −29 %"
     }
    ],
    "guerison": [
@@ -9842,6 +10038,32 @@
      ],
      "source": "benido2023_sitagliptine",
      "resume": "6 ans sans insuline"
+    },
+    {
+     "id": "cafe_dt1",
+     "nom": "Caféine (perception des hypoglycémies)",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "stade1_2",
+      "recent",
+      "installe"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Essai croisé",
+     "effet": "Hypoglycémies mieux ressenties (signes d'alerte plus intenses) ; épisodes ressentis plus fréquents ; glycémie moyenne inchangée.",
+     "mecanisme": "Renforce les signaux d'alerte de l'hypoglycémie.",
+     "prudence": "Petit essai ; tension un peu plus haute chez les femmes.",
+     "zones": [
+      "pancreas",
+      "eye_l",
+      "eye_r",
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "cafe_dt1",
+     "resume": "Hypoglycémies mieux senties"
     }
    ],
    "lacune": "Aucune substance naturelle avec un essai randomisé démontrant un effet sur le diabète de type 1 n'a été retrouvée dans les sources consultées à ce jour.",
@@ -10949,6 +11171,30 @@
      ],
      "source": "fateh2024_chia",
      "resume": "Petit effet"
+    },
+    {
+     "id": "cafe_hta",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "elevee",
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "25 études",
+     "effet": "Risque d'hypertension −7 % dans les cohortes (RR 0,93).",
+     "mecanisme": "La tension monte brièvement après une tasse, mais l'habitude ne l'élève pas au long cours.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. Une tasse peut monter la tension pendant quelques heures.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "cafe_hta",
+     "resume": "Pas d'hypertension"
     }
    ],
    "guerison": [
@@ -11543,6 +11789,27 @@
      ],
      "source": "banerjee2021_symbad",
      "resume": "Inefficace"
+    },
+    {
+     "id": "cafe_alzheimer",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "precoce",
+      "modere"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse de cohortes",
+     "effet": "Café : pas de baisse nette du risque de démence (RR 0,95, non significatif), relation en U ; le thé fait mieux (−16 %).",
+     "mecanisme": "Hypothèse : caféine et antioxydants.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_alzheimer",
+     "resume": "Effet incertain"
     }
    ],
    "guerison": [
@@ -12017,6 +12284,27 @@
      ],
      "resume": "Laboratoire",
      "source": "pm42871051"
+    },
+    {
+     "id": "cafe_parkinson",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "installe"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse de cohortes",
+     "effet": "Risque de Parkinson −20 % (HR 0,80) ; chez les malades, progression plus lente (HR 0,83).",
+     "mecanisme": "Bloque les récepteurs A2A de l'adénosine, protège les neurones à dopamine.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_parkinson",
+     "resume": "Risque −20 %, progression ralentie"
     }
    ],
    "lacune": "La lévodopa du commerce reste la référence des symptômes ; la source qui la classe n'a pas encore été intégrée au registre.",
@@ -12698,6 +12986,27 @@
      ],
      "source": "ic_attract",
      "resume": "Décès −30 %"
+    },
+    {
+     "id": "cafe_insuffisance_cardiaque",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "fer",
+      "autre"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Cohorte UK Biobank",
+     "effet": "1 à 2 tasses par jour : risque −12 % (HR 0,88) ; plus de 6 tasses : risque +21 % (HR 1,21).",
+     "mecanisme": "Hypothèse : effet diurétique et métabolique ; excès nuisible.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "heart"
+     ],
+     "source": "cafe_insuffisance_cardiaque",
+     "resume": "Modéré oui, excès non"
     }
    ],
    "guerison": [
@@ -13849,6 +14158,27 @@
      ],
      "source": "diasrato2026_exercice_pcr",
      "resume": "Pas d'effet sur la tumeur"
+    },
+    {
+     "id": "cafe_cancer_sein",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "precoce",
+      "metastatique"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "26 études",
+     "effet": "Risque −5 % (RR 0,95) chez les fortes consommatrices.",
+     "mecanisme": "Hypothèse : polyphénols et métabolisme des estrogènes.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "breast_l"
+     ],
+     "source": "cafe_cancer_sein",
+     "resume": "Risque −5 %"
     }
    ],
    "guerison": [
@@ -14337,6 +14667,29 @@
      ],
      "source": "pm36810084",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_cancer_prostate",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "prevention",
+      "localise",
+      "metastatique_hs",
+      "resistant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "16 cohortes (1 081 586 hommes)",
+     "effet": "Risque −9 % (RR 0,91) ; −1,2 % par tasse quotidienne.",
+     "mecanisme": "Hypothèse : antioxydants, sensibilité à l'insuline.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "prostate"
+     ],
+     "source": "cafe_cancer_prostate",
+     "resume": "Risque −9 %"
     }
    ],
    "guerison": [
@@ -15621,6 +15974,28 @@
      ],
      "source": "pm33883985",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_cancer_colorectal",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "risque",
+      "local",
+      "avance"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "1 171 patients d'un essai de chimiothérapie",
+     "effet": "Survie meilleure chez les buveurs de café ; 4 tasses ou plus par jour : décès −36 % (HR 0,64).",
+     "mecanisme": "Hypothèse : caféine et polyphénols antitumoraux.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. Ne remplace jamais le traitement du cancer.",
+     "zones": [
+      "colon"
+     ],
+     "source": "cafe_cancer_colorectal",
+     "resume": "Survie meilleure"
     }
    ],
    "guerison": [
@@ -16215,6 +16590,28 @@
      ],
      "source": "fib_simva_wnt",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_fibromes",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "symptomatique",
+      "desir_grossesse",
+      "prevention"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Enquête NHANES",
+     "effet": "Courbe en deux temps : petites doses (moins de 72 mg par jour, moins d'une tasse) associées à moins de fibromes, plus fortes doses à davantage.",
+     "mecanisme": "Hypothèse : effet sur les estrogènes.",
+     "prudence": "Étude transversale ; limiter à une tasse par jour en cas de fibromes.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "cafe_fibromes",
+     "resume": "Petite dose seulement"
     }
    ],
    "guerison": [
@@ -16914,6 +17311,27 @@
      ],
      "source": "foie_pyrvinium",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_mash",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "steatose",
+      "mash"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "7 études",
+     "effet": "Risque de foie gras −6 % chez les plus forts consommateurs (RR 0,94).",
+     "mecanisme": "Antifibrose et antioxydant pour le foie.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "liver"
+     ],
+     "source": "cafe_mash",
+     "resume": "Moins de foie gras"
     }
    ],
    "guerison": [
@@ -18125,6 +18543,27 @@
      ],
      "source": "golla2026_epcog",
      "resume": "Meilleur accompagnement"
+    },
+    {
+     "id": "cafe_glioblastome",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "nouveau",
+      "recidive"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse dose-réponse",
+     "effet": "Risque de gliome −3 % par tasse quotidienne (RR 0,97).",
+     "mecanisme": "Hypothèse : caféine et antioxydants.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_glioblastome",
+     "resume": "Risque −3 % par tasse"
     }
    ],
    "guerison": [
@@ -18547,6 +18986,28 @@
      ],
      "source": "pm28940685",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_cancer_pancreas",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "opere",
+      "msi"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Analyses génétiques Asie et Europe",
+     "effet": "Pas de lien entre le café et le cancer du pancréas (OR 1,10, non significatif).",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "cafe_cancer_pancreas",
+     "resume": "Sans effet net"
     }
    ],
    "guerison": [
@@ -18958,6 +19419,27 @@
      ],
      "source": "smarsly2026_montelukast_uvea",
      "resume": "Médicament de l'asthme détourné"
+    },
+    {
+     "id": "cafe_melanome",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "opere",
+      "metastatique"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Cohortes prospectives",
+     "effet": "Risque −3 % par tasse quotidienne (RR 0,97).",
+     "mecanisme": "Hypothèse : protection de l'ADN contre les UV.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "skin"
+     ],
+     "source": "cafe_melanome",
+     "resume": "Risque −3 % par tasse"
     }
    ],
    "guerison": [
@@ -19542,6 +20024,30 @@
      ],
      "source": "pm40849021",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_cancer_poumon",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "depistage",
+      "opere",
+      "stade3"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Cohortes prospectives",
+     "effet": "Risque +6 % par tasse quotidienne (RR 1,06), en partie lié au tabac associé.",
+     "mecanisme": "Confusion probable avec le tabac.",
+     "prudence": "Association observée, probablement due au tabac.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "cafe_cancer_poumon",
+     "resume": "Lié au tabac"
     }
    ],
    "guerison": [
@@ -20370,6 +20876,28 @@
      ],
      "source": "pm25234313",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_polykystose",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "avance"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Cohorte CRISP",
+     "effet": "Croissance des reins un peu plus rapide (+0,6 % par an) ; aucun effet sur la fonction rénale, la dialyse ou les décès.",
+     "mecanisme": "La caféine élève l'AMP cyclique qui fait grossir les kystes.",
+     "prudence": "Consommation modérée seulement.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "cafe_polykystose",
+     "resume": "Effet faible"
     }
    ],
    "guerison": [
@@ -22386,6 +22914,29 @@
      ],
      "resume": "Laboratoire",
      "source": "pm38518604"
+    },
+    {
+     "id": "cafe_cancer_ovaire",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "prevention_brca",
+      "resistant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "13 effets combinés",
+     "effet": "Pas de lien net (RR 1,08, non significatif).",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "cafe_cancer_ovaire",
+     "resume": "Sans effet net"
     }
    ],
    "guerison": [
@@ -22787,6 +23338,29 @@
      ],
      "source": "pm41625254",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_cancer_estomac",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "prevention",
+      "precoce",
+      "operable",
+      "avance"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "22 études",
+     "effet": "Pas de lien net (RR 0,94, non significatif).",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "cafe_cancer_estomac",
+     "resume": "Sans effet net"
     }
    ],
    "guerison": [
@@ -23527,6 +24101,29 @@
      ],
      "source": "lin2021_arb_nasopharynx",
      "resume": "Associés à une meilleure survie"
+    },
+    {
+     "id": "cafe_cancer_orl",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "avance",
+      "localement_avance"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse par localisation",
+     "effet": "Cancer du pharynx −20 % (OR 0,80) ; mais cancer du larynx +13 % (OR 1,13).",
+     "mecanisme": "Hypothèse : antioxydants ; boissons très chaudes irritantes.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. Ne pas boire brûlant.",
+     "zones": [
+      "pharynx",
+      "larynx",
+      "tongue"
+     ],
+     "source": "cafe_cancer_orl",
+     "resume": "Pharynx −20 %"
     }
    ],
    "guerison": [
@@ -24453,6 +25050,27 @@
      ],
      "source": "pm40215775",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_polyarthrite",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "recente"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Cohortes prospectives",
+     "effet": "Risque de polyarthrite +30 % chez les gros buveurs (RR 1,30), et +89 % avec le décaféiné.",
+     "mecanisme": "Hypothèse : substances du procédé de décaféination.",
+     "prudence": "Association observée ; limiter les grandes quantités, surtout de décaféiné.",
+     "zones": [
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "cafe_polyarthrite",
+     "resume": "Risque augmenté"
     }
    ],
    "guerison": [
@@ -25581,6 +26199,27 @@
      ],
      "resume": "Laboratoire",
      "source": "pm41843680"
+    },
+    {
+     "id": "cafe_sep",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "poussees",
+      "progressive"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "8 études",
+     "effet": "Risque de sclérose en plaques −22 % (OR 0,78).",
+     "mecanisme": "Hypothèse : anti-inflammatoire et protection des nerfs.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_sep",
+     "resume": "Risque −22 %"
     }
    ],
    "guerison": [
@@ -26576,6 +27215,26 @@
      ],
      "resume": "Laboratoire",
      "source": "pm40890443"
+    },
+    {
+     "id": "cafe_intestin_irritable",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse",
+     "effet": "Buveurs de café moins souvent atteints (OR 0,84) ; mais le café peut déclencher des symptômes chez certains.",
+     "mecanisme": "Stimule le côlon.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. Réduire si le café déclenche diarrhée ou douleurs.",
+     "zones": [
+      "colon"
+     ],
+     "source": "cafe_intestin_irritable",
+     "resume": "Effet variable"
     }
    ],
    "guerison": [
@@ -26869,6 +27528,27 @@
      ],
      "source": "liu2026_acupuncture_opioides",
      "resume": "Renforce les laxatifs"
+    },
+    {
+     "id": "cafe_constipation",
+     "nom": "Café",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "chronique",
+      "enfant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "32 essais randomisés (4 999 patients)",
+     "effet": "Après chirurgie digestive, premières selles 13 heures plus tôt et séjour plus court ; la caféine seule ne suffit pas.",
+     "mecanisme": "Stimule les contractions de l'intestin (pas seulement par la caféine).",
+     "prudence": "À l'avis du chirurgien après l'opération.",
+     "zones": [
+      "colon"
+     ],
+     "source": "cafe_constipation",
+     "resume": "Intestin relancé"
     }
    ],
    "guerison": [
@@ -27058,6 +27738,28 @@
      ],
      "source": "park2019_antibio_1j",
      "resume": "Un jour suffit"
+    },
+    {
+     "id": "cafe_diverticulite",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "prevention",
+      "simple",
+      "recidivante"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Grande cohorte prospective",
+     "effet": "Le café sans sucre est associé à moins de maladies digestives, dont la diverticulose.",
+     "mecanisme": "Hypothèse : fibres solubles et microbiote.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "colon"
+     ],
+     "source": "cafe_diverticulite",
+     "resume": "Moins de diverticules"
     }
    ],
    "guerison": [
@@ -27553,6 +28255,27 @@
      ],
      "source": "zhang2025_nspc_sla",
      "resume": "Piste expérimentale"
+    },
+    {
+     "id": "cafe_sla",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "debut",
+      "sod1"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Analyse génétique",
+     "effet": "Aucun lien entre le café et la SLA.",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_sla",
+     "resume": "Sans effet"
     }
    ],
    "guerison": [
@@ -31756,6 +32479,28 @@
      ],
      "source": "pm25302540",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_endometriose",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "douloureuse"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse",
+     "effet": "Pas de lien d'ensemble ; risque augmenté seulement avec une forte consommation (RR 1,30).",
+     "mecanisme": "—",
+     "prudence": "Limiter les fortes consommations.",
+     "zones": [
+      "uterus",
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "cafe_endometriose",
+     "resume": "Excès à éviter"
     }
    ],
    "guerison": [
@@ -32822,6 +33567,29 @@
      ],
      "source": "pm26792726",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_osteoporose",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "osteopenie",
+      "osteoporose"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "14 études (195 992 personnes)",
+     "effet": "Pas de lien net avec les fractures de hanche (RR 0,94, non significatif).",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. Garder des apports suffisants en calcium.",
+     "zones": [
+      "hip_l",
+      "hip_r",
+      "pelvis"
+     ],
+     "source": "cafe_osteoporose",
+     "resume": "Sans effet net"
     }
    ],
    "guerison": [
@@ -36116,6 +36884,28 @@
      ],
      "resume": "Laboratoire",
      "source": "pm36662053"
+    },
+    {
+     "id": "cafe_cataracte",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "installee",
+      "prevention"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "444 787 personnes",
+     "effet": "2 à 3 tasses par jour : risque un peu plus bas (HR 0,97) ; relation en J.",
+     "mecanisme": "Hypothèse : antioxydants du cristallin.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ],
+     "source": "cafe_cataracte",
+     "resume": "Risque un peu plus bas"
     }
    ],
    "guerison": [
@@ -37467,6 +38257,26 @@
      ],
      "source": "silalahi2024_fop_migraine",
      "resume": "Réduit sans guérir"
+    },
+    {
+     "id": "cafe_migraine",
+     "nom": "Caféine ajoutée à l'antidouleur",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "episodique"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "20 études (7 238 personnes)",
+     "effet": "Avec 100 mg de caféine ou plus, 5 à 10 % de patients en plus bien soulagés (1 patient de plus pour 14 traités).",
+     "mecanisme": "Renforce l'effet du paracétamol ou de l'ibuprofène.",
+     "prudence": "L'abus d'antidouleurs avec caféine peut entretenir les maux de tête.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_migraine",
+     "resume": "Antidouleur renforcé"
     }
    ],
    "guerison": [
@@ -37781,6 +38591,28 @@
      ],
      "source": "pm24137243",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_reflux",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "symptomes",
+      "resistant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "40 études (122 074 personnes)",
+     "effet": "Reflux un peu plus fréquent chez les buveurs de café (OR 1,18).",
+     "mecanisme": "Relâche le sphincter de l'œsophage.",
+     "prudence": "À réduire si le café déclenche les brûlures.",
+     "zones": [
+      "esophagus",
+      "stomach"
+     ],
+     "source": "cafe_reflux",
+     "resume": "Peut aggraver"
     }
    ],
    "guerison": [
@@ -38183,6 +39015,29 @@
      ],
      "source": "lavignera2026_regimes_fer",
      "resume": "Le régime le plus favorable"
+    },
+    {
+     "id": "cafe_anemie_fer",
+     "nom": "Café",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "adulte",
+      "grossesse",
+      "enfant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Études d'absorption chez l'humain",
+     "effet": "Le café pris avec le repas ou 1 heure après diminue l'absorption du fer, selon la dose.",
+     "mecanisme": "Les polyphénols fixent le fer.",
+     "prudence": "Prendre le café à distance des repas et du fer (au moins 1 heure avant).",
+     "zones": [
+      "spleen",
+      "heart"
+     ],
+     "source": "cafe_anemie_fer",
+     "resume": "Freine le fer"
     }
    ],
    "guerison": [
@@ -38493,6 +39348,28 @@
      ],
      "source": "pm_abra",
      "resume": "Moins d'échecs"
+    },
+    {
+     "id": "cafe_asthme",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "leger",
+      "persistant"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "7 petits essais (75 personnes)",
+     "effet": "Fonction respiratoire légèrement améliorée jusqu'à 2 heures après la prise.",
+     "mecanisme": "Proche de la théophylline : dilate les bronches.",
+     "prudence": "Arrêter le café 4 heures avant une spirométrie (fausse les résultats) ; ne remplace pas l'inhalateur.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "cafe_asthme",
+     "resume": "Bronches un peu ouvertes"
     }
    ],
    "guerison": [
@@ -40047,6 +40924,28 @@
      ],
      "source": "pm39547405",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_alopecie",
+     "nom": "Lotion à la caféine",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "androgenetique",
+      "pelade",
+      "chimiotherapie"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Essai randomisé ouvert chez des hommes",
+     "effet": "Lotion à 0,2 % de caféine : cheveux en pousse +10,6 %, aussi bien que le minoxidil 5 % (+11,7 %) à 6 mois.",
+     "mecanisme": "La caféine stimule le follicule pileux.",
+     "prudence": "Calvitie masculine seulement ; essai ouvert.",
+     "zones": [
+      "skin"
+     ],
+     "source": "cafe_alopecie",
+     "resume": "Aussi bien que le minoxidil"
     }
    ],
    "guerison": [
@@ -40280,6 +41179,26 @@
      ],
      "source": "yang2026_acupuncture_insomnie",
      "resume": "Mieux classée que les somnifères"
+    },
+    {
+     "id": "cafe_insomnie",
+     "nom": "Café",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "Méta-analyse d'essais",
+     "effet": "Moins de sommeil total et de sommeil profond ; une tasse doit être prise au moins 8,8 heures avant le coucher.",
+     "mecanisme": "Bloque l'adénosine, signal du sommeil.",
+     "prudence": "Pas de café l'après-midi en cas d'insomnie.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_insomnie",
+     "resume": "À éviter le soir"
     }
    ],
    "guerison": [
@@ -40572,6 +41491,26 @@
      ],
      "source": "pm38266974",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "cafe_depression",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "episode"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "12 études (346 913 personnes)",
+     "effet": "Risque de dépression −24 % (RR 0,76), relation en J (l'excès n'aide plus).",
+     "mecanisme": "Caféine stimulante, effet sur la dopamine.",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir. L'excès augmente l'anxiété.",
+     "zones": [
+      "brain"
+     ],
+     "source": "cafe_depression",
+     "resume": "Risque −24 %"
     }
    ],
    "guerison": [
@@ -41178,6 +42117,28 @@
      ],
      "resume": "Petite baisse",
      "source": "pm30845731"
+    },
+    {
+     "id": "cafe_goutte",
+     "nom": "Café",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "recidivante",
+      "crise"
+     ],
+     "dose": "Tasses de café par jour",
+     "duree": "Habitude",
+     "population": "11 études",
+     "effet": "Pas de différence nette d'acide urique ni de goutte entre forts et faibles buveurs.",
+     "mecanisme": "—",
+     "prudence": "Association observée dans des études d'observation, pas une preuve de cause ; café sans sucre ; éviter les grandes quantités (plus de 6 tasses), pendant la grossesse et le soir.",
+     "zones": [
+      "knee_l",
+      "knee_r"
+     ],
+     "source": "cafe_goutte",
+     "resume": "Pas d'effet net"
     }
    ],
    "guerison": [

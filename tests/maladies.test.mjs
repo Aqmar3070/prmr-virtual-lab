@@ -40,7 +40,7 @@ test('Recherche par nom courant et stades du diabète',()=>{
  assert.equal(chercherMaladies(registre,'insuffisance renale')[0].id,'mrc');
  assert.ok(chercherMaladies(registre,'Diabète').length>=2);
  const dt2=registre.maladies.find(m=>m.id==='dt2');
- assert.deepEqual(ids(dt2,'prediabete').sort(),['aloe_vera_dt2','curcuma_prevention','metformine_prevention','mode_de_vie','moringa_dt2','pioglitazone_prevention']);
+ assert.deepEqual(ids(dt2,'prediabete').sort(),['aloe_vera_dt2','cafe_dt2','curcuma_prevention','metformine_prevention','mode_de_vie','moringa_dt2','pioglitazone_prevention']);
  assert.ok(zonesPour(dt2,'diabete_rein').zones.includes('kidney_l'));
 });
 
@@ -882,4 +882,10 @@ test('Lot 73 : poumons (tréprostinil inhalé, mépolizumab, valves, ventilation
  const m=id=>registre.maladies.find(x=>x.id===id);
  assert.ok(m('fibrose_pulmonaire').substances.some(x=>x.id==='treprostinil_fpi'));
  for(const s of ['mepolizumab_bpco','valves_bronchiques','vni_domicile']) assert.ok(m('bpco').substances.some(x=>x.id===s),s);
+});
+
+test('Lot 74 : café intégré dans les maladies (prévention, traitement et risques)',()=>{
+ const avec=registre.maladies.filter(m=>m.substances.some(s=>s.id.startsWith('cafe')));
+ assert.ok(avec.length>=40, String(avec.length));
+ for(const d of ['mrc','dt2','parkinson','constipation','anemie_fer','insomnie']) assert.ok(registre.maladies.find(m=>m.id===d).substances.some(s=>s.id==='cafe_'+d),d);
 });
