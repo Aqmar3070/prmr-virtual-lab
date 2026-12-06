@@ -919,3 +919,7 @@ test('Fiches nouvelles (série 3) : cœur et vaisseaux',()=>{
 test('Fiches nouvelles (série 4) : nerfs, santé mentale, ménopause',()=>{
  for(const id of ['nevralgie_trijumeau','cephalee_tension','algie_vasculaire','canal_carpien','paralysie_faciale','vertige_positionnel','jambes_sans_repos','myasthenie','guillain_barre','anxiete','panique','bipolaire','schizophrenie','menopause','meniere']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
 });
+
+test('Fiches nouvelles (série 5) : thyroïde et digestif',()=>{
+ for(const id of ['hypothyroidie','hyperthyroidie','gastrite','calculs_biliaires','pancreatite','fissure_anale','hernie_inguinale','appendicite']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+});

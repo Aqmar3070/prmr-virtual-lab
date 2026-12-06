@@ -814,5 +814,45 @@
   "pm": "\"meniere disease\"[mh] OR \"Meniere\"[tiab]",
   "ct": "Meniere Disease",
   "ot": "MONDO_0007972"
+ },
+ "hypothyroidie": {
+  "pm": "hypothyroidism[mh] OR hypothyroidism[tiab] OR \"Hashimoto\"[tiab]",
+  "ct": "Hypothyroidism",
+  "ot": "MONDO_0005420"
+ },
+ "hyperthyroidie": {
+  "pm": "\"graves disease\"[mh] OR \"Graves disease\"[tiab] OR hyperthyroidism[tiab]",
+  "ct": "Graves Disease",
+  "ot": "MONDO_0005364"
+ },
+ "gastrite": {
+  "pm": "\"helicobacter infections\"[mh] OR \"Helicobacter pylori\"[tiab]",
+  "ct": "Helicobacter Pylori Infection",
+  "ot": "MONDO_0004966"
+ },
+ "calculs_biliaires": {
+  "pm": "cholelithiasis[mh] OR gallstones[tiab] OR cholecystitis[tiab]",
+  "ct": "Cholelithiasis",
+  "ot": "MONDO_0012672"
+ },
+ "pancreatite": {
+  "pm": "pancreatitis[mh] OR \"acute pancreatitis\"[tiab]",
+  "ct": "Acute Pancreatitis",
+  "ot": "MONDO_0006515"
+ },
+ "fissure_anale": {
+  "pm": "\"fissure in ano\"[mh] OR \"anal fissure\"[tiab]",
+  "ct": "Anal Fissure",
+  "ot": "HP_0012390"
+ },
+ "hernie_inguinale": {
+  "pm": "\"hernia, inguinal\"[mh] OR \"inguinal hernia\"[tiab]",
+  "ct": "Inguinal Hernia",
+  "ot": "HP_0000023"
+ },
+ "appendicite": {
+  "pm": "appendicitis[mh] OR appendicitis[tiab]",
+  "ct": "Appendicitis",
+  "ot": "MONDO_0005649"
  }
 }
