@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
-import {filtrer,departager,urgence,zonesDe,chercher} from "../src/symptomes.mjs";
+import {filtrer,correspondances,pistesSoin,departager,urgence,zonesDe,chercher} from "../src/symptomes.mjs";
 const data=JSON.parse(readFileSync(new URL("../research-data/symptomes.json",import.meta.url)));
 const registre=JSON.parse(readFileSync(new URL("../research-data/maladies.json",import.meta.url)));
 const msd=new Set(JSON.parse(readFileSync(new URL("../research-data/msd-sujets-fr.json",import.meta.url))));
@@ -38,4 +38,25 @@ test("Sexe, départage, urgence, zones, recherche",()=>{
  assert.ok(urgence(data,new Set(["fievre","raideur_nuque"])));assert.ok(!urgence(data,new Set(["fievre"])));
  assert.ok(zonesDe(data,new Set(["cephalee"])).includes("brain"));
  assert.ok(chercher(data,"nuque").some(s=>s.id==="raideur_nuque"));
+});
+
+test("Plus on coche de symptômes, plus la liste se réduit (maladies présentant TOUS les symptômes)",()=>{
+ const choix=new Set();let avant=Infinity;
+ for(const s of ["fievre","cephalee","raideur_nuque"]){choix.add(s);const {exactes}=correspondances(data,choix,"male");
+  assert.ok(exactes.length<=avant,s);assert.ok(exactes.every(r=>!r.absents.length));avant=exactes.length;}
+ assert.ok(correspondances(data,choix,"male").exactes.some(r=>r.m.id==="meningite"));
+ // Aucune maladie complète : on propose à part celles à qui il manque un seul symptôme.
+ const {exactes,proches}=correspondances(data,new Set(["fievre","frissons","toux","plaie_pied"]),"male");
+ if(!exactes.length)assert.ok(proches.every(r=>r.absents.length===1));
+});
+
+test("Pistes de solution : traitements classiques et naturels testés chez l'humain, favorables",()=>{
+ const fiche=id=>registre.maladies.find(m=>m.id===id);
+ const p=pistesSoin(fiche("hta"));
+ assert.ok(p.classiques.length&&p.naturels.length);
+ for(const s of [...p.classiques,...p.naturels]){assert.ok(["forte","moyenne","faible"].includes(s.force));assert.ok(!s.id.startsWith("cafe"));}
+ assert.ok(p.classiques.every(s=>s.type==="medicament"));
+ assert.ok(p.naturels.every(s=>s.type==="naturel"||s.type==="regime"));
+ assert.ok(!pistesSoin(fiche("fibromes")).classiques.some(s=>s.id==="ulipristal"));
+ assert.equal(pistesSoin(undefined),null);
 });

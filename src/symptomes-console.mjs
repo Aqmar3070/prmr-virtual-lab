@@ -1,5 +1,5 @@
 // Vue Symptômes : symptômes à gauche, corps 3D au centre, maladies correspondantes à droite.
-import {filtrer,departager,urgence,zonesDe,chercher} from "./symptomes.mjs?v=aff27699df";
+import {correspondances,pistesSoin,departager,urgence,zonesDe,chercher} from "./symptomes.mjs?v=16808d7af4";
 
 const $=id=>document.getElementById("sy-"+id);
 const MSD="https://www.msdmanuals.com/fr/professional/";
@@ -7,7 +7,8 @@ const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.te
 const sexe=()=>document.querySelector("#sex-choice [aria-pressed=true]")?.dataset.sex||"male";
 const active=()=>document.body.dataset.vue==="symptomes";
 const choix=new Set();
-let data=null,parId=new Map(),ouverts=new Set();
+let data=null,parId=new Map(),ouverts=new Set(),fiches=new Map();
+const FORCE={forte:"Preuve forte",moyenne:"Preuve moyenne",faible:"Preuve faible"};
 
 function bouton(s){
  const b=el("button",s.nom,"sy-symptome");b.type="button";b.dataset.symptome=s.id;
@@ -47,6 +48,7 @@ function carte({m,communs,absents}){
  for(const id of m.symptomes){const s=parId.get(id);const t=el("button",s.nom,choix.has(id)?"sy-signe sy-ok":"sy-signe");t.type="button";t.title=choix.has(id)?"Symptôme coché":"Ajouter ce symptôme";t.onclick=()=>basculer(id);ul.append(t);}
  d.append(ul);
  if(absents.length)d.append(el("p","Non décrits dans cette fiche : "+absents.map(id=>parId.get(id).nom).join(", ")+".","sy-absents"));
+ d.append(soins(m));
  const liens=el("p",null,"sy-liens");
  if(m.fiche){const a=el("a","Fiche PRMR : Guéris · Testés · Pistes");a.href="?vue=maladies&maladie="+encodeURIComponent(m.id);liens.append(a);}
  if(m.msd){const a=el("a","Manuel MSD");a.href=MSD+m.msd;a.target="_blank";a.rel="noopener noreferrer";liens.append(a);}
@@ -54,22 +56,42 @@ function carte({m,communs,absents}){
  d.append(liens);return d;
 }
 
+function colonne(titre,liste,vide){
+ const c=el("div",null,"sy-soin-col");c.append(el("h4",titre));
+ if(!liste.length){c.append(el("p",vide,"sy-soin-vide"));return c;}
+ const ul=el("ul");
+ for(const s of liste){const li=el("li");li.append(el("b",s.nom));li.append(el("span",(s.resume?s.resume+" · ":"")+FORCE[s.force],"sy-soin-force"));li.title=s.effet+(s.prudence?"\nPrudence : "+s.prudence:"");ul.append(li);}
+ c.append(ul);return c;
+}
+function soins(m){
+ const box=el("div",null,"sy-soins");box.append(el("h4","Pistes de solution","sy-soins-titre"));
+ const p=pistesSoin(fiches.get(m.id));
+ if(!p){box.append(el("p","Traitements pas encore étudiés dans le laboratoire pour cette maladie : voir la rubrique Traitement du Manuel MSD ci-dessous.","sy-soin-vide"));return box;}
+ const g=el("div",null,"sy-soin-grille");
+ g.append(colonne("Traitement classique",p.classiques,"Aucun médicament testé retenu dans la fiche."));
+ g.append(colonne("Naturel : plantes, vitamines, minéraux, alimentation",p.naturels,"Aucune substance naturelle testée chez l'humain dans la fiche."));
+ box.append(g);
+ box.append(el("p","Orientation tirée des études de la fiche, pas une prescription : avis d'un médecin ou d'un pharmacien avant toute prise, surtout avec d'autres traitements, une grossesse ou une maladie des reins ou du foie.","sy-soin-note"));
+ return box;
+}
+
 let limite=30;
 function rendreDroite(){
- const res=filtrer(data,choix,sexe());
- $("n").textContent=String(res.length);
- const complets=res.filter(r=>!r.absents.length).length;
+ const {exactes,proches}=choix.size?correspondances(data,choix,sexe()):{exactes:[],proches:[]};
+ $("n").textContent=choix.size?String(exactes.length):"";
  $("alerte").hidden=!urgence(data,choix);
  const dest=$("resultats");dest.replaceChildren();
- if(!choix.size)dest.append(el("p","Cliquez un symptôme à gauche : toutes les maladies où il apparaît s'affichent ici. Chaque symptôme ajouté réduit la liste.","sy-vide"));
- else if(!res.length)dest.append(el("p","Aucune maladie du registre ne présente ces symptômes.","sy-vide"));
- else{
-  dest.append(el("p",complets?complets+" maladie(s) présentent tous vos symptômes ; les suivantes en partagent une partie.":"Aucune maladie ne présente tous vos symptômes : voici les plus proches. Le score indique combien de vos symptômes chacune explique.","sy-resume"));
-  for(const r of res.slice(0,limite))dest.append(carte(r));
-  if(res.length>limite){const b=el("button","Afficher les "+(res.length-limite)+" autres","sy-plus");b.type="button";b.onclick=()=>{limite=res.length;rendreDroite();};dest.append(b);}
+ if(!choix.size)dest.append(el("p","Cochez un symptôme à gauche : les maladies qui le présentent s'affichent ici. Chaque symptôme ajouté réduit la liste, jusqu'à ne garder que celles qui présentent tous vos symptômes.","sy-vide"));
+ else if(exactes.length){
+  dest.append(el("p",exactes.length===1?"Une seule maladie présente tous vos symptômes.":exactes.length+" maladies présentent tous vos symptômes. Ajoutez un symptôme pour réduire la liste.","sy-resume"));
+  for(const r of exactes.slice(0,limite))dest.append(carte(r));
+  if(exactes.length>limite){const b=el("button","Afficher les "+(exactes.length-limite)+" autres","sy-plus");b.type="button";b.onclick=()=>{limite=exactes.length;rendreDroite();};dest.append(b);}
+ }else{
+  dest.append(el("p","Aucune maladie du registre ne présente tous ces symptômes à la fois."+(proches.length?" Voici celles à qui il n'en manque qu'un (le symptôme manquant est indiqué) :":" Retirez un symptôme pour élargir."),"sy-resume"));
+  for(const r of proches.slice(0,limite))dest.append(carte(r));
  }
  const aff=$("affiner");aff.replaceChildren();
- const dep=choix.size?departager(res,choix):[];
+ const dep=exactes.length>1?departager(exactes,choix):[];
  if(dep.length){aff.append(el("h3","Pour affiner, le sujet a-t-il aussi :"));const box=el("div",null,"sy-liste");box.append(...dep.map(id=>bouton(parId.get(id))));aff.append(box);}
 }
 
@@ -86,4 +108,5 @@ document.addEventListener("xp-vue",e=>{if(e.detail==="symptomes")rendre();});
 document.addEventListener("xp-atlas-ready",envoyerAtlas);
 fetch("./research-data/symptomes.json").then(r=>{if(!r.ok)throw Error();return r.json();}).then(d=>{
  data=d;parId=new Map(d.symptomes.map(s=>[s.id,s]));$("note").textContent=d.avertissement;rendre();
+ fetch("./research-data/maladies.json").then(r=>r.ok?r.json():null).then(reg=>{if(reg){fiches=new Map(reg.maladies.map(m=>[m.id,m]));rendre();}}).catch(()=>{});
 }).catch(()=>{$("resultats").textContent="Données des symptômes indisponibles.";});
