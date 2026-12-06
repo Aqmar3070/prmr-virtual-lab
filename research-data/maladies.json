@@ -6048,6 +6048,138 @@
   "c_toripalimab_nasopharynx": {
    "source": "Mai et coll. (2023) · JAMA · essai JUPITER-02",
    "url": "https://doi.org/10.1001/jama.2023.20181"
+  },
+  "f_pneumo_court": {
+   "source": "Li et coll. (2022) · JAMA Pediatr · antibiotiques courts contre longs, pneumonie de l'enfant (méta-analyse)",
+   "url": "https://doi.org/10.1001/jamapediatrics.2022.4123"
+  },
+  "f_pneumo_zinc": {
+   "source": "Tie et coll. (2016) · Br J Nutr · zinc et pneumonie grave de l'enfant (méta-analyse)",
+   "url": "https://doi.org/10.1017/S0007114515005449"
+  },
+  "f_miel_toux": {
+   "source": "Oduwole et coll. (2012) · Cochrane · miel contre la toux aiguë de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD007094.pub3"
+  },
+  "f_menin_ceftri": {
+   "source": "Molyneux et coll. (2011) · Lancet · ceftriaxone 5 contre 10 jours, méningite de l'enfant",
+   "url": "https://doi.org/10.1016/S0140-6736(11)60580-1"
+  },
+  "f_menin_cortico": {
+   "source": "Brouwer et coll. (2015) · Cochrane · corticoïdes et méningite bactérienne",
+   "url": "https://doi.org/10.1002/14651858.CD004405.pub5"
+  },
+  "f_chol_atb": {
+   "source": "Leibovici-Weissman et coll. (2014) · Cochrane · antibiotiques et choléra",
+   "url": "https://doi.org/10.1002/14651858.CD008625.pub2"
+  },
+  "f_sro_riz": {
+   "source": "Fontaine et coll. (2000) · Cochrane · solution de réhydratation à base de riz",
+   "url": "https://doi.org/10.1002/14651858.CD001264"
+  },
+  "f_pzq": {
+   "source": "Kramer et coll. (2014) · Cochrane · traitement de la bilharziose urinaire",
+   "url": "https://doi.org/10.1002/14651858.CD000053.pub3"
+  },
+  "f_pzq_art": {
+   "source": "Yang et coll. (2026) · Infection · praziquantel + dérivés d'artémisinine (méta-analyse)",
+   "url": "https://doi.org/10.1007/s15010-026-02807-w"
+  },
+  "f_amib": {
+   "source": "Gonzales et coll. (2019) · Cochrane · traitement de la colite amibienne",
+   "url": "https://doi.org/10.1002/14651858.CD006085.pub3"
+  },
+  "f_giardia": {
+   "source": "Ordóñez-Mena et coll. (2018) · J Antimicrob Chemother · traitements de la giardiase (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1093/jac/dkx430"
+  },
+  "f_sth": {
+   "source": "Bekele et coll. (2024) · J Epidemiol Glob Health · albendazole et mébendazole chez l'enfant (méta-analyse)",
+   "url": "https://doi.org/10.1007/s44197-024-00231-7"
+  },
+  "f_papaye": {
+   "source": "Okeniyi et coll. (2007) · J Med Food · graines de papaye séchées contre les parasites intestinaux",
+   "url": "https://doi.org/10.1089/jmf.2005.065"
+  },
+  "f_teigne": {
+   "source": "Chen et coll. (2017) · J Am Acad Dermatol · antifongiques et teigne de l'enfant (revue Cochrane)",
+   "url": "https://doi.org/10.1016/j.jaad.2016.08.061"
+  },
+  "f_vvc": {
+   "source": "Denison et coll. (2020) · Cochrane · antifongiques oraux contre vaginaux (mycose vaginale)",
+   "url": "https://doi.org/10.1002/14651858.CD002845.pub3"
+  },
+  "f_vvc_probio": {
+   "source": "Zahedifard et coll. (2023) · Ethiop J Health Sci · probiotiques et mycose vaginale (méta-analyse)",
+   "url": "https://doi.org/10.4314/ejhs.v33i5.18"
+  },
+  "f_bv_dequa": {
+   "source": "Raba et coll. (2024) · JAMA Netw Open · déqualinium contre métronidazole (vaginose)",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2024.8661"
+  },
+  "f_bv_partenaire": {
+   "source": "Vodstrcil et coll. (2025) · N Engl J Med · traitement du partenaire masculin (vaginose)",
+   "url": "https://doi.org/10.1056/NEJMoa2405404"
+  },
+  "f_bv_probio": {
+   "source": "Chen et coll. (2022) · Reprod Health · probiotiques et vaginose (méta-analyse)",
+   "url": "https://doi.org/10.1186/s12978-022-01449-z"
+  },
+  "f_chlam": {
+   "source": "Geisler et coll. (2015) · N Engl J Med · azithromycine contre doxycycline (chlamydia)",
+   "url": "https://doi.org/10.1056/NEJMoa1502599"
+  },
+  "f_gono": {
+   "source": "Ross et coll. (2019) · Lancet · gentamicine contre ceftriaxone (gonorrhée)",
+   "url": "https://doi.org/10.1016/S0140-6736(18)32817-4"
+  },
+  "f_syph": {
+   "source": "Hook et coll. (2025) · N Engl J Med · une contre trois doses de benzathine pénicilline (syphilis précoce)",
+   "url": "https://doi.org/10.1056/NEJMoa2401802"
+  },
+  "f_rougeole_vita": {
+   "source": "Huiming et coll. (2005) · Cochrane · vitamine A dans la rougeole de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD001479.pub3"
+  },
+  "f_varicelle": {
+   "source": "Klassen et coll. (2005) · Cochrane · aciclovir dans la varicelle de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD002980.pub3"
+  },
+  "f_zona_vaccin": {
+   "source": "Cunningham et coll. (2016) · N Engl J Med · vaccin recombinant contre le zona (70 ans et plus)",
+   "url": "https://doi.org/10.1056/NEJMoa1603800"
+  },
+  "f_zona_av": {
+   "source": "Chen et coll. (2014) · Cochrane · antiviraux pour prévenir les douleurs après zona",
+   "url": "https://doi.org/10.1002/14651858.CD006866.pub3"
+  },
+  "f_paxlovid": {
+   "source": "Hammond et coll. (2022) · N Engl J Med · essai EPIC-HR (nirmatrelvir)",
+   "url": "https://doi.org/10.1056/NEJMoa2118542"
+  },
+  "f_recovery_dexa": {
+   "source": "RECOVERY (2021) · N Engl J Med · dexaméthasone chez les patients hospitalisés",
+   "url": "https://doi.org/10.1056/NEJMoa2021436"
+  },
+  "f_covid_vitd": {
+   "source": "Shah et coll. (2021) · QJM · vitamine D et COVID-19 (méta-analyse)",
+   "url": "https://doi.org/10.1093/qjmed/hcab009"
+  },
+  "f_sinus_atb": {
+   "source": "Lemiengre et coll. (2018) · Cochrane · antibiotiques et sinusite aiguë de l'adulte",
+   "url": "https://doi.org/10.1002/14651858.CD006089.pub5"
+  },
+  "f_sinus_sale": {
+   "source": "Chong et coll. (2016) · Cochrane · lavage au sérum salé et sinusite chronique",
+   "url": "https://doi.org/10.1002/14651858.CD011995.pub2"
+  },
+  "f_pelargonium": {
+   "source": "Timmer et coll. (2008) · Cochrane · Pelargonium sidoides et infections respiratoires",
+   "url": "https://doi.org/10.1002/14651858.CD006323.pub2"
+  },
+  "f_bronch_atb": {
+   "source": "Smith et coll. (2017) · Cochrane · antibiotiques et bronchite aiguë",
+   "url": "https://doi.org/10.1002/14651858.CD000245.pub4"
   }
  },
  "maladies": [
@@ -44058,6 +44190,1865 @@
     }
    ],
    "pistes": []
+  },
+  {
+   "id": "pneumonie",
+   "nom": "Pneumonie",
+   "synonymes": [
+    "pneumopathie",
+    "infection pulmonaire",
+    "pneumonie aiguë"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Infection des poumons, le plus souvent par une bactérie ou un virus : fièvre, toux, essoufflement. Se soigne bien par antibiotiques quand elle est bactérienne ; la forme grave demande l'hôpital.",
+   "source": "f_pneumo_court",
+   "stades": [
+    {
+     "id": "simple",
+     "nom": "Pneumonie non grave",
+     "niveau": "modere"
+    },
+    {
+     "id": "grave",
+     "nom": "Pneumonie grave (signes de danger)",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "amoxicilline_courte",
+     "nom": "Amoxicilline orale, cure courte (3 à 5 jours)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Comprimés ou sirop",
+     "duree": "3 à 5 jours",
+     "population": "Méta-analyse de 9 essais (11 143 enfants)",
+     "effet": "Échec 12,8 % avec la cure courte contre 12,6 % avec la longue : aussi efficace ; 3 jours aussi bien que 5.",
+     "mecanisme": "Antibiotique contre les bactéries des poumons.",
+     "prudence": "Signes de danger (léthargie, convulsions, ne boit plus) : hôpital sans attendre.",
+     "source": "f_pneumo_court",
+     "resume": "Cure courte aussi efficace",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "zinc_pneumonie",
+     "nom": "Zinc ajouté aux antibiotiques (pneumonie grave de l'enfant)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "grave"
+     ],
+     "dose": "Supplément",
+     "duree": "Pendant le traitement",
+     "population": "Méta-analyse d'essais randomisés",
+     "effet": "Pas d'effet sur la guérison, la durée d'hospitalisation ou les échecs.",
+     "mecanisme": "—",
+     "prudence": "Pas de bénéfice démontré dans la pneumonie grave.",
+     "source": "f_pneumo_zinc",
+     "resume": "Pas d'effet démontré",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "miel_toux_pneumonie",
+     "nom": "Miel contre la toux (enfant de plus d'un an)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Une cuillère à café le soir",
+     "duree": "Quelques jours",
+     "population": "2 essais (265 enfants, toux aiguë)",
+     "effet": "Toux moins fréquente qu'en l'absence de traitement, aussi bien que le dextrométhorphane.",
+     "mecanisme": "Apaise la gorge.",
+     "prudence": "Jamais avant 1 an (botulisme) ; ne remplace pas l'antibiotique.",
+     "source": "f_miel_toux",
+     "resume": "Toux apaisée",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "pneumo_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en 3 à 5 jours d'antibiotique chez l'enfant",
+     "objectif": "Guérir la pneumonie non grave",
+     "resultat": "Près de 9 enfants sur 10 guérissent sans échec avec une cure courte d'amoxicilline (échec 12,8 %).",
+     "composants": [
+      {
+       "nom": "Amoxicilline",
+       "role": "antibiotique",
+       "ref": "amoxicilline_courte"
+      }
+     ],
+     "risques": "Surveiller l'apparition de signes de danger.",
+     "source": "f_pneumo_court"
+    },
+    {
+     "id": "h_pneumo_court_miel",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Amoxicilline 3 jours + miel le soir",
+     "objectif": "Guérir vite et soulager la toux",
+     "composants": [
+      {
+       "nom": "Amoxicilline courte",
+       "role": "traite l'infection",
+       "ref": "amoxicilline_courte"
+      },
+      {
+       "nom": "Miel",
+       "role": "apaise la toux",
+       "ref": "miel_toux_pneumonie"
+      }
+     ],
+     "raisonnement": "La cure courte est aussi efficace ; le miel apaise la toux aiguë de l'enfant. Leur association n'a pas été évaluée dans la pneumonie.",
+     "a_tester": "Essai chez l'enfant de plus d'un an : durée de la toux, sommeil, échecs.",
+     "risques": "Pas de miel avant 1 an.",
+     "source": "f_pneumo_court",
+     "source2": "f_miel_toux"
+    }
+   ]
+  },
+  {
+   "id": "meningite",
+   "nom": "Méningite",
+   "synonymes": [
+    "méningite bactérienne",
+    "méningite cérébrospinale"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Infection des enveloppes du cerveau : fièvre, mal de tête, raideur de la nuque. Urgence absolue : antibiotique le plus tôt possible.",
+   "source": "f_menin_ceftri",
+   "stades": [
+    {
+     "id": "bacterienne",
+     "nom": "Méningite bactérienne (urgence)",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ceftriaxone_meningite",
+     "nom": "Ceftriaxone injectable",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "bacterienne"
+     ],
+     "dose": "Injection quotidienne",
+     "duree": "5 jours si l'enfant est stable au 5e jour",
+     "population": "Essai randomisé de 1 004 enfants",
+     "effet": "Aucun échec bactériologique ; 2 rechutes avec 5 jours contre 0 avec 10 jours.",
+     "mecanisme": "Antibiotique qui passe dans le liquide du cerveau.",
+     "prudence": "Urgence : à l'hôpital, sans attendre les résultats.",
+     "source": "f_menin_ceftri",
+     "resume": "Guérison bactériologique",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "dexamethasone_meningite",
+     "nom": "Dexaméthasone avec l'antibiotique",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "bacterienne"
+     ],
+     "dose": "Injection avant ou avec la 1re dose d'antibiotique",
+     "duree": "4 jours",
+     "population": "Revue Cochrane de 25 études (4 121 patients)",
+     "effet": "Surdité grave −33 % (RR 0,67), séquelles neurologiques en baisse ; décès en baisse dans la méningite à pneumocoque (RR 0,84).",
+     "mecanisme": "Calme l'inflammation qui abîme l'oreille et le cerveau.",
+     "prudence": "Bénéfice moins net dans les pays à faibles revenus selon les études.",
+     "source": "f_menin_cortico",
+     "resume": "Moins de surdité",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "menin_guerison",
+     "type": "obtenue",
+     "titre": "Guérison bactériologique en 5 jours de ceftriaxone",
+     "objectif": "Éliminer la bactérie",
+     "resultat": "Aucun échec bactériologique chez 1 004 enfants traités 5 ou 10 jours.",
+     "composants": [
+      {
+       "nom": "Ceftriaxone",
+       "role": "antibiotique",
+       "ref": "ceftriaxone_meningite"
+      }
+     ],
+     "risques": "Les séquelles (surdité) restent possibles : bilan auditif après la maladie.",
+     "source": "f_menin_ceftri"
+    },
+    {
+     "id": "h_menin_court_dexa",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Ceftriaxone 5 jours + dexaméthasone dès la 1re dose",
+     "objectif": "Guérir avec moins de séquelles et moins de jours d'hôpital",
+     "composants": [
+      {
+       "nom": "Ceftriaxone 5 jours",
+       "role": "élimine la bactérie",
+       "ref": "ceftriaxone_meningite"
+      },
+      {
+       "nom": "Dexaméthasone",
+       "role": "protège l'audition",
+       "ref": "dexamethasone_meningite"
+      }
+     ],
+     "raisonnement": "La cure de 5 jours suffit chez l'enfant stable et la dexaméthasone réduit la surdité ; ce schéma court associé n'a pas été évalué en Afrique.",
+     "a_tester": "Essai : surdité à 6 mois, rechutes, durée d'hospitalisation.",
+     "risques": "Rechute rare possible (surtout avec VIH) : surveillance.",
+     "source": "f_menin_ceftri",
+     "source2": "f_menin_cortico"
+    }
+   ]
+  },
+  {
+   "id": "cholera",
+   "nom": "Choléra",
+   "synonymes": [
+    "choléra",
+    "diarrhée cholérique"
+   ],
+   "zones": [
+    "small_intestine",
+    "colon"
+   ],
+   "description": "Diarrhée aqueuse massive due à une bactérie transmise par l'eau ou les aliments. Le danger est la déshydratation : réhydrater immédiatement.",
+   "source": "f_sro_riz",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Choléra aigu",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "sro_riz_cholera",
+     "nom": "Solution de réhydratation à base de riz",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "À boire en continu",
+     "duree": "Jusqu'à l'arrêt de la diarrhée",
+     "population": "Revue Cochrane de 22 essais",
+     "effet": "Pertes de selles réduites de 67 mL/kg chez l'enfant et 51 mL/kg chez l'adulte en 24 h par rapport à la solution classique.",
+     "mecanisme": "L'amidon du riz apporte du sucre sans augmenter la diarrhée.",
+     "prudence": "Déshydratation sévère : perfusion à l'hôpital.",
+     "source": "f_sro_riz",
+     "resume": "Moins de pertes",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ]
+    },
+    {
+     "id": "antibiotique_cholera",
+     "nom": "Antibiotique (doxycycline ou azithromycine en dose unique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Dose unique le plus souvent",
+     "duree": "1 jour",
+     "population": "Revue Cochrane de 39 essais (4 623 patients)",
+     "effet": "Diarrhée raccourcie d'environ 1,5 jour, selles réduites de moitié, besoin de liquides −40 %.",
+     "mecanisme": "Tue le vibrion du choléra.",
+     "prudence": "Toujours avec la réhydratation ; suivre les résistances locales.",
+     "source": "f_chol_atb",
+     "resume": "Diarrhée −1,5 jour",
+     "zones": [
+      "small_intestine",
+      "colon"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_chol_riz_atb",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Solution au riz + antibiotique en dose unique",
+     "objectif": "Réduire les pertes et la durée",
+     "composants": [
+      {
+       "nom": "Solution au riz",
+       "role": "moins de pertes",
+       "ref": "sro_riz_cholera"
+      },
+      {
+       "nom": "Antibiotique dose unique",
+       "role": "raccourcit la maladie",
+       "ref": "antibiotique_cholera"
+      }
+     ],
+     "raisonnement": "Chacun a prouvé son effet séparément sur des mécanismes différents ; leur association n'a pas été évaluée comme telle.",
+     "a_tester": "Essai : volume de selles, durée, besoin de perfusion.",
+     "risques": "Surveillance de la déshydratation.",
+     "source": "f_sro_riz",
+     "source2": "f_chol_atb"
+    }
+   ]
+  },
+  {
+   "id": "bilharziose",
+   "nom": "Bilharziose (schistosomiase)",
+   "synonymes": [
+    "schistosomiase",
+    "bilharziose urinaire",
+    "bilharziose intestinale"
+   ],
+   "zones": [
+    "bladder",
+    "liver"
+   ],
+   "description": "Infection par un ver attrapé en se baignant dans l'eau douce : sang dans les urines ou troubles intestinaux. Se traite par un comprimé en une prise.",
+   "source": "f_pzq",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Bilharziose",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "praziquantel",
+     "nom": "Praziquantel 40 mg/kg en une prise",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Une prise",
+     "duree": "1 jour",
+     "population": "Revue Cochrane de 30 essais (8 165 participants)",
+     "effet": "Œufs dans les urines réduits de plus de 95 % ; échec −58 % par rapport au placebo ; guérison 22 à 83 % selon les essais.",
+     "mecanisme": "Paralyse et tue les vers adultes.",
+     "prudence": "Douleurs de ventre passagères ; répéter selon les campagnes.",
+     "source": "f_pzq",
+     "resume": "Œufs −95 %",
+     "zones": [
+      "bladder",
+      "liver"
+     ]
+    },
+    {
+     "id": "praziquantel_artemisinine",
+     "nom": "Praziquantel + dérivé d'artémisinine",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Association",
+     "duree": "Quelques jours",
+     "population": "Méta-analyse de 8 essais (1 595 patients)",
+     "effet": "Guérison un peu plus fréquente qu'avec le praziquantel seul (RR 1,12), surtout pour S. mansoni.",
+     "mecanisme": "L'artémisinine tue les jeunes vers que le praziquantel épargne.",
+     "prudence": "En zone de paludisme, réserver l'artémisinine selon les recommandations.",
+     "source": "f_pzq_art",
+     "resume": "Guérison un peu meilleure",
+     "zones": [
+      "bladder",
+      "liver"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_bilh_double",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Praziquantel deux fois à 3 semaines d'intervalle + artésunate",
+     "objectif": "Tuer aussi les jeunes vers pour éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Praziquantel",
+       "role": "vers adultes",
+       "ref": "praziquantel"
+      },
+      {
+       "nom": "Artémisinine",
+       "role": "jeunes vers",
+       "ref": "praziquantel_artemisinine"
+      }
+     ],
+     "raisonnement": "Le praziquantel tue les vers adultes, l'artémisinine les jeunes ; une 2e dose atteint les vers devenus adultes. Ce schéma n'a pas été évalué.",
+     "a_tester": "Essai chez l'enfant : guérison à 2 mois, réinfections.",
+     "risques": "Risque de résistance du paludisme à l'artémisinine si usage large.",
+     "source": "f_pzq",
+     "source2": "f_pzq_art"
+    }
+   ]
+  },
+  {
+   "id": "amibiase",
+   "nom": "Amibiase",
+   "synonymes": [
+    "dysenterie amibienne",
+    "colite amibienne",
+    "amibes"
+   ],
+   "zones": [
+    "colon",
+    "liver"
+   ],
+   "description": "Infection de l'intestin par une amibe (eau ou aliments souillés) : diarrhée avec sang, douleurs de ventre ; parfois abcès du foie.",
+   "source": "f_amib",
+   "stades": [
+    {
+     "id": "colite",
+     "nom": "Colite amibienne",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "tinidazole_amibiase",
+     "nom": "Tinidazole (ou métronidazole)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "colite"
+     ],
+     "dose": "Comprimés",
+     "duree": "3 à 5 jours",
+     "population": "Revue Cochrane de 41 essais (4 999 participants)",
+     "effet": "Tinidazole : échecs cliniques −72 % par rapport au métronidazole (RR 0,28) et moins d'effets indésirables.",
+     "mecanisme": "Tue les amibes dans la paroi de l'intestin.",
+     "prudence": "Pas d'alcool pendant le traitement.",
+     "source": "f_amib",
+     "resume": "Plus efficace que le métronidazole",
+     "zones": [
+      "colon",
+      "liver"
+     ]
+    },
+    {
+     "id": "association_amibiase",
+     "nom": "Association avec un traitement des amibes de l'intestin (paromomycine…)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "colite"
+     ],
+     "dose": "À la suite du 1er traitement",
+     "duree": "Quelques jours",
+     "population": "3 essais (720 participants)",
+     "effet": "Moins d'échecs parasitologiques que le métronidazole seul (RR 0,36).",
+     "mecanisme": "Élimine les kystes restés dans l'intestin.",
+     "prudence": "Preuves de faible certitude.",
+     "source": "f_amib",
+     "resume": "Moins de rechutes",
+     "zones": [
+      "colon",
+      "liver"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_amib_tini_lumen",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Tinidazole puis paromomycine",
+     "objectif": "Guérir et éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Tinidazole",
+       "role": "amibes de la paroi",
+       "ref": "tinidazole_amibiase"
+      },
+      {
+       "nom": "Traitement de l'intestin",
+       "role": "kystes restants",
+       "ref": "association_amibiase"
+      }
+     ],
+     "raisonnement": "Le tinidazole est le plus efficace sur la colite ; un traitement de l'intestin élimine les kystes. Cette association précise n'a pas été évaluée en essai.",
+     "a_tester": "Essai : guérison clinique et parasitologique à 1 mois.",
+     "risques": "Troubles digestifs.",
+     "source": "f_amib"
+    }
+   ]
+  },
+  {
+   "id": "giardiase",
+   "nom": "Giardiase",
+   "synonymes": [
+    "giardia",
+    "lambliase"
+   ],
+   "zones": [
+    "small_intestine"
+   ],
+   "description": "Parasite de l'intestin transmis par l'eau : diarrhée graisseuse, ballonnements, amaigrissement.",
+   "source": "f_giardia",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Giardiase",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "tinidazole_giardia",
+     "nom": "Tinidazole en dose unique",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Une prise",
+     "duree": "1 jour",
+     "population": "Méta-analyse de 60 essais (6 714 patients)",
+     "effet": "Guérison parasitologique plus fréquente qu'avec le métronidazole (RR 1,23) ou l'albendazole (RR 1,35) : meilleur traitement.",
+     "mecanisme": "Tue le parasite.",
+     "prudence": "Pas d'alcool ; goût métallique.",
+     "source": "f_giardia",
+     "resume": "Meilleur traitement",
+     "zones": [
+      "small_intestine"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "giardia_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en une seule prise de tinidazole",
+     "objectif": "Éliminer le parasite",
+     "resultat": "Le tinidazole en dose unique est le traitement le plus efficace chez l'enfant et l'adulte.",
+     "composants": [
+      {
+       "nom": "Tinidazole",
+       "role": "antiparasitaire",
+       "ref": "tinidazole_giardia"
+      }
+     ],
+     "risques": "Réinfection possible par l'eau.",
+     "source": "f_giardia"
+    },
+    {
+     "id": "h_giardia_famille",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Tinidazole pour toute la famille + eau bouillie ou filtrée",
+     "objectif": "Éviter les réinfections dans le foyer",
+     "composants": [
+      {
+       "nom": "Tinidazole",
+       "role": "traite chacun",
+       "ref": "tinidazole_giardia"
+      }
+     ],
+     "raisonnement": "Les porteurs sans symptômes réinfectent l'entourage ; traiter le foyer en même temps pourrait réduire les rechutes. Non évalué en essai.",
+     "a_tester": "Essai par foyers : réinfections à 3 mois.",
+     "risques": "Effets digestifs légers.",
+     "source": "f_giardia"
+    }
+   ]
+  },
+  {
+   "id": "ascaridiose",
+   "nom": "Ascaridiose (vers ronds)",
+   "synonymes": [
+    "vers ronds",
+    "ascaris",
+    "vers intestinaux"
+   ],
+   "zones": [
+    "small_intestine"
+   ],
+   "description": "Vers ronds de l'intestin attrapés par des mains ou aliments souillés : ventre gonflé, retard de croissance chez l'enfant.",
+   "source": "f_sth",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Ascaridiose",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "albendazole_mebendazole",
+     "nom": "Albendazole ou mébendazole (Vermox) en dose unique",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Une prise",
+     "duree": "1 jour",
+     "population": "Méta-analyse de 66 études chez l'enfant",
+     "effet": "Ascaris : guérison 91 à 93 %, œufs réduits de plus de 95 %.",
+     "mecanisme": "Bloque l'alimentation du ver.",
+     "prudence": "Pas pendant le 1er trimestre de grossesse.",
+     "source": "f_sth",
+     "resume": "Guérison 9 sur 10",
+     "zones": [
+      "small_intestine"
+     ]
+    },
+    {
+     "id": "graines_papaye",
+     "nom": "Graines de papaye séchées + miel",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "infection"
+     ],
+     "dose": "20 mL d'élixir",
+     "duree": "Une prise",
+     "population": "Essai pilote randomisé (60 enfants, Nigeria)",
+     "effet": "Selles débarrassées des parasites chez 76,7 % contre 16,7 % avec le miel seul ; aucun effet indésirable.",
+     "mecanisme": "Composés antiparasitaires de la graine (benzyl isothiocyanate).",
+     "prudence": "Petit essai ; moins étudié que l'albendazole.",
+     "source": "f_papaye",
+     "resume": "Parasites éliminés",
+     "zones": [
+      "small_intestine"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "ascaris_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en une prise d'albendazole",
+     "objectif": "Éliminer les vers",
+     "resultat": "Plus de 9 enfants sur 10 guéris en une prise.",
+     "composants": [
+      {
+       "nom": "Albendazole ou mébendazole",
+       "role": "antiparasitaire",
+       "ref": "albendazole_mebendazole"
+      }
+     ],
+     "risques": "Réinfection fréquente : hygiène des mains.",
+     "source": "f_sth"
+    },
+    {
+     "id": "h_ascaris_papaye",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Albendazole + graines de papaye en entretien",
+     "objectif": "Guérir puis réduire les réinfections",
+     "composants": [
+      {
+       "nom": "Albendazole",
+       "role": "guérit",
+       "ref": "albendazole_mebendazole"
+      },
+      {
+       "nom": "Graines de papaye",
+       "role": "entretien naturel",
+       "ref": "graines_papaye"
+      }
+     ],
+     "raisonnement": "L'albendazole guérit ; les graines de papaye ont éliminé les parasites dans un petit essai. Leur usage en entretien n'a pas été évalué.",
+     "a_tester": "Essai en école : réinfections à 6 mois.",
+     "risques": "Graines de papaye : éviter pendant la grossesse.",
+     "source": "f_sth",
+     "source2": "f_papaye"
+    }
+   ]
+  },
+  {
+   "id": "teigne",
+   "nom": "Teigne du cuir chevelu",
+   "synonymes": [
+    "teigne",
+    "mycose du cuir chevelu"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Champignon du cuir chevelu, surtout chez l'enfant : plaques sans cheveux qui pèlent. Se traite par comprimés pendant plusieurs semaines.",
+   "source": "f_teigne",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Teigne du cuir chevelu",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "terbinafine_griseofulvine",
+     "nom": "Terbinafine ou griséofulvine par la bouche",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Comprimés",
+     "duree": "2 à 8 semaines",
+     "population": "Revue Cochrane de 25 essais (4 449 enfants)",
+     "effet": "Efficacité comparable ; terbinafine meilleure pour Trichophyton tonsurans (RR 1,47), griséofulvine meilleure pour Microsporum.",
+     "mecanisme": "Tue le champignon dans le cheveu.",
+     "prudence": "Griséofulvine à prendre avec un repas gras ; bilan du foie si traitement long.",
+     "source": "f_teigne",
+     "resume": "Guérison",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "teigne_guerison",
+     "type": "obtenue",
+     "titre": "Guérison par antifongique oral",
+     "objectif": "Faire repousser les cheveux",
+     "resultat": "Guérison complète avec la terbinafine ou la griséofulvine selon le champignon.",
+     "composants": [
+      {
+       "nom": "Antifongique oral",
+       "role": "tue le champignon",
+       "ref": "terbinafine_griseofulvine"
+      }
+     ],
+     "risques": "Traiter l'entourage contaminé.",
+     "source": "f_teigne"
+    },
+    {
+     "id": "h_teigne_espece",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Choisir l'antifongique selon le champignon",
+     "objectif": "Guérir plus vite",
+     "composants": [
+      {
+       "nom": "Terbinafine ou griséofulvine",
+       "role": "selon l'espèce",
+       "ref": "terbinafine_griseofulvine"
+      }
+     ],
+     "raisonnement": "Chaque médicament est meilleur sur une espèce ; un prélèvement simple permettrait de choisir. Stratégie non évaluée en Afrique de l'Ouest.",
+     "a_tester": "Essai : guérison à 8 semaines, choix guidé contre choix au hasard.",
+     "risques": "Prélèvement nécessaire.",
+     "source": "f_teigne"
+    }
+   ]
+  },
+  {
+   "id": "mycose_vaginale",
+   "nom": "Mycose vaginale",
+   "synonymes": [
+    "candidose vaginale",
+    "mycose génitale",
+    "candida"
+   ],
+   "zones": [
+    "uterus",
+    "pelvis"
+   ],
+   "description": "Champignon (candida) du vagin : démangeaisons, pertes blanches épaisses, brûlures.",
+   "source": "f_vvc",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Mycose aiguë",
+     "niveau": "faible"
+    },
+    {
+     "id": "recidivante",
+     "nom": "Mycoses à répétition",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "azole_vvc",
+     "nom": "Fluconazole par la bouche ou ovule (clotrimazole…)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue",
+      "recidivante"
+     ],
+     "dose": "Dose unique ou quelques jours",
+     "duree": "1 à 6 jours",
+     "population": "Revue Cochrane de 26 essais (5 007 femmes)",
+     "effet": "Guérison clinique d'environ 77 à 83 %, identique par la bouche ou en ovule.",
+     "mecanisme": "Tue le champignon.",
+     "prudence": "Fluconazole oral déconseillé pendant la grossesse : ovule plutôt.",
+     "source": "f_vvc",
+     "resume": "Guérison 8 sur 10",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ]
+    },
+    {
+     "id": "probiotiques_vvc",
+     "nom": "Probiotiques (lactobacilles)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Gélules ou ovules",
+     "duree": "Plusieurs semaines",
+     "population": "Méta-analyse de 6 essais",
+     "effet": "Récidives nettement moins fréquentes (OR 0,14) ; pas d'effet sur la culture au moment du traitement.",
+     "mecanisme": "Rétablissent la flore protectrice du vagin.",
+     "prudence": "En complément, pas à la place de l'antifongique.",
+     "source": "f_vvc_probio",
+     "resume": "Moins de récidives",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_vvc_azole_probio",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antifongique + probiotiques pendant 3 mois",
+     "objectif": "Guérir puis éviter les récidives",
+     "composants": [
+      {
+       "nom": "Antifongique",
+       "role": "guérit l'épisode",
+       "ref": "azole_vvc"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "protègent la flore",
+       "ref": "probiotiques_vvc"
+      }
+     ],
+     "raisonnement": "L'antifongique guérit 8 fois sur 10 ; les probiotiques réduisent les récidives. Schéma combiné sur 3 mois non évalué en Afrique.",
+     "a_tester": "Essai : récidives à 6 mois.",
+     "risques": "Consulter si fièvre, douleurs du ventre ou grossesse.",
+     "source": "f_vvc",
+     "source2": "f_vvc_probio"
+    }
+   ]
+  },
+  {
+   "id": "vaginose",
+   "nom": "Vaginose bactérienne",
+   "synonymes": [
+    "vaginose",
+    "gardnerella",
+    "pertes malodorantes"
+   ],
+   "zones": [
+    "uterus",
+    "pelvis"
+   ],
+   "description": "Déséquilibre de la flore du vagin : pertes grises à odeur de poisson. Fréquente et souvent récidivante.",
+   "source": "f_bv_dequa",
+   "stades": [
+    {
+     "id": "episode",
+     "nom": "Épisode",
+     "niveau": "faible"
+    },
+    {
+     "id": "recidivante",
+     "nom": "Vaginose récidivante",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "metronidazole_bv",
+     "nom": "Métronidazole (ou ovules de déqualinium)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "episode",
+      "recidivante"
+     ],
+     "dose": "Comprimés 7 jours ou ovules 6 jours",
+     "duree": "1 semaine",
+     "population": "Essai randomisé de 147 femmes",
+     "effet": "Guérison clinique 93,2 % avec le métronidazole et 92,8 % avec le déqualinium.",
+     "mecanisme": "Élimine les bactéries en excès.",
+     "prudence": "Pas d'alcool avec le métronidazole ; déqualinium mieux toléré.",
+     "source": "f_bv_dequa",
+     "resume": "Guérison 93 %",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ]
+    },
+    {
+     "id": "partenaire_bv",
+     "nom": "Traitement du partenaire masculin",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Comprimés + crème pour l'homme",
+     "duree": "7 jours",
+     "population": "Essai randomisé (164 couples)",
+     "effet": "Récidive à 12 semaines 35 % contre 63 % quand seule la femme est traitée.",
+     "mecanisme": "Le partenaire porte les mêmes bactéries.",
+     "prudence": "Nausées, goût métallique chez l'homme.",
+     "source": "f_bv_partenaire",
+     "resume": "Récidives presque divisées par 2",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ]
+    },
+    {
+     "id": "probiotiques_bv",
+     "nom": "Probiotiques avec l'antibiotique",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "episode",
+      "recidivante"
+     ],
+     "dose": "Gélules ou ovules",
+     "duree": "Plusieurs semaines",
+     "population": "Méta-analyse de 14 essais",
+     "effet": "Guérison plus fréquente qu'avec l'antibiotique seul (RR 1,23).",
+     "mecanisme": "Rétablissent les lactobacilles.",
+     "prudence": "Preuves encore modestes.",
+     "source": "f_bv_probio",
+     "resume": "Guérison +23 %",
+     "zones": [
+      "uterus",
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "bv_guerison",
+     "type": "obtenue",
+     "titre": "Guérison de l'épisode en une semaine",
+     "objectif": "Faire disparaître la vaginose",
+     "resultat": "Guérison clinique chez 93 % des femmes.",
+     "composants": [
+      {
+       "nom": "Métronidazole ou déqualinium",
+       "role": "antibactérien",
+       "ref": "metronidazole_bv"
+      }
+     ],
+     "risques": "Rechutes fréquentes sans traitement du partenaire.",
+     "source": "f_bv_dequa"
+    },
+    {
+     "id": "h_bv_couple",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Traiter le couple + probiotiques",
+     "objectif": "Supprimer les récidives",
+     "composants": [
+      {
+       "nom": "Métronidazole",
+       "role": "femme",
+       "ref": "metronidazole_bv"
+      },
+      {
+       "nom": "Traitement du partenaire",
+       "role": "réservoir masculin",
+       "ref": "partenaire_bv"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "flore protectrice",
+       "ref": "probiotiques_bv"
+      }
+     ],
+     "raisonnement": "Le traitement du couple et les probiotiques réduisent chacun les récidives ; leur association n'a pas été testée.",
+     "a_tester": "Essai : récidives à 6 mois.",
+     "risques": "Effets digestifs du métronidazole.",
+     "source": "f_bv_partenaire",
+     "source2": "f_bv_probio"
+    }
+   ]
+  },
+  {
+   "id": "chlamydia",
+   "nom": "Infection à chlamydia",
+   "synonymes": [
+    "chlamydiose",
+    "infection sexuellement transmissible",
+    "IST"
+   ],
+   "zones": [
+    "pelvis",
+    "uterus",
+    "prostate"
+   ],
+   "description": "Infection sexuellement transmissible souvent silencieuse ; non traitée, elle peut rendre stérile.",
+   "source": "f_chlam",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Infection",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "doxycycline_chlamydia",
+     "nom": "Doxycycline 7 jours",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Comprimés 2 fois par jour",
+     "duree": "7 jours",
+     "population": "Essai randomisé de 567 personnes",
+     "effet": "Efficacité 100 % contre 97 % pour l'azithromycine en dose unique.",
+     "mecanisme": "Antibiotique.",
+     "prudence": "Pas pendant la grossesse (azithromycine alors) ; traiter le ou les partenaires.",
+     "source": "f_chlam",
+     "resume": "Guérison 100 %",
+     "zones": [
+      "pelvis",
+      "uterus",
+      "prostate"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "chlam_guerison",
+     "type": "obtenue",
+     "titre": "Guérison par doxycycline",
+     "objectif": "Éliminer la bactérie",
+     "resultat": "Aucun échec avec la doxycycline dans l'essai.",
+     "composants": [
+      {
+       "nom": "Doxycycline",
+       "role": "antibiotique",
+       "ref": "doxycycline_chlamydia"
+      }
+     ],
+     "risques": "Réinfection si le partenaire n'est pas traité.",
+     "source": "f_chlam"
+    },
+    {
+     "id": "h_chlam_couple",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Doxycycline pour la personne et son partenaire en même temps",
+     "objectif": "Éviter la réinfection",
+     "composants": [
+      {
+       "nom": "Doxycycline",
+       "role": "guérit",
+       "ref": "doxycycline_chlamydia"
+      }
+     ],
+     "raisonnement": "Le traitement simultané du partenaire évite le « ping-pong » ; non évalué ici en essai.",
+     "a_tester": "Essai : réinfection à 3 mois.",
+     "risques": "Préservatif jusqu'à la fin du traitement.",
+     "source": "f_chlam"
+    }
+   ]
+  },
+  {
+   "id": "gonorrhee",
+   "nom": "Gonorrhée (blennorragie)",
+   "synonymes": [
+    "blennorragie",
+    "chaude-pisse",
+    "gonococcie"
+   ],
+   "zones": [
+    "pelvis",
+    "prostate",
+    "uterus"
+   ],
+   "description": "Infection sexuellement transmissible : écoulement et brûlures en urinant. Résistances en hausse : traiter selon les recommandations.",
+   "source": "f_gono",
+   "stades": [
+    {
+     "id": "infection",
+     "nom": "Infection",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ceftriaxone_gono",
+     "nom": "Ceftriaxone en une injection",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Une injection",
+     "duree": "1 jour",
+     "population": "Essai randomisé de 720 personnes",
+     "effet": "Infection disparue chez 98 % contre 91 % avec la gentamicine ; gorge 96 % contre 80 %.",
+     "mecanisme": "Antibiotique.",
+     "prudence": "Traiter le partenaire ; contrôle si symptômes persistants.",
+     "source": "f_gono",
+     "resume": "Guérison 98 %",
+     "zones": [
+      "pelvis",
+      "prostate",
+      "uterus"
+     ]
+    },
+    {
+     "id": "doxycycline_gono",
+     "nom": "Doxycycline associée (chlamydia souvent présente)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infection"
+     ],
+     "dose": "Comprimés",
+     "duree": "7 jours",
+     "population": "Essai randomisé (chlamydia)",
+     "effet": "Efficacité 100 % sur la chlamydia qui accompagne souvent la gonorrhée.",
+     "mecanisme": "Antibiotique.",
+     "prudence": "Pas pendant la grossesse.",
+     "source": "f_chlam",
+     "resume": "Couvre la chlamydia",
+     "zones": [
+      "pelvis",
+      "prostate",
+      "uterus"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "gono_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en une injection",
+     "objectif": "Éliminer la bactérie",
+     "resultat": "Infection disparue chez 98 % après une injection de ceftriaxone.",
+     "composants": [
+      {
+       "nom": "Ceftriaxone",
+       "role": "antibiotique",
+       "ref": "ceftriaxone_gono"
+      }
+     ],
+     "risques": "Résistances : signaler tout échec.",
+     "source": "f_gono"
+    },
+    {
+     "id": "h_gono_double",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Ceftriaxone + doxycycline si chlamydia non exclue",
+     "objectif": "Traiter les deux infections en une visite",
+     "composants": [
+      {
+       "nom": "Ceftriaxone",
+       "role": "gonorrhée",
+       "ref": "ceftriaxone_gono"
+      },
+      {
+       "nom": "Doxycycline",
+       "role": "chlamydia",
+       "ref": "doxycycline_gono"
+      }
+     ],
+     "raisonnement": "Les deux infections vont souvent ensemble ; sans test disponible, traiter les deux en une visite éviterait les complications.",
+     "a_tester": "Essai : guérison des deux infections à 1 mois.",
+     "risques": "Pas de doxycycline pendant la grossesse.",
+     "source": "f_gono",
+     "source2": "f_chlam"
+    }
+   ]
+  },
+  {
+   "id": "syphilis",
+   "nom": "Syphilis",
+   "synonymes": [
+    "vérole",
+    "chancre"
+   ],
+   "zones": [
+    "skin",
+    "pelvis"
+   ],
+   "description": "Infection sexuellement transmissible : chancre indolore, puis éruption. Se guérit par pénicilline ; dangereuse pour le bébé pendant la grossesse.",
+   "source": "f_syph",
+   "stades": [
+    {
+     "id": "precoce",
+     "nom": "Syphilis précoce",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "benzathine_dose_unique",
+     "nom": "Benzathine pénicilline en une injection",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Une injection",
+     "duree": "1 jour",
+     "population": "Essai randomisé de 249 personnes",
+     "effet": "Réponse sanguine à 6 mois 76 % avec une dose contre 70 % avec trois ; aucune rechute.",
+     "mecanisme": "Antibiotique de longue durée.",
+     "prudence": "Allergie à la pénicilline : avis médical ; dépister et traiter les partenaires.",
+     "source": "f_syph",
+     "resume": "Une injection suffit",
+     "zones": [
+      "skin",
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "syph_guerison",
+     "type": "obtenue",
+     "titre": "Guérison de la syphilis précoce en une injection",
+     "objectif": "Éliminer la bactérie",
+     "resultat": "Aucune rechute ni échec, avec ou sans VIH.",
+     "composants": [
+      {
+       "nom": "Benzathine pénicilline",
+       "role": "antibiotique",
+       "ref": "benzathine_dose_unique"
+      }
+     ],
+     "risques": "Contrôle sanguin à 6 et 12 mois.",
+     "source": "f_syph"
+    },
+    {
+     "id": "h_syph_grossesse",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Dose unique + dépistage à chaque consultation prénatale",
+     "objectif": "Protéger le bébé",
+     "composants": [
+      {
+       "nom": "Benzathine pénicilline",
+       "role": "guérit la mère",
+       "ref": "benzathine_dose_unique"
+      }
+     ],
+     "raisonnement": "Une seule injection suffit ; la proposer dès le premier test positif en consultation prénatale pourrait éviter la syphilis du nouveau-né. Non évalué ici.",
+     "a_tester": "Essai : syphilis congénitale.",
+     "risques": "Allergie à la pénicilline.",
+     "source": "f_syph"
+    }
+   ]
+  },
+  {
+   "id": "rougeole",
+   "nom": "Rougeole",
+   "synonymes": [
+    "rougeole",
+    "measles"
+   ],
+   "zones": [
+    "skin",
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Infection virale très contagieuse : fièvre, éruption, toux, yeux rouges. Peut être grave chez le jeune enfant dénutri. Prévenue par le vaccin.",
+   "source": "f_rougeole_vita",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Rougeole",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "vitamine_a_rougeole",
+     "nom": "Vitamine A, 2 doses de 200 000 UI",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "200 000 UI deux jours de suite (moitié avant 1 an)",
+     "duree": "2 jours",
+     "population": "Revue Cochrane",
+     "effet": "Décès réduits chez l'enfant de moins de 2 ans (RR 0,18) et décès par pneumonie (RR 0,33) ; moins de laryngite.",
+     "mecanisme": "Protège les muqueuses et l'immunité.",
+     "prudence": "Respecter la dose selon l'âge.",
+     "source": "f_rougeole_vita",
+     "resume": "Moins de décès",
+     "zones": [
+      "skin",
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_rougeole_vita",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Vitamine A 2 doses + suivi nutritionnel chez l'enfant",
+     "objectif": "Réduire les décès et complications",
+     "composants": [
+      {
+       "nom": "Vitamine A",
+       "role": "protège",
+       "ref": "vitamine_a_rougeole"
+      }
+     ],
+     "raisonnement": "La vitamine A en deux doses réduit les décès chez le jeune enfant ; l'associer à une prise en charge nutritionnelle pourrait aider davantage. Non évalué.",
+     "a_tester": "Essai : décès et pneumonies.",
+     "risques": "Dose adaptée à l'âge.",
+     "source": "f_rougeole_vita"
+    }
+   ]
+  },
+  {
+   "id": "varicelle",
+   "nom": "Varicelle",
+   "synonymes": [
+    "varicelle",
+    "chickenpox"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Infection virale fréquente de l'enfant : boutons qui démangent puis croûtes, fièvre. Plus sérieuse chez l'adulte et la femme enceinte.",
+   "source": "f_varicelle",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Varicelle",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "aciclovir_varicelle",
+     "nom": "Aciclovir dans les 24 premières heures",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Comprimés",
+     "duree": "5 jours",
+     "population": "Revue Cochrane (3 essais)",
+     "effet": "Fièvre raccourcie de 1,1 jour et moins de boutons (−76) ; peu d'effet sur les démangeaisons.",
+     "mecanisme": "Freine la multiplication du virus.",
+     "prudence": "Intérêt modeste chez l'enfant en bonne santé ; à discuter chez l'adulte et la femme enceinte.",
+     "source": "f_varicelle",
+     "resume": "Fièvre plus courte",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_varicelle_adulte",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Aciclovir précoce chez l'adolescent et l'adulte",
+     "objectif": "Réduire les complications",
+     "composants": [
+      {
+       "nom": "Aciclovir",
+       "role": "freine le virus",
+       "ref": "aciclovir_varicelle"
+      }
+     ],
+     "raisonnement": "L'effet chez l'enfant sain est modeste ; chez l'adulte, plus exposé aux complications, un traitement précoce pourrait être plus utile.",
+     "a_tester": "Essai chez l'adulte : pneumonie varicelleuse.",
+     "risques": "Reins à surveiller.",
+     "source": "f_varicelle"
+    }
+   ]
+  },
+  {
+   "id": "zona",
+   "nom": "Zona",
+   "synonymes": [
+    "zona",
+    "herpès zoster",
+    "zoster"
+   ],
+   "zones": [
+    "skin",
+    "brain"
+   ],
+   "description": "Réveil du virus de la varicelle : douleurs puis boutons en bande d'un seul côté. Risque de douleurs durables après.",
+   "source": "f_zona_vaccin",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Zona aigu",
+     "niveau": "modere"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "vaccin_zona",
+     "nom": "Vaccin recombinant contre le zona",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "2 injections",
+     "duree": "—",
+     "population": "Essai ZOE-70 (13 900 personnes)",
+     "effet": "Zona évité à 89,8 % ; douleurs après zona évitées à 88,8 %.",
+     "mecanisme": "Renforce l'immunité contre le virus.",
+     "prudence": "Réactions au point d'injection fréquentes (79 %).",
+     "source": "f_zona_vaccin",
+     "resume": "Zona évité à 90 %",
+     "zones": [
+      "skin",
+      "brain"
+     ]
+    },
+    {
+     "id": "antiviral_zona",
+     "nom": "Aciclovir ou valaciclovir dans les 72 h",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Comprimés",
+     "duree": "7 jours",
+     "population": "Revue Cochrane (6 essais, 1 211 patients)",
+     "effet": "Moins de douleurs à 4 semaines ; pas de prévention démontrée des douleurs à 4 mois.",
+     "mecanisme": "Freine le virus.",
+     "prudence": "Reins à surveiller chez la personne âgée.",
+     "source": "f_zona_av",
+     "resume": "Douleur aiguë moindre",
+     "zones": [
+      "skin",
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_zona_vaccin_apres",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antiviral précoce puis vaccin après guérison",
+     "objectif": "Soulager et éviter une récidive",
+     "composants": [
+      {
+       "nom": "Antiviral",
+       "role": "épisode aigu",
+       "ref": "antiviral_zona"
+      },
+      {
+       "nom": "Vaccin",
+       "role": "prévient la récidive",
+       "ref": "vaccin_zona"
+      }
+     ],
+     "raisonnement": "L'antiviral soulage l'épisode, le vaccin prévient les zonas suivants ; ce parcours n'a pas été évalué en Afrique.",
+     "a_tester": "Étude : récidives à 5 ans.",
+     "risques": "Réactions du vaccin.",
+     "source": "f_zona_av",
+     "source2": "f_zona_vaccin"
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "nom": "COVID-19",
+   "synonymes": [
+    "covid",
+    "coronavirus",
+    "SARS-CoV-2"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Infection virale respiratoire : fièvre, toux, fatigue, perte du goût. Le plus souvent bénigne ; grave chez les personnes âgées ou fragiles.",
+   "source": "f_paxlovid",
+   "stades": [
+    {
+     "id": "simple",
+     "nom": "Forme sans oxygène",
+     "niveau": "faible"
+    },
+    {
+     "id": "hopital",
+     "nom": "Forme avec besoin d'oxygène",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "nirmatrelvir",
+     "nom": "Nirmatrelvir + ritonavir (dans les 5 jours, personne à risque)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Comprimés",
+     "duree": "5 jours",
+     "population": "Essai EPIC-HR (2 246 patients)",
+     "effet": "Hospitalisation ou décès −89 % (0,77 % contre 7,01 %).",
+     "mecanisme": "Bloque une enzyme du virus.",
+     "prudence": "Nombreuses interactions médicamenteuses : vérifier avec un pharmacien.",
+     "source": "f_paxlovid",
+     "resume": "Hospitalisations −89 %",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "dexamethasone_covid",
+     "nom": "Dexaméthasone (sous oxygène seulement)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hopital"
+     ],
+     "dose": "6 mg par jour",
+     "duree": "10 jours",
+     "population": "Essai RECOVERY (6 425 patients)",
+     "effet": "Décès 22,9 % contre 25,7 % ; −36 % sous ventilation ; aucun bénéfice sans oxygène.",
+     "mecanisme": "Calme l'inflammation excessive.",
+     "prudence": "Ne pas prendre sans besoin d'oxygène.",
+     "source": "f_recovery_dexa",
+     "resume": "Décès en baisse",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "vitamine_d_covid",
+     "nom": "Vitamine D (patients hospitalisés)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "hopital"
+     ],
+     "dose": "Supplément",
+     "duree": "Hospitalisation",
+     "population": "Méta-analyse de 3 études (532 patients)",
+     "effet": "Moins de passages en réanimation (OR 0,36) ; décès inchangés.",
+     "mecanisme": "Soutient l'immunité.",
+     "prudence": "Données limitées.",
+     "source": "f_covid_vitd",
+     "resume": "Moins de réanimation",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_covid_vitd",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Nirmatrelvir précoce + correction de la carence en vitamine D",
+     "objectif": "Éviter les formes graves chez la personne à risque",
+     "composants": [
+      {
+       "nom": "Nirmatrelvir",
+       "role": "freine le virus",
+       "ref": "nirmatrelvir"
+      },
+      {
+       "nom": "Vitamine D",
+       "role": "immunité",
+       "ref": "vitamine_d_covid"
+      }
+     ],
+     "raisonnement": "Le nirmatrelvir évite 9 hospitalisations sur 10 ; la vitamine D réduit peut-être les passages en réanimation. Association non évaluée.",
+     "a_tester": "Essai chez les personnes âgées carencées.",
+     "risques": "Interactions du ritonavir.",
+     "source": "f_paxlovid",
+     "source2": "f_covid_vitd"
+    }
+   ]
+  },
+  {
+   "id": "sinusite",
+   "nom": "Sinusite",
+   "synonymes": [
+    "sinusite",
+    "rhinosinusite"
+   ],
+   "zones": [
+    "pharynx",
+    "skull"
+   ],
+   "description": "Inflammation des sinus : nez bouché, écoulement épais, douleur du visage. Le plus souvent virale.",
+   "source": "f_sinus_sale",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Sinusite aiguë",
+     "niveau": "faible"
+    },
+    {
+     "id": "chronique",
+     "nom": "Sinusite chronique",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "lavage_sale",
+     "nom": "Lavage du nez à l'eau salée (grand volume)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique",
+      "aigue"
+     ],
+     "dose": "150 mL d'eau salée à 2 %",
+     "duree": "Plusieurs mois",
+     "population": "Revue Cochrane (2 essais)",
+     "effet": "Qualité de vie meilleure à 3 mois (+6,3 points) et 6 mois (+13,5).",
+     "mecanisme": "Nettoie le mucus et les germes.",
+     "prudence": "Eau bouillie ou stérile seulement.",
+     "source": "f_sinus_sale",
+     "resume": "Qualité de vie meilleure",
+     "zones": [
+      "pharynx",
+      "skull"
+     ]
+    },
+    {
+     "id": "pelargonium_sinus",
+     "nom": "Pelargonium sidoides (extrait liquide)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Gouttes",
+     "duree": "Jusqu'à 21 jours",
+     "population": "1 essai (103 adultes)",
+     "effet": "Guérison complète plus fréquente au 21e jour (RR 0,43 de non-guérison).",
+     "mecanisme": "Plante d'Afrique du Sud, action anti-infectieuse.",
+     "prudence": "Un seul essai non publié ; inefficace en comprimés.",
+     "source": "f_pelargonium",
+     "resume": "Guérison plus fréquente",
+     "zones": [
+      "pharynx",
+      "skull"
+     ]
+    },
+    {
+     "id": "antibiotique_sinusite",
+     "nom": "Antibiotique (amoxicilline) si signes bactériens",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés",
+     "duree": "5 à 10 jours",
+     "population": "Revue Cochrane de 15 essais (3 057 adultes)",
+     "effet": "Seulement 5 à 11 personnes sur 100 guérissent plus vite ; 64 % guérissent sans antibiotique en 14 jours.",
+     "mecanisme": "Antibiotique.",
+     "prudence": "Réserver aux formes bactériennes (fièvre forte, pus, plus de 10 jours).",
+     "source": "f_sinus_atb",
+     "resume": "Gain modeste",
+     "zones": [
+      "pharynx",
+      "skull"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_sinus_naturel",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Lavage salé + Pelargonium avant tout antibiotique",
+     "objectif": "Guérir sans antibiotique inutile",
+     "composants": [
+      {
+       "nom": "Lavage salé",
+       "role": "nettoie",
+       "ref": "lavage_sale"
+      },
+      {
+       "nom": "Pelargonium",
+       "role": "anti-infectieux",
+       "ref": "pelargonium_sinus"
+      }
+     ],
+     "raisonnement": "La plupart des sinusites guérissent sans antibiotique ; ces deux traitements naturels pourraient accélérer la guérison. Association non évaluée.",
+     "a_tester": "Essai : guérison à 14 jours, recours aux antibiotiques.",
+     "risques": "Consulter si fièvre forte, gonflement de l'œil ou maux de tête violents.",
+     "source": "f_sinus_sale",
+     "source2": "f_pelargonium"
+    }
+   ]
+  },
+  {
+   "id": "bronchite",
+   "nom": "Bronchite aiguë",
+   "synonymes": [
+    "bronchite aiguë",
+    "toux grasse"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Inflammation des bronches, le plus souvent virale : toux pendant 1 à 3 semaines.",
+   "source": "f_miel_toux",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Bronchite aiguë",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "miel_bronchite",
+     "nom": "Miel (enfant de plus d'un an et adulte)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Une cuillère le soir",
+     "duree": "Quelques jours",
+     "population": "Revue Cochrane (2 essais, 265 enfants)",
+     "effet": "Toux moins fréquente, aussi bien que le dextrométhorphane.",
+     "mecanisme": "Apaise la gorge.",
+     "prudence": "Jamais avant 1 an.",
+     "source": "f_miel_toux",
+     "resume": "Toux apaisée",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "pelargonium_bronchite",
+     "nom": "Pelargonium sidoides (liquide)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Gouttes ou sirop",
+     "duree": "7 jours",
+     "population": "Revue Cochrane (6 essais)",
+     "effet": "Peut soulager les symptômes chez l'adulte et l'enfant ; résultats hétérogènes, inefficace en comprimés.",
+     "mecanisme": "Plante anti-infectieuse.",
+     "prudence": "Effets digestifs légers.",
+     "source": "f_pelargonium",
+     "resume": "Peut soulager",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    },
+    {
+     "id": "antibiotique_bronchite",
+     "nom": "Antibiotiques",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "—",
+     "duree": "—",
+     "population": "Revue Cochrane de 17 essais (5 099 patients)",
+     "effet": "Pas d'amélioration globale ; toux raccourcie d'une demi-journée seulement ; plus d'effets indésirables.",
+     "mecanisme": "—",
+     "prudence": "Inutiles le plus souvent : favorisent les résistances.",
+     "source": "f_bronch_atb",
+     "resume": "Pas d'amélioration globale",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_bronch_miel_pelargonium",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Miel + Pelargonium plutôt qu'un antibiotique",
+     "objectif": "Soulager la toux sans antibiotique",
+     "composants": [
+      {
+       "nom": "Miel",
+       "role": "toux",
+       "ref": "miel_bronchite"
+      },
+      {
+       "nom": "Pelargonium",
+       "role": "symptômes",
+       "ref": "pelargonium_bronchite"
+      }
+     ],
+     "raisonnement": "Les antibiotiques n'apportent presque rien ; le miel et le Pelargonium soulagent chacun. Association non évaluée.",
+     "a_tester": "Essai : durée de la toux.",
+     "risques": "Consulter si essoufflement, fièvre persistante ou sang dans les crachats.",
+     "source": "f_miel_toux",
+     "source2": "f_pelargonium"
+    }
+   ]
   }
  ],
  "regle_appui": {
