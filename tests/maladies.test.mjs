@@ -915,3 +915,7 @@ test('Fiches nouvelles (série 2) : 15 affections courantes',()=>{
 test('Fiches nouvelles (série 3) : cœur et vaisseaux',()=>{
  for(const id of ['infarctus','angor','avc','hemorragie_meningee','fibrillation','embolie','phlebite','arterite','hypotension','pericardite','raynaud','ulcere_jambe']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
 });
+
+test('Fiches nouvelles (série 4) : nerfs, santé mentale, ménopause',()=>{
+ for(const id of ['nevralgie_trijumeau','cephalee_tension','algie_vasculaire','canal_carpien','paralysie_faciale','vertige_positionnel','jambes_sans_repos','myasthenie','guillain_barre','anxiete','panique','bipolaire','schizophrenie','menopause','meniere']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+});

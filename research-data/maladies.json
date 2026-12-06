@@ -6344,6 +6344,82 @@
   "f_ptx_ulcere": {
    "source": "Jull et coll. (2012) · Cochrane · pentoxifylline et ulcère de jambe",
    "url": "https://doi.org/10.1002/14651858.CD001733.pub3"
+  },
+  "f_carbamazepine": {
+   "source": "Wiffen et coll. (2014) · Cochrane · carbamazépine et douleurs neuropathiques",
+   "url": "https://doi.org/10.1002/14651858.CD005451.pub3"
+  },
+  "f_acu_cephalee": {
+   "source": "Linde et coll. (2016) · Cochrane · acupuncture et céphalée de tension",
+   "url": "https://doi.org/10.1002/14651858.CD007587.pub2"
+  },
+  "f_oxygene_algie": {
+   "source": "Cohen et coll. (2009) · JAMA · oxygène à haut débit et algie vasculaire",
+   "url": "https://doi.org/10.1001/jama.2009.1855"
+  },
+  "f_carpien": {
+   "source": "Lusa et coll. (2024) · Cochrane · chirurgie contre traitement sans chirurgie (canal carpien)",
+   "url": "https://doi.org/10.1002/14651858.CD001552.pub3"
+  },
+  "f_bell": {
+   "source": "Madhok et coll. (2016) · Cochrane · corticoïdes et paralysie faciale de Bell",
+   "url": "https://doi.org/10.1002/14651858.CD001942.pub5"
+  },
+  "f_epley": {
+   "source": "Hunt et coll. (2012) · Cochrane · manœuvre d'Epley et vertige positionnel",
+   "url": "https://doi.org/10.1002/14651858.CD008675.pub2"
+  },
+  "f_rls_agonistes": {
+   "source": "Scholz et coll. (2011) · Cochrane · agonistes dopaminergiques et jambes sans repos",
+   "url": "https://doi.org/10.1002/14651858.CD006009.pub2"
+  },
+  "f_rls_fer": {
+   "source": "Trotti et coll. (2012) · Cochrane · fer et jambes sans repos",
+   "url": "https://doi.org/10.1002/14651858.CD007834.pub2"
+  },
+  "f_mgtx": {
+   "source": "Wolfe et coll. (2016) · N Engl J Med · essai MGTX (thymectomie et myasthénie)",
+   "url": "https://doi.org/10.1056/NEJMoa1602489"
+  },
+  "f_gbs_igiv": {
+   "source": "Hughes et coll. (2014) · Cochrane · immunoglobulines et syndrome de Guillain-Barré",
+   "url": "https://doi.org/10.1002/14651858.CD002063.pub6"
+  },
+  "f_anxiete_nma": {
+   "source": "Slee et coll. (2019) · Lancet · médicaments de l'anxiété généralisée (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1016/S0140-6736(18)31793-8"
+  },
+  "f_silexan": {
+   "source": "Kasper et coll. (2014) · Int J Neuropsychopharmacol · huile de lavande (Silexan) contre paroxétine",
+   "url": "https://doi.org/10.1017/S1461145714000017"
+  },
+  "f_camomille": {
+   "source": "Mao et coll. (2016) · Phytomedicine · camomille au long cours et anxiété",
+   "url": "https://doi.org/10.1016/j.phymed.2016.10.012"
+  },
+  "f_tcc": {
+   "source": "Cuijpers et coll. (2025) · JAMA Psychiatry · thérapie cognitive et comportementale (375 essais)",
+   "url": "https://doi.org/10.1001/jamapsychiatry.2025.0482"
+  },
+  "f_lithium": {
+   "source": "Cipriani et coll. (2013) · BMJ · lithium et prévention du suicide (méta-analyse)",
+   "url": "https://doi.org/10.1136/bmj.f3646"
+  },
+  "f_antipsychotiques": {
+   "source": "Huhn et coll. (2019) · Lancet · 32 antipsychotiques comparés",
+   "url": "https://doi.org/10.1016/S0140-6736(19)31135-3"
+  },
+  "f_ths": {
+   "source": "MacLennan et coll. (2001) · Cochrane · œstrogènes et bouffées de chaleur",
+   "url": "https://doi.org/10.1002/14651858.CD002978"
+  },
+  "f_cimicifuga": {
+   "source": "Leach et coll. (2012) · Cochrane · actée à grappes noires et ménopause",
+   "url": "https://doi.org/10.1002/14651858.CD007244.pub2"
+  },
+  "f_bemed": {
+   "source": "Adrion et coll. (2016) · BMJ · essai BEMED (bétahistine et Ménière)",
+   "url": "https://doi.org/10.1136/bmj.h6816"
   }
  },
  "maladies": [
@@ -48529,6 +48605,1117 @@
      "risques": "Troubles digestifs.",
      "source": "f_compression_ulcere",
      "source2": "f_ptx_ulcere"
+    }
+   ]
+  },
+  {
+   "id": "nevralgie_trijumeau",
+   "nom": "Névralgie du trijumeau",
+   "synonymes": [
+    "névralgie du trijumeau",
+    "douleur du visage en décharges"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Douleurs du visage très violentes, en décharges électriques de quelques secondes, déclenchées par le toucher, la mastication ou le froid.",
+   "source": "f_carbamazepine",
+   "stades": [
+    {
+     "id": "crises",
+     "nom": "Névralgie typique",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "carbamazepine_trijumeau",
+     "nom": "Carbamazépine",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "crises"
+     ],
+     "dose": "Dose augmentée progressivement",
+     "duree": "Au long cours",
+     "population": "Revue Cochrane (480 patients, plusieurs douleurs)",
+     "effet": "Meilleur soulagement de la douleur que le placebo ; effets indésirables chez 65 % contre 27 %.",
+     "mecanisme": "Calme les nerfs trop excitables.",
+     "prudence": "Vertiges, somnolence ; prise de sang (globules, sodium, foie) ; nombreuses interactions.",
+     "source": "f_carbamazepine",
+     "resume": "Douleur soulagée",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_trijumeau",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Carbamazépine à dose minimale + IRM pour rechercher une artère qui comprime le nerf",
+     "objectif": "Soulager et traiter la cause",
+     "composants": [
+      {
+       "nom": "Carbamazépine",
+       "role": "douleur",
+       "ref": "carbamazepine_trijumeau"
+      }
+     ],
+     "raisonnement": "Quand une artère comprime le nerf, une décompression chirurgicale peut supprimer la douleur ; l'IRM permettrait de repérer ces cas. Non évalué ici.",
+     "a_tester": "Étude : patients opérés et douleur à 1 an.",
+     "risques": "Effets de la carbamazépine.",
+     "source": "f_carbamazepine"
+    }
+   ]
+  },
+  {
+   "id": "cephalee_tension",
+   "nom": "Céphalée de tension",
+   "synonymes": [
+    "céphalée de tension",
+    "mal de tête de tension"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Mal de tête en étau, des deux côtés, sans nausée, souvent lié au stress ou à la fatigue.",
+   "source": "f_acu_cephalee",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Céphalées fréquentes",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "acupuncture_cephalee",
+     "nom": "Acupuncture",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Au moins 6 séances",
+     "duree": "Quelques semaines",
+     "population": "Revue Cochrane de 12 essais (2 349 patients)",
+     "effet": "Maux de tête réduits de moitié chez 48 % contre 19 % sans acupuncture.",
+     "mecanisme": "Agit sur la douleur et la tension musculaire.",
+     "prudence": "Praticien formé, aiguilles stériles.",
+     "source": "f_acu_cephalee",
+     "resume": "Moitié moins de maux de tête",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_cephalee",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Acupuncture + gestion du stress, antidouleurs limités à 2 jours par semaine",
+     "objectif": "Réduire les maux de tête sans abus de médicaments",
+     "composants": [
+      {
+       "nom": "Acupuncture",
+       "role": "prévention",
+       "ref": "acupuncture_cephalee"
+      }
+     ],
+     "raisonnement": "L'abus d'antidouleurs entretient les maux de tête ; une prévention non médicamenteuse pourrait l'éviter. Non évalué tel quel.",
+     "a_tester": "Essai : jours de céphalée par mois.",
+     "risques": "Signes inhabituels : consulter.",
+     "source": "f_acu_cephalee"
+    }
+   ]
+  },
+  {
+   "id": "algie_vasculaire",
+   "nom": "Algie vasculaire de la face",
+   "synonymes": [
+    "algie vasculaire de la face",
+    "cluster headache"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Douleur atroce autour d'un œil, d'un seul côté, avec œil qui larmoie et nez qui coule, par crises de 15 min à 3 h.",
+   "source": "f_oxygene_algie",
+   "stades": [
+    {
+     "id": "crises",
+     "nom": "Période de crises",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "oxygene_algie",
+     "nom": "Oxygène pur à haut débit (12 L/min) au début de la crise",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "crises"
+     ],
+     "dose": "15 minutes au masque",
+     "duree": "Chaque crise",
+     "population": "Essai randomisé (76 patients, 298 crises)",
+     "effet": "Plus de douleur à 15 minutes dans 78 % des crises contre 20 % avec de l'air.",
+     "mecanisme": "L'oxygène resserre les vaisseaux dilatés.",
+     "prudence": "Aucun effet grave ; pas de flamme à proximité.",
+     "source": "f_oxygene_algie",
+     "resume": "Douleur stoppée 78 %",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_algie",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Oxygène à domicile pour chaque crise + traitement préventif pendant la période",
+     "objectif": "Arrêter les crises vite",
+     "composants": [
+      {
+       "nom": "Oxygène",
+       "role": "crise",
+       "ref": "oxygene_algie"
+      }
+     ],
+     "raisonnement": "L'oxygène arrête la crise ; un traitement préventif réduit leur nombre. Association non évaluée.",
+     "a_tester": "Étude : crises par semaine.",
+     "risques": "Matériel d'oxygène sécurisé.",
+     "source": "f_oxygene_algie"
+    }
+   ]
+  },
+  {
+   "id": "canal_carpien",
+   "nom": "Syndrome du canal carpien",
+   "synonymes": [
+    "syndrome du canal carpien",
+    "fourmillements des doigts la nuit"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Nerf comprimé au poignet : fourmillements et engourdissement du pouce, de l'index et du majeur, surtout la nuit.",
+   "source": "f_carpien",
+   "stades": [
+    {
+     "id": "installe",
+     "nom": "Canal carpien",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "chirurgie_carpien",
+     "nom": "Chirurgie (libération du nerf)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Intervention courte",
+     "duree": "Une fois",
+     "population": "Revue Cochrane (essais comparatifs)",
+     "effet": "Amélioration clinique 2 fois plus fréquente qu'avec une attelle au-delà de 3 mois (RR 2,10).",
+     "mecanisme": "Libère le nerf comprimé.",
+     "prudence": "Attelle de nuit ou infiltration d'abord pour les formes légères.",
+     "source": "f_carpien",
+     "resume": "Amélioration ×2",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_carpien",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Attelle de nuit d'abord, chirurgie si échec à 3 mois",
+     "objectif": "Éviter les opérations inutiles",
+     "composants": [
+      {
+       "nom": "Chirurgie",
+       "role": "si échec",
+       "ref": "chirurgie_carpien"
+      }
+     ],
+     "raisonnement": "Les formes légères s'améliorent souvent sans chirurgie ; opérer seulement en cas d'échec. Stratégie non évaluée ici.",
+     "a_tester": "Étude : patients opérés et symptômes à 1 an.",
+     "risques": "Faiblesse de la main : opérer plus tôt.",
+     "source": "f_carpien"
+    }
+   ]
+  },
+  {
+   "id": "paralysie_faciale",
+   "nom": "Paralysie faciale (de Bell)",
+   "synonymes": [
+    "paralysie faciale",
+    "paralysie de Bell"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Paralysie brutale d'un côté du visage : bouche qui tombe, œil qui ne se ferme plus. Récupère souvent en quelques semaines.",
+   "source": "f_bell",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Paralysie aiguë",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "corticoides_bell",
+     "nom": "Prednisolone dans les 72 heures",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés",
+     "duree": "10 jours",
+     "population": "Revue Cochrane de 7 essais (895 patients)",
+     "effet": "Récupération incomplète à 6 mois 17 % contre 28 % (RR 0,63) : 1 séquelle évitée pour 10 traités.",
+     "mecanisme": "Dégonfle le nerf.",
+     "prudence": "Protéger l'œil (larmes artificielles, pansement la nuit).",
+     "source": "f_bell",
+     "resume": "Séquelles −37 %",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "bell_guerison",
+     "type": "obtenue",
+     "titre": "Récupération complète chez 83 % sous corticoïdes",
+     "objectif": "Récupérer le visage",
+     "resultat": "83 % de récupération complète à 6 mois.",
+     "composants": [
+      {
+       "nom": "Prednisolone",
+       "role": "anti-inflammatoire",
+       "ref": "corticoides_bell"
+      }
+     ],
+     "risques": "Exclure un AVC (autres signes).",
+     "source": "f_bell"
+    },
+    {
+     "id": "h_bell",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Corticoïdes précoces + protection de l'œil + exercices du visage",
+     "objectif": "Récupérer sans séquelle",
+     "composants": [
+      {
+       "nom": "Prednisolone",
+       "role": "nerf",
+       "ref": "corticoides_bell"
+      }
+     ],
+     "raisonnement": "La protection de l'œil évite les lésions de la cornée ; les exercices pourraient aider la récupération. Non évalué tel quel.",
+     "a_tester": "Essai : séquelles à 6 mois.",
+     "risques": "Diabète : surveiller la glycémie.",
+     "source": "f_bell"
+    }
+   ]
+  },
+  {
+   "id": "vertige_positionnel",
+   "nom": "Vertige positionnel paroxystique bénin",
+   "synonymes": [
+    "vertige positionnel paroxystique bénin",
+    "vertige en se tournant au lit"
+   ],
+   "zones": [
+    "skull"
+   ],
+   "description": "Vertiges brefs et violents en changeant de position de la tête (se coucher, se tourner), dus à des petits cristaux déplacés dans l'oreille interne.",
+   "source": "f_epley",
+   "stades": [
+    {
+     "id": "crises",
+     "nom": "VPPB",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "manoeuvre_epley",
+     "nom": "Manœuvre d'Epley (repositionnement des cristaux)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "crises"
+     ],
+     "dose": "Mouvements de la tête par un soignant",
+     "duree": "Une séance, à refaire si besoin",
+     "population": "Revue Cochrane de 11 essais (855 patients)",
+     "effet": "Test positionnel redevenu normal chez 78 % après une manœuvre (89 % avec précautions de posture ensuite).",
+     "mecanisme": "Remet les cristaux à leur place.",
+     "prudence": "Vertiges intenses pendant la manœuvre ; nausées.",
+     "source": "f_epley",
+     "resume": "Guérison 8 fois sur 10",
+     "zones": [
+      "skull"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "vppb_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en une manœuvre",
+     "objectif": "Supprimer les vertiges",
+     "resultat": "Vertige disparu chez environ 8 patients sur 10 après la manœuvre.",
+     "composants": [
+      {
+       "nom": "Manœuvre d'Epley",
+       "role": "repositionnement",
+       "ref": "manoeuvre_epley"
+      }
+     ],
+     "risques": "Récidive possible : refaire la manœuvre.",
+     "source": "f_epley"
+    },
+    {
+     "id": "h_vppb_maison",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Apprendre la manœuvre à refaire à la maison en cas de récidive",
+     "objectif": "Traiter les récidives sans attendre",
+     "composants": [
+      {
+       "nom": "Manœuvre d'Epley",
+       "role": "auto-traitement",
+       "ref": "manoeuvre_epley"
+      }
+     ],
+     "raisonnement": "La manœuvre est simple ; l'apprendre au patient éviterait des consultations. Non évalué ici.",
+     "a_tester": "Essai : récidives traitées à domicile.",
+     "risques": "Chutes : se faire aider.",
+     "source": "f_epley"
+    }
+   ]
+  },
+  {
+   "id": "jambes_sans_repos",
+   "nom": "Syndrome des jambes sans repos",
+   "synonymes": [
+    "syndrome des jambes sans repos",
+    "impatiences"
+   ],
+   "zones": [
+    "femur_l",
+    "femur_r",
+    "brain"
+   ],
+   "description": "Besoin irrésistible de bouger les jambes le soir au repos, avec sensations désagréables, qui gêne le sommeil.",
+   "source": "f_rls_agonistes",
+   "stades": [
+    {
+     "id": "installe",
+     "nom": "Jambes sans repos",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "agonistes_dopa_rls",
+     "nom": "Agonistes dopaminergiques (pramipexole, ropinirole)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Petite dose le soir",
+     "duree": "Au long cours",
+     "population": "Revue Cochrane de 38 essais (7 365 patients)",
+     "effet": "Score de gravité −5,7 points et mouvements nocturnes −22 par heure ; sommeil amélioré.",
+     "mecanisme": "Remplacent la dopamine qui manque.",
+     "prudence": "Aggravation paradoxale à long terme ; comportements impulsifs : surveiller.",
+     "source": "f_rls_agonistes",
+     "resume": "Symptômes réduits",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "brain"
+     ]
+    },
+    {
+     "id": "fer_rls",
+     "nom": "Fer (si réserves basses)",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Fer oral ou perfusion",
+     "duree": "Quelques mois",
+     "population": "Revue Cochrane de 6 essais (192 patients)",
+     "effet": "Pas de bénéfice net d'ensemble (tendance favorable) ; un essai positif.",
+     "mecanisme": "Le fer est nécessaire à la dopamine du cerveau.",
+     "prudence": "Doser la ferritine avant.",
+     "source": "f_rls_fer",
+     "resume": "Bénéfice incertain",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_rls",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Corriger le fer si ferritine basse, puis agoniste à petite dose",
+     "objectif": "Soulager sans aggravation",
+     "composants": [
+      {
+       "nom": "Fer",
+       "role": "réserves",
+       "ref": "fer_rls"
+      },
+      {
+       "nom": "Agoniste dopaminergique",
+       "role": "symptômes",
+       "ref": "agonistes_dopa_rls"
+      }
+     ],
+     "raisonnement": "Corriger d'abord une carence en fer pourrait permettre des doses plus faibles d'agoniste et limiter l'aggravation. Non évalué.",
+     "a_tester": "Essai : symptômes et aggravation à 2 ans.",
+     "risques": "Impulsivité sous agonistes.",
+     "source": "f_rls_fer",
+     "source2": "f_rls_agonistes"
+    }
+   ]
+  },
+  {
+   "id": "myasthenie",
+   "nom": "Myasthénie",
+   "synonymes": [
+    "myasthénie",
+    "faiblesse musculaire fluctuante"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Maladie auto-immune : faiblesse des muscles qui augmente avec l'effort (paupières qui tombent, vision double, difficulté à avaler).",
+   "source": "f_mgtx",
+   "stades": [
+    {
+     "id": "generalisee",
+     "nom": "Myasthénie généralisée",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "thymectomie",
+     "nom": "Ablation du thymus (thymectomie)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "generalisee"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une fois",
+     "population": "Essai MGTX (126 patients)",
+     "effet": "Symptômes plus faibles sur 3 ans ; moins de cortisone ; hospitalisations 9 % contre 37 %.",
+     "mecanisme": "Retire l'organe qui entretient la réaction immunitaire.",
+     "prudence": "Chirurgie spécialisée ; myasthénie avec anticorps anti-RACh.",
+     "source": "f_mgtx",
+     "resume": "Hospitalisations ÷4",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_myasthenie",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Thymectomie précoce + cortisone à la dose minimale",
+     "objectif": "Réduire les crises et la cortisone",
+     "composants": [
+      {
+       "nom": "Thymectomie",
+       "role": "immunité",
+       "ref": "thymectomie"
+      }
+     ],
+     "raisonnement": "La thymectomie réduit le besoin de cortisone ; la faire tôt pourrait limiter les complications de la cortisone. Non évalué ici.",
+     "a_tester": "Étude : rémissions à 5 ans.",
+     "risques": "Risques opératoires.",
+     "source": "f_mgtx"
+    }
+   ]
+  },
+  {
+   "id": "guillain_barre",
+   "nom": "Syndrome de Guillain-Barré",
+   "synonymes": [
+    "syndrome de Guillain-Barré",
+    "paralysie ascendante"
+   ],
+   "zones": [
+    "brain",
+    "femur_l",
+    "femur_r"
+   ],
+   "description": "Atteinte des nerfs après une infection : faiblesse qui monte des jambes vers les bras en quelques jours. Urgence : risque de paralysie respiratoire.",
+   "source": "f_gbs_igiv",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Phase aiguë",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "igiv_gbs",
+     "nom": "Immunoglobulines intraveineuses (ou échanges plasmatiques)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Perfusion 5 jours",
+     "duree": "5 jours",
+     "population": "Revue Cochrane de 12 essais",
+     "effet": "Aussi efficaces que les échanges plasmatiques ; chez l'enfant, récupération plus rapide qu'avec les soins seuls.",
+     "mecanisme": "Bloquent les anticorps qui attaquent les nerfs.",
+     "prudence": "À l'hôpital ; surveiller la respiration.",
+     "source": "f_gbs_igiv",
+     "resume": "Récupération plus rapide",
+     "zones": [
+      "brain",
+      "femur_l",
+      "femur_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_gbs",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Immunoglobulines précoces + rééducation dès la stabilisation",
+     "objectif": "Récupérer plus vite",
+     "composants": [
+      {
+       "nom": "Immunoglobulines",
+       "role": "attaque immunitaire",
+       "ref": "igiv_gbs"
+      }
+     ],
+     "raisonnement": "La rééducation précoce pourrait accélérer la marche. Non évalué ici.",
+     "a_tester": "Étude : marche autonome à 6 mois.",
+     "risques": "Surveillance respiratoire.",
+     "source": "f_gbs_igiv"
+    }
+   ]
+  },
+  {
+   "id": "anxiete",
+   "nom": "Trouble anxieux généralisé",
+   "synonymes": [
+    "anxiété généralisée",
+    "angoisse permanente",
+    "stress chronique"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Inquiétude excessive et permanente pendant plus de 6 mois, avec tension, fatigue, troubles du sommeil.",
+   "source": "f_anxiete_nma",
+   "stades": [
+    {
+     "id": "installe",
+     "nom": "Trouble anxieux",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "antidepresseurs_anxiete",
+     "nom": "Duloxétine, escitalopram, venlafaxine ou prégabaline",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Plusieurs mois",
+     "population": "Méta-analyse de 89 essais (25 441 patients)",
+     "effet": "Anxiété nettement réduite par rapport au placebo, avec une bonne tolérance.",
+     "mecanisme": "Régulent la sérotonine et la noradrénaline.",
+     "prudence": "Effets du début (nausées) ; arrêt progressif.",
+     "source": "f_anxiete_nma",
+     "resume": "Anxiété réduite",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "lavande_silexan",
+     "nom": "Huile de lavande en capsules (Silexan)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "installe"
+     ],
+     "dose": "80 à 160 mg par jour",
+     "duree": "10 semaines",
+     "population": "Essai randomisé (539 adultes)",
+     "effet": "Score d'anxiété −14,1 points (160 mg) contre −9,5 sous placebo et −11,3 avec la paroxétine.",
+     "mecanisme": "Calme l'excitation nerveuse.",
+     "prudence": "Renvois au goût de lavande.",
+     "source": "f_silexan",
+     "resume": "Mieux que le placebo",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "camomille_anxiete",
+     "nom": "Camomille au long cours",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "installe"
+     ],
+     "dose": "Extrait",
+     "duree": "26 semaines",
+     "population": "Essai randomisé (93 répondeurs)",
+     "effet": "Moins de symptômes d'anxiété que le placebo ; rechutes 15 % contre 26 % (non significatif).",
+     "mecanisme": "Action calmante légère.",
+     "prudence": "Allergie aux astéracées.",
+     "source": "f_camomille",
+     "resume": "Symptômes plus bas",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "tcc_anxiete",
+     "nom": "Thérapie cognitive et comportementale",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "installe"
+     ],
+     "dose": "12 à 16 séances",
+     "duree": "3 à 4 mois",
+     "population": "Méta-analyse de 375 essais",
+     "effet": "Effet moyen à important dans l'anxiété généralisée et la panique.",
+     "mecanisme": "Apprend à modifier les pensées et réactions anxieuses.",
+     "prudence": "Thérapeute formé.",
+     "source": "f_tcc",
+     "resume": "Effet durable",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_anxiete",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Thérapie cognitive + lavande avant les médicaments",
+     "objectif": "Soulager sans dépendance",
+     "composants": [
+      {
+       "nom": "TCC",
+       "role": "pensées",
+       "ref": "tcc_anxiete"
+      },
+      {
+       "nom": "Lavande",
+       "role": "calme",
+       "ref": "lavande_silexan"
+      }
+     ],
+     "raisonnement": "Deux approches efficaces sans risque de dépendance ; association non évaluée.",
+     "a_tester": "Essai : anxiété à 6 mois.",
+     "risques": "Idées suicidaires : consulter en urgence.",
+     "source": "f_tcc",
+     "source2": "f_silexan"
+    }
+   ]
+  },
+  {
+   "id": "panique",
+   "nom": "Attaque de panique",
+   "synonymes": [
+    "attaque de panique",
+    "crise d'angoisse"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Crises brutales de peur intense avec cœur qui bat fort, souffle court, sensation de mourir. Pas dangereuses mais très éprouvantes.",
+   "source": "f_tcc",
+   "stades": [
+    {
+     "id": "trouble",
+     "nom": "Trouble panique",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "tcc_panique",
+     "nom": "Thérapie cognitive et comportementale",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "trouble"
+     ],
+     "dose": "12 séances environ",
+     "duree": "3 mois",
+     "population": "Méta-analyse de 375 essais",
+     "effet": "Effet moyen à important dans le trouble panique.",
+     "mecanisme": "Apprend à ne plus craindre les sensations du corps.",
+     "prudence": "Thérapeute formé.",
+     "source": "f_tcc",
+     "resume": "Effet durable",
+     "zones": [
+      "brain"
+     ]
+    },
+    {
+     "id": "antidepresseurs_panique",
+     "nom": "Antidépresseurs (escitalopram, sertraline…)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "trouble"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Plusieurs mois",
+     "population": "Méta-analyse de 89 essais (anxiété)",
+     "effet": "Anxiété nettement réduite par rapport au placebo.",
+     "mecanisme": "Régulent la sérotonine.",
+     "prudence": "Éviter les calmants de type benzodiazépine au long cours.",
+     "source": "f_anxiete_nma",
+     "resume": "Moins de crises",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_panique",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Thérapie cognitive + respiration lente pendant les crises",
+     "objectif": "Arrêter les crises",
+     "composants": [
+      {
+       "nom": "TCC",
+       "role": "peur",
+       "ref": "tcc_panique"
+      }
+     ],
+     "raisonnement": "La thérapie traite la peur des sensations ; la respiration lente aide pendant la crise. Non évalué tel quel.",
+     "a_tester": "Essai : crises par mois.",
+     "risques": "Éliminer une cause cardiaque.",
+     "source": "f_tcc"
+    }
+   ]
+  },
+  {
+   "id": "bipolaire",
+   "nom": "Trouble bipolaire",
+   "synonymes": [
+    "trouble bipolaire",
+    "maniaco-dépression"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Alternance de phases d'excitation (manie) et de dépression. Traitement au long cours.",
+   "source": "f_lithium",
+   "stades": [
+    {
+     "id": "stabilisation",
+     "nom": "Traitement de fond",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "lithium",
+     "nom": "Lithium",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stabilisation"
+     ],
+     "dose": "Dose ajustée par prise de sang",
+     "duree": "Au long cours",
+     "population": "Méta-analyse de 48 essais (6 674 patients)",
+     "effet": "Suicides fortement réduits (OR 0,13) et décès réduits (OR 0,38) par rapport au placebo.",
+     "mecanisme": "Stabilise l'humeur.",
+     "prudence": "Prises de sang régulières (lithium, rein, thyroïde) ; boire suffisamment.",
+     "source": "f_lithium",
+     "resume": "Suicides évités",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_bipolaire",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Lithium + suivi régulier + sommeil régulier",
+     "objectif": "Éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Lithium",
+       "role": "stabilise",
+       "ref": "lithium"
+      }
+     ],
+     "raisonnement": "Le lithium protège ; le sommeil régulier réduit les rechutes. Non évalué tel quel.",
+     "a_tester": "Étude : rechutes à 2 ans.",
+     "risques": "Intoxication au lithium : tremblements, vomissements.",
+     "source": "f_lithium"
+    }
+   ]
+  },
+  {
+   "id": "schizophrenie",
+   "nom": "Schizophrénie",
+   "synonymes": [
+    "schizophrénie",
+    "psychose"
+   ],
+   "zones": [
+    "brain"
+   ],
+   "description": "Maladie psychique : idées délirantes, hallucinations, retrait social. Se soigne au long cours.",
+   "source": "f_antipsychotiques",
+   "stades": [
+    {
+     "id": "traitement",
+     "nom": "Traitement",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "antipsychotiques",
+     "nom": "Antipsychotiques (rispéridone, olanzapine, amisulpride ; clozapine si résistance)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "traitement"
+     ],
+     "dose": "Comprimé ou injection",
+     "duree": "Au long cours",
+     "population": "Méta-analyse de 402 études (53 463 patients)",
+     "effet": "Tous réduisent les symptômes plus que le placebo ; la clozapine est la plus efficace.",
+     "mecanisme": "Régulent la dopamine.",
+     "prudence": "Prise de poids, tremblements ; clozapine : prises de sang.",
+     "source": "f_antipsychotiques",
+     "resume": "Symptômes réduits",
+     "zones": [
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_schizo",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antipsychotique + accompagnement familial + activité physique",
+     "objectif": "Éviter les rechutes et la prise de poids",
+     "composants": [
+      {
+       "nom": "Antipsychotique",
+       "role": "symptômes",
+       "ref": "antipsychotiques"
+      }
+     ],
+     "raisonnement": "L'accompagnement familial et l'exercice pourraient réduire rechutes et prise de poids. Non évalué ici.",
+     "a_tester": "Étude : rechutes à 2 ans.",
+     "risques": "Arrêt brutal : rechute.",
+     "source": "f_antipsychotiques"
+    }
+   ]
+  },
+  {
+   "id": "menopause",
+   "nom": "Ménopause",
+   "synonymes": [
+    "ménopause",
+    "bouffées de chaleur"
+   ],
+   "zones": [
+    "uterus",
+    "ovary_l",
+    "ovary_r"
+   ],
+   "description": "Arrêt des règles vers 50 ans : bouffées de chaleur, sueurs nocturnes, troubles du sommeil, sécheresse vaginale.",
+   "source": "f_ths",
+   "stades": [
+    {
+     "id": "symptomes",
+     "nom": "Symptômes de la ménopause",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ths_menopause",
+     "nom": "Traitement hormonal (œstrogènes)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Comprimé, gel ou patch",
+     "duree": "Quelques années",
+     "population": "Revue Cochrane",
+     "effet": "Bouffées de chaleur réduites de 77 % par rapport au placebo.",
+     "mecanisme": "Remplace les hormones qui manquent.",
+     "prudence": "Pas en cas de cancer du sein, de phlébite ou d'AVC ; avis médical.",
+     "source": "f_ths",
+     "resume": "Bouffées −77 %",
+     "zones": [
+      "uterus",
+      "ovary_l",
+      "ovary_r"
+     ]
+    },
+    {
+     "id": "cimicifuga",
+     "nom": "Actée à grappes noires (Cimicifuga)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "40 mg par jour",
+     "duree": "23 semaines en moyenne",
+     "population": "Revue Cochrane de 16 essais (2 027 femmes)",
+     "effet": "Pas de différence avec le placebo sur les bouffées de chaleur.",
+     "mecanisme": "—",
+     "prudence": "Pas d'effet démontré ; rares atteintes du foie.",
+     "source": "f_cimicifuga",
+     "resume": "Pas d'effet démontré",
+     "zones": [
+      "uterus",
+      "ovary_l",
+      "ovary_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_menopause",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Traitement hormonal à petite dose par patch, sur une durée limitée",
+     "objectif": "Soulager avec le moins de risques",
+     "composants": [
+      {
+       "nom": "Œstrogènes",
+       "role": "bouffées",
+       "ref": "ths_menopause"
+      }
+     ],
+     "raisonnement": "Le patch évite le passage par le foie ; une durée courte limite les risques. Non évalué ici.",
+     "a_tester": "Étude : bouffées et effets à 2 ans.",
+     "risques": "Contre-indications à vérifier.",
+     "source": "f_ths"
+    }
+   ]
+  },
+  {
+   "id": "meniere",
+   "nom": "Maladie de Ménière",
+   "synonymes": [
+    "maladie de Ménière",
+    "vertiges avec bourdonnements"
+   ],
+   "zones": [
+    "skull"
+   ],
+   "description": "Crises de vertige avec bourdonnements, oreille bouchée et baisse d'audition d'un côté.",
+   "source": "f_bemed",
+   "stades": [
+    {
+     "id": "crises",
+     "nom": "Crises",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "betahistine_meniere",
+     "nom": "Bétahistine",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "crises"
+     ],
+     "dose": "Comprimés",
+     "duree": "9 mois",
+     "population": "Essai BEMED (221 patients)",
+     "effet": "Pas moins de crises qu'avec le placebo, même à forte dose.",
+     "mecanisme": "—",
+     "prudence": "Pas d'effet démontré dans cet essai.",
+     "source": "f_bemed",
+     "resume": "Pas d'effet démontré",
+     "zones": [
+      "skull"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_meniere",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Réduction du sel et de la caféine + suivi de l'audition",
+     "objectif": "Réduire les crises",
+     "composants": [
+      {
+       "nom": "Bétahistine",
+       "role": "non démontrée",
+       "ref": "betahistine_meniere"
+      }
+     ],
+     "raisonnement": "La bétahistine n'a pas fait mieux que le placebo ; les mesures d'hygiène de vie restent à évaluer.",
+     "a_tester": "Essai : crises par mois.",
+     "risques": "Vertiges : risque de chute.",
+     "source": "f_bemed"
     }
    ]
   }
