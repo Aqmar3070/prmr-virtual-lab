@@ -237,3 +237,4 @@ main{padding:8px 10px}
 .sy-soin-force{font-size:10.5px;color:#9fc7cf}
 .sy-soin-vide,.sy-soin-note{font-size:10.5px!important;color:#9fb7bd!important;margin:4px 0 0}
 @media (max-width:600px){.sy-soin-grille{grid-template-columns:1fr}}
+.sy-ignore{color:#ffd27a!important}

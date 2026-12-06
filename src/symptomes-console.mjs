@@ -1,5 +1,5 @@
 // Vue Symptômes : symptômes à gauche, corps 3D au centre, maladies correspondantes à droite.
-import {correspondances,pistesSoin,departager,urgence,zonesDe,chercher} from "./symptomes.mjs?v=16808d7af4";
+import {IMPLIQUE,correspondances,pistesSoin,departager,urgence,zonesDe,chercher} from "./symptomes.mjs?v=cc4c8d9e4d";
 
 const $=id=>document.getElementById("sy-"+id);
 const MSD="https://www.msdmanuals.com/fr/professional/";
@@ -45,7 +45,7 @@ function carte({m,communs,absents}){
  d.title=communs.length+" de vos "+choix.size+" symptômes sur "+m.symptomes.length+" décrits pour cette maladie";
  d.append(sum);
  const ul=el("div",null,"sy-signes");
- for(const id of m.symptomes){const s=parId.get(id);const t=el("button",s.nom,choix.has(id)?"sy-signe sy-ok":"sy-signe");t.type="button";t.title=choix.has(id)?"Symptôme coché":"Ajouter ce symptôme";t.onclick=()=>basculer(id);ul.append(t);}
+ for(const id of m.symptomes){const s=parId.get(id),ok=choix.has(id)||(IMPLIQUE[id]||[]).some(p=>choix.has(p));const t=el("button",s.nom,ok?"sy-signe sy-ok":"sy-signe");t.type="button";t.title=ok?"Correspond à un symptôme coché":"Ajouter ce symptôme";t.onclick=()=>basculer(id);ul.append(t);}
  d.append(ul);
  if(absents.length)d.append(el("p","Non décrits dans cette fiche : "+absents.map(id=>parId.get(id).nom).join(", ")+".","sy-absents"));
  d.append(soins(m));
@@ -77,18 +77,16 @@ function soins(m){
 
 let limite=30;
 function rendreDroite(){
- const {exactes,proches}=choix.size?correspondances(data,choix,sexe()):{exactes:[],proches:[]};
+ const {exactes,ignores}=choix.size?correspondances(data,choix,sexe()):{exactes:[],ignores:[]};
  $("n").textContent=choix.size?String(exactes.length):"";
  $("alerte").hidden=!urgence(data,choix);
  const dest=$("resultats");dest.replaceChildren();
- if(!choix.size)dest.append(el("p","Cochez un symptôme à gauche : les maladies qui le présentent s'affichent ici. Chaque symptôme ajouté réduit la liste, jusqu'à ne garder que celles qui présentent tous vos symptômes.","sy-vide"));
- else if(exactes.length){
-  dest.append(el("p",exactes.length===1?"Une seule maladie présente tous vos symptômes.":exactes.length+" maladies présentent tous vos symptômes. Ajoutez un symptôme pour réduire la liste.","sy-resume"));
+ if(!choix.size)dest.append(el("p","Cochez un symptôme à gauche : les maladies qui le présentent s'affichent ici. Chaque symptôme ajouté réduit la liste, jusqu'à la maladie qui correspond.","sy-vide"));
+ else{
+  dest.append(el("p",exactes.length===1?"Il reste une seule maladie compatible avec vos symptômes.":exactes.length+" maladies restent compatibles. Ajoutez un symptôme pour réduire la liste.","sy-resume"));
+  if(ignores.length)dest.append(el("p","Non retrouvé dans les maladies restantes : "+ignores.map(id=>parId.get(id)?.nom||id).join(", ")+". Ce symptôme n'a pas réduit la liste ; il peut être secondaire, ou orienter vers une autre maladie : retirez-le pour vérifier.","sy-resume sy-ignore"));
   for(const r of exactes.slice(0,limite))dest.append(carte(r));
   if(exactes.length>limite){const b=el("button","Afficher les "+(exactes.length-limite)+" autres","sy-plus");b.type="button";b.onclick=()=>{limite=exactes.length;rendreDroite();};dest.append(b);}
- }else{
-  dest.append(el("p","Aucune maladie du registre ne présente tous ces symptômes à la fois."+(proches.length?" Voici celles à qui il n'en manque qu'un (le symptôme manquant est indiqué) :":" Retirez un symptôme pour élargir."),"sy-resume"));
-  for(const r of proches.slice(0,limite))dest.append(carte(r));
  }
  const aff=$("affiner");aff.replaceChildren();
  const dep=exactes.length>1?departager(exactes,choix):[];
