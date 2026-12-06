@@ -604,5 +604,80 @@
   "pm": "bronchitis[mh] OR \"acute bronchitis\"[tiab]",
   "ct": "Bronchitis",
   "ot": "MONDO_0003781"
+ },
+ "poux": {
+  "pm": "\"lice infestations\"[mh] OR pediculosis[tiab] OR \"head lice\"[tiab]",
+  "ct": "Lice Infestations",
+  "ot": "MONDO_0003472"
+ },
+ "impetigo": {
+  "pm": "impetigo[mh] OR impetigo[tiab]",
+  "ct": "Impetigo",
+  "ot": "EFO_1000714"
+ },
+ "furoncle": {
+  "pm": "furunculosis[mh] OR \"skin abscess\"[tiab] OR furuncle[tiab]",
+  "ct": "Skin Abscess",
+  "ot": "MONDO_0021201"
+ },
+ "cellulite_peau": {
+  "pm": "cellulitis[mh] OR erysipelas[mh] OR cellulitis[tiab] OR erysipelas[tiab]",
+  "ct": "Cellulitis",
+  "ot": "MONDO_0001266"
+ },
+ "pyelonephrite": {
+  "pm": "pyelonephritis[mh] OR pyelonephritis[tiab]",
+  "ct": "Pyelonephritis",
+  "ot": "MONDO_0006939"
+ },
+ "coqueluche": {
+  "pm": "\"whooping cough\"[mh] OR pertussis[tiab]",
+  "ct": "Pertussis",
+  "ot": "MONDO_0005077"
+ },
+ "laryngite": {
+  "pm": "croup[mh] OR croup[tiab] OR laryngotracheitis[tiab]",
+  "ct": "Croup",
+  "ot": "MONDO_0005722"
+ },
+ "bronchiolite": {
+  "pm": "bronchiolitis[mh] OR bronchiolitis[tiab]",
+  "ct": "Bronchiolitis",
+  "ot": "MONDO_0002465"
+ },
+ "otite_externe": {
+  "pm": "\"otitis externa\"[mh] OR \"otitis externa\"[tiab]",
+  "ct": "Otitis Externa",
+  "ot": "MONDO_0004795"
+ },
+ "carie": {
+  "pm": "\"dental caries\"[mh] OR \"dental caries\"[tiab]",
+  "ct": "Dental Caries",
+  "ot": "MONDO_0005276"
+ },
+ "intoxication_alimentaire": {
+  "pm": "foodborne diseases[mh] OR \"food poisoning\"[tiab] OR \"acute gastroenteritis\"[tiab]",
+  "ct": "Gastroenteritis",
+  "ot": "MONDO_0005950"
+ },
+ "deshydratation": {
+  "pm": "dehydration[mh] OR dehydration[tiab] OR \"oral rehydration\"[tiab]",
+  "ct": "Dehydration",
+  "ot": "MONDO_0019267"
+ },
+ "carence_b12": {
+  "pm": "\"vitamin b 12 deficiency\"[mh] OR \"vitamin B12 deficiency\"[tiab]",
+  "ct": "Vitamin B12 Deficiency",
+  "ot": "MONDO_0020696"
+ },
+ "hepatite_a": {
+  "pm": "\"hepatitis a\"[mh] OR \"hepatitis A\"[tiab]",
+  "ct": "Hepatitis A",
+  "ot": "MONDO_0005790"
+ },
+ "gingivite": {
+  "pm": "gingivitis[mh] OR gingivitis[tiab] OR periodontitis[tiab]",
+  "ct": "Gingivitis",
+  "ot": "MONDO_0002508"
  }
 }
