@@ -5848,6 +5848,70 @@
   "cafe_cancer_poumon": {
    "source": "Jabbari et coll. (2024) · Sci Rep · café et cancer du poumon (méta-analyse)",
    "url": "https://doi.org/10.1038/s41598-024-62619-6"
+  },
+  "r_convince": {
+   "source": "Blankestijn et coll. (2023) · N Engl J Med · essai CONVINCE (hémodiafiltration)",
+   "url": "https://doi.org/10.1056/NEJMoa2304820"
+  },
+  "r_kalm1": {
+   "source": "Fishbane et coll. (2020) · N Engl J Med · essai KALM-1 (difélikéfaline)",
+   "url": "https://doi.org/10.1056/NEJMoa1912770"
+  },
+  "r_pivotal": {
+   "source": "Macdougall et coll. (2019) · N Engl J Med · essai PIVOTAL (fer intraveineux)",
+   "url": "https://doi.org/10.1056/NEJMoa1810742"
+  },
+  "r_click": {
+   "source": "Agarwal et coll. (2021) · N Engl J Med · essai CLICK (chlortalidone, MRC avancée)",
+   "url": "https://doi.org/10.1056/NEJMoa2110730"
+  },
+  "r_nlrp3_rein": {
+   "source": "Revue (2025) · Front Immunol · l'inflammasome NLRP3 dans les maladies du rein",
+   "url": "https://doi.org/10.3389/fimmu.2025.1703560"
+  },
+  "d_triumph2": {
+   "source": "Bellido et coll. (2026) · Lancet · essai TRIUMPH-2 (rétatrutide)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)01861-1"
+  },
+  "d_achieve3": {
+   "source": "Rosenstock et coll. (2026) · Lancet · essai ACHIEVE-3 (orforglipron contre sémaglutide oral)",
+   "url": "https://doi.org/10.1016/S0140-6736(26)00202-3"
+  },
+  "d_onwards3": {
+   "source": "Lingvay et coll. (2023) · JAMA · essai ONWARDS 3 (insuline icodec hebdomadaire)",
+   "url": "https://doi.org/10.1001/jama.2023.11313"
+  },
+  "d_dapansutrile": {
+   "source": "Étude de laboratoire (2026) · Diabetes Obes Metab · dapansutrile et cellules bêta",
+   "url": "https://doi.org/10.1111/dom.70492"
+  },
+  "h_baxhtn": {
+   "source": "Flack et coll. (2025) · N Engl J Med · essai BaxHTN (baxdrostat)",
+   "url": "https://doi.org/10.1056/NEJMoa2507109"
+  },
+  "h_launch": {
+   "source": "Saxena et coll. (2025) · JAMA · essai Launch-HTN (lorundrostat)",
+   "url": "https://doi.org/10.1001/jama.2025.9413"
+  },
+  "h_kardia1": {
+   "source": "Bakris et coll. (2024) · JAMA · essai KARDIA-1 (zilébésiran)",
+   "url": "https://doi.org/10.1001/jama.2024.0728"
+  },
+  "h_precision": {
+   "source": "Schlaich et coll. (2022) · Lancet · essai PRECISION (aprocitentan)",
+   "url": "https://doi.org/10.1016/S0140-6736(22)02034-7"
+  },
+  "h_pathway2": {
+   "source": "Williams et coll. (2015) · Lancet · essai PATHWAY-2 (spironolactone)",
+   "url": "https://doi.org/10.1016/S0140-6736(15)00257-3"
+  },
+  "h_spyral": {
+   "source": "Böhm et coll. (2020) · Lancet · essai SPYRAL HTN-OFF MED (dénervation rénale)",
+   "url": "https://doi.org/10.1016/S0140-6736(20)30554-7"
+  },
+  "h_bedmed": {
+   "source": "Garrison et coll. (2025) · JAMA · essai BedMed (prise du soir)",
+   "url": "https://doi.org/10.1001/jama.2025.4390"
   }
  },
  "maladies": [
@@ -8377,6 +8441,90 @@
      ],
      "source": "cafe_mrc",
      "resume": "Moins de maladie rénale"
+    },
+    {
+     "id": "hemodiafiltration",
+     "nom": "Hémodiafiltration à haut volume (au lieu de l'hémodialyse)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Séances habituelles, 23 L ou plus d'échange",
+     "duree": "30 mois en moyenne",
+     "population": "Essai CONVINCE (1 360 patients)",
+     "effet": "Décès 17,3 % contre 21,9 % (HR 0,77, −23 %).",
+     "mecanisme": "Élimine mieux les toxines moyennes.",
+     "prudence": "Nécessite un générateur adapté et une eau ultrapure.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "r_convince",
+     "resume": "Décès −23 %"
+    },
+    {
+     "id": "difelikefaline",
+     "nom": "Difélikéfaline (démangeaisons de la dialyse)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Injection après chaque séance",
+     "duree": "12 semaines",
+     "population": "Essai KALM-1 (378 patients)",
+     "effet": "Démangeaisons nettement réduites chez 49 % contre 28 %.",
+     "mecanisme": "Agit sur les récepteurs kappa en dehors du cerveau.",
+     "prudence": "Diarrhée, vertiges ; disponibilité variable.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "r_kalm1",
+     "resume": "Démangeaisons −"
+    },
+    {
+     "id": "fer_iv_proactif",
+     "nom": "Fer intraveineux à dose élevée et régulière (dialyse)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G5"
+     ],
+     "dose": "Environ 264 mg par mois",
+     "duree": "2,1 ans",
+     "population": "Essai PIVOTAL (2 141 patients)",
+     "effet": "Événements graves (décès, infarctus, AVC, insuffisance cardiaque) 29,3 % contre 32,3 % (HR 0,85) ; moins d'EPO nécessaire.",
+     "mecanisme": "Remplit les réserves de fer pour fabriquer les globules rouges.",
+     "prudence": "Arrêter si ferritine très haute ; surveillance du bilan du fer.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "r_pivotal",
+     "resume": "Moins d'événements"
+    },
+    {
+     "id": "chlortalidone_mrc",
+     "nom": "Chlortalidone (hypertension de la MRC avancée)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "G4"
+     ],
+     "dose": "12,5 à 50 mg par jour",
+     "duree": "12 semaines",
+     "population": "Essai CLICK (160 patients, DFG moyen 23)",
+     "effet": "Tension sur 24 h −10,5 mmHg de plus que le placebo ; albuminurie −50 points de plus.",
+     "mecanisme": "Diurétique efficace même quand le rein fonctionne peu.",
+     "prudence": "Baisse du potassium et du sodium, hausse passagère de la créatinine.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "r_click",
+     "resume": "Tension −10,5 mmHg"
     }
    ],
    "guerison": [
@@ -8861,6 +9009,26 @@
      ],
      "source": "itraconazoleHh",
      "source2": "kramann2015_gli1"
+    },
+    {
+     "type": "medicament",
+     "id": "p_dapansutrile_mrc",
+     "nom": "Dapansutrile contre l'inflammation qui abîme le rein",
+     "situation": "Maladie rénale chronique qui progresse malgré le traitement habituel.",
+     "lesion": "L'inflammasome NLRP3 entretient l'inflammation et la fibrose du rein.",
+     "fait_molecule": "Le dapansutrile (OLT1177) bloque l'inflammasome NLRP3 et s'est montré sûr chez l'humain par la bouche (Marchetti 2018).",
+     "fait_maladie": "L'inflammasome NLRP3 joue un rôle dans la progression de nombreuses maladies du rein, et des petites molécules qui le bloquent émergent (revue 2025).",
+     "lien": "Bloquer NLRP3 pourrait freiner l'inflammation et la cicatrisation du rein.",
+     "formulation": "Chez un patient atteint de maladie rénale chronique, le dapansutrile pourrait éventuellement ralentir la perte de fonction rénale.",
+     "recherche": "Aucune étude trouvée sur PubMed associant dapansutrile et maladie rénale chronique (recherche du 06/12/2026).",
+     "a_verifier": "Modèle animal de fibrose rénale, puis petit essai sur l'albuminurie et la baisse du DFG.",
+     "prudence": "Jamais testé dans la maladie rénale ; non disponible en pharmacie ; élimination rénale à vérifier.",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ],
+     "source": "marchetti2018_olt1177",
+     "source2": "r_nlrp3_rein"
     }
    ]
   },
@@ -9524,6 +9692,87 @@
      ],
      "source": "cafe_dt2",
      "resume": "Diabète −29 %"
+    },
+    {
+     "id": "retatrutide_dt2",
+     "nom": "Rétatrutide (obésité + diabète)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete"
+     ],
+     "dose": "Injection hebdomadaire 4 à 12 mg",
+     "duree": "80 semaines",
+     "population": "Essai TRIUMPH-2 (1 152 patients)",
+     "effet": "Perte de poids jusqu'à −18,8 % contre −5,1 % sous placebo.",
+     "mecanisme": "Agit sur 3 hormones (GLP-1, GIP, glucagon).",
+     "prudence": "Nausées, vomissements ; non disponible en pharmacie partout.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "d_triumph2",
+     "resume": "Poids −18,8 %"
+    },
+    {
+     "id": "orforglipron_dt2",
+     "nom": "Orforglipron (comprimé quotidien)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete"
+     ],
+     "dose": "12 ou 36 mg par jour",
+     "duree": "52 semaines",
+     "population": "Essai ACHIEVE-3 (1 698 patients)",
+     "effet": "HbA1c −1,71 à −1,91 % contre −1,23 à −1,47 % avec le sémaglutide oral.",
+     "mecanisme": "Agoniste GLP-1 non peptidique, se prend sans contrainte de repas.",
+     "prudence": "Troubles digestifs ; non disponible partout.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "d_achieve3",
+     "resume": "Mieux que le sémaglutide oral"
+    },
+    {
+     "id": "icodec",
+     "nom": "Insuline icodec (une injection par semaine)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "diabete",
+      "diabete_rein"
+     ],
+     "dose": "Injection hebdomadaire",
+     "duree": "26 semaines",
+     "population": "Essai ONWARDS 3 (588 patients)",
+     "effet": "HbA1c de 8,6 à 7,0 %, un peu mieux que l'insuline quotidienne (−0,2 point).",
+     "mecanisme": "Insuline à action très prolongée.",
+     "prudence": "Hypoglycémies un peu plus fréquentes ; non disponible partout.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "d_onwards3",
+     "resume": "1 injection par semaine"
+    },
+    {
+     "id": "dapansutrile_dt2_labo",
+     "nom": "Dapansutrile (études de laboratoire)",
+     "type": "medicament",
+     "force": "preclinique",
+     "stades": [
+      "diabete"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Cellules et animaux",
+     "effet": "Préserve la fonction des cellules bêta du pancréas.",
+     "mecanisme": "Bloque l'inflammasome NLRP3.",
+     "prudence": "Étude de laboratoire uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "d_dapansutrile",
+     "resume": "Laboratoire"
     }
    ],
    "guerison": [
@@ -11195,6 +11444,166 @@
      ],
      "source": "cafe_hta",
      "resume": "Pas d'hypertension"
+    },
+    {
+     "id": "baxdrostat",
+     "nom": "Baxdrostat (hypertension résistante)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "1 ou 2 mg par jour",
+     "duree": "12 semaines",
+     "population": "Essai BaxHTN (796 patients)",
+     "effet": "Tension systolique −8,7 à −9,8 mmHg de plus que le placebo.",
+     "mecanisme": "Bloque la fabrication d'aldostérone.",
+     "prudence": "Hausse du potassium ; surveiller potassium et reins.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_baxhtn",
+     "resume": "−9 mmHg"
+    },
+    {
+     "id": "lorundrostat",
+     "nom": "Lorundrostat",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "50 mg par jour",
+     "duree": "6 semaines",
+     "population": "Essai Launch-HTN (1 083 patients, 29 % de patients noirs)",
+     "effet": "Tension systolique −9,1 mmHg de plus que le placebo.",
+     "mecanisme": "Bloque la fabrication d'aldostérone.",
+     "prudence": "Hausse du potassium, baisse du sodium, baisse de la fonction rénale.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_launch",
+     "resume": "−9 mmHg"
+    },
+    {
+     "id": "zilebesiran",
+     "nom": "Zilébésiran (injection 2 à 4 fois par an)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "hta"
+     ],
+     "dose": "Injection tous les 3 ou 6 mois",
+     "duree": "6 mois",
+     "population": "Essai KARDIA-1 (394 patients)",
+     "effet": "Tension sur 24 h −7,3 à −10,0 mmHg (variation depuis le départ) à 3 mois.",
+     "mecanisme": "ARN interférent qui éteint l'angiotensinogène dans le foie.",
+     "prudence": "Non disponible en pharmacie ; réactions au point d'injection.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_kardia1",
+     "resume": "Longue durée"
+    },
+    {
+     "id": "aprocitentan",
+     "nom": "Aprocitentan (hypertension résistante)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "12,5 mg par jour",
+     "duree": "Au long cours",
+     "population": "Essai PRECISION (730 patients)",
+     "effet": "Tension systolique −3,8 mmHg de plus que le placebo à 4 semaines.",
+     "mecanisme": "Bloque les récepteurs de l'endothéline.",
+     "prudence": "Œdèmes ; contre-indiqué pendant la grossesse.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_precision",
+     "resume": "−3,8 mmHg"
+    },
+    {
+     "id": "spironolactone_hta",
+     "nom": "Spironolactone (4e médicament)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "25 à 50 mg par jour",
+     "duree": "12 semaines par période",
+     "population": "Essai PATHWAY-2 (335 patients)",
+     "effet": "Tension à domicile −8,7 mmHg contre placebo, mieux que le bisoprolol et la doxazosine.",
+     "mecanisme": "Bloque l'aldostérone.",
+     "prudence": "Potassium et reins à surveiller ; seins douloureux chez l'homme.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_pathway2",
+     "resume": "Meilleur 4e médicament"
+    },
+    {
+     "id": "denervation_hta",
+     "nom": "Dénervation rénale par cathéter",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "Geste unique",
+     "duree": "3 mois",
+     "population": "Essai SPYRAL (331 patients sans médicament)",
+     "effet": "Tension au cabinet −6,5 mmHg et sur 24 h −3,9 mmHg de plus que le faux geste.",
+     "mecanisme": "Coupe les nerfs qui augmentent la tension depuis le rein.",
+     "prudence": "Centre spécialisé ; effet modéré.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_spyral",
+     "resume": "−6,5 mmHg"
+    },
+    {
+     "id": "prise_soir_hta",
+     "nom": "Prendre les médicaments le soir plutôt que le matin",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "hta",
+      "hta_risque"
+     ],
+     "dose": "Même traitement, horaire différent",
+     "duree": "4,6 ans",
+     "population": "Essai BedMed (3 357 patients)",
+     "effet": "Aucune différence d'événements cardiovasculaires ou de décès (HR 0,96).",
+     "mecanisme": "—",
+     "prudence": "Choisir l'horaire le plus facile à tenir.",
+     "zones": [
+      "brain",
+      "heart",
+      "aorta"
+     ],
+     "source": "h_bedmed",
+     "resume": "Horaire indifférent"
     }
    ],
    "guerison": [

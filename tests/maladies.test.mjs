@@ -889,3 +889,9 @@ test('Lot 74 : café intégré dans les maladies (prévention, traitement et ris
  assert.ok(avec.length>=40, String(avec.length));
  for(const d of ['mrc','dt2','parkinson','constipation','anemie_fer','insomnie']) assert.ok(registre.maladies.find(m=>m.id===d).substances.some(s=>s.id==='cafe_'+d),d);
 });
+
+test('Lot 75 : rein, diabète, hypertension (essais récents)',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ for(const [d,s] of [['mrc','hemodiafiltration'],['mrc','fer_iv_proactif'],['dt2','orforglipron_dt2'],['hta','baxdrostat'],['hta','prise_soir_hta']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
+ assert.ok(m('mrc').pistes.some(p=>p.id==='p_dapansutrile_mrc'));
+});
