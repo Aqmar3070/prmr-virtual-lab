@@ -6180,6 +6180,82 @@
   "f_bronch_atb": {
    "source": "Smith et coll. (2017) · Cochrane · antibiotiques et bronchite aiguë",
    "url": "https://doi.org/10.1002/14651858.CD000245.pub4"
+  },
+  "f_poux_iver": {
+   "source": "Chosidow et coll. (2010) · N Engl J Med · ivermectine orale contre malathion (poux)",
+   "url": "https://doi.org/10.1056/NEJMoa0905471"
+  },
+  "f_poux_dime": {
+   "source": "Burgess et coll. (2007) · PLoS One · diméticone 4 % contre malathion (poux)",
+   "url": "https://doi.org/10.1371/journal.pone.0001127"
+  },
+  "f_impetigo": {
+   "source": "Koning et coll. (2012) · Cochrane · traitements de l'impétigo",
+   "url": "https://doi.org/10.1002/14651858.CD003261.pub3"
+  },
+  "f_abces": {
+   "source": "Talan et coll. (2016) · N Engl J Med · cotrimoxazole contre placebo après drainage d'abcès",
+   "url": "https://doi.org/10.1056/NEJMoa1507476"
+  },
+  "f_patch": {
+   "source": "Thomas et coll. (2013) · N Engl J Med · essai PATCH I (pénicilline contre la récidive d'érysipèle)",
+   "url": "https://doi.org/10.1056/NEJMoa1206300"
+  },
+  "f_cellulite": {
+   "source": "Kilburn et coll. (2010) · Cochrane · traitements de la cellulite et de l'érysipèle",
+   "url": "https://doi.org/10.1002/14651858.CD004299.pub2"
+  },
+  "f_pyelo": {
+   "source": "Sandberg et coll. (2012) · Lancet · ciprofloxacine 7 contre 14 jours (pyélonéphrite)",
+   "url": "https://doi.org/10.1016/S0140-6736(12)60608-4"
+  },
+  "f_cranberry": {
+   "source": "Williams et coll. (2023) · Cochrane · canneberge et prévention des infections urinaires",
+   "url": "https://doi.org/10.1002/14651858.CD001321.pub6"
+  },
+  "f_coqueluche": {
+   "source": "Altunaiji et coll. (2005) · Cochrane · antibiotiques et coqueluche",
+   "url": "https://doi.org/10.1002/14651858.CD004404.pub2"
+  },
+  "f_croup": {
+   "source": "Aregbesola et coll. (2023) · Cochrane · corticoïdes et laryngite de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD001955.pub5"
+  },
+  "f_bronchiolite": {
+   "source": "Zhang et coll. (2023) · Cochrane · sérum salé hypertonique et bronchiolite",
+   "url": "https://doi.org/10.1002/14651858.CD006458.pub5"
+  },
+  "f_otite_ext": {
+   "source": "Kaushik et coll. (2010) · Cochrane · traitements de l'otite externe",
+   "url": "https://doi.org/10.1002/14651858.CD004740.pub2"
+  },
+  "f_vernis_fluor": {
+   "source": "Marinho et coll. (2013) · Cochrane · vernis fluoré et caries de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD002279.pub2"
+  },
+  "f_xylitol": {
+   "source": "Riley et coll. (2015) · Cochrane · xylitol et caries",
+   "url": "https://doi.org/10.1002/14651858.CD010743.pub2"
+  },
+  "f_zinc_diarrhee": {
+   "source": "Lazzerini et coll. (2016) · Cochrane · zinc et diarrhée de l'enfant",
+   "url": "https://doi.org/10.1002/14651858.CD005436.pub5"
+  },
+  "f_sro_iv": {
+   "source": "Hartling et coll. (2006) · Cochrane · réhydratation orale contre perfusion",
+   "url": "https://doi.org/10.1002/14651858.CD004390.pub2"
+  },
+  "f_b12": {
+   "source": "Wang et coll. (2018) · Cochrane · vitamine B12 orale contre injectable",
+   "url": "https://doi.org/10.1002/14651858.CD004655.pub3"
+  },
+  "f_hva": {
+   "source": "Liu et coll. (2009) · Cochrane · immunoglobulines et hépatite A",
+   "url": "https://doi.org/10.1002/14651858.CD004181.pub2"
+  },
+  "f_chx": {
+   "source": "Karamani et coll. (2022) · Oral Health Prev Dent · chlorhexidine et gingivite (méta-analyse)",
+   "url": "https://doi.org/10.3290/j.ohpd.b3170043"
   }
  },
  "maladies": [
@@ -46047,6 +46123,1183 @@
      "risques": "Consulter si essoufflement, fièvre persistante ou sang dans les crachats.",
      "source": "f_miel_toux",
      "source2": "f_pelargonium"
+    }
+   ]
+  },
+  {
+   "id": "poux",
+   "nom": "Poux de tête",
+   "synonymes": [
+    "poux",
+    "pédiculose"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Petits insectes du cuir chevelu, très fréquents chez l'enfant : démangeaisons. Sans gravité, mais contagieux.",
+   "source": "f_poux_dime",
+   "stades": [
+    {
+     "id": "infestation",
+     "nom": "Infestation",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "dimeticone_poux",
+     "nom": "Lotion de diméticone 4 % (2 applications à 7 jours)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "infestation"
+     ],
+     "dose": "Une nuit, 2 fois",
+     "duree": "7 jours",
+     "population": "Essai randomisé (73 participants)",
+     "effet": "Guérison 69,8 % contre 33,3 % avec le malathion.",
+     "mecanisme": "Huile de silicone qui étouffe les poux (action physique, pas de résistance).",
+     "prudence": "Irritation légère possible ; peigner avec un peigne fin.",
+     "source": "f_poux_dime",
+     "resume": "Guérison 70 %",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "ivermectine_poux",
+     "nom": "Ivermectine par la bouche (poux résistants)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "infestation"
+     ],
+     "dose": "400 µg/kg, 2 prises à 7 jours",
+     "duree": "8 jours",
+     "population": "Essai randomisé (812 patients)",
+     "effet": "Sans poux au 15e jour : 95,2 % contre 85,0 % avec le malathion.",
+     "mecanisme": "Paralyse les poux.",
+     "prudence": "Pas chez l'enfant de moins de 15 kg ni pendant la grossesse.",
+     "source": "f_poux_iver",
+     "resume": "95 % sans poux",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "poux_guerison",
+     "type": "obtenue",
+     "titre": "Disparition des poux en 15 jours",
+     "objectif": "Éliminer les poux",
+     "resultat": "95 % des personnes sans poux au 15e jour avec l'ivermectine orale.",
+     "composants": [
+      {
+       "nom": "Ivermectine",
+       "role": "antiparasitaire",
+       "ref": "ivermectine_poux"
+      }
+     ],
+     "risques": "Traiter toute la famille le même jour.",
+     "source": "f_poux_iver"
+    },
+    {
+     "id": "h_poux_famille",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Diméticone pour toute la famille + peigne fin, ivermectine si échec",
+     "objectif": "Éviter les réinfestations",
+     "composants": [
+      {
+       "nom": "Diméticone",
+       "role": "action physique",
+       "ref": "dimeticone_poux"
+      },
+      {
+       "nom": "Ivermectine",
+       "role": "si échec",
+       "ref": "ivermectine_poux"
+      }
+     ],
+     "raisonnement": "Traiter tout le foyer en même temps avec un produit sans résistance, l'ivermectine en recours. Stratégie non évaluée telle quelle.",
+     "a_tester": "Essai par foyers : réinfestation à 1 mois.",
+     "risques": "Respecter les poids minimums.",
+     "source": "f_poux_dime",
+     "source2": "f_poux_iver"
+    }
+   ]
+  },
+  {
+   "id": "impetigo",
+   "nom": "Impétigo",
+   "synonymes": [
+    "impétigo",
+    "croûtes de la peau"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Infection superficielle de la peau, fréquente chez l'enfant : croûtes jaunes autour du nez et de la bouche. Contagieuse.",
+   "source": "f_impetigo",
+   "stades": [
+    {
+     "id": "localise",
+     "nom": "Impétigo",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "antibiotique_local_impetigo",
+     "nom": "Pommade antibiotique (mupirocine ou acide fusidique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "localise"
+     ],
+     "dose": "2 à 3 fois par jour",
+     "duree": "5 à 7 jours",
+     "population": "Revue Cochrane de 68 essais (5 578 participants)",
+     "effet": "Guérison 2,24 fois plus fréquente qu'avec un placebo ; mupirocine et acide fusidique équivalents, un peu mieux que l'érythromycine orale.",
+     "mecanisme": "Tue les bactéries à la surface de la peau.",
+     "prudence": "Antibiotique oral si lésions étendues.",
+     "source": "f_impetigo",
+     "resume": "Guérison ×2,2",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "impetigo_guerison",
+     "type": "obtenue",
+     "titre": "Guérison par pommade antibiotique",
+     "objectif": "Faire disparaître les croûtes",
+     "resultat": "Guérison nettement plus fréquente qu'avec un placebo.",
+     "composants": [
+      {
+       "nom": "Pommade antibiotique",
+       "role": "antibactérien",
+       "ref": "antibiotique_local_impetigo"
+      }
+     ],
+     "risques": "Ongles courts, ne pas gratter, linge séparé.",
+     "source": "f_impetigo"
+    },
+    {
+     "id": "h_impetigo_hygiene",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Pommade antibiotique + lavage savonneux et ongles courts pour la fratrie",
+     "objectif": "Éviter la contagion",
+     "composants": [
+      {
+       "nom": "Pommade",
+       "role": "traite",
+       "ref": "antibiotique_local_impetigo"
+      }
+     ],
+     "raisonnement": "La pommade guérit ; les mesures d'hygiène dans la famille pourraient éviter la contagion. Non évalué ici.",
+     "a_tester": "Étude : cas secondaires dans la famille.",
+     "risques": "Allergie locale rare.",
+     "source": "f_impetigo"
+    }
+   ]
+  },
+  {
+   "id": "furoncle",
+   "nom": "Furoncle, abcès de la peau",
+   "synonymes": [
+    "furoncle",
+    "abcès",
+    "clou"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Infection d'un poil ou abcès sous la peau : boule rouge, chaude et douloureuse qui forme du pus.",
+   "source": "f_abces",
+   "stades": [
+    {
+     "id": "abces",
+     "nom": "Abcès",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "cotrimoxazole_abces",
+     "nom": "Incision-drainage + cotrimoxazole 7 jours",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "abces"
+     ],
+     "dose": "Comprimés",
+     "duree": "7 jours",
+     "population": "Essai randomisé (1 247 patients)",
+     "effet": "Guérison 80,5 % contre 73,6 % avec le drainage seul.",
+     "mecanisme": "Antibiotique actif sur le staphylocoque.",
+     "prudence": "Ne pas percer soi-même ; allergie aux sulfamides.",
+     "source": "f_abces",
+     "resume": "Guérison 80 %",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "abces_guerison",
+     "type": "obtenue",
+     "titre": "Guérison après drainage + antibiotique",
+     "objectif": "Faire disparaître l'abcès",
+     "resultat": "8 abcès sur 10 guéris.",
+     "composants": [
+      {
+       "nom": "Drainage + cotrimoxazole",
+       "role": "évacue et traite",
+       "ref": "cotrimoxazole_abces"
+      }
+     ],
+     "risques": "Furoncles répétés : rechercher un diabète.",
+     "source": "f_abces"
+    },
+    {
+     "id": "h_furoncle_diabete",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Drainage + antibiotique + dépistage du diabète si récidives",
+     "objectif": "Éviter les récidives",
+     "composants": [
+      {
+       "nom": "Drainage + cotrimoxazole",
+       "role": "traite",
+       "ref": "cotrimoxazole_abces"
+      }
+     ],
+     "raisonnement": "Les furoncles à répétition révèlent parfois un diabète ; le dépister permettrait d'agir sur la cause. Non évalué ici.",
+     "a_tester": "Étude : diabètes découverts chez les patients à récidives.",
+     "risques": "Allergie aux sulfamides.",
+     "source": "f_abces"
+    }
+   ]
+  },
+  {
+   "id": "cellulite_peau",
+   "nom": "Infection de la peau (cellulite, érysipèle)",
+   "synonymes": [
+    "érysipèle",
+    "cellulite infectieuse",
+    "jambe rouge"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Infection de la peau et des tissus sous la peau, souvent de la jambe : rougeur chaude qui s'étend, fièvre.",
+   "source": "f_cellulite",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Infection aiguë",
+     "niveau": "modere"
+    },
+    {
+     "id": "recidive",
+     "nom": "Récidives",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "antibiotique_cellulite",
+     "nom": "Antibiotique (pénicilline ou amoxicilline)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés ou injection",
+     "duree": "7 à 10 jours",
+     "population": "Revue Cochrane",
+     "effet": "Guérison dans la grande majorité des cas ; aucun antibiotique nettement supérieur aux autres.",
+     "mecanisme": "Tue les streptocoques.",
+     "prudence": "Fièvre élevée ou extension rapide : hôpital.",
+     "source": "f_cellulite",
+     "resume": "Guérison",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "penicilline_prevention",
+     "nom": "Pénicilline à faible dose pendant 12 mois (récidives)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recidive"
+     ],
+     "dose": "Comprimés",
+     "duree": "12 mois",
+     "population": "Essai PATCH I (274 patients)",
+     "effet": "Récidive 22 % contre 37 % (HR 0,55) ; 1 récidive évitée pour 5 patients traités ; effet perdu à l'arrêt.",
+     "mecanisme": "Empêche le retour du streptocoque.",
+     "prudence": "Allergie à la pénicilline.",
+     "source": "f_patch",
+     "resume": "Récidives −45 %",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_cellulite_porte",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Pénicilline préventive + traitement de la mycose entre les orteils",
+     "objectif": "Supprimer les récidives",
+     "composants": [
+      {
+       "nom": "Pénicilline préventive",
+       "role": "empêche la récidive",
+       "ref": "penicilline_prevention"
+      }
+     ],
+     "raisonnement": "La porte d'entrée (fissures entre les orteils, plaies) entretient les récidives ; la traiter en plus de la pénicilline pourrait prolonger l'effet après l'arrêt. Non évalué.",
+     "a_tester": "Essai : récidives à 2 ans.",
+     "risques": "Allergie à la pénicilline.",
+     "source": "f_patch",
+     "source2": "f_cellulite"
+    }
+   ]
+  },
+  {
+   "id": "pyelonephrite",
+   "nom": "Pyélonéphrite (infection du rein)",
+   "synonymes": [
+    "pyélonéphrite",
+    "infection du rein",
+    "infection urinaire haute"
+   ],
+   "zones": [
+    "kidney_l",
+    "kidney_r"
+   ],
+   "description": "Infection urinaire qui remonte au rein : fièvre, frissons, douleur du dos d'un côté. Se traite par antibiotiques.",
+   "source": "f_pyelo",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Pyélonéphrite aiguë",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "cipro_7j",
+     "nom": "Ciprofloxacine 7 jours",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Comprimés",
+     "duree": "7 jours",
+     "population": "Essai randomisé (248 femmes)",
+     "effet": "Guérison 97 % en 7 jours contre 96 % en 14 jours ; moins de mycoses.",
+     "mecanisme": "Antibiotique concentré dans le rein.",
+     "prudence": "Résistances fréquentes en Afrique : adapter à l'antibiogramme ; pas chez l'enfant ni la femme enceinte.",
+     "source": "f_pyelo",
+     "resume": "Guérison 97 %",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ]
+    },
+    {
+     "id": "canneberge_prevention",
+     "nom": "Canneberge (prévention des récidives)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Jus ou gélules",
+     "duree": "Plusieurs mois",
+     "population": "Revue Cochrane de 50 études (8 857 personnes)",
+     "effet": "Infections urinaires −30 % (RR 0,70), −54 % chez l'enfant.",
+     "mecanisme": "Empêche les bactéries de s'accrocher à la vessie.",
+     "prudence": "Ne traite pas une infection en cours.",
+     "source": "f_cranberry",
+     "resume": "Récidives −30 %",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "pyelo_guerison",
+     "type": "obtenue",
+     "titre": "Guérison en 7 jours",
+     "objectif": "Éliminer l'infection du rein",
+     "resultat": "97 % de guérisons en 7 jours.",
+     "composants": [
+      {
+       "nom": "Ciprofloxacine",
+       "role": "antibiotique",
+       "ref": "cipro_7j"
+      }
+     ],
+     "risques": "Contrôle si fièvre au-delà de 72 h.",
+     "source": "f_pyelo"
+    },
+    {
+     "id": "h_pyelo_canneberge",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Traitement court puis canneberge pendant 6 mois",
+     "objectif": "Guérir puis éviter les récidives",
+     "composants": [
+      {
+       "nom": "Ciprofloxacine 7 jours",
+       "role": "guérit",
+       "ref": "cipro_7j"
+      },
+      {
+       "nom": "Canneberge",
+       "role": "prévient",
+       "ref": "canneberge_prevention"
+      }
+     ],
+     "raisonnement": "La cure courte guérit et la canneberge réduit les infections urinaires ; cet enchaînement n'a pas été évalué après une pyélonéphrite.",
+     "a_tester": "Essai : récidives à 6 mois.",
+     "risques": "Interaction possible canneberge-anticoagulants.",
+     "source": "f_pyelo",
+     "source2": "f_cranberry"
+    }
+   ]
+  },
+  {
+   "id": "coqueluche",
+   "nom": "Coqueluche",
+   "synonymes": [
+    "coqueluche",
+    "toux quinteuse"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Infection bactérienne : quintes de toux qui finissent en « chant du coq ». Dangereuse chez le nourrisson ; prévenue par le vaccin.",
+   "source": "f_coqueluche",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Coqueluche",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "azithromycine_coqueluche",
+     "nom": "Azithromycine 3 jours (ou clarithromycine 7 jours)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Comprimés ou sirop",
+     "duree": "3 à 7 jours",
+     "population": "Revue Cochrane de 12 essais (1 720 participants)",
+     "effet": "Bactérie éliminée aussi bien qu'avec 14 jours d'érythromycine (RR 1,02), avec moins d'effets indésirables.",
+     "mecanisme": "Antibiotique.",
+     "prudence": "Ne raccourcit pas beaucoup la toux, mais évite la contagion ; nourrisson : hôpital.",
+     "source": "f_coqueluche",
+     "resume": "Contagion stoppée",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_coqueluche_entourage",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Azithromycine pour le malade et les proches d'un nourrisson",
+     "objectif": "Protéger le bébé",
+     "composants": [
+      {
+       "nom": "Azithromycine",
+       "role": "élimine la bactérie",
+       "ref": "azithromycine_coqueluche"
+      }
+     ],
+     "raisonnement": "Traiter vite le malade et ses proches limite la transmission au nourrisson. Non évalué ici.",
+     "a_tester": "Étude : cas chez les nourrissons du foyer.",
+     "risques": "Rares troubles du rythme cardiaque.",
+     "source": "f_coqueluche"
+    }
+   ]
+  },
+  {
+   "id": "laryngite",
+   "nom": "Laryngite",
+   "synonymes": [
+    "laryngite",
+    "croup",
+    "toux aboyante"
+   ],
+   "zones": [
+    "larynx"
+   ],
+   "description": "Inflammation du larynx, surtout chez le jeune enfant : toux aboyante, voix rauque, bruit en respirant.",
+   "source": "f_croup",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Laryngite aiguë",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "dexamethasone_croup",
+     "nom": "Dexaméthasone en une prise",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Une prise par la bouche",
+     "duree": "1 jour",
+     "population": "Revue Cochrane de 45 essais (5 888 enfants)",
+     "effet": "Gêne respiratoire réduite dès 2 heures et à 6 heures par rapport au placebo.",
+     "mecanisme": "Dégonfle le larynx.",
+     "prudence": "Respiration très difficile, lèvres bleues : urgence.",
+     "source": "f_croup",
+     "resume": "Souffle amélioré en 2 h",
+     "zones": [
+      "larynx"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_croup_une_dose",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Une dose de dexaméthasone dès les premiers signes",
+     "objectif": "Éviter les passages aux urgences",
+     "composants": [
+      {
+       "nom": "Dexaméthasone",
+       "role": "dégonfle le larynx",
+       "ref": "dexamethasone_croup"
+      }
+     ],
+     "raisonnement": "Une prise unique suffit ; la donner tôt en médecine de proximité pourrait éviter des hospitalisations. Non évalué ici.",
+     "a_tester": "Étude : hospitalisations.",
+     "risques": "Surveillance de la respiration.",
+     "source": "f_croup"
+    }
+   ]
+  },
+  {
+   "id": "bronchiolite",
+   "nom": "Bronchiolite du nourrisson",
+   "synonymes": [
+    "bronchiolite",
+    "VRS"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Infection virale des petites bronches du nourrisson : toux, sifflement, gêne pour respirer et pour boire.",
+   "source": "f_bronchiolite",
+   "stades": [
+    {
+     "id": "hospitalisee",
+     "nom": "Bronchiolite hospitalisée",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "serum_hypertonique",
+     "nom": "Nébulisation de sérum salé hypertonique 3 %",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "hospitalisee"
+     ],
+     "dose": "Nébulisations",
+     "duree": "Pendant l'hospitalisation",
+     "population": "Revue Cochrane de 34 essais (5 205 nourrissons)",
+     "effet": "Séjour à l'hôpital raccourci de 0,4 jour.",
+     "mecanisme": "Fluidifie le mucus des bronches.",
+     "prudence": "Preuves de faible certitude ; surveiller la respiration.",
+     "source": "f_bronchiolite",
+     "resume": "Séjour plus court",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_bronchiolite",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Sérum hypertonique + désobstruction nasale et fractionnement des tétées",
+     "objectif": "Faciliter la respiration et l'alimentation",
+     "composants": [
+      {
+       "nom": "Sérum hypertonique",
+       "role": "fluidifie",
+       "ref": "serum_hypertonique"
+      }
+     ],
+     "raisonnement": "Le sérum raccourcit un peu l'hospitalisation ; les soins simples (nez dégagé, petits repas) pourraient s'y ajouter. Non évalué.",
+     "a_tester": "Essai : durée d'hospitalisation.",
+     "risques": "Signes de gravité : hôpital.",
+     "source": "f_bronchiolite"
+    }
+   ]
+  },
+  {
+   "id": "otite_externe",
+   "nom": "Otite externe",
+   "synonymes": [
+    "otite externe",
+    "otite du baigneur"
+   ],
+   "zones": [
+    "skull"
+   ],
+   "description": "Infection du conduit de l'oreille, souvent après baignade : douleur quand on tire l'oreille, écoulement.",
+   "source": "f_otite_ext",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Otite externe aiguë",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "gouttes_antibio_cortico",
+     "nom": "Gouttes antibiotique + corticoïde",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Gouttes",
+     "duree": "7 jours",
+     "population": "Revue Cochrane de 19 essais (3 382 participants)",
+     "effet": "Bien plus efficaces que des gouttes placebo (OR 11) ; l'acide acétique seul est moins efficace.",
+     "mecanisme": "Traite l'infection et l'inflammation.",
+     "prudence": "Tympan percé : gouttes adaptées seulement.",
+     "source": "f_otite_ext",
+     "resume": "Guérison",
+     "zones": [
+      "skull"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_otite_ext",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Gouttes + oreille gardée au sec 2 semaines",
+     "objectif": "Guérir et éviter la rechute",
+     "composants": [
+      {
+       "nom": "Gouttes",
+       "role": "traitent",
+       "ref": "gouttes_antibio_cortico"
+      }
+     ],
+     "raisonnement": "Garder l'oreille sèche pendant et après le traitement pourrait éviter les rechutes. Non évalué ici.",
+     "a_tester": "Étude : rechutes.",
+     "risques": "Ne rien introduire dans l'oreille.",
+     "source": "f_otite_ext"
+    }
+   ]
+  },
+  {
+   "id": "carie",
+   "nom": "Carie dentaire",
+   "synonymes": [
+    "carie",
+    "dent cariée"
+   ],
+   "zones": [
+    "tongue"
+   ],
+   "description": "Destruction de la dent par les bactéries et le sucre : sensibilité, trou, douleur.",
+   "source": "f_vernis_fluor",
+   "stades": [
+    {
+     "id": "prevention",
+     "nom": "Prévention",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "vernis_fluor",
+     "nom": "Vernis fluoré 2 à 4 fois par an",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Application chez le dentiste",
+     "duree": "Années",
+     "population": "Revue Cochrane de 22 essais (12 455 enfants)",
+     "effet": "Caries évitées : 43 % sur les dents définitives et 37 % sur les dents de lait.",
+     "mecanisme": "Le fluor renforce l'émail.",
+     "prudence": "Geste simple par un professionnel.",
+     "source": "f_vernis_fluor",
+     "resume": "Caries −43 %",
+     "zones": [
+      "tongue"
+     ]
+    },
+    {
+     "id": "xylitol_carie",
+     "nom": "Dentifrice fluoré au xylitol",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Brossage",
+     "duree": "2,5 à 3 ans",
+     "population": "Revue Cochrane (10 études)",
+     "effet": "Caries −13 % par rapport au dentifrice fluoré seul.",
+     "mecanisme": "Sucre naturel que les bactéries de la carie ne peuvent pas utiliser.",
+     "prudence": "Preuves de faible qualité ; troubles digestifs à forte dose.",
+     "source": "f_xylitol",
+     "resume": "Caries −13 %",
+     "zones": [
+      "tongue"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_carie",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Vernis fluoré à l'école + dentifrice au xylitol",
+     "objectif": "Prévenir les caries de l'enfant",
+     "composants": [
+      {
+       "nom": "Vernis fluoré",
+       "role": "émail renforcé",
+       "ref": "vernis_fluor"
+      },
+      {
+       "nom": "Xylitol",
+       "role": "bactéries affamées",
+       "ref": "xylitol_carie"
+      }
+     ],
+     "raisonnement": "Deux mécanismes complémentaires ; association non évaluée en Afrique.",
+     "a_tester": "Essai en école : nouvelles caries à 2 ans.",
+     "risques": "Aucun connu aux doses habituelles.",
+     "source": "f_vernis_fluor",
+     "source2": "f_xylitol"
+    }
+   ]
+  },
+  {
+   "id": "intoxication_alimentaire",
+   "nom": "Intoxication alimentaire",
+   "synonymes": [
+    "intoxication alimentaire",
+    "gastro-entérite",
+    "diarrhée aiguë alimentaire"
+   ],
+   "zones": [
+    "stomach",
+    "small_intestine"
+   ],
+   "description": "Vomissements et diarrhée après un aliment contaminé. Le risque principal est la déshydratation.",
+   "source": "f_sro_iv",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Épisode aigu",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "sro_intox",
+     "nom": "Solution de réhydratation orale (SRO)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Petites gorgées fréquentes",
+     "duree": "Jusqu'à l'arrêt de la diarrhée",
+     "population": "Revue Cochrane de 17 essais (1 811 enfants)",
+     "effet": "Aussi efficace que la perfusion pour la plupart des enfants (1 échec de plus sur 25), sans les risques de la perfusion.",
+     "mecanisme": "Remplace l'eau et le sel perdus.",
+     "prudence": "Sang dans les selles, forte fièvre, enfant somnolent : consulter.",
+     "source": "f_sro_iv",
+     "resume": "Évite la perfusion",
+     "zones": [
+      "stomach",
+      "small_intestine"
+     ]
+    },
+    {
+     "id": "zinc_intox",
+     "nom": "Zinc chez l'enfant de plus de 6 mois",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "10 à 20 mg par jour",
+     "duree": "10 à 14 jours",
+     "population": "Revue Cochrane de 33 essais (10 841 enfants)",
+     "effet": "Diarrhée raccourcie d'environ 11 heures.",
+     "mecanisme": "Répare la paroi de l'intestin.",
+     "prudence": "Vomissements possibles.",
+     "source": "f_zinc_diarrhee",
+     "resume": "Diarrhée plus courte",
+     "zones": [
+      "stomach",
+      "small_intestine"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_intox",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "SRO + zinc dès le début",
+     "objectif": "Éviter la déshydratation et raccourcir la diarrhée",
+     "composants": [
+      {
+       "nom": "SRO",
+       "role": "réhydrate",
+       "ref": "sro_intox"
+      },
+      {
+       "nom": "Zinc",
+       "role": "répare l'intestin",
+       "ref": "zinc_intox"
+      }
+     ],
+     "raisonnement": "Recommandation déjà répandue pour la diarrhée de l'enfant ; peu évaluée spécifiquement dans les intoxications alimentaires.",
+     "a_tester": "Étude : durée et hospitalisations.",
+     "risques": "Signes de gravité : consulter.",
+     "source": "f_sro_iv",
+     "source2": "f_zinc_diarrhee"
+    }
+   ]
+  },
+  {
+   "id": "deshydratation",
+   "nom": "Déshydratation",
+   "synonymes": [
+    "déshydratation",
+    "manque d'eau"
+   ],
+   "zones": [
+    "kidney_l",
+    "kidney_r"
+   ],
+   "description": "Perte d'eau et de sel (diarrhée, vomissements, chaleur) : soif, bouche sèche, urines rares et foncées.",
+   "source": "f_sro_iv",
+   "stades": [
+    {
+     "id": "moderee",
+     "nom": "Déshydratation légère à modérée",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "sro_deshydratation",
+     "nom": "Réhydratation par la bouche (SRO)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "moderee"
+     ],
+     "dose": "Par petites quantités",
+     "duree": "Quelques heures",
+     "population": "Revue Cochrane de 17 essais (1 811 enfants)",
+     "effet": "Aussi efficace que la perfusion dans la plupart des cas, avec un séjour plus court.",
+     "mecanisme": "Remplace l'eau et le sel.",
+     "prudence": "Somnolence, yeux creux, ne boit plus : perfusion à l'hôpital.",
+     "source": "f_sro_iv",
+     "resume": "Réhydratation efficace",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "deshydr_guerison",
+     "type": "obtenue",
+     "titre": "Réhydratation réussie par la bouche",
+     "objectif": "Corriger la déshydratation",
+     "resultat": "Réussie chez la grande majorité des enfants sans perfusion.",
+     "composants": [
+      {
+       "nom": "SRO",
+       "role": "réhydrate",
+       "ref": "sro_deshydratation"
+      }
+     ],
+     "risques": "Surveiller les urines et l'état général.",
+     "source": "f_sro_iv"
+    },
+    {
+     "id": "h_deshydr",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "SRO dès le premier signe à domicile",
+     "objectif": "Éviter l'hospitalisation",
+     "composants": [
+      {
+       "nom": "SRO",
+       "role": "réhydrate",
+       "ref": "sro_deshydratation"
+      }
+     ],
+     "raisonnement": "Commencer la SRO au domicile dès les premières selles liquides pourrait éviter les formes graves. Non évalué ici.",
+     "a_tester": "Étude : hospitalisations.",
+     "risques": "Signes de gravité.",
+     "source": "f_sro_iv"
+    }
+   ]
+  },
+  {
+   "id": "carence_b12",
+   "nom": "Carence en vitamine B12",
+   "synonymes": [
+    "carence en vitamine B12",
+    "anémie de Biermer",
+    "B12"
+   ],
+   "zones": [
+    "spleen",
+    "brain"
+   ],
+   "description": "Manque de vitamine B12 : fatigue, anémie, fourmillements, troubles de la mémoire. Fréquent chez le végétalien, la personne âgée ou sous metformine.",
+   "source": "f_b12",
+   "stades": [
+    {
+     "id": "carence",
+     "nom": "Carence",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "b12_orale",
+     "nom": "Vitamine B12 par la bouche à forte dose",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "carence"
+     ],
+     "dose": "1 000 à 2 000 µg par jour",
+     "duree": "3 à 4 mois puis entretien",
+     "population": "Revue Cochrane de 3 essais (153 patients)",
+     "effet": "Normalise le taux sanguin aussi bien que les injections, pour un coût moindre.",
+     "mecanisme": "Une petite part est absorbée même sans facteur intrinsèque.",
+     "prudence": "Troubles neurologiques sévères : injections au début.",
+     "source": "f_b12",
+     "resume": "Aussi efficace que l'injection",
+     "zones": [
+      "spleen",
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "b12_guerison",
+     "type": "obtenue",
+     "titre": "Correction de la carence par comprimés",
+     "objectif": "Normaliser la vitamine B12",
+     "resultat": "Taux sanguin normalisé aussi bien qu'avec les injections.",
+     "composants": [
+      {
+       "nom": "Vitamine B12 orale",
+       "role": "remplace",
+       "ref": "b12_orale"
+      }
+     ],
+     "risques": "Rechercher la cause (régime, médicament, estomac).",
+     "source": "f_b12"
+    },
+    {
+     "id": "h_b12_metformine",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Dépistage et vitamine B12 orale chez les diabétiques sous metformine",
+     "objectif": "Éviter les neuropathies aggravées par la carence",
+     "composants": [
+      {
+       "nom": "Vitamine B12 orale",
+       "role": "corrige",
+       "ref": "b12_orale"
+      }
+     ],
+     "raisonnement": "La metformine favorise la carence ; un dépistage régulier pourrait éviter des fourmillements attribués à tort au diabète. Non évalué ici.",
+     "a_tester": "Étude : neuropathies.",
+     "risques": "Aucun connu.",
+     "source": "f_b12"
+    }
+   ]
+  },
+  {
+   "id": "hepatite_a",
+   "nom": "Hépatite A",
+   "synonymes": [
+    "hépatite A",
+    "jaunisse infectieuse"
+   ],
+   "zones": [
+    "liver"
+   ],
+   "description": "Infection virale du foie transmise par l'eau ou les aliments : jaunisse, fatigue. Guérit en quelques semaines sans traitement spécifique ; prévenue par le vaccin.",
+   "source": "f_hva",
+   "stades": [
+    {
+     "id": "prevention",
+     "nom": "Prévention",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "immunoglobulines_hva",
+     "nom": "Immunoglobulines (prévention)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Injection",
+     "duree": "Une fois",
+     "population": "Revue Cochrane de 13 essais (567 476 participants)",
+     "effet": "Cas d'hépatite A réduits de 47 % chez l'adulte (RR 0,53).",
+     "mecanisme": "Apportent des anticorps contre le virus.",
+     "prudence": "Le vaccin est préféré quand il est disponible.",
+     "source": "f_hva",
+     "resume": "Cas −47 %",
+     "zones": [
+      "liver"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hva_vaccin",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Immunoglobulines ou vaccin pour l'entourage d'un malade",
+     "objectif": "Éviter les cas secondaires",
+     "composants": [
+      {
+       "nom": "Immunoglobulines",
+       "role": "protègent",
+       "ref": "immunoglobulines_hva"
+      }
+     ],
+     "raisonnement": "Protéger rapidement l'entourage limite les cas dans le foyer. Non évalué ici.",
+     "a_tester": "Étude : cas secondaires.",
+     "risques": "Réaction au point d'injection.",
+     "source": "f_hva"
+    }
+   ]
+  },
+  {
+   "id": "gingivite",
+   "nom": "Gingivite, parodontite",
+   "synonymes": [
+    "gingivite",
+    "parodontite",
+    "gencives qui saignent"
+   ],
+   "zones": [
+    "tongue"
+   ],
+   "description": "Inflammation des gencives due à la plaque dentaire : gencives rouges qui saignent au brossage.",
+   "source": "f_chx",
+   "stades": [
+    {
+     "id": "gingivite",
+     "nom": "Gingivite",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "chlorhexidine_bain",
+     "nom": "Bain de bouche à la chlorhexidine",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "gingivite"
+     ],
+     "dose": "Bain de bouche",
+     "duree": "Quelques semaines",
+     "population": "Méta-analyse de 14 études (602 patients)",
+     "effet": "Moins de plaque et d'inflammation des gencives.",
+     "mecanisme": "Antiseptique de la bouche.",
+     "prudence": "Coloration brune des dents si usage prolongé.",
+     "source": "f_chx",
+     "resume": "Gencives moins inflammées",
+     "zones": [
+      "tongue"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_gingivite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Chlorhexidine 2 semaines + brossage 2 fois par jour + détartrage",
+     "objectif": "Faire disparaître le saignement",
+     "composants": [
+      {
+       "nom": "Chlorhexidine",
+       "role": "antiseptique",
+       "ref": "chlorhexidine_bain"
+      }
+     ],
+     "raisonnement": "La chlorhexidine réduit l'inflammation ; le brossage et le détartrage traitent la cause. Ensemble non évalué ici.",
+     "a_tester": "Étude : saignement à 1 mois.",
+     "risques": "Coloration des dents.",
+     "source": "f_chx"
     }
    ]
   }

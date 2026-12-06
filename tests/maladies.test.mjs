@@ -907,3 +907,7 @@ test('Fiches nouvelles (série 1) : 19 infections fréquentes avec traitements c
  const ids=['pneumonie','meningite','cholera','bilharziose','amibiase','giardiase','ascaridiose','teigne','mycose_vaginale','vaginose','chlamydia','gonorrhee','syphilis','rougeole','varicelle','zona','covid','sinusite','bronchite'];
  for(const id of ids){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);for(const s of m.substances)assert.ok(registre.sources[s.source]?.url.startsWith('https://doi.org/'),id+' '+s.id);}
 });
+
+test('Fiches nouvelles (série 2) : 15 affections courantes',()=>{
+ for(const id of ['poux','impetigo','furoncle','cellulite_peau','pyelonephrite','coqueluche','laryngite','bronchiolite','otite_externe','carie','intoxication_alimentaire','deshydratation','carence_b12','hepatite_a','gingivite']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+});
