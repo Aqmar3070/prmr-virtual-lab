@@ -40,14 +40,18 @@ test("Sexe, départage, urgence, zones, recherche",()=>{
  assert.ok(chercher(data,"nuque").some(s=>s.id==="raideur_nuque"));
 });
 
-test("Plus on coche de symptômes, plus la liste se réduit (maladies présentant TOUS les symptômes)",()=>{
+test("Plus on coche de symptômes, plus la liste se réduit, sans jamais tomber à zéro",()=>{
  const choix=new Set();let avant=Infinity;
  for(const s of ["fievre","cephalee","raideur_nuque"]){choix.add(s);const {exactes}=correspondances(data,choix,"male");
-  assert.ok(exactes.length<=avant,s);assert.ok(exactes.every(r=>!r.absents.length));avant=exactes.length;}
+  assert.ok(exactes.length<=avant,s);avant=exactes.length;}
  assert.ok(correspondances(data,choix,"male").exactes.some(r=>r.m.id==="meningite"));
- // Aucune maladie complète : on propose à part celles à qui il manque un seul symptôme.
- const {exactes,proches}=correspondances(data,new Set(["fievre","frissons","toux","plaie_pied"]),"male");
- if(!exactes.length)assert.ok(proches.every(r=>r.absents.length===1));
+ // Parcours au hasard : la liste ne grandit jamais et ne se vide jamais.
+ const ids=data.symptomes.map(s=>s.id);
+ for(let t=0;t<200;t++){const c=new Set();let n=Infinity;
+  for(let k=0;k<6;k++){c.add(ids[(t*37+k*53)%ids.length]);const {exactes,ignores}=correspondances(data,c,"female");
+   if(ignores.length===c.size)continue; // symptômes propres à l'autre sexe
+   assert.ok(exactes.length>0&&exactes.length<=n,[...c].join());n=exactes.length;
+   for(const r of exactes)for(const s of c)if(!ignores.includes(s)&&r.absents.includes(s))assert.fail("symptôme retenu absent");}}
 });
 
 test("Pistes de solution : traitements classiques et naturels testés chez l'humain, favorables",()=>{
