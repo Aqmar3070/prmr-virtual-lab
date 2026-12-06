@@ -927,3 +927,9 @@ test('Fiches nouvelles (série 5) : thyroïde et digestif',()=>{
 test('Fiches nouvelles (série 6) : urinaire, gynécologie, articulations',()=>{
  for(const id of ['calculs_renaux','hbp','incontinence','ira','spm','kyste_ovaire','apnee_sommeil','pneumothorax','prostatite','herpes_genital','tendinite_epaule','epicondylite','fibromyalgie','spondylarthrite','fasciite_plantaire']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
 });
+
+test('Fiches nouvelles (série 7) : peau, yeux, bouche, avec substances naturelles',()=>{
+ const nat=['tea_tree_shampooing','miel_seb','tea_tree_pied','vitamine_d_urticaire','vitamine_b12_aphtes','curcumine_gel_aphtes','probiotiques_bouche','lactobacilles_mastite','acide_azelaique_rosacee'];
+ for(const id of ['rosacee','dermite_seborrheique','pityriasis_versicolor','mycose_peau','hyperhidrose','urticaire_chronique','secheresse_oculaire','retinopathie','aphtose','muguet','coup_chaleur','mastite']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+ const tout=registre.maladies.flatMap(m=>m.substances.map(s=>s.id));for(const n of nat)assert.ok(tout.includes(n),n);
+});

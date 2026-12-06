@@ -929,5 +929,65 @@
   "pm": "\"fasciitis, plantar\"[mh] OR \"plantar fasciitis\"[tiab]",
   "ct": "Plantar Fasciitis",
   "ot": "EFO_1001909"
+ },
+ "rosacee": {
+  "pm": "rosacea[mh] OR rosacea[tiab]",
+  "ct": "Rosacea",
+  "ot": "MONDO_0006604"
+ },
+ "dermite_seborrheique": {
+  "pm": "\"dermatitis, seborrheic\"[mh] OR \"seborrheic dermatitis\"[tiab] OR dandruff[tiab]",
+  "ct": "Seborrheic Dermatitis",
+  "ot": "MONDO_0006608"
+ },
+ "pityriasis_versicolor": {
+  "pm": "\"tinea versicolor\"[mh] OR \"pityriasis versicolor\"[tiab]",
+  "ct": "Tinea Versicolor",
+  "ot": "MONDO_0005915"
+ },
+ "mycose_peau": {
+  "pm": "\"tinea pedis\"[mh] OR \"tinea corporis\"[tiab] OR \"tinea pedis\"[tiab]",
+  "ct": "Tinea Pedis",
+  "ot": "MONDO_0005984"
+ },
+ "hyperhidrose": {
+  "pm": "hyperhidrosis[mh] OR hyperhidrosis[tiab]",
+  "ct": "Hyperhidrosis",
+  "ot": "HP_0000975"
+ },
+ "urticaire_chronique": {
+  "pm": "\"chronic urticaria\"[mh] OR \"chronic spontaneous urticaria\"[tiab]",
+  "ct": "Chronic Urticaria",
+  "ot": "MONDO_0044212"
+ },
+ "secheresse_oculaire": {
+  "pm": "\"dry eye syndromes\"[mh] OR \"dry eye\"[tiab]",
+  "ct": "Dry Eye Syndromes",
+  "ot": "MONDO_0006733"
+ },
+ "retinopathie": {
+  "pm": "\"diabetic retinopathy\"[mh] OR \"diabetic retinopathy\"[tiab]",
+  "ct": "Diabetic Retinopathy",
+  "ot": "MONDO_0005266"
+ },
+ "aphtose": {
+  "pm": "\"stomatitis, aphthous\"[mh] OR \"aphthous stomatitis\"[tiab]",
+  "ct": "Aphthous Stomatitis",
+  "ot": "HP_0011107"
+ },
+ "muguet": {
+  "pm": "\"candidiasis, oral\"[mh] OR \"oral candidiasis\"[tiab] OR \"oropharyngeal candidiasis\"[tiab]",
+  "ct": "Oral Candidiasis",
+  "ot": "MONDO_0005886"
+ },
+ "coup_chaleur": {
+  "pm": "\"heat stroke\"[mh] OR \"heat stroke\"[tiab] OR \"exertional heat\"[tiab]",
+  "ct": "Heat Stroke",
+  "ot": "EFO_1001340"
+ },
+ "mastite": {
+  "pm": "mastitis[mh] OR \"lactational mastitis\"[tiab]",
+  "ct": "Mastitis",
+  "ot": "MONDO_0006849"
  }
 }
