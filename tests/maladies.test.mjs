@@ -902,3 +902,8 @@ test('Lots 76-77 : fibromes complétés et 28 essais majeurs en cancérologie',(
  assert.ok(m('fibromes').guerison.some(g=>g.id==='fib_emmy_10ans'));
  for(const [d,s] of [['cancer_sein','sacituzumab_tnbc'],['cancer_colorectal','exercice_challenge'],['cancer_poumon','lorlatinib_crown'],['cancer_col','chimio_induction_col'],['leucemies','blinatumomab_lal']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
 });
+
+test('Fiches nouvelles (série 1) : 19 infections fréquentes avec traitements classiques et naturels',()=>{
+ const ids=['pneumonie','meningite','cholera','bilharziose','amibiase','giardiase','ascaridiose','teigne','mycose_vaginale','vaginose','chlamydia','gonorrhee','syphilis','rougeole','varicelle','zona','covid','sinusite','bronchite'];
+ for(const id of ids){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);for(const s of m.substances)assert.ok(registre.sources[s.source]?.url.startsWith('https://doi.org/'),id+' '+s.id);}
+});

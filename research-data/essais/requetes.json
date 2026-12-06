@@ -509,5 +509,100 @@
   "pm": "\"tinea pedis\"[mh] OR \"tinea pedis\"[tiab] OR \"athlete's foot\"[tiab]",
   "ct": "Tinea Pedis",
   "ot": "MONDO_0005984"
+ },
+ "pneumonie": {
+  "pm": "pneumonia[mh] OR \"community-acquired pneumonia\"[tiab]",
+  "ct": "Pneumonia",
+  "ot": "MONDO_0005249"
+ },
+ "meningite": {
+  "pm": "\"meningitis, bacterial\"[mh] OR \"bacterial meningitis\"[tiab]",
+  "ct": "Bacterial Meningitis",
+  "ot": "MONDO_0006670"
+ },
+ "cholera": {
+  "pm": "cholera[mh] OR cholera[tiab]",
+  "ct": "Cholera",
+  "ot": "MONDO_0007014"
+ },
+ "bilharziose": {
+  "pm": "schistosomiasis[mh] OR schistosomiasis[tiab]",
+  "ct": "Schistosomiasis",
+  "ot": "MONDO_0015254"
+ },
+ "amibiase": {
+  "pm": "\"dysentery, amebic\"[mh] OR amoebiasis[tiab] OR amebiasis[tiab]",
+  "ct": "Amebiasis",
+  "ot": "MONDO_0005644"
+ },
+ "giardiase": {
+  "pm": "giardiasis[mh] OR giardiasis[tiab]",
+  "ct": "Giardiasis",
+  "ot": "MONDO_0001103"
+ },
+ "ascaridiose": {
+  "pm": "ascariasis[mh] OR ascariasis[tiab]",
+  "ct": "Ascariasis",
+  "ot": "MONDO_0005654"
+ },
+ "teigne": {
+  "pm": "\"tinea capitis\"[mh] OR \"tinea capitis\"[tiab]",
+  "ct": "Tinea Capitis",
+  "ot": "MONDO_0004678"
+ },
+ "mycose_vaginale": {
+  "pm": "\"candidiasis, vulvovaginal\"[mh] OR \"vulvovaginal candidiasis\"[tiab]",
+  "ct": "Vulvovaginal Candidiasis",
+  "ot": "MONDO_0006014"
+ },
+ "vaginose": {
+  "pm": "\"vaginosis, bacterial\"[mh] OR \"bacterial vaginosis\"[tiab]",
+  "ct": "Bacterial Vaginosis",
+  "ot": "MONDO_0005316"
+ },
+ "chlamydia": {
+  "pm": "\"chlamydia infections\"[mh] OR \"chlamydia trachomatis\"[tiab]",
+  "ct": "Chlamydia Infections",
+  "ot": "MONDO_0021697"
+ },
+ "gonorrhee": {
+  "pm": "gonorrhea[mh] OR gonorrhoea[tiab] OR gonorrhea[tiab]",
+  "ct": "Gonorrhea",
+  "ot": "MONDO_0004277"
+ },
+ "syphilis": {
+  "pm": "syphilis[mh] OR syphilis[tiab]",
+  "ct": "Syphilis",
+  "ot": "MONDO_0005976"
+ },
+ "rougeole": {
+  "pm": "measles[mh] OR measles[tiab]",
+  "ct": "Measles",
+  "ot": "MONDO_0004619"
+ },
+ "varicelle": {
+  "pm": "chickenpox[mh] OR varicella[tiab] OR chickenpox[tiab]",
+  "ct": "Chickenpox",
+  "ot": "MONDO_0005700"
+ },
+ "zona": {
+  "pm": "\"herpes zoster\"[mh] OR \"herpes zoster\"[tiab] OR shingles[tiab]",
+  "ct": "Herpes Zoster",
+  "ot": "MONDO_0005609"
+ },
+ "covid": {
+  "pm": "covid-19[mh] OR covid-19[tiab]",
+  "ct": "COVID-19",
+  "ot": "MONDO_0100096"
+ },
+ "sinusite": {
+  "pm": "sinusitis[mh] OR rhinosinusitis[tiab]",
+  "ct": "Sinusitis",
+  "ot": "MONDO_0005961"
+ },
+ "bronchite": {
+  "pm": "bronchitis[mh] OR \"acute bronchitis\"[tiab]",
+  "ct": "Bronchitis",
+  "ot": "MONDO_0003781"
  }
 }
