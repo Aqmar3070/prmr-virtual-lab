@@ -923,3 +923,7 @@ test('Fiches nouvelles (série 4) : nerfs, santé mentale, ménopause',()=>{
 test('Fiches nouvelles (série 5) : thyroïde et digestif',()=>{
  for(const id of ['hypothyroidie','hyperthyroidie','gastrite','calculs_biliaires','pancreatite','fissure_anale','hernie_inguinale','appendicite']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
 });
+
+test('Fiches nouvelles (série 6) : urinaire, gynécologie, articulations',()=>{
+ for(const id of ['calculs_renaux','hbp','incontinence','ira','spm','kyste_ovaire','apnee_sommeil','pneumothorax','prostatite','herpes_genital','tendinite_epaule','epicondylite','fibromyalgie','spondylarthrite','fasciite_plantaire']){const m=registre.maladies.find(x=>x.id===id);assert.ok(m&&m.substances.length,id);}
+});

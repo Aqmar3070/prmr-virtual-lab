@@ -6472,6 +6472,86 @@
   "f_appac": {
    "source": "Salminen et coll. (2018) · JAMA · essai APPAC à 5 ans (antibiotiques contre appendicectomie)",
    "url": "https://doi.org/10.1001/jama.2018.13201"
+  },
+  "f_met": {
+   "source": "Campschroer et coll. (2018) · Cochrane · alpha-bloquants et expulsion des calculs",
+   "url": "https://doi.org/10.1002/14651858.CD008509.pub3"
+  },
+  "f_citrate": {
+   "source": "Phillips et coll. (2015) · Cochrane · citrates et calculs calciques",
+   "url": "https://doi.org/10.1002/14651858.CD010057.pub2"
+  },
+  "f_hydratation": {
+   "source": "Desai et coll. (2026) · Lancet · programme d'hydratation contre les calculs",
+   "url": "https://doi.org/10.1016/S0140-6736(25)02637-6"
+  },
+  "f_hbp_alpha": {
+   "source": "Yoosuf et coll. (2024) · Sci Rep · alpha-bloquants dans l'hypertrophie de la prostate (méta-analyse en réseau)",
+   "url": "https://doi.org/10.1038/s41598-024-61977-5"
+  },
+  "f_serenoa": {
+   "source": "Tacklind et coll. (2009) · Cochrane · palmier nain (Serenoa repens) et prostate",
+   "url": "https://doi.org/10.1002/14651858.CD001423.pub2"
+  },
+  "f_perinee": {
+   "source": "Alouini et coll. (2022) · Int J Environ Res Public Health · rééducation du périnée (méta-analyse)",
+   "url": "https://doi.org/10.3390/ijerph19052789"
+  },
+  "f_smart": {
+   "source": "Semler et coll. (2018) · N Engl J Med · essai SMART (soluté équilibré contre sérum salé)",
+   "url": "https://doi.org/10.1056/NEJMoa1711584"
+  },
+  "f_isrs_spm": {
+   "source": "Jespersen et coll. (2024) · Cochrane · antidépresseurs ISRS et syndrome prémenstruel",
+   "url": "https://doi.org/10.1002/14651858.CD001396.pub4"
+  },
+  "f_gattilier": {
+   "source": "Csupor et coll. (2019) · Complement Ther Med · gattilier (Vitex agnus-castus) et SPM (méta-analyse)",
+   "url": "https://doi.org/10.1016/j.ctim.2019.08.024"
+  },
+  "f_kyste_pilule": {
+   "source": "Grimes et coll. (2014) · Cochrane · pilule et kystes fonctionnels de l'ovaire",
+   "url": "https://doi.org/10.1002/14651858.CD006134.pub5"
+  },
+  "f_surmount_osa": {
+   "source": "Malhotra et coll. (2024) · N Engl J Med · essai SURMOUNT-OSA (tirzépatide et apnées)",
+   "url": "https://doi.org/10.1056/NEJMoa2404881"
+  },
+  "f_pneumothorax": {
+   "source": "Brown et coll. (2020) · N Engl J Med · surveillance contre drainage (pneumothorax spontané)",
+   "url": "https://doi.org/10.1056/NEJMoa1910775"
+  },
+  "f_acu_prostatite": {
+   "source": "Sun et coll. (2021) · Ann Intern Med · acupuncture et prostatite chronique",
+   "url": "https://doi.org/10.7326/M21-1814"
+  },
+  "f_valaciclovir": {
+   "source": "Corey et coll. (2004) · N Engl J Med · valaciclovir et transmission de l'herpès génital",
+   "url": "https://doi.org/10.1056/NEJMoa035144"
+  },
+  "f_epaule": {
+   "source": "Hopewell et coll. (2021) · Lancet · exercices et infiltration (tendinite de l'épaule)",
+   "url": "https://doi.org/10.1016/S0140-6736(21)00846-1"
+  },
+  "f_epicondylite": {
+   "source": "Bisset et coll. (2006) · BMJ · kinésithérapie, infiltration ou attente (tennis-elbow)",
+   "url": "https://doi.org/10.1136/bmj.38961.584653.AE"
+  },
+  "f_fibro_exercice": {
+   "source": "Casanova-Rodríguez et coll. (2025) · Eur J Pain · exercice aérobie et fibromyalgie (méta-analyse)",
+   "url": "https://doi.org/10.1002/ejp.4783"
+  },
+  "f_fibro_medic": {
+   "source": "Moore et coll. (2025) · Rheumatology · médicaments de la fibromyalgie (synthèse des revues Cochrane)",
+   "url": "https://doi.org/10.1093/rheumatology/keae707"
+  },
+  "f_anti_tnf_sa": {
+   "source": "Maxwell et coll. (2015) · Cochrane · anti-TNF et spondylarthrite",
+   "url": "https://doi.org/10.1002/14651858.CD005468.pub2"
+  },
+  "f_ondes_choc": {
+   "source": "Cortés-Pérez et coll. (2024) · Clin Rehabil · ondes de choc contre infiltration (aponévrosite plantaire)",
+   "url": "https://doi.org/10.1177/02692155241253779"
   }
  },
  "maladies": [
@@ -50465,6 +50545,1129 @@
      "a_tester": "Étude : complications et transferts.",
      "risques": "Perforation si diagnostic incertain.",
      "source": "f_appac"
+    }
+   ]
+  },
+  {
+   "id": "calculs_renaux",
+   "nom": "Calculs rénaux (colique néphrétique)",
+   "synonymes": [
+    "calculs rénaux",
+    "colique néphrétique",
+    "pierres aux reins"
+   ],
+   "zones": [
+    "kidney_l",
+    "kidney_r",
+    "bladder"
+   ],
+   "description": "Petites pierres dans le rein ou l'uretère : douleur très violente du dos vers le bas du ventre, sang dans les urines.",
+   "source": "f_met",
+   "stades": [
+    {
+     "id": "colique",
+     "nom": "Calcul qui descend",
+     "niveau": "modere"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention des récidives",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "alpha_bloquant_calcul",
+     "nom": "Tamsulosine (alpha-bloquant) pour aider l'expulsion",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "colique"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Jusqu'à 4 semaines",
+     "population": "Revue Cochrane de 67 essais (10 509 patients)",
+     "effet": "Expulsion du calcul plus fréquente : 116 de plus pour 1 000 patients dans les meilleurs essais (RR 1,16).",
+     "mecanisme": "Relâche l'uretère.",
+     "prudence": "Vertiges en se levant ; fièvre avec colique : urgence.",
+     "source": "f_met",
+     "resume": "Expulsion facilitée",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "bladder"
+     ]
+    },
+    {
+     "id": "citrate_calculs",
+     "nom": "Citrate de potassium",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Comprimés",
+     "duree": "Au long cours",
+     "population": "Revue Cochrane de 7 essais (477 patients)",
+     "effet": "Moins de nouveaux calculs et calculs plus petits que sans traitement.",
+     "mecanisme": "Rend l'urine moins favorable aux cristaux.",
+     "prudence": "Potassium à surveiller si rein fragile.",
+     "source": "f_citrate",
+     "resume": "Moins de récidives",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "bladder"
+     ]
+    },
+    {
+     "id": "hydratation_calculs",
+     "nom": "Programme pour boire davantage",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Objectif d'urines abondantes",
+     "duree": "2 ans",
+     "population": "Essai randomisé (1 658 patients)",
+     "effet": "Urines plus abondantes, mais pas moins de récidives symptomatiques (19 % contre 20 %).",
+     "mecanisme": "Dilue les urines.",
+     "prudence": "Boire reste conseillé, mais le programme seul n'a pas suffi.",
+     "source": "f_hydratation",
+     "resume": "Pas moins de récidives",
+     "zones": [
+      "kidney_l",
+      "kidney_r",
+      "bladder"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_calculs_renaux",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Citrate de potassium + boire au moins 2,5 L par jour",
+     "objectif": "Éviter les nouveaux calculs",
+     "composants": [
+      {
+       "nom": "Citrate",
+       "role": "urine moins agressive",
+       "ref": "citrate_calculs"
+      }
+     ],
+     "raisonnement": "Le citrate réduit les récidives ; associer une hydratation réellement suivie reste à évaluer.",
+     "a_tester": "Essai : récidives à 2 ans.",
+     "risques": "Potassium.",
+     "source": "f_citrate",
+     "source2": "f_hydratation"
+    }
+   ]
+  },
+  {
+   "id": "hbp",
+   "nom": "Hypertrophie bénigne de la prostate",
+   "synonymes": [
+    "hypertrophie bénigne de la prostate",
+    "adénome de la prostate",
+    "prostate grossie"
+   ],
+   "zones": [
+    "prostate",
+    "bladder"
+   ],
+   "description": "Grossissement de la prostate avec l'âge : jet faible, envies fréquentes la nuit, vessie qui se vide mal.",
+   "source": "f_hbp_alpha",
+   "stades": [
+    {
+     "id": "symptomes",
+     "nom": "Troubles urinaires",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "alpha_bloquant_hbp",
+     "nom": "Alpha-bloquants (tamsulosine, silodosine…)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "Au long cours",
+     "population": "Méta-analyse en réseau d'essais randomisés",
+     "effet": "Score de symptômes et débit urinaire améliorés par rapport au placebo ; traitement de première intention.",
+     "mecanisme": "Relâche le muscle de la prostate.",
+     "prudence": "Vertiges en se levant, éjaculation diminuée.",
+     "source": "f_hbp_alpha",
+     "resume": "Symptômes améliorés",
+     "zones": [
+      "prostate",
+      "bladder"
+     ]
+    },
+    {
+     "id": "serenoa_hbp",
+     "nom": "Palmier nain (Serenoa repens)",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "symptomes"
+     ],
+     "dose": "Gélules",
+     "duree": "4 à 60 semaines",
+     "population": "Revue Cochrane de 30 essais (5 222 hommes)",
+     "effet": "Pas mieux que le placebo sur les symptômes, le débit ou la taille de la prostate.",
+     "mecanisme": "—",
+     "prudence": "Pas d'effet démontré.",
+     "source": "f_serenoa",
+     "resume": "Pas d'effet démontré",
+     "zones": [
+      "prostate",
+      "bladder"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hbp",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Alpha-bloquant + moins de boissons le soir et pas de café après 16 h",
+     "objectif": "Moins de levers la nuit",
+     "composants": [
+      {
+       "nom": "Alpha-bloquant",
+       "role": "jet",
+       "ref": "alpha_bloquant_hbp"
+      }
+     ],
+     "raisonnement": "Les mesures simples sur les boissons du soir pourraient s'ajouter au médicament. Non évalué tel quel.",
+     "a_tester": "Essai : levers nocturnes.",
+     "risques": "Rétention urinaire : urgence.",
+     "source": "f_hbp_alpha"
+    }
+   ]
+  },
+  {
+   "id": "incontinence",
+   "nom": "Incontinence urinaire",
+   "synonymes": [
+    "incontinence urinaire",
+    "fuites urinaires"
+   ],
+   "zones": [
+    "bladder",
+    "pelvis"
+   ],
+   "description": "Fuites d'urine à l'effort (toux, rire, sport) ou par envies pressantes.",
+   "source": "f_perinee",
+   "stades": [
+    {
+     "id": "effort",
+     "nom": "Fuites à l'effort",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "reeducation_perinee",
+     "nom": "Rééducation des muscles du périnée",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "effort"
+     ],
+     "dose": "Exercices quotidiens",
+     "duree": "3 mois au moins",
+     "population": "Méta-analyse de 15 essais (2 441 femmes)",
+     "effet": "Fuites réduites et muscles du périnée plus forts ; aussi efficace avec ou sans biofeedback.",
+     "mecanisme": "Renforce les muscles qui ferment la vessie.",
+     "prudence": "Apprendre les bons exercices avec un professionnel.",
+     "source": "f_perinee",
+     "resume": "Fuites réduites",
+     "zones": [
+      "bladder",
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_incontinence",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Rééducation du périnée + perte de poids si surpoids",
+     "objectif": "Supprimer les fuites",
+     "composants": [
+      {
+       "nom": "Rééducation",
+       "role": "muscles",
+       "ref": "reeducation_perinee"
+      }
+     ],
+     "raisonnement": "Le surpoids augmente la pression sur la vessie ; perdre du poids pourrait renforcer l'effet. Non évalué tel quel.",
+     "a_tester": "Essai : fuites à 6 mois.",
+     "risques": "Aucun.",
+     "source": "f_perinee"
+    }
+   ]
+  },
+  {
+   "id": "ira",
+   "nom": "Insuffisance rénale aiguë",
+   "synonymes": [
+    "insuffisance rénale aiguë",
+    "reins qui s'arrêtent"
+   ],
+   "zones": [
+    "kidney_l",
+    "kidney_r"
+   ],
+   "description": "Baisse brutale du fonctionnement des reins (déshydratation, infection grave, médicament) : urines rares, gonflements. Souvent réversible si la cause est traitée.",
+   "source": "f_smart",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Insuffisance rénale aiguë",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "solute_equilibre",
+     "nom": "Soluté équilibré (Ringer lactate) plutôt que sérum salé",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Perfusion",
+     "duree": "Hospitalisation",
+     "population": "Essai SMART (15 802 patients de réanimation)",
+     "effet": "Atteintes rénales graves 14,3 % contre 15,4 %.",
+     "mecanisme": "Moins de chlore, plus proche du sang.",
+     "prudence": "À l'hôpital.",
+     "source": "f_smart",
+     "resume": "Moins d'atteintes rénales",
+     "zones": [
+      "kidney_l",
+      "kidney_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_ira",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Soluté équilibré + arrêt des médicaments toxiques pour le rein",
+     "objectif": "Faire repartir les reins",
+     "composants": [
+      {
+       "nom": "Soluté équilibré",
+       "role": "réhydratation",
+       "ref": "solute_equilibre"
+      }
+     ],
+     "raisonnement": "Arrêter les anti-inflammatoires et ajuster les doses pourrait aider la récupération. Non évalué tel quel.",
+     "a_tester": "Étude : récupération à 3 mois.",
+     "risques": "Surveillance hospitalière.",
+     "source": "f_smart"
+    }
+   ]
+  },
+  {
+   "id": "spm",
+   "nom": "Syndrome prémenstruel",
+   "synonymes": [
+    "syndrome prémenstruel",
+    "SPM"
+   ],
+   "zones": [
+    "uterus",
+    "brain"
+   ],
+   "description": "Irritabilité, seins tendus, ballonnements, tristesse dans les jours avant les règles.",
+   "source": "f_isrs_spm",
+   "stades": [
+    {
+     "id": "spm",
+     "nom": "Syndrome prémenstruel",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "isrs_spm",
+     "nom": "Antidépresseurs ISRS (fluoxétine, sertraline…)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "spm"
+     ],
+     "dose": "En continu ou les 2 semaines avant les règles",
+     "duree": "Plusieurs cycles",
+     "population": "Revue Cochrane de 34 essais",
+     "effet": "Symptômes nettement réduits (davantage en prise continue).",
+     "mecanisme": "Régulent la sérotonine.",
+     "prudence": "Nausées, baisse de la libido.",
+     "source": "f_isrs_spm",
+     "resume": "Symptômes réduits",
+     "zones": [
+      "uterus",
+      "brain"
+     ]
+    },
+    {
+     "id": "gattilier",
+     "nom": "Gattilier (Vitex agnus-castus)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "spm"
+     ],
+     "dose": "Extrait standardisé",
+     "duree": "Plusieurs cycles",
+     "population": "Méta-analyse d'essais en double aveugle",
+     "effet": "Rémission des symptômes 2,6 fois plus fréquente qu'avec un placebo.",
+     "mecanisme": "Agit sur la prolactine.",
+     "prudence": "Éviter pendant la grossesse.",
+     "source": "f_gattilier",
+     "resume": "Rémission ×2,6",
+     "zones": [
+      "uterus",
+      "brain"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_spm",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Gattilier d'abord, ISRS si symptômes sévères",
+     "objectif": "Soulager avec le moins d'effets",
+     "composants": [
+      {
+       "nom": "Gattilier",
+       "role": "léger à modéré",
+       "ref": "gattilier"
+      },
+      {
+       "nom": "ISRS",
+       "role": "sévère",
+       "ref": "isrs_spm"
+      }
+     ],
+     "raisonnement": "Commencer par la plante bien tolérée. Non évalué.",
+     "a_tester": "Essai : symptômes à 3 cycles.",
+     "risques": "Grossesse.",
+     "source": "f_gattilier",
+     "source2": "f_isrs_spm"
+    }
+   ]
+  },
+  {
+   "id": "kyste_ovaire",
+   "nom": "Kyste de l'ovaire",
+   "synonymes": [
+    "kyste de l'ovaire",
+    "kyste fonctionnel"
+   ],
+   "zones": [
+    "ovary_l",
+    "ovary_r"
+   ],
+   "description": "Poche de liquide sur un ovaire, le plus souvent fonctionnelle et sans gravité ; douleur brutale si torsion (urgence).",
+   "source": "f_kyste_pilule",
+   "stades": [
+    {
+     "id": "fonctionnel",
+     "nom": "Kyste fonctionnel",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "pilule_kyste",
+     "nom": "Pilule contraceptive pour faire disparaître le kyste",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "fonctionnel"
+     ],
+     "dose": "Comprimés",
+     "duree": "Quelques cycles",
+     "population": "Revue Cochrane de 8 essais (686 femmes)",
+     "effet": "Ne fait pas disparaître le kyste plus vite ; la plupart disparaissent seuls en 2 à 3 cycles.",
+     "mecanisme": "—",
+     "prudence": "Inutile : surveillance échographique.",
+     "source": "f_kyste_pilule",
+     "resume": "Pas d'effet",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "kyste_spontane",
+     "type": "obtenue",
+     "titre": "Disparition spontanée en 2 à 3 cycles",
+     "objectif": "Faire disparaître le kyste",
+     "resultat": "La plupart des kystes fonctionnels disparaissent sans traitement.",
+     "composants": [
+      {
+       "nom": "Surveillance",
+       "role": "échographie"
+      }
+     ],
+     "risques": "Kyste persistant : rechercher une autre cause.",
+     "source": "f_kyste_pilule"
+    },
+    {
+     "id": "h_kyste",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Surveillance échographique à 2-3 mois plutôt que pilule",
+     "objectif": "Éviter les traitements inutiles",
+     "composants": [
+      {
+       "nom": "Pilule",
+       "role": "inutile",
+       "ref": "pilule_kyste"
+      }
+     ],
+     "raisonnement": "Une échographie de contrôle suffit le plus souvent.",
+     "a_tester": "Étude : chirurgies évitées.",
+     "risques": "Douleur brutale : urgence.",
+     "source": "f_kyste_pilule"
+    }
+   ]
+  },
+  {
+   "id": "apnee_sommeil",
+   "nom": "Apnée du sommeil",
+   "synonymes": [
+    "apnée du sommeil",
+    "ronflement avec pauses respiratoires"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r",
+    "pharynx"
+   ],
+   "description": "Pauses respiratoires répétées pendant le sommeil : ronflement, somnolence le jour, fatigue, tension élevée.",
+   "source": "f_surmount_osa",
+   "stades": [
+    {
+     "id": "obesite",
+     "nom": "Apnées avec obésité",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "tirzepatide_apnee",
+     "nom": "Tirzépatide (obésité)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "obesite"
+     ],
+     "dose": "Injection hebdomadaire",
+     "duree": "52 semaines",
+     "population": "Essais SURMOUNT-OSA (469 patients)",
+     "effet": "Apnées −25 à −29 par heure contre −5 sous placebo.",
+     "mecanisme": "Perte de poids qui libère la gorge.",
+     "prudence": "Nausées ; coûteux.",
+     "source": "f_surmount_osa",
+     "resume": "Apnées réduites",
+     "zones": [
+      "lung_l",
+      "lung_r",
+      "pharynx"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_apnee",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Perte de poids (tirzépatide) + appareil à pression positive",
+     "objectif": "Supprimer les apnées",
+     "composants": [
+      {
+       "nom": "Tirzépatide",
+       "role": "poids",
+       "ref": "tirzepatide_apnee"
+      }
+     ],
+     "raisonnement": "L'appareil reste le traitement de référence ; la perte de poids pourrait permettre de s'en passer. Non évalué tel quel.",
+     "a_tester": "Essai : arrêt de l'appareil à 1 an.",
+     "risques": "Somnolence au volant.",
+     "source": "f_surmount_osa"
+    }
+   ]
+  },
+  {
+   "id": "pneumothorax",
+   "nom": "Pneumothorax",
+   "synonymes": [
+    "pneumothorax",
+    "poumon décollé"
+   ],
+   "zones": [
+    "lung_l",
+    "lung_r"
+   ],
+   "description": "Air entre le poumon et la paroi : douleur de poitrine brutale d'un côté et essoufflement, souvent chez l'homme jeune et mince.",
+   "source": "f_pneumothorax",
+   "stades": [
+    {
+     "id": "primaire",
+     "nom": "Pneumothorax spontané",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "surveillance_pneumothorax",
+     "nom": "Surveillance sans drain (patients stables)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "primaire"
+     ],
+     "dose": "Surveillance",
+     "duree": "8 semaines",
+     "population": "Essai randomisé (316 patients)",
+     "effet": "Poumon recollé à 8 semaines : 94,4 % sans drain contre 98,5 % avec ; 85 % évitent toute intervention.",
+     "mecanisme": "Le poumon se recolle seul.",
+     "prudence": "Seulement si patient stable ; essoufflement important : drainage.",
+     "source": "f_pneumothorax",
+     "resume": "85 % sans intervention",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "pneumothorax_guerison",
+     "type": "obtenue",
+     "titre": "Guérison sans drain",
+     "objectif": "Recoller le poumon",
+     "resultat": "Poumon recollé chez 94 % des patients surveillés.",
+     "composants": [
+      {
+       "nom": "Surveillance",
+       "role": "laisse cicatriser",
+       "ref": "surveillance_pneumothorax"
+      }
+     ],
+     "risques": "Arrêt du tabac pour éviter la récidive.",
+     "source": "f_pneumothorax"
+    },
+    {
+     "id": "h_pneumothorax",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Surveillance + arrêt du tabac",
+     "objectif": "Guérir et éviter la récidive",
+     "composants": [
+      {
+       "nom": "Surveillance",
+       "role": "guérison",
+       "ref": "surveillance_pneumothorax"
+      }
+     ],
+     "raisonnement": "Le tabac favorise les récidives. Non évalué ici.",
+     "a_tester": "Étude : récidives.",
+     "risques": "Avion et plongée à éviter.",
+     "source": "f_pneumothorax"
+    }
+   ]
+  },
+  {
+   "id": "prostatite",
+   "nom": "Prostatite",
+   "synonymes": [
+    "prostatite chronique",
+    "douleurs pelviennes chroniques de l'homme"
+   ],
+   "zones": [
+    "prostate",
+    "pelvis"
+   ],
+   "description": "Douleurs du bas-ventre, du périnée ou en urinant chez l'homme, depuis plus de 3 mois.",
+   "source": "f_acu_prostatite",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Prostatite chronique",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "acupuncture_prostatite",
+     "nom": "Acupuncture",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "20 séances",
+     "duree": "8 semaines",
+     "population": "Essai randomisé (440 hommes)",
+     "effet": "Amélioration nette chez 60,6 % contre 36,8 % avec une fausse acupuncture, maintenue à 32 semaines.",
+     "mecanisme": "Agit sur la douleur pelvienne.",
+     "prudence": "Praticien formé.",
+     "source": "f_acu_prostatite",
+     "resume": "Amélioration 61 %",
+     "zones": [
+      "prostate",
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_prostatite",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Acupuncture + exercices de relaxation du périnée",
+     "objectif": "Soulager durablement",
+     "composants": [
+      {
+       "nom": "Acupuncture",
+       "role": "douleur",
+       "ref": "acupuncture_prostatite"
+      }
+     ],
+     "raisonnement": "Les tensions musculaires du périnée entretiennent la douleur. Non évalué tel quel.",
+     "a_tester": "Essai : douleur à 6 mois.",
+     "risques": "Fièvre : prostatite aiguë, urgence.",
+     "source": "f_acu_prostatite"
+    }
+   ]
+  },
+  {
+   "id": "herpes_genital",
+   "nom": "Herpès génital",
+   "synonymes": [
+    "herpès génital",
+    "HSV-2"
+   ],
+   "zones": [
+    "pelvis",
+    "skin"
+   ],
+   "description": "Petites cloques douloureuses sur les organes génitaux qui reviennent par poussées.",
+   "source": "f_valaciclovir",
+   "stades": [
+    {
+     "id": "recidivant",
+     "nom": "Herpès récidivant",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "valaciclovir_suppressif",
+     "nom": "Valaciclovir en continu",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "recidivant"
+     ],
+     "dose": "500 mg par jour",
+     "duree": "8 mois",
+     "population": "Essai randomisé (1 484 couples)",
+     "effet": "Transmission au partenaire 1,9 % contre 3,6 % ; herpès symptomatique transmis 0,5 % contre 2,2 %.",
+     "mecanisme": "Freine la multiplication du virus.",
+     "prudence": "Préservatif conseillé en plus.",
+     "source": "f_valaciclovir",
+     "resume": "Transmission réduite",
+     "zones": [
+      "pelvis",
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_herpes",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Valaciclovir continu + préservatif",
+     "objectif": "Protéger le partenaire",
+     "composants": [
+      {
+       "nom": "Valaciclovir",
+       "role": "virus",
+       "ref": "valaciclovir_suppressif"
+      }
+     ],
+     "raisonnement": "Les deux protections s'additionnent probablement. Non évalué tel quel.",
+     "a_tester": "Étude : transmission.",
+     "risques": "Reins chez la personne âgée.",
+     "source": "f_valaciclovir"
+    }
+   ]
+  },
+  {
+   "id": "tendinite_epaule",
+   "nom": "Tendinite de l'épaule (coiffe des rotateurs)",
+   "synonymes": [
+    "tendinite de l'épaule",
+    "coiffe des rotateurs"
+   ],
+   "zones": [
+    "shoulder_l",
+    "shoulder_r"
+   ],
+   "description": "Douleur de l'épaule en levant le bras, surtout la nuit.",
+   "source": "f_epaule",
+   "stades": [
+    {
+     "id": "tendinopathie",
+     "nom": "Tendinite",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "infiltration_epaule",
+     "nom": "Infiltration de corticoïde",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "tendinopathie"
+     ],
+     "dose": "Une injection",
+     "duree": "Une fois",
+     "population": "Essai randomisé (708 patients)",
+     "effet": "Petit gain à 6 semaines, pas de différence à 12 mois ; des exercices progressifs ne font pas mieux qu'un bon conseil.",
+     "mecanisme": "Calme l'inflammation.",
+     "prudence": "Effet passager.",
+     "source": "f_epaule",
+     "resume": "Effet à court terme",
+     "zones": [
+      "shoulder_l",
+      "shoulder_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_epaule",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Conseils d'auto-exercices + infiltration si douleur nocturne forte",
+     "objectif": "Soulager vite sans traitements inutiles",
+     "composants": [
+      {
+       "nom": "Infiltration",
+       "role": "douleur",
+       "ref": "infiltration_epaule"
+      }
+     ],
+     "raisonnement": "L'infiltration soulage à court terme ; le conseil suffit au long cours. Non évalué tel quel.",
+     "a_tester": "Essai : douleur à 6 mois.",
+     "risques": "Diabète : glycémie.",
+     "source": "f_epaule"
+    }
+   ]
+  },
+  {
+   "id": "epicondylite",
+   "nom": "Épicondylite (tennis-elbow)",
+   "synonymes": [
+    "tennis-elbow",
+    "épicondylite"
+   ],
+   "zones": [
+    "elbow_l",
+    "elbow_r"
+   ],
+   "description": "Douleur à l'extérieur du coude en serrant ou en tournant la main.",
+   "source": "f_epicondylite",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Épicondylite",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "kine_coude",
+     "nom": "Kinésithérapie (mobilisations + exercices)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "Séances",
+     "duree": "6 semaines",
+     "population": "Essai randomisé (198 patients)",
+     "effet": "Meilleure que l'attente au début ; l'infiltration soulage à 6 semaines mais rechute fréquente (47 succès sur 65 rechutent) et moins bon résultat à 1 an.",
+     "mecanisme": "Renforce le tendon.",
+     "prudence": "Éviter les infiltrations répétées.",
+     "source": "f_epicondylite",
+     "resume": "Mieux que l'infiltration à 1 an",
+     "zones": [
+      "elbow_l",
+      "elbow_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_coude",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Kinésithérapie plutôt qu'infiltration",
+     "objectif": "Guérir sans rechute",
+     "composants": [
+      {
+       "nom": "Kinésithérapie",
+       "role": "tendon",
+       "ref": "kine_coude"
+      }
+     ],
+     "raisonnement": "L'infiltration expose aux rechutes. Non évalué au-delà.",
+     "a_tester": "Essai : guérison à 1 an.",
+     "risques": "Aucun.",
+     "source": "f_epicondylite"
+    }
+   ]
+  },
+  {
+   "id": "fibromyalgie",
+   "nom": "Fibromyalgie",
+   "synonymes": [
+    "fibromyalgie",
+    "douleurs diffuses chroniques"
+   ],
+   "zones": [
+    "brain",
+    "shoulder_l",
+    "shoulder_r"
+   ],
+   "description": "Douleurs diffuses de tout le corps, fatigue, sommeil non réparateur, sans lésion visible.",
+   "source": "f_fibro_exercice",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Fibromyalgie",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "exercice_fibro",
+     "nom": "Exercice aérobie (marche, vélo, piscine)",
+     "type": "regime",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Séances régulières",
+     "duree": "3 à 24 semaines",
+     "population": "Méta-analyse de 17 études",
+     "effet": "Douleur diminuée (−0,49 point en moyenne).",
+     "mecanisme": "Améliore la tolérance à la douleur.",
+     "prudence": "Commencer doucement.",
+     "source": "f_fibro_exercice",
+     "resume": "Douleur diminuée",
+     "zones": [
+      "brain",
+      "shoulder_l",
+      "shoulder_r"
+     ]
+    },
+    {
+     "id": "duloxetine_fibro",
+     "nom": "Duloxétine, milnacipran ou prégabaline",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Comprimés",
+     "duree": "Plusieurs mois",
+     "population": "21 revues Cochrane (87 essais)",
+     "effet": "Seuls médicaments avec des preuves modérées à bonnes d'efficacité, chez une partie des patients.",
+     "mecanisme": "Agissent sur les messages de douleur.",
+     "prudence": "Nausées, vertiges, prise de poids.",
+     "source": "f_fibro_medic",
+     "resume": "Efficaces chez certains",
+     "zones": [
+      "brain",
+      "shoulder_l",
+      "shoulder_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_fibro",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Exercice progressif + duloxétine à petite dose",
+     "objectif": "Moins de douleur et plus d'activité",
+     "composants": [
+      {
+       "nom": "Exercice",
+       "role": "tolérance",
+       "ref": "exercice_fibro"
+      },
+      {
+       "nom": "Duloxétine",
+       "role": "douleur",
+       "ref": "duloxetine_fibro"
+      }
+     ],
+     "raisonnement": "Deux mécanismes complémentaires ; association peu évaluée.",
+     "a_tester": "Essai : douleur et fonction à 6 mois.",
+     "risques": "Effets de la duloxétine.",
+     "source": "f_fibro_exercice",
+     "source2": "f_fibro_medic"
+    }
+   ]
+  },
+  {
+   "id": "spondylarthrite",
+   "nom": "Spondylarthrite ankylosante",
+   "synonymes": [
+    "spondylarthrite ankylosante",
+    "mal de dos inflammatoire"
+   ],
+   "zones": [
+    "spine"
+   ],
+   "description": "Inflammation de la colonne et du bassin : douleur du bas du dos la nuit et le matin, raideur qui s'améliore en bougeant.",
+   "source": "f_anti_tnf_sa",
+   "stades": [
+    {
+     "id": "active",
+     "nom": "Maladie active",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "anti_tnf_sa",
+     "nom": "Anti-TNF (adalimumab, étanercept, infliximab)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "active"
+     ],
+     "dose": "Injection ou perfusion",
+     "duree": "Au long cours",
+     "population": "Revue Cochrane de 21 essais (3 308 patients)",
+     "effet": "Amélioration importante 3 à 4 fois plus fréquente qu'avec le placebo (1 patient de plus pour 3 à 5 traités).",
+     "mecanisme": "Bloquent le TNF de l'inflammation.",
+     "prudence": "Dépister la tuberculose avant.",
+     "source": "f_anti_tnf_sa",
+     "resume": "Amélioration ×3",
+     "zones": [
+      "spine"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_sa",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Anti-TNF + exercices quotidiens de la colonne",
+     "objectif": "Garder la souplesse",
+     "composants": [
+      {
+       "nom": "Anti-TNF",
+       "role": "inflammation",
+       "ref": "anti_tnf_sa"
+      }
+     ],
+     "raisonnement": "Les exercices préservent la mobilité. Non évalué tel quel.",
+     "a_tester": "Essai : mobilité à 2 ans.",
+     "risques": "Tuberculose.",
+     "source": "f_anti_tnf_sa"
+    }
+   ]
+  },
+  {
+   "id": "fasciite_plantaire",
+   "nom": "Fasciite plantaire",
+   "synonymes": [
+    "aponévrosite plantaire",
+    "douleur du talon"
+   ],
+   "zones": [
+    "foot_l",
+    "foot_r"
+   ],
+   "description": "Douleur sous le talon aux premiers pas du matin.",
+   "source": "f_ondes_choc",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Douleur du talon",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ondes_choc",
+     "nom": "Ondes de choc",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Quelques séances",
+     "duree": "Quelques semaines",
+     "population": "Méta-analyse de 16 études (1 121 patients)",
+     "effet": "Plus efficaces que l'infiltration sur la douleur et la fonction à 3 et 6 mois.",
+     "mecanisme": "Stimulent la réparation de l'aponévrose.",
+     "prudence": "Rougeur et douleur locales passagères.",
+     "source": "f_ondes_choc",
+     "resume": "Mieux que l'infiltration",
+     "zones": [
+      "foot_l",
+      "foot_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_talon",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Étirements quotidiens + ondes de choc si persistance",
+     "objectif": "Guérir sans infiltration",
+     "composants": [
+      {
+       "nom": "Ondes de choc",
+       "role": "réparation",
+       "ref": "ondes_choc"
+      }
+     ],
+     "raisonnement": "Les étirements sont simples ; les ondes de choc en recours. Non évalué tel quel.",
+     "a_tester": "Essai : douleur à 6 mois.",
+     "risques": "Aucun.",
+     "source": "f_ondes_choc"
     }
    ]
   }

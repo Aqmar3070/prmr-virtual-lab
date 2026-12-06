@@ -854,5 +854,80 @@
   "pm": "appendicitis[mh] OR appendicitis[tiab]",
   "ct": "Appendicitis",
   "ot": "MONDO_0005649"
+ },
+ "calculs_renaux": {
+  "pm": "\"kidney calculi\"[mh] OR nephrolithiasis[tiab] OR \"ureteral stone\"[tiab]",
+  "ct": "Kidney Calculi",
+  "ot": "MONDO_0008171"
+ },
+ "hbp": {
+  "pm": "\"prostatic hyperplasia\"[mh] OR \"benign prostatic hyperplasia\"[tiab]",
+  "ct": "Prostatic Hyperplasia",
+  "ot": "MONDO_0010811"
+ },
+ "incontinence": {
+  "pm": "\"urinary incontinence\"[mh] OR \"urinary incontinence\"[tiab]",
+  "ct": "Urinary Incontinence",
+  "ot": "EFO_0006865"
+ },
+ "ira": {
+  "pm": "\"acute kidney injury\"[mh] OR \"acute kidney injury\"[tiab]",
+  "ct": "Acute Kidney Injury",
+  "ot": "MONDO_0002492"
+ },
+ "spm": {
+  "pm": "\"premenstrual syndrome\"[mh] OR \"premenstrual syndrome\"[tiab]",
+  "ct": "Premenstrual Syndrome",
+  "ot": "MONDO_0004169"
+ },
+ "kyste_ovaire": {
+  "pm": "\"ovarian cysts\"[mh] OR \"ovarian cyst\"[tiab]",
+  "ct": "Ovarian Cysts",
+  "ot": "HP_0000138"
+ },
+ "apnee_sommeil": {
+  "pm": "\"sleep apnea, obstructive\"[mh] OR \"obstructive sleep apnea\"[tiab]",
+  "ct": "Obstructive Sleep Apnea",
+  "ot": "MONDO_0007147"
+ },
+ "pneumothorax": {
+  "pm": "pneumothorax[mh] OR pneumothorax[tiab]",
+  "ct": "Pneumothorax",
+  "ot": "MONDO_0002076"
+ },
+ "prostatite": {
+  "pm": "prostatitis[mh] OR \"chronic pelvic pain syndrome\"[tiab]",
+  "ct": "Prostatitis",
+  "ot": "MONDO_0022103"
+ },
+ "herpes_genital": {
+  "pm": "\"herpes genitalis\"[mh] OR \"genital herpes\"[tiab]",
+  "ct": "Genital Herpes",
+  "ot": "MONDO_0005770"
+ },
+ "tendinite_epaule": {
+  "pm": "\"rotator cuff\"[mh] OR \"rotator cuff tendinopathy\"[tiab] OR \"shoulder pain\"[tiab]",
+  "ct": "Rotator Cuff Tendinopathy",
+  "ot": "MONDO_0007028"
+ },
+ "epicondylite": {
+  "pm": "\"tennis elbow\"[mh] OR \"lateral epicondylitis\"[tiab]",
+  "ct": "Tennis Elbow",
+  "ot": "EFO_1001896"
+ },
+ "fibromyalgie": {
+  "pm": "fibromyalgia[mh] OR fibromyalgia[tiab]",
+  "ct": "Fibromyalgia",
+  "ot": "MONDO_0005546"
+ },
+ "spondylarthrite": {
+  "pm": "\"spondylitis, ankylosing\"[mh] OR \"axial spondyloarthritis\"[tiab]",
+  "ct": "Ankylosing Spondylitis",
+  "ot": "MONDO_0005306"
+ },
+ "fasciite_plantaire": {
+  "pm": "\"fasciitis, plantar\"[mh] OR \"plantar fasciitis\"[tiab]",
+  "ct": "Plantar Fasciitis",
+  "ot": "EFO_1001909"
  }
 }
