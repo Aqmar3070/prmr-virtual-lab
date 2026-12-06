@@ -5912,6 +5912,142 @@
   "h_bedmed": {
    "source": "Garrison et coll. (2025) · JAMA · essai BedMed (prise du soir)",
    "url": "https://doi.org/10.1001/jama.2025.4390"
+  },
+  "fib_liberty_rw": {
+   "source": "Al-Hendy et coll. (2023) · Am J Obstet Gynecol · LIBERTY, maintien sur 2 ans (rélugolix associé)",
+   "url": "https://doi.org/10.1016/j.ajog.2023.08.030"
+  },
+  "fib_txa": {
+   "source": "Eder et coll. (2013) · Womens Health · acide tranexamique et fibromes",
+   "url": "https://doi.org/10.2217/whe.13.28"
+  },
+  "fib_emmy": {
+   "source": "de Bruijn et coll. (2016) · Am J Obstet Gynecol · essai EMMY à 10 ans (embolisation contre hystérectomie)",
+   "url": "https://doi.org/10.1016/j.ajog.2016.06.051"
+  },
+  "fib_rfvta": {
+   "source": "Brucker et coll. (2014) · Int J Gynaecol Obstet · radiofréquence par cœlioscopie contre myomectomie",
+   "url": "https://doi.org/10.1016/j.ijgo.2013.11.012"
+  },
+  "fib_curcumine": {
+   "source": "Tsuiji et coll. (2011) · Gynecol Endocrinol · curcumine et cellules de fibrome",
+   "url": "https://doi.org/10.3109/09513590.2010.507287"
+  },
+  "fib_fertilite": {
+   "source": "Pritts et coll. (2024) · Obstet Gynecol · fibromes intramuraux et fertilité (méta-analyse)",
+   "url": "https://doi.org/10.1097/AOG.0000000000005661"
+  },
+  "c_sacituzumab_tnbc": {
+   "source": "Bardia et coll. (2021) · N Engl J Med · essai ASCENT",
+   "url": "https://doi.org/10.1056/NEJMoa2028485"
+  },
+  "c_abemaciclib_adjuvant": {
+   "source": "Johnston et coll. (2020) · J Clin Oncol · essai monarchE",
+   "url": "https://doi.org/10.1200/JCO.20.02514"
+  },
+  "c_tdxd_her2_positif": {
+   "source": "Hurvitz et coll. (2023) · Lancet · essai DESTINY-Breast03",
+   "url": "https://doi.org/10.1016/S0140-6736(22)02420-5"
+  },
+  "c_enzalutamide_embark": {
+   "source": "Freedland et coll. (2023) · N Engl J Med · essai EMBARK",
+   "url": "https://doi.org/10.1056/NEJMoa2303974"
+  },
+  "c_apalutamide_titan": {
+   "source": "Chi et coll. (2021) · J Clin Oncol · essai TITAN",
+   "url": "https://doi.org/10.1200/JCO.20.03488"
+  },
+  "c_nivo_ipi_chc": {
+   "source": "Galle et coll. (2025) · Lancet · essai CheckMate 9DW",
+   "url": "https://doi.org/10.1016/S0140-6736(25)00403-9"
+  },
+  "c_durva_beva_tace": {
+   "source": "Sangro et coll. (2025) · Lancet · essai EMERALD-1",
+   "url": "https://doi.org/10.1016/S0140-6736(24)02551-0"
+  },
+  "c_pembro_chimioradio_col": {
+   "source": "Lorusso et coll. (2024) · Lancet · essai KEYNOTE-A18",
+   "url": "https://doi.org/10.1016/S0140-6736(24)00317-9"
+  },
+  "c_chimio_induction_col": {
+   "source": "McCormack et coll. (2024) · Lancet · essai INTERLACE",
+   "url": "https://doi.org/10.1016/S0140-6736(24)01438-7"
+  },
+  "c_exercice_challenge": {
+   "source": "Courneya et coll. (2025) · N Engl J Med · essai CHALLENGE",
+   "url": "https://doi.org/10.1056/NEJMoa2502760"
+  },
+  "c_encorafenib_braf": {
+   "source": "Kopetz et coll. (2025) · N Engl J Med · essai BREAKWATER",
+   "url": "https://doi.org/10.1056/NEJMoa2501912"
+  },
+  "c_nivo_ipi_msi": {
+   "source": "André et coll. (2025) · Lancet · essai CheckMate 8HW",
+   "url": "https://doi.org/10.1016/S0140-6736(24)02848-4"
+  },
+  "c_nalirifox": {
+   "source": "Wainberg et coll. (2023) · Lancet · essai NAPOLI 3",
+   "url": "https://doi.org/10.1016/S0140-6736(23)01366-1"
+  },
+  "c_daraxonrasib": {
+   "source": "Wolpin et coll. (2026) · N Engl J Med · daraxonrasib",
+   "url": "https://doi.org/10.1056/NEJMoa2505783"
+  },
+  "c_nivo_relatlimab": {
+   "source": "Tawbi et coll. (2025) · Eur J Cancer · RELATIVITY-047 à 4 ans",
+   "url": "https://doi.org/10.1016/j.ejca.2025.115547"
+  },
+  "c_til_melanome": {
+   "source": "Rohaan et coll. (2022) · N Engl J Med · essai TIL contre ipilimumab",
+   "url": "https://doi.org/10.1056/NEJMoa2210233"
+  },
+  "c_lorlatinib_crown": {
+   "source": "Solomon et coll. (2024) · J Clin Oncol · essai CROWN à 5 ans",
+   "url": "https://doi.org/10.1200/JCO.24.00581"
+  },
+  "c_durva_adriatic": {
+   "source": "Cheng et coll. (2024) · N Engl J Med · essai ADRIATIC",
+   "url": "https://doi.org/10.1056/NEJMoa2404873"
+  },
+  "c_amivantamab_lazertinib": {
+   "source": "Yang et coll. (2025) · N Engl J Med · MARIPOSA, survie",
+   "url": "https://doi.org/10.1056/NEJMoa2503001"
+  },
+  "c_teclistamab": {
+   "source": "Usmani et coll. (2021) · Lancet · essai MajesTEC-1",
+   "url": "https://doi.org/10.1016/S0140-6736(21)01338-6"
+  },
+  "c_blinatumomab_lal": {
+   "source": "Litzow et coll. (2024) · N Engl J Med · essai E1910",
+   "url": "https://doi.org/10.1056/NEJMoa2312948"
+  },
+  "c_asciminib_lmc": {
+   "source": "Hochhaus et coll. (2024) · N Engl J Med · essai ASC4FIRST",
+   "url": "https://doi.org/10.1056/NEJMoa2400858"
+  },
+  "c_mirvetuximab": {
+   "source": "Moore et coll. (2023) · N Engl J Med · essai MIRASOL",
+   "url": "https://doi.org/10.1056/NEJMoa2309169"
+  },
+  "c_zolbetuximab": {
+   "source": "Shitara et coll. (2023) · Lancet · essai SPOTLIGHT",
+   "url": "https://doi.org/10.1016/S0140-6736(23)00620-7"
+  },
+  "c_bv_avd_hodgkin": {
+   "source": "Ansell et coll. (2022) · N Engl J Med · ECHELON-1, survie",
+   "url": "https://doi.org/10.1056/NEJMoa2206125"
+  },
+  "c_glofitamab_gemox": {
+   "source": "Abramson et coll. (2024) · Lancet · essai STARGLO",
+   "url": "https://doi.org/10.1016/S0140-6736(24)01774-4"
+  },
+  "c_vorasidenib": {
+   "source": "Mellinghoff et coll. (2023) · N Engl J Med · essai INDIGO",
+   "url": "https://doi.org/10.1056/NEJMoa2304194"
+  },
+  "c_toripalimab_nasopharynx": {
+   "source": "Mai et coll. (2023) · JAMA · essai JUPITER-02",
+   "url": "https://doi.org/10.1001/jama.2023.20181"
   }
  },
  "maladies": [
@@ -14588,6 +14724,66 @@
      ],
      "source": "cafe_cancer_sein",
      "resume": "Risque −5 %"
+    },
+    {
+     "id": "sacituzumab_tnbc",
+     "nom": "Sacituzumab govitécan (triple négatif métastatique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai ASCENT (468 patientes)",
+     "effet": "Survie médiane 12,1 mois contre 6,7 avec la chimiothérapie (HR 0,48) ; réponse 35 % contre 5 %.",
+     "mecanisme": "Anticorps chargé d'une chimiothérapie, vise TROP-2.",
+     "prudence": "Baisse des globules blancs (51 %), diarrhée.",
+     "zones": [
+      "breast_l"
+     ],
+     "source": "c_sacituzumab_tnbc",
+     "resume": "Survie presque doublée"
+    },
+    {
+     "id": "abemaciclib_adjuvant",
+     "nom": "Abémaciclib après chirurgie (RH+, HER2−, à haut risque)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "precoce"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai monarchE (5 637 patientes)",
+     "effet": "Survie sans rechute invasive à 2 ans 92,2 % contre 88,7 % (HR 0,75).",
+     "mecanisme": "Bloque CDK4/6, freine la division des cellules.",
+     "prudence": "Diarrhée, baisse des globules blancs.",
+     "zones": [
+      "breast_l"
+     ],
+     "source": "c_abemaciclib_adjuvant",
+     "resume": "Moins de rechutes"
+    },
+    {
+     "id": "tdxd_her2_positif",
+     "nom": "Trastuzumab déruxtécan (HER2+ métastatique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai DESTINY-Breast03",
+     "effet": "Survie sans progression 28,8 mois contre 6,8 avec le T-DM1 (HR 0,33) ; décès −36 % (HR 0,64).",
+     "mecanisme": "Anticorps anti-HER2 chargé d'une chimiothérapie.",
+     "prudence": "Atteinte pulmonaire chez 15 % : surveillance indispensable.",
+     "zones": [
+      "breast_l"
+     ],
+     "source": "c_tdxd_her2_positif",
+     "resume": "Progression retardée de 22 mois"
     }
    ],
    "guerison": [
@@ -15099,6 +15295,46 @@
      ],
      "source": "cafe_cancer_prostate",
      "resume": "Risque −9 %"
+    },
+    {
+     "id": "enzalutamide_embark",
+     "nom": "Enzalutamide + leuproréline (PSA qui remonte après traitement)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "localise"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai EMBARK (1 068 hommes)",
+     "effet": "Sans métastase à 5 ans : 87,3 % contre 71,4 % avec la leuproréline seule (HR 0,42).",
+     "mecanisme": "Bloque le récepteur des androgènes.",
+     "prudence": "Fatigue, bouffées de chaleur, chutes.",
+     "zones": [
+      "prostate"
+     ],
+     "source": "c_enzalutamide_embark",
+     "resume": "Métastases retardées"
+    },
+    {
+     "id": "apalutamide_titan",
+     "nom": "Apalutamide + hormonothérapie (métastatique sensible)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique_hs"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai TITAN (1 052 hommes)",
+     "effet": "Décès −35 % (HR 0,65), −48 % après correction du passage au traitement.",
+     "mecanisme": "Bloque le récepteur des androgènes.",
+     "prudence": "Éruption cutanée, chutes, thyroïde.",
+     "zones": [
+      "prostate"
+     ],
+     "source": "c_apalutamide_titan",
+     "resume": "Décès −35 %"
     }
    ],
    "guerison": [
@@ -15487,6 +15723,47 @@
      ],
      "source": "doppelt2026_ablation",
      "resume": "Très sûr"
+    },
+    {
+     "id": "nivo_ipi_chc",
+     "nom": "Nivolumab + ipilimumab (première ligne)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai CheckMate 9DW (668 patients)",
+     "effet": "Vivants à 3 ans : 38 % contre 24 % avec lenvatinib ou sorafénib (HR 0,79).",
+     "mecanisme": "Double immunothérapie.",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie. Plus de décès précoces les 6 premiers mois.",
+     "zones": [
+      "liver"
+     ],
+     "source": "c_nivo_ipi_chc",
+     "resume": "38 % vivants à 3 ans"
+    },
+    {
+     "id": "durva_beva_tace",
+     "nom": "Durvalumab + bévacizumab avec chimio-embolisation",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "precoce",
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai EMERALD-1 (616 patients)",
+     "effet": "Survie sans progression 15,0 mois contre 8,2 (HR 0,77).",
+     "mecanisme": "Immunothérapie et anti-vaisseaux ajoutés à l'embolisation.",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "liver"
+     ],
+     "source": "c_durva_beva_tace",
+     "resume": "Progression retardée"
     }
    ],
    "guerison": [
@@ -15826,6 +16103,46 @@
      ],
      "source": "pm33540155",
      "resume": "Laboratoire"
+    },
+    {
+     "id": "pembro_chimioradio_col",
+     "nom": "Pembrolizumab avec chimioradiothérapie (localement avancé)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai KEYNOTE-A18 (1 060 patientes)",
+     "effet": "Sans progression à 2 ans : 68 % contre 57 % (HR 0,70).",
+     "mecanisme": "Immunothérapie ajoutée au traitement standard.",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "c_pembro_chimioradio_col",
+     "resume": "Moins de progression"
+    },
+    {
+     "id": "chimio_induction_col",
+     "nom": "Chimiothérapie courte avant la chimioradiothérapie",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai INTERLACE (500 patientes)",
+     "effet": "Vivantes à 5 ans : 80 % contre 72 % (HR 0,60) ; sans progression 72 % contre 64 %.",
+     "mecanisme": "6 semaines de carboplatine-paclitaxel avant la radiothérapie.",
+     "prudence": "Baisse des globules ; peu coûteux et faisable partout.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "c_chimio_induction_col",
+     "resume": "Décès −40 %"
     }
    ],
    "guerison": [
@@ -16405,6 +16722,66 @@
      ],
      "source": "cafe_cancer_colorectal",
      "resume": "Survie meilleure"
+    },
+    {
+     "id": "exercice_challenge",
+     "nom": "Programme d'exercice de 3 ans après la chimiothérapie (côlon)",
+     "type": "regime",
+     "force": "forte",
+     "stades": [
+      "local"
+     ],
+     "dose": "Exercice aérobie encadré",
+     "duree": "3 ans",
+     "population": "Essai CHALLENGE (889 patients)",
+     "effet": "Sans rechute à 5 ans : 80,3 % contre 73,9 % ; vivants à 8 ans : 90,3 % contre 83,2 % (décès −37 %).",
+     "mecanisme": "Activité physique encadrée (marche rapide surtout).",
+     "prudence": "Plus de douleurs musculaires ou articulaires (18,5 %).",
+     "zones": [
+      "colon"
+     ],
+     "source": "c_exercice_challenge",
+     "resume": "Rechute −28 %"
+    },
+    {
+     "id": "encorafenib_braf",
+     "nom": "Encorafénib + cétuximab + FOLFOX (mutation BRAF V600E)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai BREAKWATER",
+     "effet": "Survie médiane 30,3 mois contre 15,1 (HR 0,49).",
+     "mecanisme": "Thérapie ciblée sur la mutation BRAF.",
+     "prudence": "Effets graves 46 % ; test de mutation obligatoire.",
+     "zones": [
+      "colon"
+     ],
+     "source": "c_encorafenib_braf",
+     "resume": "Survie doublée"
+    },
+    {
+     "id": "nivo_ipi_msi",
+     "nom": "Nivolumab + ipilimumab (MSI élevé métastatique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai CheckMate 8HW (707 patients)",
+     "effet": "Progression −38 % par rapport au nivolumab seul (HR 0,62) ; survie sans progression médiane non atteinte.",
+     "mecanisme": "Double immunothérapie.",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "colon"
+     ],
+     "source": "c_nivo_ipi_msi",
+     "resume": "Contrôle durable"
     }
    ],
    "guerison": [
@@ -17021,6 +17398,107 @@
      ],
      "source": "cafe_fibromes",
      "resume": "Petite dose seulement"
+    },
+    {
+     "id": "relugolix_2ans",
+     "nom": "Rélugolix associé (rélugolix + estradiol + noréthistérone) sur 2 ans",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Un comprimé par jour",
+     "duree": "104 semaines",
+     "population": "Essai de retrait randomisé (229 femmes)",
+     "effet": "Règles normales maintenues chez 69,8 % à 2 ans contre 11,8 % à l'arrêt ; 88 % des femmes rechutent à l'arrêt.",
+     "mecanisme": "Bloque la GnRH ; les hormones d'appoint protègent l'os.",
+     "prudence": "Le bénéfice cesse à l'arrêt ; contraceptif ; os à surveiller.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_liberty_rw",
+     "resume": "Effet durable s'il est poursuivi"
+    },
+    {
+     "id": "acide_tranexamique_fibromes",
+     "nom": "Acide tranexamique pendant les règles",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Comprimés pendant les règles",
+     "duree": "Plusieurs cycles",
+     "population": "Essai contre placebo",
+     "effet": "Pertes de sang réduites, davantage chez les femmes avec fibromes que sans.",
+     "mecanisme": "Empêche la dissolution des caillots dans l'utérus.",
+     "prudence": "Antécédent de thrombose : avis médical ; ne réduit pas la taille des fibromes.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_txa",
+     "resume": "Moins de sang"
+    },
+    {
+     "id": "radiofrequence_coelio",
+     "nom": "Radiofréquence par cœlioscopie (Acessa)",
+     "type": "geste",
+     "force": "faible",
+     "stades": [
+      "symptomatique",
+      "desir_grossesse"
+     ],
+     "dose": "Geste par cœlioscopie",
+     "duree": "Une intervention",
+     "population": "Étude comparative (myomectomie)",
+     "effet": "98,6 % des fibromes traités contre 80,3 % retirés ; hospitalisation 10 h contre 30 h ; moins de saignement.",
+     "mecanisme": "Détruit les fibromes par la chaleur sans les retirer.",
+     "prudence": "Étude non randomisée ; données de grossesse limitées.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_rfvta",
+     "resume": "Moins invasif"
+    },
+    {
+     "id": "curcumine_fibromes_labo",
+     "nom": "Curcumine (études de laboratoire)",
+     "type": "naturel",
+     "force": "preclinique",
+     "stades": [
+      "symptomatique"
+     ],
+     "dose": "Doses de laboratoire",
+     "duree": "—",
+     "population": "Cellules de fibrome",
+     "effet": "Freine la multiplication des cellules de fibrome.",
+     "mecanisme": "Active PPARγ.",
+     "prudence": "Étude sur cellules uniquement : aucun effet démontré chez l'humain ; ne pas utiliser en dehors d'un essai.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_curcumine",
+     "resume": "Laboratoire"
+    },
+    {
+     "id": "fertilite_info_fibromes",
+     "nom": "Repère : fibromes dans la paroi et chances de grossesse",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "desir_grossesse"
+     ],
+     "dose": "—",
+     "duree": "—",
+     "population": "Méta-analyse",
+     "effet": "Même de moins de 3 cm, les fibromes de la paroi réduisent les chances de grossesse (OR 0,53) ; entre 3 et 6 cm, davantage (OR 0,43).",
+     "mecanisme": "Déforment la paroi et perturbent l'implantation.",
+     "prudence": "Information pour discuter d'un traitement avant grossesse ; décision avec un gynécologue.",
+     "zones": [
+      "uterus"
+     ],
+     "source": "fib_fertilite",
+     "resume": "À traiter avant grossesse"
     }
    ],
    "guerison": [
@@ -17195,6 +17673,21 @@
      "risques": "Douleurs musculaires des statines ; contre-indiquées pendant la grossesse.",
      "source": "fib_statines",
      "source2": "vitd_fibrome_meta"
+    },
+    {
+     "id": "fib_emmy_10ans",
+     "type": "obtenue",
+     "titre": "Embolisation : utérus conservé 10 ans après dans 2 cas sur 3",
+     "objectif": "Supprimer les symptômes sans enlever l'utérus",
+     "resultat": "10 ans après l'embolisation, 65 % des femmes n'avaient pas eu besoin d'hystérectomie (28 sur 81 opérées secondairement).",
+     "composants": [
+      {
+       "nom": "Embolisation des artères utérines",
+       "role": "prive le fibrome de sang"
+      }
+     ],
+     "risques": "Une femme sur trois finit opérée ; douleurs les premiers jours.",
+     "source": "fib_emmy"
     }
    ],
    "pistes": [
@@ -18973,6 +19466,26 @@
      ],
      "source": "cafe_glioblastome",
      "resume": "Risque −3 % par tasse"
+    },
+    {
+     "id": "vorasidenib",
+     "nom": "Vorasidénib (gliome de bas grade avec mutation IDH)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "nouveau"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai INDIGO (331 patients)",
+     "effet": "Survie sans progression 27,7 mois contre 11,1 (HR 0,39) ; prochain traitement retardé (HR 0,26).",
+     "mecanisme": "Bloque l'enzyme IDH mutée.",
+     "prudence": "Concerne le gliome de bas grade IDH, pas le glioblastome classique ; foie à surveiller.",
+     "zones": [
+      "brain"
+     ],
+     "source": "c_vorasidenib",
+     "resume": "Progression retardée"
     }
    ],
    "guerison": [
@@ -19417,6 +19930,46 @@
      ],
      "source": "cafe_cancer_pancreas",
      "resume": "Sans effet net"
+    },
+    {
+     "id": "nalirifox",
+     "nom": "NALIRIFOX (métastatique, première ligne)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai NAPOLI 3 (770 patients)",
+     "effet": "Survie médiane 11,1 mois contre 9,2 (HR 0,83).",
+     "mecanisme": "Irinotécan liposomal + 5-FU + oxaliplatine.",
+     "prudence": "Effets graves chez 87 % ; patients en bon état général.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "c_nalirifox",
+     "resume": "Survie un peu plus longue"
+    },
+    {
+     "id": "daraxonrasib",
+     "nom": "Daraxonrasib (mutation RAS, après une première ligne)",
+     "type": "medicament",
+     "force": "faible",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai de phase 1 (168 patients)",
+     "effet": "Réponse chez 35 % (mutation G12) ; survie médiane 13,1 mois.",
+     "mecanisme": "Bloque RAS activé, moteur de 9 cancers du pancréas sur 10.",
+     "prudence": "Effets chez 96 % (peau, digestif) ; essai sans comparaison ; non disponible.",
+     "zones": [
+      "pancreas"
+     ],
+     "source": "c_daraxonrasib",
+     "resume": "Réponse 35 %"
     }
    ],
    "guerison": [
@@ -19849,6 +20402,46 @@
      ],
      "source": "cafe_melanome",
      "resume": "Risque −3 % par tasse"
+    },
+    {
+     "id": "nivo_relatlimab",
+     "nom": "Nivolumab + relatlimab",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai RELATIVITY-047, 4 ans",
+     "effet": "Sans progression à 4 ans 30,6 % contre 23,6 % ; vivants 52,0 % ; survie spécifique 59,7 % contre 49,6 %.",
+     "mecanisme": "Double immunothérapie (PD-1 et LAG-3).",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "skin"
+     ],
+     "source": "c_nivo_relatlimab",
+     "resume": "Moitié en vie à 4 ans"
+    },
+    {
+     "id": "til_melanome",
+     "nom": "Lymphocytes infiltrant la tumeur (TIL)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "metastatique"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai de phase 3 (168 patients, 86 % résistants à l'immunothérapie)",
+     "effet": "Réponse 49 % contre 21 % avec l'ipilimumab ; progression −50 % (HR 0,50).",
+     "mecanisme": "Les propres lymphocytes du patient, multipliés en laboratoire puis réinjectés.",
+     "prudence": "Chimiothérapie préalable et hospitalisation ; centre très spécialisé.",
+     "zones": [
+      "skin"
+     ],
+     "source": "c_til_melanome",
+     "resume": "Réponse 49 %"
     }
    ],
    "guerison": [
@@ -20457,6 +21050,69 @@
      ],
      "source": "cafe_cancer_poumon",
      "resume": "Lié au tabac"
+    },
+    {
+     "id": "lorlatinib_crown",
+     "nom": "Lorlatinib (ALK positif)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai CROWN, 5 ans",
+     "effet": "Sans progression à 5 ans : 60 % contre 8 % avec le crizotinib (HR 0,19) ; métastases cérébrales presque évitées (HR 0,06).",
+     "mecanisme": "Inhibiteur d'ALK de 3e génération qui passe dans le cerveau.",
+     "prudence": "Cholestérol, prise de poids, effets sur l'humeur.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "c_lorlatinib_crown",
+     "resume": "60 % sans progression à 5 ans"
+    },
+    {
+     "id": "durva_adriatic",
+     "nom": "Durvalumab après chimioradiothérapie (petites cellules, stade limité)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "stade3"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai ADRIATIC (730 patients)",
+     "effet": "Survie médiane 55,9 mois contre 33,4 (HR 0,73).",
+     "mecanisme": "Immunothérapie de consolidation.",
+     "prudence": "Pneumonite ; Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "c_durva_adriatic",
+     "resume": "Survie +22 mois"
+    },
+    {
+     "id": "amivantamab_lazertinib",
+     "nom": "Amivantamab + lazertinib (mutation EGFR)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai MARIPOSA (1 074 patients)",
+     "effet": "Vivants à 3 ans : 60 % contre 51 % avec l'osimertinib (HR 0,75).",
+     "mecanisme": "Double blocage d'EGFR et MET.",
+     "prudence": "Effets graves 80 % (peau, thromboses, perfusions).",
+     "zones": [
+      "lung_l",
+      "lung_r"
+     ],
+     "source": "c_amivantamab_lazertinib",
+     "resume": "Décès −25 %"
     }
    ],
    "guerison": [
@@ -22616,6 +23272,28 @@
      ],
      "source": "ludwig2025_allo_auto",
      "resume": "Autogreffe préférable"
+    },
+    {
+     "id": "teclistamab",
+     "nom": "Téclistamab (rechute)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai MajesTEC-1 (phase 1)",
+     "effet": "Réponse chez 65 % ; très bonne réponse partielle ou mieux chez 58 %.",
+     "mecanisme": "Anticorps bispécifique BCMA × CD3 qui relie les lymphocytes T aux cellules du myélome.",
+     "prudence": "Syndrome de relargage des cytokines (70 %, léger), infections.",
+     "zones": [
+      "femur_l",
+      "femur_r",
+      "spleen"
+     ],
+     "source": "c_teclistamab",
+     "resume": "Réponse 65 %"
     }
    ],
    "guerison": [
@@ -22856,6 +23534,50 @@
      ],
      "source": "zeng2021_lal_phplus",
      "resume": "Alternative à la greffe"
+    },
+    {
+     "id": "blinatumomab_lal",
+     "nom": "Blinatumomab en consolidation (LAL B de l'adulte sans maladie résiduelle)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "lal_adulte"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai E1910 (488 patients)",
+     "effet": "Sans rechute à 3 ans : 80 % contre 64 % (HR 0,53) ; survie globale améliorée.",
+     "mecanisme": "Anticorps bispécifique CD19 × CD3.",
+     "prudence": "Effets neurologiques plus fréquents.",
+     "zones": [
+      "spleen",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "c_blinatumomab_lal",
+     "resume": "Rechutes −47 %"
+    },
+    {
+     "id": "asciminib_lmc",
+     "nom": "Asciminib (LMC nouvellement diagnostiquée)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "lmc"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai ASC4FIRST (405 patients)",
+     "effet": "Réponse moléculaire majeure à 48 semaines : 67,7 % contre 49,0 % avec les autres inhibiteurs (69,3 % contre 40,2 % face à l'imatinib).",
+     "mecanisme": "Bloque BCR-ABL sur un site différent (poche myristoyle).",
+     "prudence": "Moins d'effets graves que les autres inhibiteurs.",
+     "zones": [
+      "spleen",
+      "femur_l",
+      "femur_r"
+     ],
+     "source": "c_asciminib_lmc",
+     "resume": "Meilleure réponse"
     }
    ],
    "guerison": [
@@ -23346,6 +24068,27 @@
      ],
      "source": "cafe_cancer_ovaire",
      "resume": "Sans effet net"
+    },
+    {
+     "id": "mirvetuximab",
+     "nom": "Mirvétuximab soravtansine (résistant au platine, FRα+)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "resistant"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai MIRASOL (453 patientes)",
+     "effet": "Réponse 42,3 % contre 15,9 % ; survie médiane 16,5 mois contre 12,8 (HR 0,67).",
+     "mecanisme": "Anticorps chargé d'un poison cellulaire, vise le récepteur du folate.",
+     "prudence": "Troubles oculaires (vision floue) : suivi ophtalmologique.",
+     "zones": [
+      "ovary_l",
+      "ovary_r"
+     ],
+     "source": "c_mirvetuximab",
+     "resume": "Décès −33 %"
     }
    ],
    "guerison": [
@@ -23770,6 +24513,26 @@
      ],
      "source": "cafe_cancer_estomac",
      "resume": "Sans effet net"
+    },
+    {
+     "id": "zolbetuximab",
+     "nom": "Zolbétuximab + FOLFOX (claudine 18.2+)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai SPOTLIGHT (565 patients)",
+     "effet": "Décès −25 % (HR 0,75) ; progression −25 %.",
+     "mecanisme": "Anticorps contre la claudine 18.2.",
+     "prudence": "Nausées et vomissements très fréquents.",
+     "zones": [
+      "stomach"
+     ],
+     "source": "c_zolbetuximab",
+     "resume": "Décès −25 %"
     }
    ],
    "guerison": [
@@ -24533,6 +25296,28 @@
      ],
      "source": "cafe_cancer_orl",
      "resume": "Pharynx −20 %"
+    },
+    {
+     "id": "toripalimab_nasopharynx",
+     "nom": "Toripalimab + chimiothérapie (nasopharynx récidivant ou métastatique)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "avance"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai JUPITER-02 (289 patients)",
+     "effet": "Décès −37 % (HR 0,63).",
+     "mecanisme": "Immunothérapie anti-PD-1.",
+     "prudence": "Effets immunitaires (thyroïde, poumon, intestin, foie) ; centre spécialisé en cancérologie.",
+     "zones": [
+      "pharynx",
+      "larynx",
+      "tongue"
+     ],
+     "source": "c_toripalimab_nasopharynx",
+     "resume": "Décès −37 %"
     }
    ],
    "guerison": [
@@ -24830,6 +25615,46 @@
      ],
      "resume": "Laboratoire",
      "source": "pm25524816"
+    },
+    {
+     "id": "bv_avd_hodgkin",
+     "nom": "Brentuximab védotine + AVD (Hodgkin stade III-IV)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hodgkin"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai ECHELON-1 (1 334 patients)",
+     "effet": "Vivants à 6 ans : 93,9 % contre 89,4 % avec l'ABVD (décès −41 %).",
+     "mecanisme": "Anticorps chargé visant CD30.",
+     "prudence": "Neuropathie ; facteur de croissance des globules blancs recommandé.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "c_bv_avd_hodgkin",
+     "resume": "94 % en vie à 6 ans"
+    },
+    {
+     "id": "glofitamab_gemox",
+     "nom": "Glofitamab + GemOx (grand lymphome B en rechute)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "rechute"
+     ],
+     "dose": "Selon le protocole",
+     "duree": "Selon l'essai",
+     "population": "Essai STARGLO (274 patients)",
+     "effet": "Survie médiane 25,5 mois contre 12,9 avec R-GemOx (HR 0,62).",
+     "mecanisme": "Anticorps bispécifique CD20 × CD3.",
+     "prudence": "Syndrome de relargage des cytokines ; infections.",
+     "zones": [
+      "spleen"
+     ],
+     "source": "c_glofitamab_gemox",
+     "resume": "Survie doublée"
     }
    ],
    "guerison": [
