@@ -739,5 +739,80 @@
   "pm": "\"varicose ulcer\"[mh] OR \"venous leg ulcer\"[tiab]",
   "ct": "Varicose Ulcer",
   "ot": "EFO_1001923"
+ },
+ "nevralgie_trijumeau": {
+  "pm": "\"trigeminal neuralgia\"[mh] OR \"trigeminal neuralgia\"[tiab]",
+  "ct": "Trigeminal Neuralgia",
+  "ot": "MONDO_0008599"
+ },
+ "cephalee_tension": {
+  "pm": "\"tension-type headache\"[mh] OR \"tension-type headache\"[tiab]",
+  "ct": "Tension-Type Headache",
+  "ot": "HP_0012228"
+ },
+ "algie_vasculaire": {
+  "pm": "\"cluster headache\"[mh] OR \"cluster headache\"[tiab]",
+  "ct": "Cluster Headache",
+  "ot": "HP_0012199"
+ },
+ "canal_carpien": {
+  "pm": "\"carpal tunnel syndrome\"[mh] OR \"carpal tunnel\"[tiab]",
+  "ct": "Carpal Tunnel Syndrome",
+  "ot": "MONDO_0007275"
+ },
+ "paralysie_faciale": {
+  "pm": "\"bell palsy\"[mh] OR \"Bell's palsy\"[tiab]",
+  "ct": "Bell Palsy",
+  "ot": "MONDO_0005665"
+ },
+ "vertige_positionnel": {
+  "pm": "\"benign paroxysmal positional vertigo\"[mh] OR BPPV[tiab]",
+  "ct": "Benign Paroxysmal Positional Vertigo",
+  "ot": "HP_0002321"
+ },
+ "jambes_sans_repos": {
+  "pm": "\"restless legs syndrome\"[mh] OR \"restless legs\"[tiab]",
+  "ct": "Restless Legs Syndrome",
+  "ot": "MONDO_0005391"
+ },
+ "myasthenie": {
+  "pm": "\"myasthenia gravis\"[mh] OR \"myasthenia gravis\"[tiab]",
+  "ct": "Myasthenia Gravis",
+  "ot": "MONDO_0009688"
+ },
+ "guillain_barre": {
+  "pm": "\"guillain-barre syndrome\"[mh] OR \"Guillain-Barre\"[tiab]",
+  "ct": "Guillain-Barre Syndrome",
+  "ot": "MONDO_0016218"
+ },
+ "anxiete": {
+  "pm": "\"anxiety disorders\"[mh] OR \"generalized anxiety disorder\"[tiab]",
+  "ct": "Generalized Anxiety Disorder",
+  "ot": "MONDO_0001942"
+ },
+ "panique": {
+  "pm": "\"panic disorder\"[mh] OR \"panic disorder\"[tiab]",
+  "ct": "Panic Disorder",
+  "ot": "MONDO_0005383"
+ },
+ "bipolaire": {
+  "pm": "\"bipolar disorder\"[mh] OR \"bipolar disorder\"[tiab]",
+  "ct": "Bipolar Disorder",
+  "ot": "MONDO_0004985"
+ },
+ "schizophrenie": {
+  "pm": "schizophrenia[mh] OR schizophrenia[tiab]",
+  "ct": "Schizophrenia",
+  "ot": "MONDO_0005090"
+ },
+ "menopause": {
+  "pm": "\"hot flashes\"[mh] OR \"menopausal symptoms\"[tiab] OR \"vasomotor symptoms\"[tiab]",
+  "ct": "Hot Flashes",
+  "ot": "EFO_0004704"
+ },
+ "meniere": {
+  "pm": "\"meniere disease\"[mh] OR \"Meniere\"[tiab]",
+  "ct": "Meniere Disease",
+  "ot": "MONDO_0007972"
  }
 }
