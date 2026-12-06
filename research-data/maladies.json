@@ -6552,6 +6552,74 @@
   "f_ondes_choc": {
    "source": "Cortés-Pérez et coll. (2024) · Clin Rehabil · ondes de choc contre infiltration (aponévrosite plantaire)",
    "url": "https://doi.org/10.1177/02692155241253779"
+  },
+  "f_rosacee": {
+   "source": "van Zuuren et coll. (2015) · Cochrane · traitements de la rosacée",
+   "url": "https://doi.org/10.1002/14651858.CD003262.pub5"
+  },
+  "f_seb_antifong": {
+   "source": "Okokon et coll. (2015) · Cochrane · antifongiques et dermite séborrhéique",
+   "url": "https://doi.org/10.1002/14651858.CD008138.pub3"
+  },
+  "f_tea_tree_pellicules": {
+   "source": "Satchell et coll. (2002) · J Am Acad Dermatol · shampooing à l'huile d'arbre à thé 5 % (pellicules)",
+   "url": "https://doi.org/10.1067/mjd.2002.122734"
+  },
+  "f_miel_seb": {
+   "source": "Al-Waili (2001) · Eur J Med Res · miel brut et dermite séborrhéique",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11485891/"
+  },
+  "f_pv": {
+   "source": "Genuino et coll. (2024) · Acta Med Philipp · antifongiques contre kératolytiques (pityriasis versicolor)",
+   "url": "https://doi.org/10.47895/amp.vi0.5605"
+  },
+  "f_tea_tree_pied": {
+   "source": "Satchell et coll. (2002) · Australas J Dermatol · huile d'arbre à thé et pied d'athlète",
+   "url": "https://doi.org/10.1046/j.1440-0960.2002.00590.x"
+  },
+  "f_botox_aisselle": {
+   "source": "Heckmann et coll. (2001) · N Engl J Med · toxine botulique et transpiration des aisselles",
+   "url": "https://doi.org/10.1056/NEJM200102153440704"
+  },
+  "f_omalizumab": {
+   "source": "Saini et coll. (2015) · J Invest Dermatol · essai ASTERIA I (omalizumab)",
+   "url": "https://doi.org/10.1038/jid.2014.306"
+  },
+  "f_vitd_urticaire": {
+   "source": "Rorie et coll. (2014) · Ann Allergy Asthma Immunol · vitamine D3 et urticaire chronique",
+   "url": "https://doi.org/10.1016/j.anai.2014.01.010"
+  },
+  "f_dream": {
+   "source": "Asbell et coll. (2018) · N Engl J Med · essai DREAM (oméga-3 et sécheresse oculaire)",
+   "url": "https://doi.org/10.1056/NEJMoa1709691"
+  },
+  "f_lens": {
+   "source": "Preiss et coll. (2026) · Health Technol Assess · essai LENS (fénofibrate et rétinopathie)",
+   "url": "https://doi.org/10.3310/AAPH5610"
+  },
+  "f_b12_aphtes": {
+   "source": "Volkov et coll. (2009) · J Am Board Fam Med · vitamine B12 et aphtes récidivants",
+   "url": "https://doi.org/10.3122/jabfm.2009.01.080113"
+  },
+  "f_curcumine_aphtes": {
+   "source": "Essai randomisé (2022) · J Evid Based Dent Pract · gel de curcumine et aphtes",
+   "url": "https://doi.org/10.1016/j.jebdp.2022.101708"
+  },
+  "f_muguet_fluco": {
+   "source": "Pons et coll. (1997) · Clin Infect Dis · fluconazole contre nystatine (muguet)",
+   "url": "https://doi.org/10.1086/513664"
+  },
+  "f_probio_candida": {
+   "source": "Hatakka et coll. (2007) · J Dent Res · probiotiques et candida de la bouche chez la personne âgée",
+   "url": "https://doi.org/10.1177/154405910708600204"
+  },
+  "f_coup_chaleur": {
+   "source": "Douma et coll. (2020) · Resuscitation · techniques de refroidissement du coup de chaleur",
+   "url": "https://doi.org/10.1016/j.resuscitation.2020.01.007"
+  },
+  "f_lacto_mastite": {
+   "source": "Arroyo et coll. (2010) · Clin Infect Dis · lactobacilles du lait maternel contre antibiotiques (mastite)",
+   "url": "https://doi.org/10.1086/652763"
   }
  },
  "maladies": [
@@ -51668,6 +51736,958 @@
      "a_tester": "Essai : douleur à 6 mois.",
      "risques": "Aucun.",
      "source": "f_ondes_choc"
+    }
+   ]
+  },
+  {
+   "id": "rosacee",
+   "nom": "Rosacée",
+   "synonymes": [
+    "rosacée",
+    "couperose"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Rougeurs du visage, petits vaisseaux visibles, boutons sans points noirs ; poussées avec la chaleur, le soleil, l'alcool et les épices.",
+   "source": "f_rosacee",
+   "stades": [
+    {
+     "id": "papulopustuleuse",
+     "nom": "Rosacée avec boutons",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ivermectine_creme",
+     "nom": "Crème à l'ivermectine 1 %",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "papulopustuleuse"
+     ],
+     "dose": "Une fois par jour",
+     "duree": "12 semaines",
+     "population": "Revue Cochrane de 106 études (13 631 patients)",
+     "effet": "Amélioration nette 1,8 à 1,9 fois plus fréquente qu'avec la crème placebo ; un peu plus efficace que le métronidazole.",
+     "mecanisme": "Agit sur les acariens Demodex et l'inflammation.",
+     "prudence": "Picotements légers.",
+     "source": "f_rosacee",
+     "resume": "Amélioration ×1,9",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "acide_azelaique_rosacee",
+     "nom": "Acide azélaïque (substance d'origine céréalière)",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "papulopustuleuse"
+     ],
+     "dose": "Gel 15 % deux fois par jour",
+     "duree": "12 semaines",
+     "population": "Revue Cochrane",
+     "effet": "Efficace contre les boutons de la rosacée, comme le métronidazole.",
+     "mecanisme": "Anti-inflammatoire et antibactérien.",
+     "prudence": "Picotements au début.",
+     "source": "f_rosacee",
+     "resume": "Boutons réduits",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_rosacee",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Ivermectine crème + acide azélaïque + écran solaire et éviter les déclencheurs",
+     "objectif": "Calmer les poussées durablement",
+     "composants": [
+      {
+       "nom": "Ivermectine",
+       "role": "Demodex",
+       "ref": "ivermectine_creme"
+      },
+      {
+       "nom": "Acide azélaïque",
+       "role": "inflammation",
+       "ref": "acide_azelaique_rosacee"
+      }
+     ],
+     "raisonnement": "Deux mécanismes complémentaires ; association non évaluée.",
+     "a_tester": "Essai : poussées à 6 mois.",
+     "risques": "Irritation.",
+     "source": "f_rosacee"
+    }
+   ]
+  },
+  {
+   "id": "dermite_seborrheique",
+   "nom": "Dermite séborrhéique",
+   "synonymes": [
+    "dermite séborrhéique",
+    "pellicules grasses"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Plaques rouges qui pèlent sur le cuir chevelu, les sourcils, les ailes du nez ; pellicules grasses.",
+   "source": "f_seb_antifong",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Dermite séborrhéique",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "ketoconazole_seb",
+     "nom": "Kétoconazole (gel moussant ou crème)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "2 fois par semaine",
+     "duree": "4 semaines puis entretien",
+     "population": "Revue Cochrane de 51 études (9 052 participants)",
+     "effet": "Moins d'échecs que le placebo ; aussi efficace que la cortisone locale avec 44 % d'effets indésirables en moins.",
+     "mecanisme": "Freine la levure Malassezia.",
+     "prudence": "Irritation légère.",
+     "source": "f_seb_antifong",
+     "resume": "Plaques réduites",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "tea_tree_shampooing",
+     "nom": "Shampooing à l'huile d'arbre à thé 5 %",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Shampooing quotidien",
+     "duree": "4 semaines",
+     "population": "Essai randomisé (126 patients, pellicules)",
+     "effet": "Amélioration de 41 % contre 11 % avec le placebo ; démangeaisons et aspect gras réduits.",
+     "mecanisme": "Antifongique naturel.",
+     "prudence": "Allergie rare ; ne pas avaler.",
+     "source": "f_tea_tree_pellicules",
+     "resume": "Amélioration 41 %",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "miel_seb",
+     "nom": "Miel brut dilué",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Miel à 90 % dans l'eau tiède, 3 h, tous les 2 jours",
+     "duree": "4 semaines puis 1 fois par semaine",
+     "population": "Étude de 30 patients sans groupe placebo",
+     "effet": "Démangeaisons disparues en 1 semaine et lésions en 2 semaines ; aucune rechute avec l'application hebdomadaire contre 12 rechutes sur 15 sans.",
+     "mecanisme": "Antifongique et antibactérien.",
+     "prudence": "Petite étude sans placebo.",
+     "source": "f_miel_seb",
+     "resume": "Moins de rechutes",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_seb",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Kétoconazole pour la poussée puis arbre à thé ou miel en entretien",
+     "objectif": "Éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Kétoconazole",
+       "role": "poussée",
+       "ref": "ketoconazole_seb"
+      },
+      {
+       "nom": "Arbre à thé",
+       "role": "entretien",
+       "ref": "tea_tree_shampooing"
+      },
+      {
+       "nom": "Miel",
+       "role": "entretien",
+       "ref": "miel_seb"
+      }
+     ],
+     "raisonnement": "Les entretiens naturels sont bien tolérés ; leur efficacité en relais reste à confirmer.",
+     "a_tester": "Essai : rechutes à 6 mois.",
+     "risques": "Allergie à l'arbre à thé.",
+     "source": "f_seb_antifong",
+     "source2": "f_tea_tree_pellicules"
+    }
+   ]
+  },
+  {
+   "id": "pityriasis_versicolor",
+   "nom": "Pityriasis versicolor",
+   "synonymes": [
+    "pityriasis versicolor",
+    "taches blanches ou brunes du tronc"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Petites taches claires ou brunes sur le torse et le dos, très fréquentes en climat chaud et humide, dues à une levure de la peau.",
+   "source": "f_pv",
+   "stades": [
+    {
+     "id": "taches",
+     "nom": "Pityriasis versicolor",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "azole_pv",
+     "nom": "Kétoconazole ou autre antifongique local",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "taches"
+     ],
+     "dose": "Gel ou crème",
+     "duree": "1 à 4 semaines",
+     "population": "Méta-analyse de 8 essais (617 patients)",
+     "effet": "Guérison comparable à celle du sulfure de sélénium (RR 0,99).",
+     "mecanisme": "Tue la levure.",
+     "prudence": "La couleur de la peau met des semaines à revenir.",
+     "source": "f_pv",
+     "resume": "Guérison",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "selenium_shampooing_pv",
+     "nom": "Shampooing au sulfure de sélénium",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "taches"
+     ],
+     "dose": "Appliquer 10 min puis rincer",
+     "duree": "1 à 2 semaines",
+     "population": "Méta-analyse de 8 essais",
+     "effet": "Aussi efficace que les antifongiques azolés ; irritation rare.",
+     "mecanisme": "Ralentit le renouvellement de la peau et freine la levure.",
+     "prudence": "Irritation chez quelques patients.",
+     "source": "f_pv",
+     "resume": "Aussi efficace, peu coûteux",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_pv",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Traitement puis shampooing préventif 1 fois par mois pendant la saison chaude",
+     "objectif": "Éviter les récidives",
+     "composants": [
+      {
+       "nom": "Sulfure de sélénium",
+       "role": "prévention",
+       "ref": "selenium_shampooing_pv"
+      }
+     ],
+     "raisonnement": "Les récidives sont fréquentes sous climat chaud. Non évalué tel quel.",
+     "a_tester": "Essai : récidives à 1 an.",
+     "risques": "Irritation.",
+     "source": "f_pv"
+    }
+   ]
+  },
+  {
+   "id": "mycose_peau",
+   "nom": "Mycose de la peau (dermatophytie)",
+   "synonymes": [
+    "mycose de la peau",
+    "pied d'athlète",
+    "dermatophytie"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Champignon de la peau : plaques rondes qui démangent, ou peau qui pèle entre les orteils.",
+   "source": "f_tea_tree_pied",
+   "stades": [
+    {
+     "id": "pied",
+     "nom": "Pied d'athlète et mycoses de la peau",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "tea_tree_pied",
+     "nom": "Huile d'arbre à thé 25 à 50 %",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "pied"
+     ],
+     "dose": "2 fois par jour",
+     "duree": "4 semaines",
+     "population": "Essai randomisé en double aveugle (158 patients)",
+     "effet": "Amélioration nette chez 68 à 72 % contre 39 % ; champignon éliminé chez 64 % contre 31 %.",
+     "mecanisme": "Antifongique naturel.",
+     "prudence": "Eczéma de contact chez 3,8 %.",
+     "source": "f_tea_tree_pied",
+     "resume": "Champignon éliminé 64 %",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "terbinafine_creme",
+     "nom": "Crème antifongique (terbinafine ou azolé)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "pied"
+     ],
+     "dose": "1 à 2 fois par jour",
+     "duree": "1 à 4 semaines",
+     "population": "Revue Cochrane (mycoses du pied)",
+     "effet": "Antifongiques locaux efficaces ; la terbinafine guérit en peu de temps.",
+     "mecanisme": "Tue le champignon.",
+     "prudence": "Garder les pieds secs.",
+     "source": "f_teigne",
+     "resume": "Guérison",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_mycose_peau",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Crème antifongique puis arbre à thé en entretien + pieds au sec",
+     "objectif": "Éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Antifongique",
+       "role": "guérit",
+       "ref": "terbinafine_creme"
+      },
+      {
+       "nom": "Arbre à thé",
+       "role": "entretien",
+       "ref": "tea_tree_pied"
+      }
+     ],
+     "raisonnement": "Entretien naturel après guérison ; non évalué.",
+     "a_tester": "Essai : rechutes à 6 mois.",
+     "risques": "Eczéma de contact.",
+     "source": "f_tea_tree_pied",
+     "source2": "f_teigne"
+    }
+   ]
+  },
+  {
+   "id": "hyperhidrose",
+   "nom": "Hyperhidrose",
+   "synonymes": [
+    "hyperhidrose",
+    "transpiration excessive"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Transpiration excessive des aisselles, des mains ou des pieds, sans cause, qui gêne la vie quotidienne.",
+   "source": "f_botox_aisselle",
+   "stades": [
+    {
+     "id": "aisselles",
+     "nom": "Transpiration des aisselles",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "botox_aisselle",
+     "nom": "Injections de toxine botulique",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "aisselles"
+     ],
+     "dose": "Injections sous la peau",
+     "duree": "Effet de plusieurs mois",
+     "population": "Essai randomisé (145 patients)",
+     "effet": "Sueur à 2 semaines : 24 mg/min contre 144 avec le placebo ; effet encore présent à 24 semaines.",
+     "mecanisme": "Bloque le nerf des glandes sudoripares.",
+     "prudence": "À refaire tous les 6 mois environ.",
+     "source": "f_botox_aisselle",
+     "resume": "Sueur −83 %",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hyperhidrose",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Antitranspirant au chlorure d'aluminium le soir, toxine botulique si échec",
+     "objectif": "Réduire la transpiration à moindre coût",
+     "composants": [
+      {
+       "nom": "Toxine botulique",
+       "role": "recours",
+       "ref": "botox_aisselle"
+      }
+     ],
+     "raisonnement": "Commencer par le moins coûteux. Non évalué ici.",
+     "a_tester": "Essai : sueur à 3 mois.",
+     "risques": "Irritation.",
+     "source": "f_botox_aisselle"
+    }
+   ]
+  },
+  {
+   "id": "urticaire_chronique",
+   "nom": "Urticaire",
+   "synonymes": [
+    "urticaire chronique",
+    "plaques qui démangent"
+   ],
+   "zones": [
+    "skin"
+   ],
+   "description": "Plaques rouges en relief qui démangent et changent de place, presque chaque jour depuis plus de 6 semaines.",
+   "source": "f_omalizumab",
+   "stades": [
+    {
+     "id": "spontanee",
+     "nom": "Urticaire chronique spontanée",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "omalizumab_urticaire",
+     "nom": "Omalizumab (si les antihistaminiques ne suffisent pas)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "spontanee"
+     ],
+     "dose": "Injection mensuelle",
+     "duree": "24 semaines",
+     "population": "Essai ASTERIA I",
+     "effet": "Démangeaisons et plaques nettement réduites à 300 mg par rapport au placebo.",
+     "mecanisme": "Bloque les IgE.",
+     "prudence": "Coûteux.",
+     "source": "f_omalizumab",
+     "resume": "Démangeaisons réduites",
+     "zones": [
+      "skin"
+     ]
+    },
+    {
+     "id": "vitamine_d_urticaire",
+     "nom": "Vitamine D3 à forte dose (4 000 UI par jour) en complément",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "spontanee"
+     ],
+     "dose": "4 000 UI par jour",
+     "duree": "12 semaines",
+     "population": "Essai randomisé (42 patients)",
+     "effet": "Symptômes réduits de 40 % de plus à 12 semaines avec la forte dose ; moins de jours avec plaques.",
+     "mecanisme": "Module l'immunité.",
+     "prudence": "Doser la vitamine D.",
+     "source": "f_vitd_urticaire",
+     "resume": "Symptômes −40 %",
+     "zones": [
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_urticaire",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Antihistaminique à dose renforcée + vitamine D3 + éviter les anti-inflammatoires",
+     "objectif": "Calmer sans biothérapie",
+     "composants": [
+      {
+       "nom": "Vitamine D3",
+       "role": "immunité",
+       "ref": "vitamine_d_urticaire"
+      },
+      {
+       "nom": "Omalizumab",
+       "role": "recours",
+       "ref": "omalizumab_urticaire"
+      }
+     ],
+     "raisonnement": "La vitamine D pourrait éviter le recours à l'omalizumab. Non évalué.",
+     "a_tester": "Essai : recours à l'omalizumab.",
+     "risques": "Hypercalcémie si surdosage.",
+     "source": "f_vitd_urticaire",
+     "source2": "f_omalizumab"
+    }
+   ]
+  },
+  {
+   "id": "secheresse_oculaire",
+   "nom": "Sécheresse oculaire",
+   "synonymes": [
+    "sécheresse oculaire",
+    "yeux secs"
+   ],
+   "zones": [
+    "eye_l",
+    "eye_r"
+   ],
+   "description": "Yeux qui brûlent, piquent, sensation de sable, fatigue visuelle devant les écrans.",
+   "source": "f_dream",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Sécheresse chronique",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "omega3_yeux",
+     "nom": "Oméga-3 (huile de poisson)",
+     "type": "naturel",
+     "force": "forte",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "3 g par jour",
+     "duree": "12 mois",
+     "population": "Essai DREAM (535 patients)",
+     "effet": "Pas mieux que l'huile d'olive placebo (amélioration −13,9 contre −12,5 points).",
+     "mecanisme": "—",
+     "prudence": "Pas d'effet démontré.",
+     "source": "f_dream",
+     "resume": "Pas d'effet démontré",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_yeux_secs",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Larmes artificielles + compresses chaudes + pauses écran",
+     "objectif": "Soulager",
+     "composants": [
+      {
+       "nom": "Oméga-3",
+       "role": "non démontré",
+       "ref": "omega3_yeux"
+      }
+     ],
+     "raisonnement": "Les oméga-3 ont échoué ; les mesures simples restent à évaluer.",
+     "a_tester": "Essai : symptômes à 3 mois.",
+     "risques": "Aucun.",
+     "source": "f_dream"
+    }
+   ]
+  },
+  {
+   "id": "retinopathie",
+   "nom": "Rétinopathie diabétique",
+   "synonymes": [
+    "rétinopathie diabétique"
+   ],
+   "zones": [
+    "eye_l",
+    "eye_r"
+   ],
+   "description": "Atteinte des petits vaisseaux de l'œil chez le diabétique : souvent sans symptôme au début, puis baisse de vision.",
+   "source": "f_lens",
+   "stades": [
+    {
+     "id": "debut",
+     "nom": "Rétinopathie débutante",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "fenofibrate_retine",
+     "nom": "Fénofibrate",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "debut"
+     ],
+     "dose": "Comprimé quotidien",
+     "duree": "4 ans",
+     "population": "Essai LENS (1 151 diabétiques)",
+     "effet": "Aggravation 22,7 % contre 29,2 % (HR 0,73) ; moins d'œdème de la macula.",
+     "mecanisme": "Protège les petits vaisseaux de la rétine.",
+     "prudence": "Doses selon le rein ; pas d'effet sur l'acuité visuelle.",
+     "source": "f_lens",
+     "resume": "Aggravation −27 %",
+     "zones": [
+      "eye_l",
+      "eye_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_retine",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Fénofibrate + bon contrôle de la glycémie et de la tension + fond d'œil annuel",
+     "objectif": "Garder la vue",
+     "composants": [
+      {
+       "nom": "Fénofibrate",
+       "role": "vaisseaux",
+       "ref": "fenofibrate_retine"
+      }
+     ],
+     "raisonnement": "Le fénofibrate ralentit l'aggravation ; ajouté aux contrôles habituels. Non évalué tel quel.",
+     "a_tester": "Étude : cécité à 10 ans.",
+     "risques": "Rein.",
+     "source": "f_lens"
+    }
+   ]
+  },
+  {
+   "id": "aphtose",
+   "nom": "Aphtes récidivants",
+   "synonymes": [
+    "aphtes",
+    "aphtose récidivante"
+   ],
+   "zones": [
+    "tongue"
+   ],
+   "description": "Petites plaies rondes et douloureuses de la bouche qui reviennent régulièrement.",
+   "source": "f_b12_aphtes",
+   "stades": [
+    {
+     "id": "recidivante",
+     "nom": "Aphtes récidivants",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "vitamine_b12_aphtes",
+     "nom": "Vitamine B12 sous la langue (1 000 µg le soir)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "1 000 µg par jour",
+     "duree": "6 mois",
+     "population": "Essai randomisé en double aveugle (58 patients)",
+     "effet": "Plus d'aphtes chez 74 % contre 32 % au 6e mois ; douleur et durée réduites, même avec un taux sanguin normal.",
+     "mecanisme": "Aide la réparation de la muqueuse.",
+     "prudence": "Aucun connu.",
+     "source": "f_b12_aphtes",
+     "resume": "Plus d'aphtes chez 74 %",
+     "zones": [
+      "tongue"
+     ]
+    },
+    {
+     "id": "curcumine_gel_aphtes",
+     "nom": "Gel de curcumine",
+     "type": "naturel",
+     "force": "faible",
+     "stades": [
+      "recidivante"
+     ],
+     "dose": "Application locale",
+     "duree": "7 jours",
+     "population": "Essai randomisé en double aveugle",
+     "effet": "Douleur et taille des aphtes réduites en 4 à 7 jours (meilleur avec le gel en nanomicelles).",
+     "mecanisme": "Anti-inflammatoire.",
+     "prudence": "Coloration jaune passagère.",
+     "source": "f_curcumine_aphtes",
+     "resume": "Guérison plus rapide",
+     "zones": [
+      "tongue"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_aphtes",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Vitamine B12 en fond + gel de curcumine en poussée",
+     "objectif": "Moins d'aphtes et guérison plus rapide",
+     "composants": [
+      {
+       "nom": "Vitamine B12",
+       "role": "prévention",
+       "ref": "vitamine_b12_aphtes"
+      },
+      {
+       "nom": "Curcumine",
+       "role": "poussée",
+       "ref": "curcumine_gel_aphtes"
+      }
+     ],
+     "raisonnement": "Deux actions complémentaires ; association non évaluée.",
+     "a_tester": "Essai : aphtes sur 6 mois.",
+     "risques": "Aphtes géants ou fièvre : consulter.",
+     "source": "f_b12_aphtes",
+     "source2": "f_curcumine_aphtes"
+    }
+   ]
+  },
+  {
+   "id": "muguet",
+   "nom": "Candidose de la bouche (muguet)",
+   "synonymes": [
+    "muguet",
+    "candidose de la bouche"
+   ],
+   "zones": [
+    "tongue"
+   ],
+   "description": "Dépôts blancs dans la bouche qui s'enlèvent en laissant une surface rouge, fréquent chez le bébé, la personne âgée, le diabétique ou sous antibiotiques.",
+   "source": "f_muguet_fluco",
+   "stades": [
+    {
+     "id": "oral",
+     "nom": "Muguet",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "fluconazole_muguet",
+     "nom": "Fluconazole en suspension",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "oral"
+     ],
+     "dose": "100 mg par jour",
+     "duree": "14 jours",
+     "population": "Essai randomisé (167 patients)",
+     "effet": "Guérison 87 % contre 52 % avec la nystatine ; moins de rechutes à 28 jours.",
+     "mecanisme": "Antifongique.",
+     "prudence": "Interactions médicamenteuses.",
+     "source": "f_muguet_fluco",
+     "resume": "Guérison 87 %",
+     "zones": [
+      "tongue"
+     ]
+    },
+    {
+     "id": "probiotiques_bouche",
+     "nom": "Probiotiques (fromage probiotique quotidien)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "oral"
+     ],
+     "dose": "50 g par jour",
+     "duree": "16 semaines",
+     "population": "Essai randomisé en double aveugle (276 personnes âgées)",
+     "effet": "Candida élevé dans la salive réduit de 32 % alors qu'il augmentait dans le groupe témoin.",
+     "mecanisme": "Les bonnes bactéries freinent le champignon.",
+     "prudence": "Prévention, pas traitement d'une poussée.",
+     "source": "f_probio_candida",
+     "resume": "Candida −32 %",
+     "zones": [
+      "tongue"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_muguet",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Fluconazole pour la poussée + probiotiques en prévention",
+     "objectif": "Guérir et éviter les rechutes",
+     "composants": [
+      {
+       "nom": "Fluconazole",
+       "role": "poussée",
+       "ref": "fluconazole_muguet"
+      },
+      {
+       "nom": "Probiotiques",
+       "role": "prévention",
+       "ref": "probiotiques_bouche"
+      }
+     ],
+     "raisonnement": "Association non évaluée.",
+     "a_tester": "Essai : rechutes à 3 mois.",
+     "risques": "Dentier : le nettoyer chaque soir.",
+     "source": "f_muguet_fluco",
+     "source2": "f_probio_candida"
+    }
+   ]
+  },
+  {
+   "id": "coup_chaleur",
+   "nom": "Coup de chaleur",
+   "synonymes": [
+    "coup de chaleur",
+    "hyperthermie"
+   ],
+   "zones": [
+    "brain",
+    "skin"
+   ],
+   "description": "Température du corps très élevée après un effort ou une chaleur extrême : confusion, peau chaude, malaise. Urgence vitale.",
+   "source": "f_coup_chaleur",
+   "stades": [
+    {
+     "id": "aigu",
+     "nom": "Coup de chaleur (urgence)",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "immersion_eau_froide",
+     "nom": "Immersion dans l'eau froide (1 à 17 °C)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "aigu"
+     ],
+     "dose": "Immerger le corps jusqu'au cou",
+     "duree": "Jusqu'à 39 °C environ",
+     "population": "Méta-analyse de 63 études",
+     "effet": "Refroidit bien plus vite que le refroidissement passif ; toutes les températures d'eau entre 1 et 17 °C conviennent.",
+     "mecanisme": "Évacue la chaleur rapidement.",
+     "prudence": "Appeler les secours ; surveiller la conscience.",
+     "source": "f_coup_chaleur",
+     "resume": "Refroidissement rapide",
+     "zones": [
+      "brain",
+      "skin"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_coup_chaleur",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Immersion immédiate sur place avant le transport",
+     "objectif": "Éviter les séquelles",
+     "composants": [
+      {
+       "nom": "Immersion",
+       "role": "refroidit",
+       "ref": "immersion_eau_froide"
+      }
+     ],
+     "raisonnement": "« Refroidir d'abord, transporter ensuite » ; à évaluer en Afrique de l'Ouest.",
+     "a_tester": "Étude : séquelles.",
+     "risques": "Noyade : surveiller.",
+     "source": "f_coup_chaleur"
+    }
+   ]
+  },
+  {
+   "id": "mastite",
+   "nom": "Mastite (infection du sein)",
+   "synonymes": [
+    "mastite",
+    "infection du sein pendant l'allaitement"
+   ],
+   "zones": [
+    "breast_l",
+    "breast_r"
+   ],
+   "description": "Sein rouge, chaud et douloureux pendant l'allaitement, avec fièvre.",
+   "source": "f_lacto_mastite",
+   "stades": [
+    {
+     "id": "allaitement",
+     "nom": "Mastite de l'allaitement",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "lactobacilles_mastite",
+     "nom": "Lactobacilles issus du lait maternel (L. fermentum, L. salivarius)",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "allaitement"
+     ],
+     "dose": "Par la bouche",
+     "duree": "3 semaines",
+     "population": "Essai randomisé (352 femmes)",
+     "effet": "Meilleure guérison et moins de récidives qu'avec les antibiotiques.",
+     "mecanisme": "Rééquilibrent les bactéries du lait.",
+     "prudence": "Abcès ou forte fièvre : antibiotique et consultation.",
+     "source": "f_lacto_mastite",
+     "resume": "Mieux que les antibiotiques",
+     "zones": [
+      "breast_l",
+      "breast_r"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_mastite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Continuer l'allaitement + lactobacilles, antibiotique si pas d'amélioration en 48 h",
+     "objectif": "Guérir sans arrêter l'allaitement",
+     "composants": [
+      {
+       "nom": "Lactobacilles",
+       "role": "flore du lait",
+       "ref": "lactobacilles_mastite"
+      }
+     ],
+     "raisonnement": "Vider le sein reste essentiel. Non évalué tel quel.",
+     "a_tester": "Essai : guérison et poursuite de l'allaitement.",
+     "risques": "Abcès.",
+     "source": "f_lacto_mastite"
     }
    ]
   }
