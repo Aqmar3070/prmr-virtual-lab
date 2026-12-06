@@ -895,3 +895,10 @@ test('Lot 75 : rein, diabète, hypertension (essais récents)',()=>{
  for(const [d,s] of [['mrc','hemodiafiltration'],['mrc','fer_iv_proactif'],['dt2','orforglipron_dt2'],['hta','baxdrostat'],['hta','prise_soir_hta']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
  assert.ok(m('mrc').pistes.some(p=>p.id==='p_dapansutrile_mrc'));
 });
+
+test('Lots 76-77 : fibromes complétés et 28 essais majeurs en cancérologie',()=>{
+ const m=id=>registre.maladies.find(x=>x.id===id);
+ assert.ok(m('fibromes').substances.some(s=>s.id==='relugolix_2ans'));
+ assert.ok(m('fibromes').guerison.some(g=>g.id==='fib_emmy_10ans'));
+ for(const [d,s] of [['cancer_sein','sacituzumab_tnbc'],['cancer_colorectal','exercice_challenge'],['cancer_poumon','lorlatinib_crown'],['cancer_col','chimio_induction_col'],['leucemies','blinatumomab_lal']]) assert.ok(m(d).substances.some(x=>x.id===s),s);
+});
