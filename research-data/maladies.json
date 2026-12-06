@@ -6420,6 +6420,58 @@
   "f_bemed": {
    "source": "Adrion et coll. (2016) · BMJ · essai BEMED (bétahistine et Ménière)",
    "url": "https://doi.org/10.1136/bmj.h6816"
+  },
+  "f_trust": {
+   "source": "Stott et coll. (2017) · N Engl J Med · essai TRUST (lévothyroxine, hypothyroïdie fruste du sujet âgé)",
+   "url": "https://doi.org/10.1056/NEJMoa1603825"
+  },
+  "f_selenium_hashimoto": {
+   "source": "Huwiler et coll. (2024) · Thyroid · sélénium et thyroïdite de Hashimoto (méta-analyse)",
+   "url": "https://doi.org/10.1089/thy.2023.0556"
+  },
+  "f_methimazole_long": {
+   "source": "Azizi et coll. (2024) · Endocrine · méthimazole court contre long (maladie de Basedow)",
+   "url": "https://doi.org/10.1007/s12020-023-03656-5"
+  },
+  "f_hp_cancer": {
+   "source": "Ford et coll. (2025) · Gastroenterology · éradication de H. pylori et cancer de l'estomac",
+   "url": "https://doi.org/10.1053/j.gastro.2024.12.033"
+  },
+  "f_hp_probio": {
+   "source": "Zhang et coll. (2025) · Ann Med · probiotiques avant le traitement de H. pylori (méta-analyse)",
+   "url": "https://doi.org/10.1080/07853890.2025.2533431"
+  },
+  "f_cholecystectomie": {
+   "source": "Lyu et coll. (2018) · Surg Endosc · cholécystectomie précoce contre différée (méta-analyse)",
+   "url": "https://doi.org/10.1007/s00464-018-6400-0"
+  },
+  "f_udca": {
+   "source": "Stokes et coll. (2014) · Clin Gastroenterol Hepatol · acide ursodésoxycholique pendant l'amaigrissement",
+   "url": "https://doi.org/10.1016/j.cgh.2013.11.031"
+  },
+  "f_waterfall": {
+   "source": "de-Madaria et coll. (2022) · N Engl J Med · essai WATERFALL (réhydratation et pancréatite)",
+   "url": "https://doi.org/10.1056/NEJMoa2202884"
+  },
+  "f_fissure": {
+   "source": "Nelson et coll. (2012) · Cochrane · traitements non chirurgicaux de la fissure anale",
+   "url": "https://doi.org/10.1002/14651858.CD003431.pub3"
+  },
+  "f_fissure_botox": {
+   "source": "Chen et coll. (2014) · Tech Coloproctol · toxine botulique contre sphinctérotomie",
+   "url": "https://doi.org/10.1007/s10151-014-1121-4"
+  },
+  "f_hernie_mesh": {
+   "source": "Lockhart et coll. (2018) · Cochrane · plaque contre suture (hernie inguinale)",
+   "url": "https://doi.org/10.1002/14651858.CD011517.pub2"
+  },
+  "f_mesh_ouganda": {
+   "source": "Löfgren et coll. (2016) · N Engl J Med · plaque bon marché (moustiquaire) en Ouganda",
+   "url": "https://doi.org/10.1056/NEJMoa1505126"
+  },
+  "f_appac": {
+   "source": "Salminen et coll. (2018) · JAMA · essai APPAC à 5 ans (antibiotiques contre appendicectomie)",
+   "url": "https://doi.org/10.1001/jama.2018.13201"
   }
  },
  "maladies": [
@@ -49716,6 +49768,703 @@
      "a_tester": "Essai : crises par mois.",
      "risques": "Vertiges : risque de chute.",
      "source": "f_bemed"
+    }
+   ]
+  },
+  {
+   "id": "hypothyroidie",
+   "nom": "Hypothyroïdie",
+   "synonymes": [
+    "hypothyroïdie",
+    "thyroïde lente",
+    "Hashimoto"
+   ],
+   "zones": [
+    "pharynx"
+   ],
+   "description": "Thyroïde qui ne produit pas assez d'hormones : fatigue, frilosité, prise de poids, constipation. L'hypothyroïdie avérée se traite par lévothyroxine à vie, à dose ajustée sur la TSH.",
+   "source": "f_trust",
+   "stades": [
+    {
+     "id": "fruste",
+     "nom": "Hypothyroïdie fruste (TSH un peu élevée)",
+     "niveau": "faible"
+    },
+    {
+     "id": "hashimoto",
+     "nom": "Thyroïdite de Hashimoto",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "levothyroxine_fruste",
+     "nom": "Lévothyroxine dans l'hypothyroïdie fruste du sujet âgé",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "fruste"
+     ],
+     "dose": "Comprimé le matin à jeun",
+     "duree": "1 an",
+     "population": "Essai TRUST (737 personnes de 65 ans et plus)",
+     "effet": "Pas d'amélioration de la fatigue ni des symptômes par rapport au placebo.",
+     "mecanisme": "Remplace l'hormone thyroïdienne.",
+     "prudence": "Dans la forme fruste du sujet âgé, pas de bénéfice démontré ; dans l'hypothyroïdie avérée, le traitement reste indispensable.",
+     "source": "f_trust",
+     "resume": "Pas de bénéfice (forme fruste)",
+     "zones": [
+      "pharynx"
+     ]
+    },
+    {
+     "id": "selenium_hashimoto",
+     "nom": "Sélénium",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "hashimoto"
+     ],
+     "dose": "Supplément (souvent 200 µg par jour)",
+     "duree": "Plusieurs mois",
+     "population": "Méta-analyse de 35 études",
+     "effet": "TSH un peu plus basse sans traitement hormonal ; anticorps anti-TPO nettement réduits ; effets indésirables comme le placebo.",
+     "mecanisme": "Antioxydant nécessaire à la thyroïde.",
+     "prudence": "Ne pas dépasser les doses recommandées (toxicité à forte dose).",
+     "source": "f_selenium_hashimoto",
+     "resume": "Anticorps en baisse",
+     "zones": [
+      "pharynx"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hashimoto",
+     "type": "hypothese",
+     "appui": "faible",
+     "titre": "Sélénium + contrôle de la TSH tous les 6 à 12 mois dans le Hashimoto débutant",
+     "objectif": "Freiner l'évolution vers l'hypothyroïdie",
+     "composants": [
+      {
+       "nom": "Sélénium",
+       "role": "anticorps",
+       "ref": "selenium_hashimoto"
+      }
+     ],
+     "raisonnement": "Le sélénium baisse les anticorps ; on ignore s'il retarde l'hypothyroïdie. À évaluer.",
+     "a_tester": "Essai : passage à l'hypothyroïdie à 5 ans.",
+     "risques": "Toxicité du sélénium à forte dose.",
+     "source": "f_selenium_hashimoto",
+     "source2": "f_trust"
+    }
+   ]
+  },
+  {
+   "id": "hyperthyroidie",
+   "nom": "Hyperthyroïdie",
+   "synonymes": [
+    "hyperthyroïdie",
+    "maladie de Basedow",
+    "thyroïde qui s'emballe"
+   ],
+   "zones": [
+    "pharynx"
+   ],
+   "description": "Thyroïde qui produit trop d'hormones : palpitations, amaigrissement, tremblements, nervosité, chaleur.",
+   "source": "f_methimazole_long",
+   "stades": [
+    {
+     "id": "basedow",
+     "nom": "Maladie de Basedow",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "methimazole_long",
+     "nom": "Méthimazole (thiamazole) au long cours",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "basedow"
+     ],
+     "dose": "Petite dose d'entretien",
+     "duree": "5 ans ou plus",
+     "population": "Essai randomisé (238 patients)",
+     "effet": "Rechute 17 % après un traitement long contre 56 % après un traitement classique de 1,5 à 2 ans.",
+     "mecanisme": "Bloque la fabrication des hormones thyroïdiennes.",
+     "prudence": "Prise de sang si fièvre ou mal de gorge (rare baisse des globules blancs) ; foie.",
+     "source": "f_methimazole_long",
+     "resume": "Rechutes ÷3",
+     "zones": [
+      "pharynx"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "basedow_remission",
+     "type": "obtenue",
+     "titre": "Rémission durable après méthimazole au long cours",
+     "objectif": "Guérir sans chirurgie ni iode radioactif",
+     "resultat": "83 % sans rechute 7 ans après l'arrêt d'un traitement long.",
+     "composants": [
+      {
+       "nom": "Méthimazole",
+       "role": "bloque la thyroïde",
+       "ref": "methimazole_long"
+      }
+     ],
+     "risques": "Rechute possible : contrôle régulier.",
+     "source": "f_methimazole_long"
+    },
+    {
+     "id": "h_basedow",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Méthimazole au long cours + arrêt du tabac",
+     "objectif": "Augmenter les chances de rémission",
+     "composants": [
+      {
+       "nom": "Méthimazole",
+       "role": "contrôle",
+       "ref": "methimazole_long"
+      }
+     ],
+     "raisonnement": "Le tabac aggrave la maladie et l'atteinte des yeux ; l'arrêter pourrait améliorer la rémission. Non évalué ici.",
+     "a_tester": "Étude : rémission à 5 ans.",
+     "risques": "Baisse des globules blancs.",
+     "source": "f_methimazole_long"
+    }
+   ]
+  },
+  {
+   "id": "gastrite",
+   "nom": "Gastrite",
+   "synonymes": [
+    "gastrite",
+    "Helicobacter pylori",
+    "brûlures d'estomac"
+   ],
+   "zones": [
+    "stomach"
+   ],
+   "description": "Inflammation de l'estomac, souvent due à la bactérie Helicobacter pylori : brûlures, douleurs du haut du ventre, nausées.",
+   "source": "f_hp_cancer",
+   "stades": [
+    {
+     "id": "hp",
+     "nom": "Gastrite à Helicobacter pylori",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "eradication_hp_gastrite",
+     "nom": "Éradication de H. pylori (antibiotiques + IPP)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Comprimés",
+     "duree": "10 à 14 jours",
+     "population": "Méta-analyse de 11 essais",
+     "effet": "Cancer de l'estomac −36 % chez les porteurs en bonne santé (RR 0,64) ; décès par cancer −22 %.",
+     "mecanisme": "Supprime la bactérie.",
+     "prudence": "Résistances : contrôler la disparition de la bactérie.",
+     "source": "f_hp_cancer",
+     "resume": "Cancer −36 %",
+     "zones": [
+      "stomach"
+     ]
+    },
+    {
+     "id": "probiotiques_hp",
+     "nom": "Probiotiques pris 14 jours avant et pendant le traitement",
+     "type": "naturel",
+     "force": "moyenne",
+     "stades": [
+      "hp"
+     ],
+     "dose": "Gélules",
+     "duree": "2 semaines ou plus",
+     "population": "Méta-analyse de 12 essais (2 144 patients)",
+     "effet": "Éradication 80,3 % contre 70,5 % ; effets indésirables 16 % contre 28 %.",
+     "mecanisme": "Rééquilibrent la flore et limitent la diarrhée.",
+     "prudence": "En complément seulement.",
+     "source": "f_hp_probio",
+     "resume": "Éradication +10 points",
+     "zones": [
+      "stomach"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "hp_guerison",
+     "type": "obtenue",
+     "titre": "Disparition de la bactérie",
+     "objectif": "Guérir la gastrite",
+     "resultat": "Éradication chez 8 personnes sur 10 avec probiotiques en complément.",
+     "composants": [
+      {
+       "nom": "Antibiotiques + IPP",
+       "role": "éradication",
+       "ref": "eradication_hp_gastrite"
+      }
+     ],
+     "risques": "Contrôle par test respiratoire ou des selles.",
+     "source": "f_hp_probio"
+    },
+    {
+     "id": "h_hp",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Probiotiques 2 semaines avant + éradication + test de contrôle",
+     "objectif": "Réussir l'éradication du premier coup",
+     "composants": [
+      {
+       "nom": "Probiotiques",
+       "role": "flore",
+       "ref": "probiotiques_hp"
+      },
+      {
+       "nom": "Éradication",
+       "role": "bactérie",
+       "ref": "eradication_hp_gastrite"
+      }
+     ],
+     "raisonnement": "Le schéma avec probiotiques a été testé ; l'ajout systématique d'un test de contrôle en Afrique de l'Ouest reste à évaluer.",
+     "a_tester": "Étude : éradication et cancers à long terme.",
+     "risques": "Diarrhée sous antibiotiques.",
+     "source": "f_hp_probio",
+     "source2": "f_hp_cancer"
+    }
+   ]
+  },
+  {
+   "id": "calculs_biliaires",
+   "nom": "Calculs biliaires, cholécystite",
+   "synonymes": [
+    "calculs biliaires",
+    "cholécystite",
+    "colique hépatique"
+   ],
+   "zones": [
+    "liver"
+   ],
+   "description": "Pierres dans la vésicule biliaire : douleur sous les côtes à droite après un repas gras ; fièvre si la vésicule s'infecte.",
+   "source": "f_cholecystectomie",
+   "stades": [
+    {
+     "id": "cholecystite",
+     "nom": "Cholécystite",
+     "niveau": "modere"
+    },
+    {
+     "id": "prevention",
+     "nom": "Prévention pendant un amaigrissement",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "cholecystectomie_precoce",
+     "nom": "Ablation de la vésicule par cœlioscopie dans la semaine",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "cholecystite"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une fois",
+     "population": "Méta-analyse de 15 essais",
+     "effet": "Aussi sûre que la chirurgie différée (pas plus de plaies des voies biliaires) et séjour plus court.",
+     "mecanisme": "Retire la vésicule malade.",
+     "prudence": "Chirurgie ; centre équipé.",
+     "source": "f_cholecystectomie",
+     "resume": "Aussi sûre, plus rapide",
+     "zones": [
+      "liver"
+     ]
+    },
+    {
+     "id": "udca_calculs",
+     "nom": "Acide ursodésoxycholique pendant un amaigrissement rapide",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Comprimés",
+     "duree": "Pendant la perte de poids",
+     "population": "Méta-analyse d'essais",
+     "effet": "Calculs −67 % (RR 0,33) et ablations de vésicule −80 %.",
+     "mecanisme": "Rend la bile plus fluide.",
+     "prudence": "Diarrhée possible.",
+     "source": "f_udca",
+     "resume": "Calculs −67 %",
+     "zones": [
+      "liver"
+     ]
+    },
+    {
+     "id": "regime_gras_calculs",
+     "nom": "Garder un peu de graisse dans le régime pendant l'amaigrissement",
+     "type": "regime",
+     "force": "faible",
+     "stades": [
+      "prevention"
+     ],
+     "dose": "Repas avec un peu de graisse",
+     "duree": "Pendant la perte de poids",
+     "population": "Méta-analyse (petits essais)",
+     "effet": "Moins de calculs qu'avec un régime très pauvre en graisses.",
+     "mecanisme": "La graisse fait se vider la vésicule.",
+     "prudence": "Preuves limitées.",
+     "source": "f_udca",
+     "resume": "Moins de calculs",
+     "zones": [
+      "liver"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_calculs",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Amaigrissement avec un peu de graisse + acide ursodésoxycholique",
+     "objectif": "Perdre du poids sans former de calculs",
+     "composants": [
+      {
+       "nom": "Régime avec un peu de graisse",
+       "role": "vidange",
+       "ref": "regime_gras_calculs"
+      },
+      {
+       "nom": "Acide ursodésoxycholique",
+       "role": "bile fluide",
+       "ref": "udca_calculs"
+      }
+     ],
+     "raisonnement": "Deux protections complémentaires ; association non évaluée.",
+     "a_tester": "Essai : calculs à 6 mois.",
+     "risques": "Diarrhée.",
+     "source": "f_udca"
+    }
+   ]
+  },
+  {
+   "id": "pancreatite",
+   "nom": "Pancréatite aiguë",
+   "synonymes": [
+    "pancréatite aiguë",
+    "inflammation du pancréas"
+   ],
+   "zones": [
+    "pancreas"
+   ],
+   "description": "Inflammation brutale du pancréas (calculs, alcool) : douleur intense du haut du ventre vers le dos, vomissements. Hospitalisation.",
+   "source": "f_waterfall",
+   "stades": [
+    {
+     "id": "aigue",
+     "nom": "Pancréatite aiguë",
+     "niveau": "eleve"
+    }
+   ],
+   "substances": [
+    {
+     "id": "perfusion_moderee",
+     "nom": "Perfusion modérée (pas agressive)",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "aigue"
+     ],
+     "dose": "À l'hôpital",
+     "duree": "Premiers jours",
+     "population": "Essai WATERFALL (249 patients)",
+     "effet": "Pas moins de formes graves avec une perfusion agressive (22,1 % contre 17,3 %) mais surcharge en eau 20,5 % contre 6,3 %.",
+     "mecanisme": "Réhydrate sans noyer les tissus.",
+     "prudence": "À l'hôpital.",
+     "source": "f_waterfall",
+     "resume": "Moins de surcharge",
+     "zones": [
+      "pancreas"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_pancreatite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Perfusion modérée + alimentation précoce par la bouche + ablation de la vésicule si calculs",
+     "objectif": "Guérir et éviter la récidive",
+     "composants": [
+      {
+       "nom": "Perfusion modérée",
+       "role": "réhydratation",
+       "ref": "perfusion_moderee"
+      }
+     ],
+     "raisonnement": "Après une pancréatite due aux calculs, retirer la vésicule évite la récidive. Non évalué ici.",
+     "a_tester": "Étude : récidives à 1 an.",
+     "risques": "Surveillance hospitalière.",
+     "source": "f_waterfall",
+     "source2": "f_cholecystectomie"
+    }
+   ]
+  },
+  {
+   "id": "fissure_anale",
+   "nom": "Fissure anale",
+   "synonymes": [
+    "fissure anale",
+    "déchirure de l'anus"
+   ],
+   "zones": [
+    "colon"
+   ],
+   "description": "Petite déchirure de l'anus : douleur vive en allant à la selle, parfois un peu de sang rouge.",
+   "source": "f_fissure",
+   "stades": [
+    {
+     "id": "chronique",
+     "nom": "Fissure",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "trinitrine_fissure",
+     "nom": "Pommade à la trinitrine (ou diltiazem)",
+     "type": "medicament",
+     "force": "moyenne",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "2 fois par jour",
+     "duree": "6 à 8 semaines",
+     "population": "Revue Cochrane de 75 essais (5 031 patients)",
+     "effet": "Cicatrisation 48,9 % contre 35,5 % avec un placebo.",
+     "mecanisme": "Relâche le muscle de l'anus.",
+     "prudence": "Maux de tête fréquents avec la trinitrine.",
+     "source": "f_fissure",
+     "resume": "Cicatrisation 49 %",
+     "zones": [
+      "colon"
+     ]
+    },
+    {
+     "id": "sphincterotomie",
+     "nom": "Sphinctérotomie (petite chirurgie)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "chronique"
+     ],
+     "dose": "Intervention courte",
+     "duree": "Une fois",
+     "population": "Méta-analyse de 7 essais (489 patients)",
+     "effet": "Meilleure cicatrisation et moins de récidives que la toxine botulique, mais plus d'incontinence légère.",
+     "mecanisme": "Relâche définitivement le muscle.",
+     "prudence": "Réservée aux échecs des pommades.",
+     "source": "f_fissure_botox",
+     "resume": "Cicatrisation meilleure",
+     "zones": [
+      "colon"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_fissure",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Fibres alimentaires + pommade, chirurgie seulement si échec",
+     "objectif": "Cicatriser sans opération",
+     "composants": [
+      {
+       "nom": "Pommade",
+       "role": "relâche",
+       "ref": "trinitrine_fissure"
+      },
+      {
+       "nom": "Chirurgie",
+       "role": "si échec",
+       "ref": "sphincterotomie"
+      }
+     ],
+     "raisonnement": "Des selles molles évitent de rouvrir la fissure ; la chirurgie reste le recours. Non évalué tel quel.",
+     "a_tester": "Étude : cicatrisation à 3 mois.",
+     "risques": "Maux de tête.",
+     "source": "f_fissure",
+     "source2": "f_fissure_botox"
+    }
+   ]
+  },
+  {
+   "id": "hernie_inguinale",
+   "nom": "Hernie inguinale",
+   "synonymes": [
+    "hernie inguinale",
+    "hernie de l'aine"
+   ],
+   "zones": [
+    "pelvis"
+   ],
+   "description": "Boule dans l'aine qui apparaît debout ou à l'effort. Urgence si elle devient dure et douloureuse (étranglement).",
+   "source": "f_hernie_mesh",
+   "stades": [
+    {
+     "id": "hernie",
+     "nom": "Hernie de l'aine",
+     "niveau": "faible"
+    }
+   ],
+   "substances": [
+    {
+     "id": "plaque_hernie",
+     "nom": "Réparation avec une plaque (mesh)",
+     "type": "geste",
+     "force": "forte",
+     "stades": [
+      "hernie"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une fois",
+     "population": "Revue Cochrane de 25 études (6 293 patients)",
+     "effet": "Récidives −54 % par rapport à la suture simple (1 récidive évitée pour 46 opérations).",
+     "mecanisme": "Renforce la paroi.",
+     "prudence": "Infection de plaie un peu plus fréquente.",
+     "source": "f_hernie_mesh",
+     "resume": "Récidives −54 %",
+     "zones": [
+      "pelvis"
+     ]
+    },
+    {
+     "id": "plaque_bon_marche",
+     "nom": "Plaque en tissu de moustiquaire stérilisé",
+     "type": "geste",
+     "force": "moyenne",
+     "stades": [
+      "hernie"
+     ],
+     "dose": "Chirurgie",
+     "duree": "Une fois",
+     "population": "Essai randomisé en Ouganda (302 hommes)",
+     "effet": "Récidive 0,7 % contre 0 % avec la plaque du commerce ; complications identiques.",
+     "mecanisme": "Même effet qu'une plaque commerciale pour un coût infime.",
+     "prudence": "Stérilisation rigoureuse indispensable.",
+     "source": "f_mesh_ouganda",
+     "resume": "Aussi efficace, très bon marché",
+     "zones": [
+      "pelvis"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "h_hernie",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Plaque de moustiquaire stérilisée en chirurgie de proximité",
+     "objectif": "Opérer plus de patients à faible coût",
+     "composants": [
+      {
+       "nom": "Plaque bon marché",
+       "role": "réparation",
+       "ref": "plaque_bon_marche"
+      }
+     ],
+     "raisonnement": "Efficacité prouvée en Ouganda ; sa diffusion en Afrique de l'Ouest n'a pas été évaluée.",
+     "a_tester": "Étude : récidives et coûts.",
+     "risques": "Infection si stérilisation insuffisante.",
+     "source": "f_mesh_ouganda",
+     "source2": "f_hernie_mesh"
+    }
+   ]
+  },
+  {
+   "id": "appendicite",
+   "nom": "Appendicite",
+   "synonymes": [
+    "appendicite"
+   ],
+   "zones": [
+    "colon"
+   ],
+   "description": "Inflammation de l'appendice : douleur qui commence au nombril puis descend en bas à droite, fièvre. Urgence chirurgicale le plus souvent.",
+   "source": "f_appac",
+   "stades": [
+    {
+     "id": "simple",
+     "nom": "Appendicite non compliquée",
+     "niveau": "modere"
+    }
+   ],
+   "substances": [
+    {
+     "id": "antibiotiques_appendicite",
+     "nom": "Antibiotiques seuls (appendicite non compliquée prouvée au scanner)",
+     "type": "medicament",
+     "force": "forte",
+     "stades": [
+      "simple"
+     ],
+     "dose": "Perfusion puis comprimés",
+     "duree": "10 jours",
+     "population": "Essai APPAC (530 patients, 5 ans)",
+     "effet": "61 % n'ont jamais été opérés en 5 ans ; récidive 39 %.",
+     "mecanisme": "Traitent l'infection de l'appendice.",
+     "prudence": "Seulement si scanner sans complication ; douleur qui s'aggrave : chirurgie.",
+     "source": "f_appac",
+     "resume": "6 sur 10 évitent l'opération",
+     "zones": [
+      "colon"
+     ]
+    }
+   ],
+   "guerison": [
+    {
+     "id": "appendice_antibio",
+     "type": "obtenue",
+     "titre": "Guérison sans opération chez 6 patients sur 10",
+     "objectif": "Éviter l'appendicectomie",
+     "resultat": "61 % des patients traités par antibiotiques n'ont pas été opérés en 5 ans.",
+     "composants": [
+      {
+       "nom": "Antibiotiques",
+       "role": "infection",
+       "ref": "antibiotiques_appendicite"
+      }
+     ],
+     "risques": "Récidive chez 4 sur 10 : opération alors.",
+     "source": "f_appac"
+    },
+    {
+     "id": "h_appendicite",
+     "type": "hypothese",
+     "appui": "moyen",
+     "titre": "Antibiotiques d'abord là où la chirurgie est difficile d'accès",
+     "objectif": "Soigner sans bloc opératoire",
+     "composants": [
+      {
+       "nom": "Antibiotiques",
+       "role": "traitent",
+       "ref": "antibiotiques_appendicite"
+      }
+     ],
+     "raisonnement": "Dans les zones éloignées d'un bloc, commencer par les antibiotiques pourrait éviter des transferts. Non évalué ici.",
+     "a_tester": "Étude : complications et transferts.",
+     "risques": "Perforation si diagnostic incertain.",
+     "source": "f_appac"
     }
    ]
   }
